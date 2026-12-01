@@ -12,7 +12,7 @@ from __future__ import annotations
 import argparse
 import logging
 from pathlib import Path
-from typing import Iterable, Optional
+from typing import Any, Iterable, Optional
 
 from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import RDF, XSD
@@ -109,7 +109,7 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
         g.add((s, STG.river, _lit(obj.river)))
 
     # --- measurements (cm; weights kg). dimensionsParsed is the same data in an older shape ---
-    elements = [
+    elements: list[tuple[Any, Any, dict[Any, Any]]] = [
         (m.elementName, m.elementDescription, m.elementMeasurements or {})
         for m in obj.measurements or []
     ] or [

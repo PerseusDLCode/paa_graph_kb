@@ -15,7 +15,7 @@ import logging
 import os
 from pathlib import Path
 
-from rdflib import Graph, Namespace
+from rdflib import Graph
 
 from paa_graph_kb.harvesters.met_harvester import EXS, STG, met_object_to_staging
 from paa_graph_kb.models.met.models import MetObject

@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-from pathlib import Path
 from unittest.mock import patch
 
 import pytest
@@ -75,7 +74,8 @@ def test_object_ids_bypasses_cache(client):
 def test_iter_objects_skips_404(client, sample_object_data):
     def fake(url, params=None):
         if url.endswith("/objects/9"):
-            resp = requests.Response(); resp.status_code = 404
+            resp = requests.Response()
+            resp.status_code = 404
             raise requests.HTTPError(response=resp)
         return sample_object_data
 

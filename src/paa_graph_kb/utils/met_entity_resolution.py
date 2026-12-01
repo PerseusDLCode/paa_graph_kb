@@ -18,7 +18,7 @@ from __future__ import annotations
 import argparse
 import re
 from pathlib import Path
-from typing import Dict, Tuple
+from typing import Dict, Tuple, cast
 
 from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import OWL, RDFS
@@ -37,16 +37,16 @@ def normalise_accession(acc: str) -> str:
 
 def find_matches_by_accession(perseus_g: Graph, met_g: Graph) -> Dict[str, Tuple[URIRef, URIRef]]:
     """Return {accession: (perseus_staging_uri, met_staging_uri)} for Perseus objects held by the Met."""
-    perseus_met = {}
+    perseus_met: Dict[str, Tuple[str, URIRef]] = {}
     for s in perseus_g.subjects(predicate=STG.institution):
         if "Metropolitan" in str(perseus_g.value(s, STG.institution)):
             acc = perseus_g.value(s, STG.accessionNumber)
             if acc:
-                perseus_met[normalise_accession(str(acc))] = (str(acc), s)
+                perseus_met[normalise_accession(str(acc))] = (str(acc), cast(URIRef, s))
 
-    met_objects = {}
+    met_objects: Dict[str, URIRef] = {}
     for s, objnum in met_g.subject_objects(STG.objectnumber):
-        met_objects[normalise_accession(str(objnum))] = s
+        met_objects[normalise_accession(str(objnum))] = cast(URIRef, s)
 
     return {
         acc: (perseus_uri, met_objects[key])
