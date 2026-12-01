@@ -34,6 +34,7 @@ paa-run-constructs = "paa_graph_kb.cli.run_constructs:main"
 paa-staging-loader = "paa_graph_kb.cli.staging_loader:main"
 paa-validate-shacl = "paa_graph_kb.cli.validate_shacl:main"
 paa-browse-kb = "paa_graph_kb.cli.browse_kb:app"
+paa-met-harvester = "paa_graph_kb.harvesters.met_harvester:main"
 
 [tool.pdm.scripts]
 test = "pytest"

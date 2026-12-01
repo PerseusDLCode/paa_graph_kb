@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import Any, List, Optional
 
-from pydantic import BaseModel, ConfigDict, Field, HttpUrl, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 
 def _blank_to_none(v: Any) -> Any:
@@ -10,11 +10,11 @@ def _blank_to_none(v: Any) -> Any:
 
 
 class Constituent(BaseModel):
-    constituentID: int
+    constituentID: Optional[int] = None
     role: Optional[str] = None
     name: Optional[str] = None
-    constituentULAN_URL: Optional[HttpUrl] = None
-    constituentWikidata_URL: Optional[HttpUrl] = None
+    constituentULAN_URL: Optional[str] = None
+    constituentWikidata_URL: Optional[str] = None
     gender: Optional[str] = None
 
     model_config = ConfigDict(extra="ignore")
@@ -23,9 +23,9 @@ class Constituent(BaseModel):
 
 
 class Tag(BaseModel):
-    term: str
-    AAT_URL: Optional[HttpUrl] = None
-    Wikidata_URL: Optional[HttpUrl] = None
+    term: Optional[str] = None
+    AAT_URL: Optional[str] = None
+    Wikidata_URL: Optional[str] = None
 
     model_config = ConfigDict(extra="ignore")
 
@@ -39,6 +39,11 @@ class Measurement(BaseModel):
 
     model_config = ConfigDict(extra="ignore")
 
+    @field_validator("elementMeasurements", mode="before")
+    @classmethod
+    def _none_to_empty(cls, v: Any) -> Any:
+        return {} if v is None else v
+
 
 class MetObject(BaseModel):
     """One record from GET /public/collection/v1/objects/{objectID}."""
@@ -48,6 +53,7 @@ class MetObject(BaseModel):
     accessionYear: Optional[int] = None
     isPublicDomain: bool = False
     isHighlight: bool = False
+    isTimelineWork: bool = False
 
     department: Optional[str] = None
     objectName: Optional[str] = None
@@ -56,7 +62,21 @@ class MetObject(BaseModel):
     period: Optional[str] = None
     dynasty: Optional[str] = None
     reign: Optional[str] = None
+    portfolio: Optional[str] = None
     classification: Optional[str] = None
+
+    artistRole: Optional[str] = None
+    artistPrefix: Optional[str] = None
+    artistDisplayName: Optional[str] = None
+    artistDisplayBio: Optional[str] = None
+    artistSuffix: Optional[str] = None
+    artistAlphaSort: Optional[str] = None
+    artistNationality: Optional[str] = None
+    artistBeginDate: Optional[str] = None
+    artistEndDate: Optional[str] = None
+    artistGender: Optional[str] = None
+    artistWikidata_URL: Optional[str] = None
+    artistULAN_URL: Optional[str] = None
 
     objectDate: Optional[str] = None
     objectBeginDate: Optional[int] = None
@@ -64,8 +84,10 @@ class MetObject(BaseModel):
 
     medium: Optional[str] = None
     dimensions: Optional[str] = None
+    dimensionsParsed: Optional[Any] = None  # older shape of `measurements`; a list of dicts when present
     measurements: Optional[List[Measurement]] = None
     creditLine: Optional[str] = None
+    rightsAndReproduction: Optional[str] = None
 
     geographyType: Optional[str] = None
     city: Optional[str] = None
@@ -77,16 +99,19 @@ class MetObject(BaseModel):
     locale: Optional[str] = None
     locus: Optional[str] = None
     excavation: Optional[str] = None
+    river: Optional[str] = None
 
-    primaryImage: Optional[HttpUrl] = None
-    primaryImageSmall: Optional[HttpUrl] = None
-    additionalImages: List[HttpUrl] = Field(default_factory=list)
+    primaryImage: Optional[str] = None
+    primaryImageSmall: Optional[str] = None
+    additionalImages: List[str] = Field(default_factory=list)
 
     constituents: Optional[List[Constituent]] = None
     tags: Optional[List[Tag]] = None
 
-    objectURL: Optional[HttpUrl] = None
-    objectWikidata_URL: Optional[HttpUrl] = None
+    repository: Optional[str] = None
+    linkResource: Optional[str] = None
+    objectURL: Optional[str] = None
+    objectWikidata_URL: Optional[str] = None
     GalleryNumber: Optional[str] = None
     metadataDate: Optional[str] = None
 
@@ -97,8 +122,16 @@ class MetObject(BaseModel):
         "classification", "objectDate", "medium", "dimensions", "creditLine", "geographyType", "city", "state",
         "county", "country", "region", "subregion", "locale", "locus", "excavation", "primaryImage",
         "primaryImageSmall", "objectURL", "objectWikidata_URL", "GalleryNumber", "accessionYear",
+        "portfolio", "artistRole", "artistPrefix", "artistDisplayName", "artistDisplayBio", "artistSuffix",
+        "artistAlphaSort", "artistNationality", "artistBeginDate", "artistEndDate", "artistGender",
+        "artistWikidata_URL", "artistULAN_URL", "rightsAndReproduction", "river", "repository", "linkResource",
         mode="before",
     )(_blank_to_none)
+
+    @field_validator("measurements", "constituents", "tags", mode="before")
+    @classmethod
+    def _drop_null_entries(cls, v: Any) -> Any:
+        return [x for x in v if x is not None] if isinstance(v, list) else v
 
     @field_validator("additionalImages", mode="before")
     @classmethod

@@ -40,7 +40,9 @@ class MetClient(Client):
         /objects is the only endpoint that lists a department completely; /v1.1/search caps at 10,000 results.
         The id list is never served from the file cache, so reruns pick up new accessions.
         """
-        params = {"departmentIds": department_id, "metadataDate": metadata_date}
+        params: dict[str, int | str] = {"departmentIds": department_id}
+        if metadata_date:
+            params["metadataDate"] = metadata_date
         use_cache, self.use_cache = self.use_cache, False
         try:
             data = self._request(self._endpoint("objects"), params=params)
