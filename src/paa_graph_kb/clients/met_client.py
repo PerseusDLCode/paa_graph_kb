@@ -23,6 +23,10 @@ GREEK_AND_ROMAN_ART = 13  # Met department id
 class MetClient(Client):
     """Metropolitan Museum of Art Collection API client (no key; see https://metmuseum.github.io/)."""
 
+    # The API sits behind an Imperva CDN that intermittently answers 403 during sustained harvesting;
+    # the block clears within seconds to minutes, so retry it patiently rather than abort.
+    retry_statuses = (*Client.retry_statuses, 403)
+
     def __init__(self, cache_dir: Optional[str] = None, use_cache: bool = True) -> None:
         if cache_dir is None:
             cache_dir = os.getenv("MET_OBJ_DIR", "data/met/objects")
@@ -31,6 +35,8 @@ class MetClient(Client):
             cache_dir=cache_dir,
             use_cache=use_cache,
         )
+        self.max_retries = 8
+        self.backoff_max = 60.0
 
     def object_ids(
         self, department_id: int = GREEK_AND_ROMAN_ART, metadata_date: Optional[str] = None
