@@ -37,7 +37,7 @@ a reviewed record, not an unreviewed one.
 ** ACTIVE Met harvester
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-client
-:ASSIGNEES: Giulia, Claude Code
+:ASSIGNEES: Cliff, Claude Code
 :END:
 Giulia's onboarding project: build a =met_client= parallel to
 =ham_client=/=getty_client=. Met's API is not native Linked Art (unlike
@@ -46,6 +46,28 @@ Pydantic models + staging loader — rather than Getty's more direct
 path. Design/implementation details to be filled in as the work
 starts; not pre-specified here so as not to front-run Giulia's own
 design choices.
+
+[2026-12-01] Giulia has stepped away from this work; Cliff and Claude
+Code took it over (=ASSIGNEES= updated accordingly). Her harvester
+was committed without its matching model update, so it crashed on the
+first object. Claude Code reconciled =MetObject= with the harvester
+and tests, moved the tests into =tests/=, registered the
+=paa-met-harvester= script, and cleaned up lint and type errors; see
+branch =feature/track-a/met-client-harvester= and its commit messages
+for details. A 5-object run produces valid staging Turtle and all
+tests pass.
+
+Still open (so this stays ACTIVE):
+- Full harvest of the Greek and Roman Art department (~34k objects)
+  has not been run.
+- =met_staging_from_cache.py=, =perseus_met_staging_from_cache.py=
+  and =met_entity_resolution.py= import and typecheck but have not
+  been run and have no tests.
+- Staging output has not been taken through SPARQL CONSTRUCT,
+  SHACL validation or GraphDB load.
+
+Completion criterion: full harvest staged, SHACL-validated and loaded
+into GraphDB, with the utilities either tested or removed.
 
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
