@@ -173,3 +173,14 @@ objectWikidata_URL isTimelineWork GalleryNumber""".split()  # https://metmuseum.
 def test_model_matches_api_documentation():
     assert len(DOCUMENTED_FIELDS) == 58
     assert set(DOCUMENTED_FIELDS) == set(MetObject.model_fields)
+
+
+def test_403_is_retried(client, sample_object_data):
+    blocked = requests.Response()
+    blocked.status_code = 403
+    ok = requests.Response()
+    ok.status_code = 200
+    ok._content = b'{"objectID": 1}'
+    with patch.object(client.session, "get", side_effect=[blocked, ok]) as get, patch("time.sleep"):
+        assert client.get_object(1).objectID == 1
+    assert get.call_count == 2

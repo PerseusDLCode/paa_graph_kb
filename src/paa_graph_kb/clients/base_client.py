@@ -20,6 +20,8 @@ load_dotenv()
 class Client:
     """Reusable HTTP client with retries, backoff, and paging helpers with optional caching."""
 
+    retry_statuses: tuple[int, ...] = (429, 500, 502, 503, 504)
+
     def __init__(
         self,
         base_url: str,
@@ -143,7 +145,7 @@ class Client:
         while True:
             try:
                 resp = self.session.get(final_url, timeout=self.timeout)
-                if resp.status_code in (429, 500, 502, 503, 504):
+                if resp.status_code in self.retry_statuses:
                     ra = resp.headers.get("Retry-After")
                     if ra:
                         try:
