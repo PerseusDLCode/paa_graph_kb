@@ -254,6 +254,16 @@ unmatched list are under =data/=, which is gitignored like the HAM and
 Getty links, so regenerate them with the command above. There is still
 no Makefile target for Met equivalences.
 
+Correction to the equivalences entry above: "262 Met images" counted
+every =la:digitally_shown_by= target, and template 05 still links the
+primary image as a bare URL beside the =la:DigitalObject= that template
+28 builds, so the primary image was counted twice. Counting typed
+digital objects only, the 62 linked Perseus objects have 202 Met image
+files, on 60 of them (two Met records have none). This is the
+double representation already listed among the open items above, and
+it inflates any image count taken without the =a la:DigitalObject=
+restriction.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
