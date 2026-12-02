@@ -302,3 +302,8 @@ for canonical Getty and Wikidata IRIs, and a decision here would touch
 every template that links out.
 
 Awaiting Claude Chat's Review before merge.
+
+[2026-12-02] Merged into =dev= at Cliff's instruction before Claude
+Chat's Review. The Review is still open: the shared-template points
+above (subject shape, type IRIs, Getty and Wikidata IRI forms) should
+still be reviewed, and findings can be handled as follow-up changes.

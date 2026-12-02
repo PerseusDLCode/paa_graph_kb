@@ -301,6 +301,10 @@ are ULAN (the earlier "9,296 AAT links" figure counted all three).
 Open question for that review: canonical IRI forms for Getty and
 Wikidata links across all templates.
 
+[2026-12-02] Merged into =dev= at Cliff's instruction before Claude
+Chat's Review, so the completion criterion is still unmet: this stays
+ACTIVE until the Review is recorded in the forum entry.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
