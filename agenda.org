@@ -228,6 +228,32 @@ rejects before loading; rdflib will not catch them. =load_to_graph.sh=
 now prints GraphDB's error message (it used to discard it) and uses a
 900 s timeout, overridable with =LOAD_TIMEOUT=.
 
+[2026-12-02] Perseus-to-Met equivalences loaded, which closes the
+"not done" item above. Generated with
+=python -m paa_graph_kb.utils.met_entity_resolution --perseus-staging
+data/staging/perseus_objects.ttl --met-staging data/staging/met_staging.ttl
+--out data/reconciliation/perseus_met_links.ttl --unmatched
+data/reconciliation/perseus_met_unmatched.txt=, then loaded with
+=load_to_graph.sh= into =http://aa.perseus.org/graph/equivalences=
+(712 to 960 triples). 62 of the 67 Perseus objects held by the Met match
+a Met record by accession number: 248 triples, four per pair (=owl:sameAs=
+both ways, plus a comment each side). Before loading, checked in GraphDB
+that all 124 IRIs exist as =E22_Human-Made_Object= in their own graph
+(62 in =linkedart/Perseus=, 62 in =linkedart/Met=), since the links are
+built by re-deriving object hashes and a scheme mismatch would load
+cleanly and link nothing. A cross-graph query over the linked pairs
+returns 262 Met images and the Met's material terms for those 62
+Perseus objects.
+
+Five Perseus objects at the Met have no match: 09.221.40, 11.185,
+1983.101.2-3, 29.97.14 and "Omphalos Apollo". The last is not an
+accession number, so that Perseus record has a data-entry problem. The
+other four were not investigated (absent from the Greek and Roman
+department, or a different number format). The links file and the
+unmatched list are under =data/=, which is gitignored like the HAM and
+Getty links, so regenerate them with the command above. There is still
+no Makefile target for Met equivalences.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
