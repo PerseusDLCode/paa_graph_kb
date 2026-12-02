@@ -1,0 +1,54 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX la:   <https://linked.art/ns/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+
+# ============================================================================
+# Template 29: Met subjects
+# ============================================================================
+#
+# Convention decided in docs/forum.org (track-a/subject-convention):
+# the object P65_shows_visual_item an E36_Visual_Item, which
+# la:represents_instance_of_type each subject type (Horses, Men, ...). The
+# type has a local IRI with owl:sameAs to its AAT and Wikidata URIs.
+#
+# Why not P129_is_about on the object: its domain is E89 (propositional
+# object), so inference would classify every physical object as one.
+#
+# One visual item per object carries all of that object's subjects. A subject
+# type IRI is a hash of the lowercased term, so "Horses" is one type across
+# every object and, later, every museum that uses the same term.
+#
+# The Met gives Getty links in the ".../page/aat/..." form; other templates use
+# ".../aat/...", and owl:sameAs only joins identical IRIs, so AAT is normalised
+# here. Wikidata is left as given (the Met supplies ".../wiki/Q..." page URLs),
+# as the person templates do.
+# ============================================================================
+
+CONSTRUCT {
+  ?obj a crm:E22_Human-Made_Object ;
+       crm:P65_shows_visual_item ?visual .
+
+  ?visual a crm:E36_Visual_Item ;
+          la:represents_instance_of_type ?type .
+
+  ?type a crm:E55_Type ;
+        rdfs:label ?term ;
+        owl:sameAs ?aat , ?wikidata .
+}
+WHERE {
+  ?s a stg:Object ;
+     stg:source "met" ;
+     stg:objectid ?oid ;
+     stg:hasSubject ?tag .
+  ?tag stg:subject ?term .
+
+  OPTIONAL { ?tag stg:subjectAAT ?aatRaw }
+  OPTIONAL { ?tag stg:subjectWikidata ?wikidata }
+
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT("met", ":", STR(?oid))))) AS ?obj )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/visual/", SHA256(CONCAT("subjects|", "met", ":", STR(?oid))))) AS ?visual )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/type/subject/", SHA256(LCASE(STR(?term))))) AS ?type )
+  BIND( IRI(REPLACE(STR(?aatRaw), "^http://vocab.getty.edu/page/aat/", "http://vocab.getty.edu/aat/")) AS ?aat )
+}
