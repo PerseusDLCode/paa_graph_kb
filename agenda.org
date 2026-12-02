@@ -116,6 +116,53 @@ with Track B, so they fall under the review-gated pattern in the
 collaboration protocol: implement on a feature branch, Claude Chat
 review, Cliff decides. Not started.
 
+[2026-12-02] Met-specific templates, persons and images, on
+=feature/track-a/met-client-templates= (commits 1d7e74d, 9f81da5).
+Correction to the note above: the 649 =E21_Person= came from template
+17 (person-production), not 16; template 16 produced full records for
+only ~20 persons. Of 2,751 staged persons, 649 have a Met constituent
+ID and 2,102 are artists recorded only in the flat artist* fields
+(627 distinct names, carrying most of the ULAN links).
+
+New templates in =src/paa_graph_kb/resources/templates=:
+- 26 persons and 27 person-production links for artists with no
+  constituent ID (17 keeps those that have one). Person IRI is
+  =id/person/{constituentID}= when present, else a hash of the ULAN
+  URI, else a hash of the lowercased name, so one artist on many
+  objects is one person. Result: 1,259 persons, 1,070 with ULAN.
+- 28 images: one =la:DigitalObject= per image URL (hash-keyed): 54,800
+  from 55,524 staged image nodes, on 30,183 objects (previously only
+  the primary image, via template 05).
+Tests in =tests/test_met_templates.py=.
+
+Final pipeline run on the full staged file: 28 templates, 1,181,939
+triples (was 939,486), SHACL conforms. Same caveat as above: the
+shapes are thin and do not cover persons or images, so this checks
+less than it sounds.
+
+Decisions and limits worth Cliff's / Claude Chat's eye (shared
+infrastructure, review-gated):
+- Person IRIs for artists without a constituent ID rely on ULAN or
+  name; two different people with the same name and no ULAN would
+  merge. Frequency not measured.
+- =personPrefix= / =personSuffix= ("Attributed to") are not mapped (they
+  qualify one object's attribution), and begin/end dates are not mapped
+  to Birth/Death events (often "active" dates for ancient artists).
+- Template 27 copies the role-to-AAT cascade from template 17; a change
+  to one needs the other.
+- Template 05 still links the primary image as a bare URL alongside
+  the new digital object, as it already does for HAM with 15.
+- Pixel size, format and IIIF are not mapped (the Met provides none);
+  image order is left in the staging graph. No Met record in this
+  department has a rights statement, so image rights are untested on
+  real data.
+
+Still open: subjects (tags, 9,296 AAT links on 5,420 objects) need a
+=P129_is_about= convention that no template defines yet; broader SHACL
+shapes; the AAT object-type gap; GraphDB load; the three untested
+utility scripts. Needs Claude Chat review and Cliff's decision before
+the templates are considered settled.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
