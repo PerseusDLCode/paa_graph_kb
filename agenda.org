@@ -264,6 +264,31 @@ double representation already listed among the open items above, and
 it inflates any image count taken without the =a la:DigitalObject=
 restriction.
 
+** ACTIVE Met subjects mapping
+:PROPERTIES:
+:CUSTOM_ID: track-a/met-subjects
+:ASSIGNEES: Claude Code
+:SOURCE: adhoc
+:DEPENDS: track-a/met-client
+:END:
+See
+[[file:docs/forum.org::#track-a/subject-convention][docs/forum.org]]
+for the Analysis and Decision (Cliff, 2026-12-02): subjects become an
+=E36_Visual_Item= shown by the object, representing a subject type
+with a local IRI and =owl:sameAs= to AAT and Wikidata. Covers the Met
+tags (5,420 objects, 338 distinct terms).
+
+Plan, on =feature/track-a/met-client-subjects=: (1) nest each tag in
+the Met staging so term, AAT and Wikidata stay paired; (2) a Met
+CONSTRUCT template for the visual item and subject types; (3) tests;
+(4) regenerate, run SHACL, reload the Met Linked Art graph in GraphDB.
+
+Completion criterion: all Met subject tags present in the loaded
+=linkedart/Met= graph with their AAT and Wikidata links paired to the
+right term, SHACL still conforming, tests pass, and a Review section
+from Claude Chat recorded in the forum entry. This task's DONE-marking
+and Implementation note land on the feature branch with the code.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority

@@ -238,3 +238,45 @@ abbreviation-tier and long-tail citations, or only author-year ones.
 **** Decision
 [2026-07-24] Cliff: proceed. Task at
 [[file:../agenda.org::#track-b/citation-resolution-tier0-integration][agenda.org]].
+
+** Track A: subject convention for Met tags (Linked Art)
+:PROPERTIES:
+:CUSTOM_ID: track-a/subject-convention
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: adhoc
+:DISPOSITION: adopt
+:END:
+
+Met objects carry subject tags (a term, plus AAT and Wikidata links).
+No template maps subjects to Linked Art yet, so this needs a
+convention. It is shared infrastructure: other museums' subjects will
+reuse it.
+
+**** Analysis
+[2026-12-02] Claude Code. No existing template uses =P129=, =P138= or
+a represents pattern; Perseus iconography is carried only as free-text
+linguistic objects (template 20). The Met staging writes each tag's
+term, AAT link and Wikidata link as three separate, unordered
+properties on the object, so the pairing between them is lost and no
+template can recover it; staging has to nest tags the way it already
+nests measurements and images. The Met vocabulary is small and
+controlled (338 distinct terms across 5,420 objects) and almost all of
+it has an AAT link.
+
+Options weighed. Shape: (a) a visual item with
+=la:represents_instance_of_type=, (b) =P129_is_about= directly on the
+object, (c) =P138_represents= directly on the object. The domain of
+=P129= is E89 (propositional object), so GraphDB's OWL-Horst inference
+would classify every physical object as one; =P138= is for specific
+instances, not generic types like "Horses". Type identity: the AAT URI
+itself (as template 03 does for materials) against a local IRI with
+=owl:sameAs= (as templates 11 and 17 do for roles and genders).
+
+**** Decision
+[2026-12-02] Cliff: adopt (a). The object =P65_shows_visual_item= an
+=E36_Visual_Item=, which =la:represents_instance_of_type= a subject
+type. The type gets a local IRI =id/type/subject/{hash of normalized
+term}= with =owl:sameAs= to its AAT and Wikidata URIs. Staging nests
+each tag so term, AAT and Wikidata stay paired. Task at
+[[file:../agenda.org::#track-a/met-subjects][agenda.org]]. Review-gated:
+Claude Chat reviews the branch before merge.
