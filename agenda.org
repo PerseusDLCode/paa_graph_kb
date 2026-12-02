@@ -399,6 +399,13 @@ property. Found on the way: the =demo= repository runs
 =rdfsplus-optimized= with =disableSameAs=true=, not the OWL-Horst the
 docs describe.
 
+[2026-12-02] Cliff adopted the proposal (forum Decision);
+implemented on the same branch and applied in GraphDB, where
+=owl:sameAs= now remains only in the equivalences graph. Branch pushed,
+not merged: waits for Claude Chat's Review. Open: docs vs live ruleset
+(undecided); the GraphDB HAM graph does not match the local
+=ham_linkedart.ttl=, so HAM cannot be rebuilt from the repository as is.
+
 ** TODO Drop the bare-URL primary image link
 :PROPERTIES:
 :CUSTOM_ID: track-a/image-double-link

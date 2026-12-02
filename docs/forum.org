@@ -522,6 +522,38 @@ has no person authority links.
 
 Awaiting Claude Chat's Review, and Cliff's decision on the property.
 
+**** Decision
+[2026-12-02] Cliff: adopt the proposal in the Analysis. Kind 1 (records
+of one physical object) keeps =owl:sameAs=; kinds 2 and 3 (local types
+and persons to authority records) use =la:equivalent=; kind 4 (subject
+types to Wikidata items) uses =skos:closeMatch=; kind 5 (web pages)
+uses =rdfs:seeAlso=. GraphDB keeps =disableSameAs=true=. Not decided:
+whether the docs or the live ruleset should change.
+
+[2026-12-02] Claude Code, implementing the Decision (d0b3f24 on the
+branch). Templates 04, 11, 16, 17, 26 and 27 now use =la:equivalent=;
+template 29 uses =la:equivalent= for Getty concepts, =rdfs:seeAlso= for
+IA pages and =skos:closeMatch= for Wikidata; template 16 uses
+=rdfs:seeAlso= for Wikipedia. A test fails if any template emits
+=owl:sameAs=. The browse CLI and =docs/HAM_CIDOC_CRM_MAPPING.md= follow
+the change.
+
+In GraphDB, =owl:sameAs= now appears only in the equivalences graph
+(480: Perseus to HAM, Met and Getty records). The Met Linked Art graph
+was regenerated and reloaded (2,304 former =sameAs= links became 1,896
+=la:equivalent=, 336 =skos:closeMatch= and 72 =rdfs:seeAlso=; triple
+count unchanged, SHACL conforms). HAM's 65 type-to-AAT links were
+rewritten in place with a SPARQL update, because the HAM graph in
+GraphDB (2,053,348 triples) is not the local =ham_linkedart.ttl=
+(648,991 triples, July), so reloading from the file would have dropped
+data of unknown origin. That mismatch means the HAM graph cannot
+currently be rebuilt from the repository; worth a task.
+
+Corrections to the Analysis: the 120 Perseus-Getty links point at the
+Getty Museum's own object IRIs (=data.getty.edu/museum/collection/...=),
+not local IRIs; they are still kind 1. Getty's native graph already
+uses =skos:closeMatch= for its own 140 external links.
+
 ** Track B: scope and structure
 :PROPERTIES:
 :CUSTOM_ID: track-b/scope-and-structure
