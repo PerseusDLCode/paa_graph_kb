@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import logging
 from pathlib import Path
+from urllib.parse import quote
 from typing import Any, Iterable, Optional
 
 from rdflib import Graph, Literal, Namespace, URIRef
@@ -24,6 +25,11 @@ from paa_graph_kb.vocabularies import aat_mappings
 
 STG = Namespace("https://aa.perseus.org/staging#")
 EXS = Namespace("https://aa.perseus.org/staging/")
+
+
+def _iri(value: str) -> URIRef:
+    """URIRef that survives Turtle serialization: Met URLs can contain spaces and other illegal IRI characters."""
+    return URIRef(quote(str(value), safe="/:?#[]@!$&'()*+,;=%-._~"))
 
 
 def _lit(text: str) -> Literal:
@@ -64,7 +70,7 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
         (obj.objectWikidata_URL, STG.wikidataId),
     ):
         if value:
-            g.add((s, prop, URIRef(value)))
+            g.add((s, prop, _iri(value)))
 
     # --- names, culture, type, material, period -----------------------------------
     for value, prop in (
@@ -122,7 +128,7 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
         for mtype, value in values.items():
             if not isinstance(value, (int, float)):
                 continue
-            node = URIRef(f"https://aa.perseus.org/staging/measurement/{source}:{obj.objectID}/{n}")
+            node = _iri(f"https://aa.perseus.org/staging/measurement/{source}:{obj.objectID}/{n}")
             n += 1
             g.add((s, STG.hasMeasurement, node))
             g.add((node, STG.measurementType, Literal(mtype)))
@@ -135,13 +141,13 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
 
     # --- images --------------------------------------------------------------------
     if obj.primaryImage:
-        g.add((s, STG.primaryImage, URIRef(obj.primaryImage)))
+        g.add((s, STG.primaryImage, _iri(obj.primaryImage)))
     if obj.primaryImageSmall:
-        g.add((s, STG.primaryImageSmall, URIRef(obj.primaryImageSmall)))
+        g.add((s, STG.primaryImageSmall, _iri(obj.primaryImageSmall)))
     for i, url in enumerate([u for u in (obj.primaryImage, *obj.additionalImages) if u]):
-        img = URIRef(f"https://aa.perseus.org/staging/image/{source}:{obj.objectID}/{i}")
+        img = _iri(f"https://aa.perseus.org/staging/image/{source}:{obj.objectID}/{i}")
         g.add((s, STG.hasImage, img))
-        g.add((img, STG.baseImageURL, URIRef(url)))
+        g.add((img, STG.baseImageURL, _iri(url)))
         g.add((img, STG.displayOrder, Literal(i, datatype=XSD.integer)))
         if obj.rightsAndReproduction:
             g.add((img, STG.copyright, Literal(obj.rightsAndReproduction)))
@@ -151,9 +157,9 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
         if tag.term:
             g.add((s, STG.subject, _lit(tag.term)))
         if tag.AAT_URL:
-            g.add((s, STG.subjectAAT, URIRef(tag.AAT_URL)))
+            g.add((s, STG.subjectAAT, _iri(tag.AAT_URL)))
         if tag.Wikidata_URL:
-            g.add((s, STG.subjectWikidata, URIRef(tag.Wikidata_URL)))
+            g.add((s, STG.subjectWikidata, _iri(tag.Wikidata_URL)))
 
     # --- people: structured constituents, then the flat artist* block ------------------
     # The artist* fields describe the primary constituent; they land on that person's node
@@ -162,7 +168,7 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
     for c in obj.constituents or []:
         if c.constituentID is None:
             continue
-        person = URIRef(f"https://aa.perseus.org/staging/person/{source}:{c.constituentID}")
+        person = _iri(f"https://aa.perseus.org/staging/person/{source}:{c.constituentID}")
         g.add((s, STG.hasPerson, person))
         g.add((person, RDF.type, STG.Person))
         g.add((person, STG.personid, Literal(c.constituentID, datatype=XSD.integer)))
@@ -171,11 +177,11 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
                 g.add((person, prop, Literal(value)))
         for value, prop in ((c.constituentULAN_URL, STG.ulanId), (c.constituentWikidata_URL, STG.wikidataId)):
             if value:
-                g.add((person, prop, URIRef(value)))
+                g.add((person, prop, _iri(value)))
         if primary is None and (c.name == obj.artistDisplayName or obj.artistDisplayName is None):
             primary = person
     if obj.artistDisplayName and primary is None:
-        primary = URIRef(f"https://aa.perseus.org/staging/person/{source}:{obj.objectID}-artist")
+        primary = _iri(f"https://aa.perseus.org/staging/person/{source}:{obj.objectID}-artist")
         g.add((s, STG.hasPerson, primary))
         g.add((primary, RDF.type, STG.Person))
         g.add((primary, STG.personName, Literal(obj.artistDisplayName)))
@@ -193,7 +199,7 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
                 g.add((primary, prop, Literal(int(value), datatype=XSD.integer)))
         for value, prop in ((obj.artistULAN_URL, STG.ulanId), (obj.artistWikidata_URL, STG.wikidataId)):
             if value:
-                g.add((primary, prop, URIRef(value)))
+                g.add((primary, prop, _iri(value)))
 
 
 def _aat(g: Graph, s: URIRef, prop: URIRef, term: str, category: str) -> None:

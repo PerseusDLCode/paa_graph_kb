@@ -69,6 +69,22 @@ Still open (so this stays ACTIVE):
 Completion criterion: full harvest staged, SHACL-validated and loaded
 into GraphDB, with the utilities either tested or removed.
 
+[2026-12-02] Full harvest done: all 33,629 Greek and Roman Art objects
+fetched and staged to =data/staging/met_staging.ttl= (gitignored;
+1,340,700 triples, 2,751 persons). This supersedes the first open
+item above. Getting there took three fixes, all on
+=feature/track-a/met-403-retry=: the Met's CDN intermittently answers
+403 mid-run (now retried with backoff); a dropped connection can still
+outlast the retries, but the JSON cache makes a rerun cheap; and image
+URLs with spaces had to be percent-encoded to serialize as Turtle.
+AAT coverage of the staged objects is uneven: culture 91%, material
+95%, object type only 59% (~14k objects unmapped) — worth checking
+against =data/reconciliation/= before relying on it.
+
+Remaining for the completion criterion: SPARQL CONSTRUCT, SHACL
+validation and GraphDB load of the staged file; the three utility
+scripts (untested); and the AAT object-type gap.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
