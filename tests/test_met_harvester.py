@@ -184,3 +184,12 @@ def test_403_is_retried(client, sample_object_data):
     with patch.object(client.session, "get", side_effect=[blocked, ok]) as get, patch("time.sleep"):
         assert client.get_object(1).objectID == 1
     assert get.call_count == 2
+
+
+def test_urls_with_spaces_serialize(sample_object_data):
+    d = dict(sample_object_data, primaryImage="https://images.metmuseum.org/CRDImages/gr/original/DP1  74.51.825.jpg")
+    g = Graph()
+    met_object_to_staging(g, MetObject.model_validate(d))
+    s = EXS["o/met:254904"]
+    assert (s, STG.primaryImage, URIRef("https://images.metmuseum.org/CRDImages/gr/original/DP1%20%2074.51.825.jpg")) in g
+    g.serialize(format="turtle")  # must not raise
