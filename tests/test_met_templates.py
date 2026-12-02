@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 from rdflib import Graph, Literal, Namespace, URIRef
-from rdflib.namespace import OWL, RDF, RDFS
+from rdflib.namespace import OWL, RDF, RDFS, SKOS
 
 from paa_graph_kb.harvesters.met_harvester import met_object_to_staging
 from paa_graph_kb.models.met.models import MetObject
@@ -59,7 +59,7 @@ def test_constituent_person_keeps_id_iri(staging):
     p = URIRef("https://aa.perseus.org/id/person/161")
     assert (p, RDF.type, CRM["E21_Person"]) in out
     assert (p, RDFS.label, Literal("Amasis Painter")) in out
-    assert (p, OWL.sameAs, URIRef("http://vocab.getty.edu/ulan/500028012")) in out  # canonical, not the page URL
+    assert (p, LA.equivalent, URIRef("http://vocab.getty.edu/ulan/500028012")) in out  # canonical, not the page URL
     assert any(out.objects(p, CRM.P3_has_note))  # display bio kept as a note
 
 
@@ -67,7 +67,7 @@ def test_same_ulan_collapses_to_one_person(staging):
     out = construct(staging, "26_construct_met_persons.rq")
     p = person_iri("ulan|http://vocab.getty.edu/ulan/1")
     assert (p, RDF.type, CRM["E21_Person"]) in out
-    assert len(list(out.objects(p, OWL.sameAs))) == 1
+    assert len(list(out.objects(p, LA.equivalent))) == 1
 
 
 def test_same_name_without_ulan_collapses_case_insensitively(staging):
@@ -168,11 +168,11 @@ def test_subject_types_are_keyed_on_getty_concept_and_keep_their_own_links(subje
     helmets = subject_type("helmets")  # no Getty link: keyed on the lowercased term
     assert set(out.subjects(RDF.type, CRM.E55_Type)) == {horses, men, helmets}
     # links arrive canonical from staging: Getty concept IRIs and Wikidata entity IRIs
-    assert (horses, OWL.sameAs, URIRef("http://vocab.getty.edu/aat/300250751")) in out
-    assert (horses, OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q726")) in out
-    assert set(out.objects(men, OWL.sameAs)) == {URIRef("http://vocab.getty.edu/aat/300025928")}
+    assert (horses, LA.equivalent, URIRef("http://vocab.getty.edu/aat/300250751")) in out
+    assert (horses, SKOS.closeMatch, URIRef("http://www.wikidata.org/entity/Q726")) in out
+    assert set(out.objects(men, LA.equivalent)) == {URIRef("http://vocab.getty.edu/aat/300025928")}
     assert (helmets, RDFS.label, Literal("Helmets", lang="en")) in out
-    assert not list(out.objects(helmets, OWL.sameAs))
+    assert not list(out.objects(helmets, LA.equivalent)) and not list(out.objects(helmets, SKOS.closeMatch))
     assert not [o for o in out.objects() if isinstance(o, URIRef) and ("/page/aat/" in o or "/wiki/" in o)]
 
 
@@ -205,4 +205,24 @@ def test_subject_links_from_other_getty_vocabularies_are_kept_as_given():
     met_object_to_staging(g, obj(1, tags=subject_tags(("Narcissus", ia, None))))
     out = construct(g, "29_construct_met_subjects.rq")
     narcissus = subject_type("narcissus")  # IA has no linked-data concept IRI, so the term is the key
-    assert (narcissus, OWL.sameAs, URIRef(ia)) in out
+    assert (narcissus, RDFS.seeAlso, URIRef(ia)) in out
+
+
+def test_no_template_emits_owl_same_as():
+    """owl:sameAs is kept only for two records of one physical object (the equivalences graph, written by the
+    entity-resolution scripts). Templates link to authorities with la:equivalent, skos:closeMatch or rdfs:seeAlso."""
+    g = Graph()
+    met_object_to_staging(g, obj(
+        1, classification="Vases", constituents=[{"constituentID": 7, "role": "Artist", "name": "Amasis Painter",
+                                                  "constituentULAN_URL": ULAN}],
+        artistDisplayName="Amasis Painter", artistRole="Artist",
+        tags=subject_tags(("Horses", "http://vocab.getty.edu/page/aat/300250751", "https://www.wikidata.org/wiki/Q726"),
+                          ("Narcissus", "http://vocab.getty.edu/page/ia/901001938", None))))
+    met_object_to_staging(g, obj(2, artistDisplayName="Euphronios", artistRole="Artist",
+                                 artistULAN_URL="http://vocab.getty.edu/page/ulan/1"))
+    out = Graph()
+    for rq in sorted(TEMPLATES.glob("*.rq")):
+        out += g.query(rq.read_text()).graph
+    assert len(out) > 0
+    assert not list(out.triples((None, OWL.sameAs, None)))
+    assert list(out.triples((None, LA.equivalent, None)))

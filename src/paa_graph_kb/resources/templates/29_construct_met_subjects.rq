@@ -2,7 +2,7 @@ PREFIX stg:  <https://aa.perseus.org/staging#>
 PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX la:   <https://linked.art/ns/terms/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
 # ============================================================================
 # Template 29: Met subjects
@@ -11,7 +11,11 @@ PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 # Convention decided in docs/forum.org (track-a/subject-convention):
 # the object P65_shows_visual_item an E36_Visual_Item, which
 # la:represents_instance_of_type each subject type (Horses, Men, ...). The
-# type has a local IRI with owl:sameAs to its Getty and Wikidata IRIs.
+# type has a local IRI. Its links (track-a/external-iri-canonicalization):
+# la:equivalent to its Getty concept (AAT, ULAN, TGN); rdfs:seeAlso to a Getty
+# Iconography Authority page, which is a web page, not a concept; and
+# skos:closeMatch to its Wikidata item, which usually names the thing depicted
+# (Q726 is the horse) rather than the subject concept.
 #
 # Why not P129_is_about on the object: its domain is E89 (propositional
 # object), so inference would classify every physical object as one.
@@ -37,7 +41,9 @@ CONSTRUCT {
 
   ?type a crm:E55_Type ;
         rdfs:label ?term ;
-        owl:sameAs ?getty , ?wikidata .
+        la:equivalent ?gettyConcept ;
+        rdfs:seeAlso ?gettyPage ;
+        skos:closeMatch ?wikidata .
 }
 WHERE {
   ?s a stg:Object ;
@@ -46,12 +52,17 @@ WHERE {
      stg:hasSubject ?tag .
   ?tag stg:subject ?term .
 
-  OPTIONAL { ?tag stg:subjectAAT ?getty }
+  OPTIONAL {
+    ?tag stg:subjectAAT ?gettyConcept .
+    FILTER(REGEX(STR(?gettyConcept), "^http://vocab\\.getty\\.edu/(aat|ulan|tgn)/"))
+  }
+  OPTIONAL {
+    ?tag stg:subjectAAT ?gettyPage .
+    FILTER(!REGEX(STR(?gettyPage), "^http://vocab\\.getty\\.edu/(aat|ulan|tgn)/"))
+  }
   OPTIONAL { ?tag stg:subjectWikidata ?wikidata }
 
-  BIND( IF(BOUND(?getty) && REGEX(STR(?getty), "^http://vocab\\.getty\\.edu/(aat|ulan|tgn)/"),
-           STR(?getty),
-           LCASE(STR(?term))) AS ?typeKey )
+  BIND( IF(BOUND(?gettyConcept), STR(?gettyConcept), LCASE(STR(?term))) AS ?typeKey )
 
   BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT("met", ":", STR(?oid))))) AS ?obj )
   BIND( IRI(CONCAT("https://aa.perseus.org/id/visual/", SHA256(CONCAT("subjects|", "met", ":", STR(?oid))))) AS ?visual )
