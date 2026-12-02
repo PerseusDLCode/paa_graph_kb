@@ -22,6 +22,7 @@ from paa_graph_kb.clients.met_client import GREEK_AND_ROMAN_ART, MetClient
 from paa_graph_kb.harvesters import Harvester
 from paa_graph_kb.models.met.models import MetObject
 from paa_graph_kb.vocabularies import aat_mappings
+from paa_graph_kb.vocabularies.external_iris import canonical_iri
 
 STG = Namespace("https://aa.perseus.org/staging#")
 EXS = Namespace("https://aa.perseus.org/staging/")
@@ -29,8 +30,9 @@ EXS = Namespace("https://aa.perseus.org/staging/")
 
 def _iri(value: str) -> URIRef:
     """URIRef that survives Turtle serialization and strict parsers (GraphDB/RDF4J): Met URLs can contain
-    spaces, brackets and other characters that are not legal in an IRI outside an IPv6 host."""
-    return URIRef(quote(str(value), safe="/:?#@!$&'()*+,;=%-._~"))
+    spaces, brackets and other characters that are not legal in an IRI outside an IPv6 host. Getty and
+    Wikidata page URLs are first turned into the concept/entity IRIs those vocabularies publish."""
+    return URIRef(quote(canonical_iri(str(value)), safe="/:?#@!$&'()*+,;=%-._~"))
 
 
 def _lit(text: str) -> Literal:

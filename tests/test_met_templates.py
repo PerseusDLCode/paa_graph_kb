@@ -59,13 +59,13 @@ def test_constituent_person_keeps_id_iri(staging):
     p = URIRef("https://aa.perseus.org/id/person/161")
     assert (p, RDF.type, CRM["E21_Person"]) in out
     assert (p, RDFS.label, Literal("Amasis Painter")) in out
-    assert (p, OWL.sameAs, URIRef(ULAN)) in out
+    assert (p, OWL.sameAs, URIRef("http://vocab.getty.edu/ulan/500028012")) in out  # canonical, not the page URL
     assert any(out.objects(p, CRM.P3_has_note))  # display bio kept as a note
 
 
 def test_same_ulan_collapses_to_one_person(staging):
     out = construct(staging, "26_construct_met_persons.rq")
-    p = person_iri("ulan|http://vocab.getty.edu/page/ulan/1")
+    p = person_iri("ulan|http://vocab.getty.edu/ulan/1")
     assert (p, RDF.type, CRM["E21_Person"]) in out
     assert len(list(out.objects(p, OWL.sameAs))) == 1
 
@@ -79,7 +79,7 @@ def test_same_name_without_ulan_collapses_case_insensitively(staging):
 
 def test_production_links_for_artists_without_constituent_id(staging):
     out = construct(staging, "27_construct_met_person_production.rq")
-    ulan_person = person_iri("ulan|http://vocab.getty.edu/page/ulan/1")
+    ulan_person = person_iri("ulan|http://vocab.getty.edu/ulan/1")
     prods = {s for s in out.subjects(CRM.P14_carried_out_by, ulan_person)}
     assert len(prods) == 2  # objects 2 and 3
     assert len(list(out.subjects(CRM["P02_has_range"], ulan_person))) == 2  # one role assignment each
@@ -157,19 +157,38 @@ def test_subjects_visual_item_represents_types(subject_staging):
     assert len(list(out.objects(visual, LA.represents_instance_of_type))) == 2  # one visual item, two types
 
 
-def test_subject_types_are_shared_and_keep_their_own_links(subject_staging):
+def subject_type(key: str) -> URIRef:
+    return URIRef(f"https://aa.perseus.org/id/type/subject/{sha(key)}")
+
+
+def test_subject_types_are_keyed_on_getty_concept_and_keep_their_own_links(subject_staging):
     out = construct(subject_staging, "29_construct_met_subjects.rq")
-    horses = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('horses')}")
-    men = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('men')}")
-    assert len(set(out.subjects(RDF.type, CRM.E55_Type))) == 3  # Horses (case-folded across objects), Men, Helmets
-    # the page/aat form is normalised so it joins with the aat/ IRIs other templates use
+    horses = subject_type("http://vocab.getty.edu/aat/300250751")  # keyed on the AAT concept, not the term
+    men = subject_type("http://vocab.getty.edu/aat/300025928")
+    helmets = subject_type("helmets")  # no Getty link: keyed on the lowercased term
+    assert set(out.subjects(RDF.type, CRM.E55_Type)) == {horses, men, helmets}
+    # links arrive canonical from staging: Getty concept IRIs and Wikidata entity IRIs
     assert (horses, OWL.sameAs, URIRef("http://vocab.getty.edu/aat/300250751")) in out
-    assert (horses, OWL.sameAs, URIRef("https://www.wikidata.org/wiki/Q726")) in out
-    assert (men, OWL.sameAs, URIRef("http://vocab.getty.edu/aat/300025928")) in out
-    assert len(list(out.objects(men, OWL.sameAs))) == 1  # AAT only; Men has no Wikidata
-    helmets = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('helmets')}")
+    assert (horses, OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q726")) in out
+    assert set(out.objects(men, OWL.sameAs)) == {URIRef("http://vocab.getty.edu/aat/300025928")}
     assert (helmets, RDFS.label, Literal("Helmets", lang="en")) in out
     assert not list(out.objects(helmets, OWL.sameAs))
+    assert not [o for o in out.objects() if isinstance(o, URIRef) and ("/page/aat/" in o or "/wiki/" in o)]
+
+
+def test_subject_types_merge_variant_terms_and_split_homonyms():
+    """Same AAT concept under two terms is one type; one term under two AAT concepts is two."""
+    g = Graph()
+    met_object_to_staging(g, obj(1, tags=subject_tags(
+        ("Horse", "http://vocab.getty.edu/page/aat/300250751", None),
+        ("Horses", "http://vocab.getty.edu/page/aat/300250751", None),
+        ("Bow", "http://vocab.getty.edu/page/aat/300037216", None),  # the weapon
+        ("Bow", "http://vocab.getty.edu/page/aat/300003094", None),  # a ship's bow
+    )))
+    out = construct(g, "29_construct_met_subjects.rq")
+    horse = subject_type("http://vocab.getty.edu/aat/300250751")
+    assert set(out.objects(horse, RDFS.label)) == {Literal("Horse", lang="en"), Literal("Horses", lang="en")}
+    assert len(set(out.subjects(RDF.type, CRM.E55_Type))) == 3
 
 
 def test_subjects_ignore_other_sources_and_untagged_objects():
@@ -180,10 +199,10 @@ def test_subjects_ignore_other_sources_and_untagged_objects():
 
 
 def test_subject_links_from_other_getty_vocabularies_are_kept_as_given():
-    """The Met's AAT_URL field also holds Iconography Authority (ia) and ULAN links."""
+    """The Met's AAT_URL field also holds Iconography Authority (ia) links, which stay page URLs."""
     g = Graph()
     ia = "http://vocab.getty.edu/page/ia/901001938"
     met_object_to_staging(g, obj(1, tags=subject_tags(("Narcissus", ia, None))))
     out = construct(g, "29_construct_met_subjects.rq")
-    narcissus = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('narcissus')}")
+    narcissus = subject_type("narcissus")  # IA has no linked-data concept IRI, so the term is the key
     assert (narcissus, OWL.sameAs, URIRef(ia)) in out
