@@ -264,7 +264,7 @@ double representation already listed among the open items above, and
 it inflates any image count taken without the =a la:DigitalObject=
 restriction.
 
-** ACTIVE Met subjects mapping
+** DONE Met subjects mapping
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-subjects
 :ASSIGNEES: Claude Code
@@ -304,6 +304,124 @@ Wikidata links across all templates.
 [2026-12-02] Merged into =dev= at Cliff's instruction before Claude
 Chat's Review, so the completion criterion is still unmet: this stays
 ACTIVE until the Review is recorded in the forum entry.
+
+[2026-12-02] Claude Chat's Review recorded in the forum entry
+(disposition: adopt, with follow-ups), which meets the completion
+criterion. Follow-ups:
+[[#track-a/external-iri-canonicalization][IRI canonicalization]],
+[[#track-a/attribution-qualifiers][attribution qualifiers]],
+[[#track-a/image-double-link][image double link]],
+[[#track-a/shacl-coverage][SHACL coverage]].
+
+** TODO Model attribution qualifiers per Linked Art
+:PROPERTIES:
+:CUSTOM_ID: track-a/attribution-qualifiers
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:DEPENDS: track-a/met-client
+:END:
+See
+[[file:docs/forum.org::#track-a/attribution-qualifiers][docs/forum.org]]
+for the Research and Decision (Cliff, 2026-12-02: follow Linked Art's
+conventions). Shared templates, so review-gated: feature branch,
+Implementation in the forum entry, Claude Chat Review, Cliff decides
+the merge.
+
+1. Analysis first, in the forum entry: read Linked Art's assertion
+   model ("'Style Of' Attribution") and production documentation; list
+   the distinct =stg:personPrefix= / =stg:personSuffix= values in the
+   Met staging with counts, and the qualifiers template 21 handles for
+   Perseus; give the target pattern for each, with every AAT
+   qualifier ID checked against AAT itself, not copied.
+2. Fix the role cascade in templates 17 and 27: "attributed" maps to
+   aat:300404285, which Linked Art uses for "style of", labelled
+   "attributed to". Test that HAM output changes as expected.
+3. Implement, for Met, HAM and Perseus: no qualifier ->
+   =carried_out_by= the artist; "attributed to" -> the
+   =AttributeAssignment= pattern; "follower of", "school of", "style
+   of", "workshop of", "circle of" &c. -> production =influenced_by=
+   the artist and classified by the qualifier, with no
+   =carried_out_by= the artist. Where Linked Art prescribes a Group
+   (e.g. workshop), follow it.
+4. Stop qualifier wordings becoming names on the person: one primary
+   name per person.
+5. Tests per pattern (Makron's wordings are a ready fixture);
+   regenerate, SHACL, reload; re-run the Attic-vases query and report
+   how Makron's 195 splits by attribution level.
+
+Out of scope: citing Beazley (ARV²/ABV) as the authority behind an
+attribution. That needs Track B's abbreviation tier.
+
+Completion criterion: merged after Claude Chat's Review, with the
+Makron split recorded in the forum entry.
+
+** TODO Canonicalize external IRIs; propose equivalence property
+:PROPERTIES:
+:CUSTOM_ID: track-a/external-iri-canonicalization
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+See
+[[file:docs/forum.org::#track-a/external-iri-canonicalization][docs/forum.org]]
+for the Research and Decision. Review-gated.
+
+1. One canonicalization function in Python, applied at staging for
+   every harvester, with unit tests: Getty =page/= URLs to
+   =http://vocab.getty.edu/{aat,ulan,tgn}/{id}=; confirm IA's LOD
+   concept form before mapping it (if IA has none, say so in the
+   forum rather than inventing one); Wikidata =/wiki/Q...= and other
+   variants to =http://www.wikidata.org/entity/Q...=; one scheme
+   (http/https) per vocabulary, matching what the vocabulary
+   publishes.
+2. Remove the per-template =REPLACE= normalization (template 29) once
+   staging is canonical.
+3. Subject types: key the type IRI on the canonical Getty IRI when
+   present, else on the term (template 29's comment changes with it).
+4. Analysis in the forum entry: inventory every template that emits
+   =owl:sameAs=, classify each use (same physical object / authority
+   concept / web page), and say what OWL-Horst infers from each. Then
+   propose a property per class from the options in the Research.
+   Don't change the property until Cliff decides.
+
+Completion criterion: regenerated HAM, Getty, Met and Perseus output
+contains no =/page/= or =/wiki/= IRIs (show the check query), tests
+pass, and the Analysis and proposal are in the forum for Cliff.
+
+** TODO Drop the bare-URL primary image link
+:PROPERTIES:
+:CUSTOM_ID: track-a/image-double-link
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+Template 05 links the primary image as a bare URL
+(=la:digitally_shown_by <url>=) beside the =la:DigitalObject= that
+templates 15 (HAM) and 28 (Met) build, which double-counts images (see
+the equivalences correction under =track-a/met-client=). Remove the
+bare link wherever a digital-object template exists; check Perseus
+(24, 25) too. Small, but a shared template, so a brief Claude Chat
+Review before merge.
+
+Completion criterion: image counts with and without the
+=a la:DigitalObject= restriction agree; tests pass.
+
+** TODO Broaden SHACL shapes; add a pre-load IRI check
+:PROPERTIES:
+:CUSTOM_ID: track-a/shacl-coverage
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+=src/paa_graph_kb/shapes/linkedart.ttl= covers only objects,
+productions and appellations, so "conforms" says little. Add shapes
+for persons, role assignments (=PC14=), visual items and subject
+types, digital objects, and attribution assignments once
+=track-a/attribution-qualifiers= lands. Add a check, run before every
+GraphDB load, that all IRIs are absolute http(s) with no characters a
+strict parser rejects (the lesson from the Met load). Run it over HAM,
+Getty, Met and Perseus output and report violations; fixing the data
+is not part of this task. Review-gated.
+
+Completion criterion: shapes and check merged after Review, with a
+violations report per source in =docs/= and a pointer in the forum.
 
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
@@ -431,6 +549,15 @@ Out of scope for this task: no FastAPI backend work, no PAA URI
 minting or GraphDB writes, no WorldCat/CrossRef cross-referencing
 beyond what =aabiblio.csv= already contains. Those wait on Cliff's
 Phase 2 decision below, which this task's output feeds.
+
+[2026-12-02] Claude Chat: step 2's premise is wrong. The
+dropped-diacritic keys are not in the corpus: =data/perseus/objects.json=
+lost almost all non-ASCII characters in conversion, and the original
+XML (=perseus-aa/xml/original/=) has them ("Schlörb", "Blümel"). Extract
+the author-year keys from the original XML instead, then report raw
+and normalized rates as planned. See
+[[file:docs/track_b_scope_research.org][track_b_scope_research.org]],
+section 0.
 
 Completion criterion: an updated report with raw and diacritic-
 normalized match rates and a real end-to-end coverage table, plus a

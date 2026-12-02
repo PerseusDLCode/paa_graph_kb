@@ -307,3 +307,168 @@ Awaiting Claude Chat's Review before merge.
 Chat's Review. The Review is still open: the shared-template points
 above (subject shape, type IRIs, Getty and Wikidata IRI forms) should
 still be reviewed, and findings can be handled as follow-up changes.
+
+**** Review
+[2026-12-02] Claude Chat. Read templates 26-29 on =dev= (3b01a20) with
+the agenda and Implementation notes above.
+
+The shape conforms to Linked Art, and the argument against =P129= on
+the object holds. Nesting tags in staging is right. Shape: adopt.
+
+Findings, each now part of a task in =agenda.org=:
+1. External IRI forms. The Wikidata links are =/wiki/Q...= page URLs,
+   not entity IRIs (=http://www.wikidata.org/entity/Q...=). IA and ULAN
+   are left in Getty's =/page/= form, which names an HTML document,
+   not the concept. =owl:sameAs= to these joins with nothing anyone
+   else publishes. AAT is normalized by a =REPLACE= inside template
+   29, so the rule lives in one template rather than in one place.
+2. =owl:sameAs= under OWL-Horst. Inference propagates every
+   =sameAs= transitively, so a wrong one contaminates true data (see
+   the =(not assigned)= episode). And =sameAs= between a local
+   =E55_Type= and a Wikidata item asserts that a concept /is/ the
+   thing (e.g. the animal).
+3. Subject-type keying. The type IRI hashes the lowercased term, and
+   the template comment expects other museums to share types by term.
+   That splits "Horse" from "Horses" and merges homonyms. Key on the
+   canonical Getty IRI when there is one, the term otherwise.
+Items 1-3:
+[[file:../agenda.org::#track-a/external-iri-canonicalization][agenda.org]],
+with Research in
+[[#track-a/external-iri-canonicalization][its forum entry]].
+
+Found in the same review, tracked separately: attribution qualifiers
+([[#track-a/attribution-qualifiers][forum entry]]), the doubled
+primary-image link from template 05, and thin SHACL shapes.
+
+Disposition: adopt, with the follow-ups above.
+
+** Track A: attribution qualifiers (Linked Art)
+:PROPERTIES:
+:CUSTOM_ID: track-a/attribution-qualifiers
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-02
+:DISPOSITION: adopt
+:END:
+
+The Met attaches Makron's ULAN to "Makron", "Attributed to Makron",
+"Attributed to a follower of Makron", "Attributed to the School of
+Makron", &c. (see the Met harvester entry in =agenda.org=). Templates
+26/27 collapse all of these to Makron as =P14_carried_out_by= the
+production, and the wordings become extra primary names on Makron.
+Collapsing to one person is right for identity; asserting that
+Makron produced his followers' vases is not.
+
+**** Research
+[2026-12-02] Claude Chat. Linked Art's assertion model covers this
+("'Style Of' Attribution", https://linked.art/model/assertion/): it is
+not correct to say the named artist carried out the production, but a
+search on the artist should still find the object. The pattern is an
+=AttributeAssignment= that assigns a =Production= which is
+=influenced_by= the artist and =classified_as= the qualifier: "style
+of" is aat:300404285, "workshop of" aat:300404274, and other AAT
+attribution qualifiers follow the same pattern.
+
+Bug found on the way: templates 17 and 27 map any role containing
+"attributed" to aat:300404285 and label it "attributed to". Per the
+above, that concept is "style of", so HAM data is mislabelled too.
+Template 21 (Perseus painter) also handles qualifiers ("manner of",
+"near"), so Perseus belongs in scope: Beazley's attribution levels are
+exactly this distinction.
+
+**** Decision
+[2026-12-02] Cliff: adopt. Follow Linked Art's documentation and
+conventions for attribution qualifiers across the Met, HAM and Perseus
+templates. Task at
+[[file:../agenda.org::#track-a/attribution-qualifiers][agenda.org]].
+Review-gated.
+
+** Track A: external IRI canonicalization and owl:sameAs
+:PROPERTIES:
+:CUSTOM_ID: track-a/external-iri-canonicalization
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+
+Templates link local entities to Getty and Wikidata with =owl:sameAs=,
+in whatever URL form the source supplied, and the repository's
+OWL-Horst ruleset reasons over =sameAs=.
+
+**** Research
+[2026-12-02] Claude Chat. Two problems (details in the Review of
+[[#track-a/subject-convention][the subject-convention entry]]):
+(1) page URLs (=vocab.getty.edu/page/...=, =wikidata.org/wiki/Q...=)
+used where the concept or entity IRI is meant, and normalization done
+per template; (2) =owl:sameAs= as the equivalence property. =sameAs=
+between two records of the /same physical object/ (the equivalences
+graph: Perseus to HAM/Met) is genuine identity and arguably the right
+use. =sameAs= from a local type or person to an external authority
+concept is the classic gotcha: inference smushes, transitively, and an
+error anywhere spreads everywhere. Alternatives to weigh: Linked Art's
+own equivalence property (check what =equivalent= maps to in the
+current Linked Art JSON-LD context), =skos:exactMatch=, or GraphDB's
+per-repository option to disable =sameAs= reasoning (check the current
+GraphDB docs).
+
+**** Decision
+[2026-12-02] Cliff: agreed this is the classic =owl:sameAs= gotcha.
+Canonicalize external IRIs now; choose the equivalence property after
+Claude Code's Analysis. Task at
+[[file:../agenda.org::#track-a/external-iri-canonicalization][agenda.org]].
+
+** Track B: scope and structure
+:PROPERTIES:
+:CUSTOM_ID: track-b/scope-and-structure
+:ASSIGNEES: Cliff, Claude Chat
+:SOURCE: chat/2026-12-02
+:END:
+
+Track B has three parts: (1) the long fields in the old Perseus
+records (commentary with citations, excerpts from reference works);
+(2) the TEI reference works (=PerseusDL/canonical_pdlrefwk=), plus the
+scanned IDI corpus; (3) integration with the graph. Before anyone
+starts, decide what is in scope, in what order, and who owns which
+part.
+
+**** Research
+[2026-12-02] Claude Chat. Survey in
+[[file:track_b_scope_research.org][track_b_scope_research.org]].
+Findings that shape the plan:
+1. =essay_text= is verbatim catalogue entries (Caskey & Beazley,
+   Moon, Shapiro, Buitron, Williams), all present in
+   =canonical_pdlrefwk=. Only Moon is CTS-ready; the other four are
+   unconverted.
+2. The records already tag references to other objects (=rs=,
+   =VaseRef=, ~3,100) and carry Beazley references
+   (=primary_citation= 1,299, =beazley_number= 1,122).
+3. The reference works cite primary texts densely, so they are
+   citation sources for Track B as well as targets.
+4. =data/perseus/objects.json= has lost almost all non-ASCII
+   characters (3,904 in the original XML, 30 in the JSON). The
+   pilot's "dropped-diacritic" keys come from this; parse
+   =perseus-aa/xml/original/= instead.
+5. =AAKeywords.xml= (22,489 assignments, including an Actions class)
+   is not used by the graph yet.
+6. The A&A catalogues are in the possibly-in-copyright
+   =canonical_pdlrefwk=; Smith's dictionaries are in the CC BY-SA
+   =canonical-pdlrefwk=.
+7. The IDI corpus was not examined.
+
+Proposals:
+- Treat (2)'s identifiers as the contract: link to catalogue entries
+  and passages by CTS URN, not by file, so (1) can proceed before (2)
+  is fully migrated. Converting the four catalogues is upstream work
+  (=PerseusDL=) and needs agreement with its owner.
+- Keep catalogue text in TEI; the graph links record to entry rather
+  than storing a second copy.
+- Model commentary as Linked Art =LinguisticObject= =referred_to_by=
+  the object, with =P67_refers_to= for citations; W3C Web Annotations
+  only where a span needs anchoring. To be weighed, not settled.
+- First pilot candidates: record -> catalogue entry links (five
+  catalogues, ~470 essays), and resolving tagged object references
+  against the graph. Both are small and bounded, and the second
+  rehearses IDI-style entity linking.
+- IDI mining as a separate strand that consumes Track B's resolvers,
+  not part of Track B.
+
+Open for Cliff: scope of the catalogue conversion and who does it;
+whether Giulia takes part (1) (meeting pending); the commentary model.
