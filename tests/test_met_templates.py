@@ -12,6 +12,7 @@ from paa_graph_kb.harvesters.met_harvester import met_object_to_staging
 from paa_graph_kb.models.met.models import MetObject
 
 CRM = Namespace("http://www.cidoc-crm.org/cidoc-crm/")
+LA = Namespace("https://linked.art/ns/terms/")
 TEMPLATES = Path(__file__).parent.parent / "src/paa_graph_kb/resources/templates"
 ULAN = "http://vocab.getty.edu/page/ulan/500028012"
 
@@ -96,3 +97,35 @@ def test_templates_ignore_other_sources():
     met_object_to_staging(g, obj(9, artistDisplayName="Someone", artistRole="Artist"), source="ham")
     assert len(construct(g, "26_construct_met_persons.rq")) == 0
     assert len(construct(g, "27_construct_met_person_production.rq")) == 0
+
+
+def test_images_one_digital_object_per_image_url():
+    g = Graph()
+    shared = "https://images.metmuseum.org/CRDImages/gr/original/shared.jpg"
+    met_object_to_staging(g, obj(
+        1, primaryImage=shared, additionalImages=["https://images.metmuseum.org/CRDImages/gr/original/b.jpg"],
+        rightsAndReproduction="Image copyright (c) The Met"))
+    met_object_to_staging(g, obj(2, primaryImage=shared))  # same image on a second object
+    out = construct(g, "28_construct_met_images.rq")
+    digital = set(out.subjects(RDF.type, LA.DigitalObject))
+    assert len(digital) == 2  # shared.jpg once, b.jpg once
+    d = URIRef(f"https://aa.perseus.org/id/digital/{sha('met:img:' + shared)}")
+    assert (d, LA.access_point, URIRef(shared)) in out
+    assert (d, RDFS.label, Literal("shared.jpg")) in out
+    assert len(list(out.subjects(LA.digitally_shown_by, d))) == 2  # both objects show it
+    assert len(list(out.subjects(RDF.type, CRM.E30_Right))) == 1  # only object 1 has rights text
+
+
+def test_images_url_with_spaces_gets_encoded_iri():
+    g = Graph()
+    met_object_to_staging(g, obj(3, primaryImage="https://images.metmuseum.org/CRDImages/gr/original/DP 1  74.jpg"))
+    out = construct(g, "28_construct_met_images.rq")
+    out.serialize(format="turtle")  # must not raise
+    assert len(set(out.subjects(RDF.type, LA.DigitalObject))) == 1
+
+
+def test_images_ignore_other_sources_and_imageless_objects():
+    g = Graph()
+    met_object_to_staging(g, obj(4, primaryImage="https://x.example/a.jpg"), source="ham")
+    met_object_to_staging(g, obj(5))
+    assert len(construct(g, "28_construct_met_images.rq")) == 0
