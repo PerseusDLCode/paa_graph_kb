@@ -94,7 +94,8 @@ def test_staging_mapping(sample_object_data):
     assert (s, STG.datebegin, Literal(-530, datatype=XSD.integer)) in g
     assert (s, STG.cultureAAT, URIRef("http://vocab.getty.edu/aat/300386130")) in g  # "Greek" from "Greek, Attic"
     assert (s, STG.materialAAT, URIRef("http://vocab.getty.edu/aat/300010669")) in g
-    assert (s, STG.subject, Literal("Dionysus", lang="en")) in g
+    tag = next(g.objects(s, STG.hasSubject))
+    assert (tag, STG.subject, Literal("Dionysus", lang="en")) in g
     assert len(list(g.objects(s, STG.hasImage))) == 2
     person = URIRef("https://aa.perseus.org/staging/person/met:161")
     assert (s, STG.hasPerson, person) in g
@@ -121,7 +122,7 @@ def test_awkward_real_world_values_do_not_drop_record(sample_object_data):
     assert len(obj.measurements) == 1
     g = Graph()
     met_object_to_staging(g, obj)
-    assert not list(g.objects(EXS["o/met:254904"], STG.subject))
+    assert not list(g.objects(EXS["o/met:254904"], STG.hasSubject))
     assert not list(g.objects(EXS["o/met:254904"], STG.hasPerson))
 
 
@@ -150,7 +151,8 @@ def test_full_record_round_trip(sample_object_data):
     assert (s, STG.geographyType, Literal("Found in")) in g
     assert (s, STG.placeLabel, Literal("Vulci, Etruria, Italy", lang="en")) in g
     assert (s, STG.metadataDate, Literal("2025-03-01T10:00:00.000Z", datatype=XSD.dateTime)) in g
-    assert (s, STG.subjectWikidata, URIRef("https://www.wikidata.org/wiki/Q41680")) in g
+    tag = next(g.objects(s, STG.hasSubject))
+    assert (tag, STG.subjectWikidata, URIRef("https://www.wikidata.org/wiki/Q41680")) in g
     m = next(g.objects(s, STG.hasMeasurement))  # from `measurements`, not dimensionsParsed
     assert (m, STG.measurementType, Literal("Height")) in g and (m, STG.measurementUnit, Literal("cm")) in g
     person = URIRef("https://aa.perseus.org/staging/person/met:161")
@@ -217,3 +219,21 @@ def test_placeholder_text_in_url_fields_is_dropped():
     met_object_to_staging(g, obj)
     relative = [t for tr in g for t in tr if isinstance(t, URIRef) and ":" not in str(t)]
     assert not relative
+
+
+def test_each_subject_keeps_its_own_links():
+    """Flat term/AAT/Wikidata properties on the object lose which link belongs to which term."""
+    d = {"objectID": 1, "tags": [
+        {"term": "Horses", "AAT_URL": "http://vocab.getty.edu/page/aat/1", "Wikidata_URL": "https://www.wikidata.org/wiki/Q726"},
+        {"term": "Men", "AAT_URL": "http://vocab.getty.edu/page/aat/2"},
+        {"term": "Helmets"},  # no links
+    ]}
+    g = Graph()
+    met_object_to_staging(g, MetObject.model_validate(d))
+    by_term = {str(g.value(n, STG.subject)): n for n in g.objects(EXS["o/met:1"], STG.hasSubject)}
+    assert set(by_term) == {"Horses", "Men", "Helmets"}
+    assert (by_term["Horses"], STG.subjectAAT, URIRef("http://vocab.getty.edu/page/aat/1")) in g
+    assert (by_term["Horses"], STG.subjectWikidata, URIRef("https://www.wikidata.org/wiki/Q726")) in g
+    assert (by_term["Men"], STG.subjectAAT, URIRef("http://vocab.getty.edu/page/aat/2")) in g
+    assert not list(g.objects(by_term["Men"], STG.subjectWikidata))
+    assert not list(g.objects(by_term["Helmets"], STG.subjectAAT))
