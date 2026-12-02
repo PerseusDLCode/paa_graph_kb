@@ -1,0 +1,19 @@
+# Non-canonical external IRIs, per named graph (track-a/external-iri-canonicalization).
+# Expect no rows except "getty /page/ia/": Getty's Iconography Authority has no
+# linked-data concept IRI, so its links stay web-page URLs.
+SELECT ?g ?form (COUNT(DISTINCT ?iri) AS ?distinctIRIs) (COUNT(*) AS ?uses)
+WHERE {
+  GRAPH ?g { { ?iri ?p ?o } UNION { ?s ?p ?iri } }
+  FILTER(isIRI(?iri))
+  BIND(STR(?iri) AS ?u)
+  BIND(
+    IF(REGEX(?u, "^https?://vocab\\.getty\\.edu/page/ia/"), "getty /page/ia/",
+    IF(REGEX(?u, "^https?://vocab\\.getty\\.edu/page/"),    "getty /page/ (other)",
+    IF(REGEX(?u, "^https://vocab\\.getty\\.edu/"),          "getty https",
+    IF(REGEX(?u, "wikidata\\.org/wiki/"),                   "wikidata /wiki/",
+    IF(REGEX(?u, "^https://www\\.wikidata\\.org/entity/"),  "wikidata https entity", "")))))
+    AS ?form)
+  FILTER(?form != "")
+}
+GROUP BY ?g ?form
+ORDER BY ?g ?form

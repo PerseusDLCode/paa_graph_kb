@@ -415,6 +415,113 @@ Canonicalize external IRIs now; choose the equivalence property after
 Claude Code's Analysis. Task at
 [[file:../agenda.org::#track-a/external-iri-canonicalization][agenda.org]].
 
+**** Analysis
+[2026-12-02] Claude Code.
+
+A correction to the premise first. The =demo= repository does not run
+OWL-Horst. Its ruleset is =rdfsplus-optimized= and =disableSameAs= is
+=true= (read from the repository config, and confirmed by query: of
+1,124 pairs of local entities sharing a =sameAs= target, inference adds
+no =sameAs= between any of them). =docs/GRAPHDB_INFERENCING.md= and
+=.claude/guidelines.org= both say OWL-Horst. So today =owl:sameAs= is
+inert in GraphDB: nothing merges, and queries follow the links
+explicitly. The risks below are what happens if =sameAs= reasoning is
+switched on, or the data is used elsewhere with a reasoner. The =P129=
+domain argument in the subject-convention entry still holds, since
+RDFS-Plus keeps RDFS's domain rule.
+
+Every =owl:sameAs= the project emits, by kind of use:
+1. Same physical object, record to record: =entity_resolution.py=
+   (Perseus-HAM), =met_entity_resolution.py= (Perseus-Met),
+   =getty_reconciliation.py= (Perseus-Getty), into the equivalences
+   graph. Local IRI to local IRI.
+2. Local type to an authority concept: templates 04 (techniques), 11
+   (classifications), 17 and 27 (roles) and 29 (subjects), to AAT (29
+   also to ULAN for six terms). Templates 04 and 17 also type and label
+   the AAT IRI itself.
+3. Local person to an authority record: templates 16 (HAM: ULAN, VIAF,
+   LCNAF, Wikidata) and 26 (Met: ULAN, Wikidata).
+4. Subject type to a Wikidata item: template 29, 335 of 337 types. The
+   items mostly name the depicted thing (Q726 is the horse), not a
+   subject concept.
+5. Web page: template 16 (Wikipedia article URLs) and template 29
+   (Getty IA page URLs, since IA has no linked-data form; see
+   Implementation).
+
+What =sameAs= reasoning would infer (it is symmetric and transitive, and
+every statement about one IRI then holds for the other):
+1. The records of one object merge. That is the intent; the cost is
+   that one wrong accession match merges two objects.
+2. Local types pointing at one AAT concept merge with each other (13
+   AAT concepts are each shared by two or more local types today, plus
+   2 concepts shared by role types) and with whatever we assert about
+   the AAT IRI.
+3. Persons sharing a ULAN or Wikidata ID merge. 524 ULANs and 278
+   Wikidata items are each shared by two or more local persons today.
+   529 of the 535 ULAN pairs are the same Met artist minted twice, once
+   from a constituent ID and once from the artist fields, so here a
+   merge would fix real duplicates. But the Met also gives Makron's
+   ULAN to its constituent "Attributed as Follower of Makron" (49106),
+   so a merge is only safe once attribution qualifiers move off the
+   person (=track-a/attribution-qualifiers=).
+4. A subject type becomes identical to the Wikidata item for the thing
+   depicted, and through it to anything else identified with that item:
+   a concept/thing confusion.
+5. Identity with an HTML document, which has no sensible meaning.
+
+Proposal (for Cliff; no property has been changed):
+- Kind 1: keep =owl:sameAs=. It is genuine identity, and if =sameAs=
+  reasoning is ever enabled, this is the class it should act on.
+- Kinds 2 and 3: =la:equivalent=. It is Linked Art's own property (the
+  v1 JSON-LD context maps "equivalent" to =la:equivalent=), it has no
+  OWL semantics so it cannot merge anything, and it is what Linked Art
+  output serializes as "equivalent". =skos:exactMatch= is the
+  alternative, but SKOS makes it transitive too, so it moves the risk
+  rather than removing it.
+- Kind 4: =skos:closeMatch=, or drop the link. The Wikidata item is
+  related to the subject, not the same thing.
+- Kind 5: not an equivalence. =rdfs:seeAlso=, or Linked Art's
+  =subject_of= pattern (a document with an =access_point=) if the
+  output should stay strictly Linked Art.
+- GraphDB: keep =disableSameAs=true= until kinds 2-5 are off
+  =owl:sameAs=, then decide whether to enable it for kind 1. Separately,
+  the docs and the live ruleset disagree; one of them should change.
+
+Also for Cliff: keying persons on the canonical ULAN when present, as
+subject types now are, would remove the 529 duplicates. It changes
+template 26's IRI scheme and depends on the qualifier work, so it
+belongs with =track-a/attribution-qualifiers=.
+
+**** Implementation
+[2026-12-02] Claude Code. On
+=feature/track-a/external-iri-canonicalization= (2dca9e8, 6d6625b).
+=canonical_iri= (=src/paa_graph_kb/vocabularies/external_iris.py=) is
+applied at staging: in the Met harvester for every external URL, and to
+the ULAN and Wikidata IRIs the HAM loader builds. Perseus staging and
+the native Getty Linked Art contain no such URLs. Canonical forms are
+the ones each vocabulary publishes in its own RDF, checked against
+Getty's SPARQL endpoint and Wikidata's entity data:
+=http://vocab.getty.edu/{aat,ulan,tgn}/{id}= and
+=http://www.wikidata.org/entity/{id}=.
+
+Getty IA has no linked-data form: =http://vocab.getty.edu/ia/{id}=
+returns 404 for RDF, IA is absent from Getty's SPARQL endpoint, and the
+=/page/ia/= URL redirects to an HTML record in CONA. IA links therefore
+stay page URLs (71 in the Met data) and fall under kind 5 above.
+
+Template 29 no longer normalizes anything; subject types are keyed on
+the Getty concept IRI when there is one, else on the term (337 types,
+was 338). Met regenerated and reloaded; SHACL conforms; 109 tests pass.
+
+Check: =queries/checks/noncanonical_external_iris.rq= over all ten
+graphs in the repository returns only the 71 IA page URLs, in the two
+Met graphs. HAM, Perseus and Getty were not regenerated, because this
+branch does not change their output: the HAM code path it touches
+(person authority IDs) is not exercised by the loaded HAM data, which
+has no person authority links.
+
+Awaiting Claude Chat's Review, and Cliff's decision on the property.
+
 ** Track B: scope and structure
 :PROPERTIES:
 :CUSTOM_ID: track-b/scope-and-structure

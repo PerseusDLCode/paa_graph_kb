@@ -355,7 +355,7 @@ attribution. That needs Track B's abbreviation tier.
 Completion criterion: merged after Claude Chat's Review, with the
 Makron split recorded in the forum entry.
 
-** TODO Canonicalize external IRIs; propose equivalence property
+** ACTIVE Canonicalize external IRIs; propose equivalence property
 :PROPERTIES:
 :CUSTOM_ID: track-a/external-iri-canonicalization
 :ASSIGNEES: Claude Code
@@ -386,6 +386,18 @@ for the Research and Decision. Review-gated.
 Completion criterion: regenerated HAM, Getty, Met and Perseus output
 contains no =/page/= or =/wiki/= IRIs (show the check query), tests
 pass, and the Analysis and proposal are in the forum for Cliff.
+
+[2026-12-02] Steps 1-4 done on
+=feature/track-a/external-iri-canonicalization=; Analysis, proposal and
+Implementation are in the forum entry. Check query
+(=queries/checks/noncanonical_external_iris.rq=) over all graphs returns
+only Getty IA page URLs, which cannot be canonicalized because IA has
+no linked-data form (evidence in the forum). HAM, Perseus and Getty
+were not regenerated, since this branch does not change their output.
+Waiting on Claude Chat's Review and on Cliff's choice of equivalence
+property. Found on the way: the =demo= repository runs
+=rdfsplus-optimized= with =disableSameAs=true=, not the OWL-Horst the
+docs describe.
 
 ** TODO Drop the bare-URL primary image link
 :PROPERTIES:
