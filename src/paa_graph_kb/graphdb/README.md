@@ -134,9 +134,9 @@ LIMIT 20
 - Deterministic IRIs with SHA256 of salient keys
 - No blank nodes for appellations/notes (mint by value)
 - Multi-graph organization for source separation
-- Entity resolution via owl:sameAs
+- Entity resolution via owl:sameAs (records of the same object only; authority links use la:equivalent)
 
 ## Next Steps
-- Enable OWL reasoning to leverage owl:sameAs inferences
+- owl:sameAs reasoning is disabled in the `demo` repository (RDFS-Plus (Optimized)); see docs/GRAPHDB_INFERENCING.md for the trade-offs of enabling it
 - Add reconciliation for external AAT/Geonames alignment
 - Expand entity resolution to other institutions (Boston, Cleveland, etc.)

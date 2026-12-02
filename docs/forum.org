@@ -554,6 +554,19 @@ Getty Museum's own object IRIs (=data.getty.edu/museum/collection/...=),
 not local IRIs; they are still kind 1. Getty's native graph already
 uses =skos:closeMatch= for its own 140 external links.
 
+[2026-12-02] Cliff: keep the live ruleset (RDFS-Plus (Optimized),
+=owl:sameAs= reasoning off) and make the docs match it, recording the
+pros and cons of moving to OWL-Horst. Claude Code updated
+=docs/GRAPHDB_INFERENCING.md= (new section "Ruleset and owl:sameAs",
+with counts showing RDFS-Plus still gives the inverse properties and
+class and property hierarchies the guide relies on),
+=.claude/guidelines.org=, the ontologies and graphdb READMEs, and
+=queries/README.md=. Two research queries claimed to rely on =sameAs=
+reasoning; neither does (=01= never uses =owl:sameAs=; =04= reads
+records inside their own named graphs, where inferred triples never
+appear, and returned only HAM data with inference on or off), so their
+comments now say what they do.
+
 ** Track B: scope and structure
 :PROPERTIES:
 :CUSTOM_ID: track-b/scope-and-structure

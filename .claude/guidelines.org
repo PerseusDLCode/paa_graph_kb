@@ -37,9 +37,10 @@ stating here explicitly for a new contributor:
   for anything that needs to be stably referenced.
 - CIDOC-CRM v7.1.3 as the underlying ontology; Linked Art as the
   application profile on top of it. Load the ontology into GraphDB
-  for OWL-Horst inferencing (see =docs/GRAPHDB_INFERENCING.md=) rather
-  than asserting inverse properties or superclass memberships by
-  hand.
+  for inferencing (the =demo= repository runs RDFS-Plus (Optimized),
+  with =owl:sameAs= reasoning disabled; see
+  =docs/GRAPHDB_INFERENCING.md=) rather than asserting inverse
+  properties or superclass memberships by hand.
 - New museum sources follow the staging → SPARQL CONSTRUCT →
   SHACL-validate → GraphDB pipeline documented in
   =PROJECT_CONTEXT.md=, not a one-off transformation path.

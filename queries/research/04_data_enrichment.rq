@@ -1,12 +1,12 @@
 # Demonstrate data enrichment through entity resolution
-# This query shows how matched objects (via owl:sameAs) combine data from both sources
-# Each source contributes different metadata, creating a richer picture
+# Lists matched objects (those with an owl:sameAs link) and the properties each record has in its own graph.
+# It does not merge the two records: owl:sameAs reasoning is disabled in the demo repository, and inferred
+# triples never appear inside GRAPH patterns. To combine records, follow owl:sameAs explicitly.
 #
 # Expected pattern for matched objects:
 #   - Perseus: painter attribution, decoration description, Beazley number, shape/ware
 #   - HAM: detailed provenance, exhibition history, conservation notes, classifications
 #
-# This demonstrates the VALUE of entity resolution and owl:sameAs reasoning
 
 PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -26,7 +26,7 @@ WHERE {
   }
 
   # Get all properties for the object across all graphs
-  # OWL reasoning means the object can access properties from its equivalent
+  # Only this record's own triples: no owl:sameAs reasoning, and inference never reaches named graphs
   GRAPH ?graph {
     ?object ?prop ?value .
   }

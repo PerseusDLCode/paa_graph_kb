@@ -406,6 +406,11 @@ not merged: waits for Claude Chat's Review. Open: docs vs live ruleset
 (undecided); the GraphDB HAM graph does not match the local
 =ham_linkedart.ttl=, so HAM cannot be rebuilt from the repository as is.
 
+[2026-12-02] Docs vs ruleset settled: Cliff kept RDFS-Plus (Optimized)
+with =owl:sameAs= reasoning off; docs updated to match, with OWL-Horst
+pros and cons in =docs/GRAPHDB_INFERENCING.md= (forum entry has the
+record). Still open: the HAM graph provenance.
+
 ** TODO Drop the bare-URL primary image link
 :PROPERTIES:
 :CUSTOM_ID: track-a/image-double-link

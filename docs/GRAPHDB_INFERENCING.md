@@ -1,14 +1,17 @@
-# GraphDB OWL Inferencing Guide
+# GraphDB Inferencing Guide
 
-This document explains how CIDOC-CRM OWL inferencing works in GraphDB and provides query patterns for leveraging inferred knowledge.
+This document explains how CIDOC-CRM inferencing works in GraphDB and provides query patterns for leveraging inferred knowledge.
 
 ## Overview
 
-GraphDB's OWL-Horst (Optimized) reasoning automatically generates **inferred triples** based on the CIDOC-CRM ontology. These inferences include:
+The `demo` repository's **RDFS-Plus (Optimized)** ruleset (`rdfsplus-optimized`) automatically generates **inferred triples** based on the CIDOC-CRM ontology. These inferences include:
 
 1. **Inverse properties** (P108 ↔ P108i, P14 ↔ P14i, etc.)
 2. **Class hierarchies** (E12_Production is also E2_Temporal_Entity)
 3. **Property hierarchies** (rdfs:label is also P1_is_identified_by)
+
+`owl:sameAs` reasoning is **disabled** in this repository (`disableSameAs = true`). See
+[Ruleset and owl:sameAs](#ruleset-and-owlsameas) below, which also weighs a future move to OWL-Horst.
 
 ## How Inferencing Works in GraphDB
 
@@ -369,11 +372,62 @@ GRAPH <http://aa.perseus.org/graph/linkedart/HAM> {
 # Returns same count as E12_Production
 ```
 
-**Solution:** Verify OWL-Horst reasoning is enabled in GraphDB:
+**Solution:** Verify the repository has a ruleset with inference:
 1. Go to Setup → Repositories
 2. Select your repository
-3. Check "Ruleset" is set to "OWL-Horst (Optimized)" or "OWL-Max"
-4. Restart repository if needed
+3. Check "Ruleset" is "RDFS-Plus (Optimized)" (any ruleset from RDFS upward gives class hierarchies)
+4. Check the query is not wrapped in a `GRAPH` pattern: inferred triples are never in named graphs
+
+## Ruleset and owl:sameAs
+
+**Current configuration** (read from `GET /rest/repositories/demo`, 2026-12-02): ruleset
+`rdfsplus-optimized`, `disableSameAs = true`. Earlier versions of this guide said OWL-Horst; the
+repository has not run OWL-Horst.
+
+RDFS-Plus covers everything the rest of this guide relies on. Checked against the repository on
+2026-12-02, counting with inference off and on:
+
+| Inference | `infer=false` | `infer=true` |
+|-----------|--------------:|-------------:|
+| Inverse property `P108i_was_produced_by` | 1,544 | 44,003 |
+| Class hierarchy `E2_Temporal_Entity` | 0 | 91,092 |
+| Property hierarchy `P1_is_identified_by` | 232,678 | 904,974 |
+
+What it does not do is treat `owl:sameAs` as identity. Records of the same object in different
+sources (Perseus, HAM, Met, Getty) are linked with `owl:sameAs` in the
+`http://aa.perseus.org/graph/equivalences` graph, and a query that wants both records has to follow
+that link explicitly, as `queries/demos/02_perseus_getty_link.rq` does. Links from local types and
+persons to authorities (Getty, VIAF, LC, Wikidata) use `la:equivalent`, `skos:closeMatch` or
+`rdfs:seeAlso`, not `owl:sameAs` (decision in `docs/forum.org`, `track-a/external-iri-canonicalization`),
+so they would not be merged under any ruleset.
+
+### Changing to OWL-Horst in the future
+
+Current decision: stay on RDFS-Plus with `owl:sameAs` reasoning off. If that is revisited, these are the
+trade-offs.
+
+**For:**
+- With `disableSameAs = false`, a Perseus object and its HAM, Met or Getty record would answer each
+  other's queries without an explicit `owl:sameAs` hop: properties of either record would be visible
+  through both IRIs.
+- OWL-Horst also reasons over `owl:equivalentClass`, `owl:equivalentProperty`, functional and
+  inverse-functional properties, and some class restrictions (`hasValue`, `someValuesFrom`,
+  `allValuesFrom`), if the ontologies we load use them.
+- It is the usual choice for CIDOC-CRM in GraphDB, and what this guide originally assumed.
+
+**Against:**
+- `owl:sameAs` is transitive and copies every statement across. One wrong accession match merges two
+  different objects, and an error anywhere in a chain spreads to every record in it.
+- The benefit is narrow: only object-record links are still `owl:sameAs` (480 triples in the
+  equivalences graph), by design.
+- Functional or inverse-functional property declarations in any loaded ontology would create new
+  `owl:sameAs` links on their own. Check the CIDOC-CRM and Linked Art files before switching.
+- Inferred triples go to GraphDB's implicit graph, never into named graphs. Most of our queries use
+  `GRAPH` patterns (for example `queries/research/04_data_enrichment.rq`), so they would not see the
+  merged data without being rewritten.
+- More inferred triples means slower loads and updates, and changing the ruleset requires recomputing
+  all inferences; in practice, plan to rebuild the repository and check the procedure for the GraphDB
+  version in use.
 
 ## Performance Considerations
 
@@ -403,7 +457,9 @@ GRAPH <http://aa.perseus.org/graph/linkedart/HAM> {
 
 ---
 
-**Last updated:** 2025-11-11
+**Last updated:** 2025-11-11; ruleset section and ruleset line 2026-12-02
 **GraphDB version:** 10.x
-**Ruleset:** OWL-Horst (Optimized)
+**Ruleset:** RDFS-Plus (Optimized), `owl:sameAs` reasoning disabled (checked 2026-12-02)
+
+The statistics table above dates from 2025-11-11, when only HAM data was loaded.
 **CIDOC-CRM version:** 7.1.3
