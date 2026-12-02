@@ -289,6 +289,18 @@ right term, SHACL still conforming, tests pass, and a Review section
 from Claude Chat recorded in the forum entry. This task's DONE-marking
 and Implementation note land on the feature branch with the code.
 
+[2026-12-02] Implemented on the branch and loaded into GraphDB (staging
+and Linked Art graphs reloaded; equivalences untouched): 338 subject
+types, 5,420 objects showing a visual item, SHACL conforming, 87 tests
+passing. A cross-graph query now returns Met subjects for 56 of the 62
+linked Perseus objects (50 distinct subject types). Stays ACTIVE until
+Claude Chat's Review is recorded. See the Implementation section of the
+forum entry for details, including a correction: of the Met's ~9,300
+subject links, 8,114 are AAT, 1,158 are Iconography Authority and 30
+are ULAN (the earlier "9,296 AAT links" figure counted all three).
+Open question for that review: canonical IRI forms for Getty and
+Wikidata links across all templates.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority

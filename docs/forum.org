@@ -280,3 +280,25 @@ term}= with =owl:sameAs= to its AAT and Wikidata URIs. Staging nests
 each tag so term, AAT and Wikidata stay paired. Task at
 [[file:../agenda.org::#track-a/met-subjects][agenda.org]]. Review-gated:
 Claude Chat reviews the branch before merge.
+
+**** Implementation
+[2026-12-02] Claude Code. On =feature/track-a/met-client-subjects=
+(staging nesting b73d35f, template 29 e708881, d64f246). Loaded into
+GraphDB: 338 subject types, and every one of the 5,420 tagged objects
+shows one visual item; each term's links were checked against the
+cached source, 319 term/link pairs in and 319 out.
+
+Correction to the Analysis: the Met's =AAT_URL= tag field is not all
+AAT. It holds Getty AAT links (241 terms), Iconography Authority links
+(72 terms, mostly mythological figures) and a few ULAN links (6
+terms), so "almost all of it has an AAT link" should read "almost all
+has a Getty link". All are kept as =owl:sameAs=.
+
+Open for the shared-infrastructure review: IRI forms. AAT is normalised
+to the =/aat/= form so it joins with templates 03 and 17; IA and ULAN
+are left in the Met's =/page/= form (as the person templates do) and
+Wikidata as the =/wiki/Q...= page URL. The project has no single rule
+for canonical Getty and Wikidata IRIs, and a decision here would touch
+every template that links out.
+
+Awaiting Claude Chat's Review before merge.
