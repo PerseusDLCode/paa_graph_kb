@@ -37,7 +37,7 @@ a reviewed record, not an unreviewed one.
 ** ACTIVE Met harvester
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-client
-:ASSIGNEES: Giulia, Claude Code
+:ASSIGNEES: Cliff, Claude Code
 :END:
 Giulia's onboarding project: build a =met_client= parallel to
 =ham_client=/=getty_client=. Met's API is not native Linked Art (unlike
@@ -46,6 +46,75 @@ Pydantic models + staging loader — rather than Getty's more direct
 path. Design/implementation details to be filled in as the work
 starts; not pre-specified here so as not to front-run Giulia's own
 design choices.
+
+[2026-12-01] Giulia has stepped away from this work; Cliff and Claude
+Code took it over (=ASSIGNEES= updated accordingly). Her harvester
+was committed without its matching model update, so it crashed on the
+first object. Claude Code reconciled =MetObject= with the harvester
+and tests, moved the tests into =tests/=, registered the
+=paa-met-harvester= script, and cleaned up lint and type errors; see
+branch =feature/track-a/met-client-harvester= and its commit messages
+for details. A 5-object run produces valid staging Turtle and all
+tests pass.
+
+Still open (so this stays ACTIVE):
+- Full harvest of the Greek and Roman Art department (~34k objects)
+  has not been run.
+- =met_staging_from_cache.py=, =perseus_met_staging_from_cache.py=
+  and =met_entity_resolution.py= import and typecheck but have not
+  been run and have no tests.
+- Staging output has not been taken through SPARQL CONSTRUCT,
+  SHACL validation or GraphDB load.
+
+Completion criterion: full harvest staged, SHACL-validated and loaded
+into GraphDB, with the utilities either tested or removed.
+
+[2026-12-02] Full harvest done: all 33,629 Greek and Roman Art objects
+fetched and staged to =data/staging/met_staging.ttl= (gitignored;
+1,340,700 triples, 2,751 persons). This supersedes the first open
+item above. Getting there took three fixes, all on
+=feature/track-a/met-403-retry=: the Met's CDN intermittently answers
+403 mid-run (now retried with backoff); a dropped connection can still
+outlast the retries, but the JSON cache makes a rerun cheap; and image
+URLs with spaces had to be percent-encoded to serialize as Turtle.
+AAT coverage of the staged objects is uneven: culture 91%, material
+95%, object type only 59% (~14k objects unmapped) — worth checking
+against =data/reconciliation/= before relying on it.
+
+Remaining for the completion criterion: SPARQL CONSTRUCT, SHACL
+validation and GraphDB load of the staged file; the three utility
+scripts (untested); and the AAT object-type gap.
+
+[2026-12-02] CONSTRUCT and SHACL results for the staged Met file.
+Ran the existing templates (=src/paa_graph_kb/resources/templates=)
+over =data/staging/met_staging.ttl=, giving 939,486 Linked Art
+triples in =data/linkedart/met_linkedart.ttl= (gitignored), then
+=paa_graph_kb.cli.validate_shacl= against
+=src/paa_graph_kb/shapes/linkedart.ttl=: conforms, no violations.
+Report in =data/met_shacl_report.txt=. This narrows the SPARQL
+CONSTRUCT and SHACL items above, but does not close them.
+
+Caveats on that result:
+- The shapes are thin: 5 node shapes covering objects, productions
+  and appellations only (all 33,629 objects were exercised). Nothing
+  checks dimensions, time-spans, acquisitions, persons, images or
+  classification. The CLI runs with =advanced=False= and RDFS
+  inference. "Conforms" means basic object/production structure only.
+- The templates were written for HAM and Perseus staging and do not
+  match several Met properties. Template 16 (persons) yields only 649
+  =E21_Person= from 2,751 staged persons (Met uses =hasPerson= /
+  =personName=); template 15 (images) yields nothing (Met stages
+  =hasImage= / =baseImageURL=). Met-only fields have no template at
+  all and are dropped at this step: geography levels, =isHighlight=,
+  =isTimelineWork=, tags with AAT/Wikidata links, and constituent
+  ULAN/Wikidata IDs. Templates 04, 13 and 18 (techniques, colors,
+  publications) and 19-25 (Perseus) yield nothing, as expected.
+
+Open: Met-specific CONSTRUCT templates (persons, images, subjects),
+and broader SHACL shapes. Both are Linked Art templates/shapes shared
+with Track B, so they fall under the review-gated pattern in the
+collaboration protocol: implement on a feature branch, Claude Chat
+review, Cliff decides. Not started.
 
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
