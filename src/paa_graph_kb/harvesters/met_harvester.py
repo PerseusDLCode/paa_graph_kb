@@ -154,13 +154,19 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
             g.add((img, STG.copyright, Literal(obj.rightsAndReproduction)))
 
     # --- subjects ------------------------------------------------------------------
-    for tag in obj.tags or []:
+    # One node per tag, so each term keeps its own AAT and Wikidata links (flat properties on the
+    # object are unordered and lose which link belongs to which term).
+    for i, tag in enumerate(obj.tags or []):
+        if not (tag.term or tag.AAT_URL or tag.Wikidata_URL):
+            continue
+        node = URIRef(f"https://aa.perseus.org/staging/subject/{source}:{obj.objectID}/{i}")
+        g.add((s, STG.hasSubject, node))
         if tag.term:
-            g.add((s, STG.subject, _lit(tag.term)))
+            g.add((node, STG.subject, _lit(tag.term)))
         if tag.AAT_URL:
-            g.add((s, STG.subjectAAT, _iri(tag.AAT_URL)))
+            g.add((node, STG.subjectAAT, _iri(tag.AAT_URL)))
         if tag.Wikidata_URL:
-            g.add((s, STG.subjectWikidata, _iri(tag.Wikidata_URL)))
+            g.add((node, STG.subjectWikidata, _iri(tag.Wikidata_URL)))
 
     # --- people: structured constituents, then the flat artist* block ------------------
     # The artist* fields describe the primary constituent; they land on that person's node

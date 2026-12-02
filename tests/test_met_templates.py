@@ -129,3 +129,61 @@ def test_images_ignore_other_sources_and_imageless_objects():
     met_object_to_staging(g, obj(4, primaryImage="https://x.example/a.jpg"), source="ham")
     met_object_to_staging(g, obj(5))
     assert len(construct(g, "28_construct_met_images.rq")) == 0
+
+
+def subject_tags(*terms_and_links) -> list[dict]:
+    return [{"term": t, "AAT_URL": a, "Wikidata_URL": w} for t, a, w in terms_and_links]
+
+
+@pytest.fixture
+def subject_staging() -> Graph:
+    g = Graph()
+    horses = ("Horses", "http://vocab.getty.edu/page/aat/300250751", "https://www.wikidata.org/wiki/Q726")
+    for o in (
+        obj(1, tags=subject_tags(horses, ("Men", "http://vocab.getty.edu/page/aat/300025928", None))),
+        obj(2, tags=subject_tags(("horses", "http://vocab.getty.edu/page/aat/300250751", None), ("Helmets", None, None))),
+        obj(3),  # no tags
+    ):
+        met_object_to_staging(g, o)
+    return g
+
+
+def test_subjects_visual_item_represents_types(subject_staging):
+    out = construct(subject_staging, "29_construct_met_subjects.rq")
+    thing1 = URIRef(f"https://aa.perseus.org/id/thing/{sha('met:1')}")
+    visual = URIRef(f"https://aa.perseus.org/id/visual/{sha('subjects|met:1')}")
+    assert (thing1, CRM.P65_shows_visual_item, visual) in out
+    assert (visual, RDF.type, CRM.E36_Visual_Item) in out
+    assert len(list(out.objects(visual, LA.represents_instance_of_type))) == 2  # one visual item, two types
+
+
+def test_subject_types_are_shared_and_keep_their_own_links(subject_staging):
+    out = construct(subject_staging, "29_construct_met_subjects.rq")
+    horses = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('horses')}")
+    men = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('men')}")
+    assert len(set(out.subjects(RDF.type, CRM.E55_Type))) == 3  # Horses (case-folded across objects), Men, Helmets
+    # the page/aat form is normalised so it joins with the aat/ IRIs other templates use
+    assert (horses, OWL.sameAs, URIRef("http://vocab.getty.edu/aat/300250751")) in out
+    assert (horses, OWL.sameAs, URIRef("https://www.wikidata.org/wiki/Q726")) in out
+    assert (men, OWL.sameAs, URIRef("http://vocab.getty.edu/aat/300025928")) in out
+    assert len(list(out.objects(men, OWL.sameAs))) == 1  # AAT only; Men has no Wikidata
+    helmets = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('helmets')}")
+    assert (helmets, RDFS.label, Literal("Helmets", lang="en")) in out
+    assert not list(out.objects(helmets, OWL.sameAs))
+
+
+def test_subjects_ignore_other_sources_and_untagged_objects():
+    g = Graph()
+    met_object_to_staging(g, obj(5, tags=subject_tags(("Horses", None, None))), source="ham")
+    met_object_to_staging(g, obj(6))
+    assert len(construct(g, "29_construct_met_subjects.rq")) == 0
+
+
+def test_subject_links_from_other_getty_vocabularies_are_kept_as_given():
+    """The Met's AAT_URL field also holds Iconography Authority (ia) and ULAN links."""
+    g = Graph()
+    ia = "http://vocab.getty.edu/page/ia/901001938"
+    met_object_to_staging(g, obj(1, tags=subject_tags(("Narcissus", ia, None))))
+    out = construct(g, "29_construct_met_subjects.rq")
+    narcissus = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('narcissus')}")
+    assert (narcissus, OWL.sameAs, URIRef(ia)) in out
