@@ -116,6 +116,179 @@ with Track B, so they fall under the review-gated pattern in the
 collaboration protocol: implement on a feature branch, Claude Chat
 review, Cliff decides. Not started.
 
+[2026-12-02] Met-specific templates, persons and images, on
+=feature/track-a/met-client-templates= (commits 1d7e74d, 9f81da5).
+Correction to the note above: the 649 =E21_Person= came from template
+17 (person-production), not 16; template 16 produced full records for
+only ~20 persons. Of 2,751 staged persons, 649 have a Met constituent
+ID and 2,102 are artists recorded only in the flat artist* fields
+(627 distinct names, carrying most of the ULAN links).
+
+New templates in =src/paa_graph_kb/resources/templates=:
+- 26 persons and 27 person-production links for artists with no
+  constituent ID (17 keeps those that have one). Person IRI is
+  =id/person/{constituentID}= when present, else a hash of the ULAN
+  URI, else a hash of the lowercased name, so one artist on many
+  objects is one person. Result: 1,259 persons, 1,070 with ULAN.
+- 28 images: one =la:DigitalObject= per image URL (hash-keyed): 54,800
+  from 55,524 staged image nodes, on 30,183 objects (previously only
+  the primary image, via template 05).
+Tests in =tests/test_met_templates.py=.
+
+Final pipeline run on the full staged file: 28 templates, 1,181,939
+triples (was 939,486), SHACL conforms. Same caveat as above: the
+shapes are thin and do not cover persons or images, so this checks
+less than it sounds.
+
+Decisions and limits worth Cliff's / Claude Chat's eye (shared
+infrastructure, review-gated):
+- Person IRIs for artists without a constituent ID rely on ULAN or
+  name; two different people with the same name and no ULAN would
+  merge. Frequency not measured.
+- =personPrefix= / =personSuffix= ("Attributed to") are not mapped (they
+  qualify one object's attribution), and begin/end dates are not mapped
+  to Birth/Death events (often "active" dates for ancient artists).
+- Template 27 copies the role-to-AAT cascade from template 17; a change
+  to one needs the other.
+- Template 05 still links the primary image as a bare URL alongside
+  the new digital object, as it already does for HAM with 15.
+- Pixel size, format and IIIF are not mapped (the Met provides none);
+  image order is left in the staging graph. No Met record in this
+  department has a rights statement, so image rights are untested on
+  real data.
+
+Still open: subjects (tags, 9,296 AAT links on 5,420 objects) need a
+=P129_is_about= convention that no template defines yet; broader SHACL
+shapes; the AAT object-type gap; GraphDB load; the three untested
+utility scripts. Needs Claude Chat review and Cliff's decision before
+the templates are considered settled.
+
+[2026-12-02] Finding: attribution qualifiers, surfaced while building
+the demo page (Claude Code). Query: Attic vases with an image, grouped
+by ULAN-identified maker, over the staged Met graph. The Met gives
+Makron's ULAN (500008500) to every one of these wordings: "Makron",
+"Attributed to Makron", "Attributed as Follower of Makron",
+"Attributed to a follower of Makron", "Attributed to the Followers of
+Makron", "Attributed as School of Makron", "Attributed to the School
+of Makron" (one further record has a malformed combined string). The
+query's top row, Makron with 195 vases, therefore mixes attribution
+levels a vase scholar would keep apart.
+
+Effect on the current mapping: under the ULAN-else-name-hash person
+IRI scheme (templates 26/27), all of these collapse to one
+=E21_Person=, which is right for identity. The wording survives only
+as extra =rdfs:label= / primary-name values on that person. It is not
+recorded as a qualifier on the production, where "follower of" or
+"school of" belongs, and =stg:personPrefix= / =stg:personSuffix= are
+deliberately unmapped (see above). The Met's attribution level for a
+given object is therefore recoverable from staging but not from the
+Linked Art output.
+
+Open (needs Cliff, Claude Chat review; touches shared templates, so
+review-gated): how to represent the qualifier, e.g. on the
+=PC14_carried_out_by= role assignment that template 27 already
+builds, or as a typed attribution on the production, and whether the
+existing HAM/Perseus templates (17, 21) should adopt the same
+convention. Not started. Natural to settle together with the subjects
+convention, since both decide how Met agents and subjects are
+modelled. The demo page (private artifact, source in the gitignored
+=data/demo/=) presents this as a question for the room.
+
+[2026-12-02] Met data loaded into GraphDB (repository =demo=). Two
+named graphs, loaded with =src/paa_graph_kb/graphdb/load_to_graph.sh=
+(there is no Makefile target for Met):
+- =http://aa.perseus.org/graph/linkedart/Met= : 1,181,937 triples
+  (33,629 objects, 1,266 persons, 54,800 digital objects)
+- =http://aa.perseus.org/graph/staging/Met= : 1,340,660 triples
+Counts match the files exactly. The Attic-vases query (above) was run
+in GraphDB over the staging graph and returns the same counts as the
+rdflib run (Makron 195, then 45, 38, 35, 33). Not done: the 62
+Perseus-to-Met accession matches are not loaded into the equivalences
+graph, and the Met graph names are not in =graphdb_env.example= or the
+graphdb README.
+
+Two defects in the Met data stopped or polluted the first load attempts
+(fixed on =feature/track-a/met-iri-brackets=, with tests):
+- An image URL containing =]= made GraphDB's strict IRI parser reject
+  the Linked Art file ("Invalid IRI value"); rdflib accepts it. Met
+  URLs are now percent-encoded (brackets included) when IRIs are built.
+- The Met writes the text "(not assigned)" in the ULAN field of 42
+  artists and 42 constituents. It was staged as a relative IRI, which
+  GraphDB rejects. Worse, rdflib silently resolved it against the
+  staging file's path during CONSTRUCT, so the first Linked Art load put
+  =owl:sameAs <file:///...(not%20assigned)>= on 9 persons into GraphDB
+  (since cleared: that graph was dropped and reloaded). It also made
+  template 26 mint one shared person IRI for every artist with that
+  placeholder; fixed, the person count went from 1,259 to 1,266. Non-URL
+  text in a URL field is now treated as missing.
+
+Lesson for the next harvester: scan staged and Linked Art output for
+relative or non-absolute IRIs and for characters a strict parser
+rejects before loading; rdflib will not catch them. =load_to_graph.sh=
+now prints GraphDB's error message (it used to discard it) and uses a
+900 s timeout, overridable with =LOAD_TIMEOUT=.
+
+[2026-12-02] Perseus-to-Met equivalences loaded, which closes the
+"not done" item above. Generated with
+=python -m paa_graph_kb.utils.met_entity_resolution --perseus-staging
+data/staging/perseus_objects.ttl --met-staging data/staging/met_staging.ttl
+--out data/reconciliation/perseus_met_links.ttl --unmatched
+data/reconciliation/perseus_met_unmatched.txt=, then loaded with
+=load_to_graph.sh= into =http://aa.perseus.org/graph/equivalences=
+(712 to 960 triples). 62 of the 67 Perseus objects held by the Met match
+a Met record by accession number: 248 triples, four per pair (=owl:sameAs=
+both ways, plus a comment each side). Before loading, checked in GraphDB
+that all 124 IRIs exist as =E22_Human-Made_Object= in their own graph
+(62 in =linkedart/Perseus=, 62 in =linkedart/Met=), since the links are
+built by re-deriving object hashes and a scheme mismatch would load
+cleanly and link nothing. A cross-graph query over the linked pairs
+returns 262 Met images and the Met's material terms for those 62
+Perseus objects.
+
+Five Perseus objects at the Met have no match: 09.221.40, 11.185,
+1983.101.2-3, 29.97.14 and "Omphalos Apollo". The last is not an
+accession number, so that Perseus record has a data-entry problem. The
+other four were not investigated (absent from the Greek and Roman
+department, or a different number format). The links file and the
+unmatched list are under =data/=, which is gitignored like the HAM and
+Getty links, so regenerate them with the command above. There is still
+no Makefile target for Met equivalences.
+
+Correction to the equivalences entry above: "262 Met images" counted
+every =la:digitally_shown_by= target, and template 05 still links the
+primary image as a bare URL beside the =la:DigitalObject= that template
+28 builds, so the primary image was counted twice. Counting typed
+digital objects only, the 62 linked Perseus objects have 202 Met image
+files, on 60 of them (two Met records have none). This is the
+double representation already listed among the open items above, and
+it inflates any image count taken without the =a la:DigitalObject=
+restriction.
+
+** ACTIVE Met subjects mapping
+:PROPERTIES:
+:CUSTOM_ID: track-a/met-subjects
+:ASSIGNEES: Claude Code
+:SOURCE: adhoc
+:DEPENDS: track-a/met-client
+:END:
+See
+[[file:docs/forum.org::#track-a/subject-convention][docs/forum.org]]
+for the Analysis and Decision (Cliff, 2026-12-02): subjects become an
+=E36_Visual_Item= shown by the object, representing a subject type
+with a local IRI and =owl:sameAs= to AAT and Wikidata. Covers the Met
+tags (5,420 objects, 338 distinct terms).
+
+Plan, on =feature/track-a/met-client-subjects=: (1) nest each tag in
+the Met staging so term, AAT and Wikidata stay paired; (2) a Met
+CONSTRUCT template for the visual item and subject types; (3) tests;
+(4) regenerate, run SHACL, reload the Met Linked Art graph in GraphDB.
+
+Completion criterion: all Met subject tags present in the loaded
+=linkedart/Met= graph with their AAT and Wikidata links paired to the
+right term, SHACL still conforming, tests pass, and a Review section
+from Claude Chat recorded in the forum entry. This task's DONE-marking
+and Implementation note land on the feature branch with the code.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority

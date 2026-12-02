@@ -9,6 +9,11 @@ def _blank_to_none(v: Any) -> Any:
     return None if isinstance(v, str) and not v.strip() else v
 
 
+def _url_or_none(v: Any) -> Any:
+    """Blank or non-URL text (the Met puts "(not assigned)" in some ULAN fields) is a missing URL."""
+    return v if isinstance(v, str) and v.strip().lower().startswith(("http://", "https://")) else None
+
+
 class Constituent(BaseModel):
     constituentID: Optional[int] = None
     role: Optional[str] = None
@@ -19,7 +24,7 @@ class Constituent(BaseModel):
 
     model_config = ConfigDict(extra="ignore")
 
-    _blank = field_validator("constituentULAN_URL", "constituentWikidata_URL", mode="before")(_blank_to_none)
+    _blank = field_validator("constituentULAN_URL", "constituentWikidata_URL", mode="before")(_url_or_none)
 
 
 class Tag(BaseModel):
@@ -29,7 +34,7 @@ class Tag(BaseModel):
 
     model_config = ConfigDict(extra="ignore")
 
-    _blank = field_validator("AAT_URL", "Wikidata_URL", mode="before")(_blank_to_none)
+    _blank = field_validator("AAT_URL", "Wikidata_URL", mode="before")(_url_or_none)
 
 
 class Measurement(BaseModel):
@@ -128,6 +133,11 @@ class MetObject(BaseModel):
         mode="before",
     )(_blank_to_none)
 
+    _urls = field_validator(
+        "primaryImage", "primaryImageSmall", "objectURL", "objectWikidata_URL", "linkResource",
+        "artistULAN_URL", "artistWikidata_URL", mode="before",
+    )(_url_or_none)
+
     @field_validator("measurements", "constituents", "tags", mode="before")
     @classmethod
     def _drop_null_entries(cls, v: Any) -> Any:
@@ -136,4 +146,4 @@ class MetObject(BaseModel):
     @field_validator("additionalImages", mode="before")
     @classmethod
     def _drop_blank_urls(cls, v: Any) -> Any:
-        return [u for u in (v or []) if isinstance(u, str) and u.strip()]
+        return [u for u in (v or []) if _url_or_none(u)]

@@ -1,0 +1,53 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX la:   <https://linked.art/ns/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# ============================================================================
+# Template 28: Met images
+# ============================================================================
+#
+# One la:DigitalObject per Met image (the primary image and every additional
+# image). Template 15 cannot serve Met: it requires stg:imageid, and Met image
+# nodes carry only stg:baseImageURL, stg:displayOrder and, when the record has
+# one, stg:copyright (the object's rights statement).
+#
+# The digital object IRI is a hash of the image URL, not of the object and
+# position, so it is stable if the Met reorders an object's images and an image
+# shared by several objects is a single node.
+#
+# Not mapped: stg:displayOrder (Linked Art has no ordering on
+# la:digitally_shown_by; the order is only in the staging graph), and the pixel
+# size, format and IIIF service that template 15 builds for HAM -- the Met API
+# provides none of them.
+# ============================================================================
+
+CONSTRUCT {
+  ?obj a crm:E22_Human-Made_Object ;
+       la:digitally_shown_by ?digitalObj .
+
+  ?digitalObj a la:DigitalObject ;
+              rdfs:label ?imageLabel ;
+              la:access_point ?accessURL ;
+              crm:P104_is_subject_to ?copyright .
+
+  ?copyright a crm:E30_Right ;
+             rdfs:label "Copyright"@en ;
+             crm:P190_has_symbolic_content ?copyrightText .
+}
+WHERE {
+  ?s a stg:Object ;
+     stg:source "met" ;
+     stg:objectid ?oid ;
+     stg:hasImage ?imageNode .
+  ?imageNode stg:baseImageURL ?accessURL .
+
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT("met", ":", STR(?oid))))) AS ?obj )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/digital/", SHA256(CONCAT("met:img:", STR(?accessURL))))) AS ?digitalObj )
+  BIND( REPLACE(STR(?accessURL), "^.*/", "") AS ?imageLabel )  # file name
+
+  OPTIONAL {
+    ?imageNode stg:copyright ?copyrightText .
+    BIND( IRI(CONCAT("https://aa.perseus.org/id/right/", SHA256(CONCAT("copyright|", LCASE(STR(?copyrightText)))))) AS ?copyright )
+  }
+}

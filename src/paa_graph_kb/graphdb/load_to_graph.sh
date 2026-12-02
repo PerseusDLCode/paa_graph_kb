@@ -24,17 +24,22 @@ fi
 # URL-encode the context parameter (encode < > as %3C %3E)
 ENCODED_CONTEXT=$(printf '%s' "<$GRAPH_URI>" | sed 's/</%3C/g; s/>/%3E/g')
 
-# Upload to GraphDB with timeout (increased for large files)
+# Upload to GraphDB. LOAD_TIMEOUT (seconds, default 900) covers large files and inference.
 # Note: GraphDB returns 204 No Content on success, which is valid
-HTTP_CODE=$(curl -s -w "%{http_code}" --max-time 120 -o /dev/null \
+RESPONSE_FILE=$(mktemp)
+trap 'rm -f "$RESPONSE_FILE"' EXIT
+HTTP_CODE=$(curl -s -w "%{http_code}" --max-time "${LOAD_TIMEOUT:-900}" -o "$RESPONSE_FILE" \
   -X POST "$GRAPHDB_BASE/repositories/$REPOSITORY/statements?context=$ENCODED_CONTEXT" \
   -H "Content-Type: $CONTENT_TYPE" \
-  --data-binary "@$DATA_FILE")
+  --data-binary "@$DATA_FILE") || HTTP_CODE="000"
 
 if [ "$HTTP_CODE" = "204" ] || [ "$HTTP_CODE" = "200" ]; then
   echo "✅ Loaded successfully (HTTP $HTTP_CODE)"
 else
   echo "❌ Failed to load. HTTP status: $HTTP_CODE"
+  if [ -s "$RESPONSE_FILE" ]; then
+    echo "   GraphDB said: $(head -c 500 "$RESPONSE_FILE")"
+  fi
   echo "   Is GraphDB running at $GRAPHDB_BASE?"
   exit 1
 fi

@@ -1,0 +1,73 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+
+# ============================================================================
+# Template 26: Met persons
+# ============================================================================
+#
+# One E21_Person per Met person, with name, sort name, bio note, gender,
+# culture and authority links. Template 16 cannot serve Met: it requires
+# stg:personDisplayName (only the primary Met constituent has one) and
+# stg:personid (Met artists recorded without a constituent have none).
+#
+# Person IRI (see also template 27, which must mint the same IRIs):
+#   - Met constituentID present -> id/person/{constituentID}   (as templates 16/17)
+#   - else ULAN URI present     -> id/person/SHA256("ulan|" + ULAN)
+#   - else                      -> id/person/SHA256("met|name|" + lcase(name))
+# so the same artist recorded on many objects collapses to one person.
+#
+# Not mapped: stg:personPrefix / stg:personSuffix ("Attributed to") qualify an
+# attribution on one object rather than the person; stg:personDateBegin / End
+# are often "active" dates for ancient artists, not birth and death.
+# ============================================================================
+
+CONSTRUCT {
+  ?person a crm:E21_Person ;
+          rdfs:label ?name ;
+          crm:P1_is_identified_by ?nameNode , ?sortNode ;
+          crm:P3_has_note ?bio ;
+          crm:P2_has_type ?genderType , ?cultureType ;
+          owl:sameAs ?ulan , ?wikidata .
+
+  ?nameNode a crm:E33_E41_Linguistic_Appellation ;
+            rdfs:label "Primary name"@en ;
+            crm:P190_has_symbolic_content ?name .
+
+  ?sortNode a crm:E33_E41_Linguistic_Appellation ;
+            rdfs:label "Sort name"@en ;
+            crm:P190_has_symbolic_content ?alphaSort .
+
+  ?genderType a crm:E55_Type ;
+              rdfs:label ?gender .
+
+  ?cultureType a crm:E55_Type ;
+               rdfs:label ?culture .
+}
+WHERE {
+  ?s a stg:Object ;
+     stg:source "met" ;
+     stg:hasPerson ?p .
+  ?p stg:personName ?name .
+
+  OPTIONAL { ?p stg:personid ?personid }
+  OPTIONAL { ?p stg:ulanId ?ulan }
+  OPTIONAL { ?p stg:wikidataId ?wikidata }
+  OPTIONAL { ?p stg:personAlphaSort ?alphaSort }
+  OPTIONAL { ?p stg:personDisplayBio ?bio }
+  OPTIONAL { ?p stg:personGender ?gender }
+  OPTIONAL { ?p stg:personCulture ?culture }
+
+  BIND( IRI(IF(BOUND(?personid),
+               CONCAT("https://aa.perseus.org/id/person/", STR(?personid)),
+               IF(BOUND(?ulan),
+                  CONCAT("https://aa.perseus.org/id/person/", SHA256(CONCAT("ulan|", STR(?ulan)))),
+                  CONCAT("https://aa.perseus.org/id/person/", SHA256(CONCAT("met|name|", LCASE(STR(?name)))))))) AS ?person )
+
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("person|", STR(?person), "|", LCASE(STR(?name)))))) AS ?nameNode )
+  # The optional nodes below stay unbound (and produce no triples) when their source value is absent.
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("sort|", STR(?person), "|", LCASE(STR(?alphaSort)))))) AS ?sortNode )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/type/gender/", SHA256(LCASE(STR(?gender))))) AS ?genderType )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/type/culture/", SHA256(LCASE(STR(?culture))))) AS ?cultureType )
+}

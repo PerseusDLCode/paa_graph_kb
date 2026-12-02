@@ -1,0 +1,86 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX aat:  <http://vocab.getty.edu/aat/>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+
+# ============================================================================
+# Template 27: Met person-production links for artists without a constituentID
+# ============================================================================
+#
+# Template 17 links persons to productions but requires stg:personid, so it
+# skips Met artists recorded only in the flat artist* fields (no constituent
+# record). This template covers exactly those persons, using the same person
+# IRIs as template 26 (ULAN, else name hash). Met persons that do have a
+# constituentID are left to template 17, so no role assignment is made twice.
+# The role-to-AAT cascade is copied from template 17 to stay consistent.
+# ============================================================================
+
+CONSTRUCT {
+  ?prod a crm:E12_Production ;
+        rdfs:label ?prodLabel ;
+        crm:P14_carried_out_by ?person ;
+        crm:P108_has_produced ?obj .
+
+  ?person a crm:E21_Person .
+
+  ?roleAssignment a crm:PC14_carried_out_by ;
+                  crm:P01_has_domain ?prod ;
+                  crm:P02_has_range ?person ;
+                  crm:P14.1_in_the_role_of ?roleType .
+
+  ?roleType a crm:E55_Type ;
+            rdfs:label ?role ;
+            owl:sameAs ?aatRole .
+
+  ?aatRole a crm:E55_Type ;
+           rdfs:label ?aatLabel .
+}
+WHERE {
+  ?s a stg:Object ;
+     stg:source "met" ;
+     stg:objectid ?oid ;
+     stg:hasPerson ?p .
+  ?p stg:personName ?name ;
+     stg:personRole ?role .
+  FILTER NOT EXISTS { ?p stg:personid ?anyid }
+  OPTIONAL { ?p stg:ulanId ?ulan }
+
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT("met", ":", STR(?oid))))) AS ?obj )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("prod|", "met", ":", STR(?oid))))) AS ?prod )
+
+  OPTIONAL { ?s stg:title ?title }
+  BIND( IF(BOUND(?title),
+           CONCAT("Production of ", STR(?title)),
+           CONCAT("Production of object ", STR(?oid))) AS ?prodLabel )
+
+  BIND( IRI(IF(BOUND(?ulan),
+               CONCAT("https://aa.perseus.org/id/person/", SHA256(CONCAT("ulan|", STR(?ulan)))),
+               CONCAT("https://aa.perseus.org/id/person/", SHA256(CONCAT("met|name|", LCASE(STR(?name))))))) AS ?person )
+
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/assignment/",
+                   SHA256(CONCAT("met", ":", STR(?oid), "|person:", STR(?person), "|role:", LCASE(STR(?role)))))) AS ?roleAssignment )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/type/role/", SHA256(LCASE(STR(?role))))) AS ?roleType )
+
+  BIND(LCASE(STR(?role)) AS ?roleNorm)
+  BIND(
+    IF(CONTAINS(?roleNorm, "artist"), aat:300025103,
+    IF(CONTAINS(?roleNorm, "author"), aat:300025492,
+    IF(CONTAINS(?roleNorm, "maker"), aat:300386167,
+    IF(CONTAINS(?roleNorm, "constituent"), aat:300025103,
+    IF(CONTAINS(?roleNorm, "attributed"), aat:300404285,
+    IF(CONTAINS(?roleNorm, "workshop"), aat:300404274,
+    IF(CONTAINS(?roleNorm, "donor"), aat:300025234,
+    IF(CONTAINS(?roleNorm, "owner"), aat:300025234,
+    aat:300386174
+  )))))))) AS ?aatRole)
+  BIND(
+    IF(CONTAINS(?roleNorm, "artist"), "artist",
+    IF(CONTAINS(?roleNorm, "author"), "author",
+    IF(CONTAINS(?roleNorm, "attributed"), "attributed to",
+    IF(CONTAINS(?roleNorm, "workshop"), "workshop of",
+    IF(CONTAINS(?roleNorm, "donor"), "donor",
+    "creator"))))) AS ?aatLabel)
+
+  FILTER(STRLEN(STR(?role)) > 0)
+}
