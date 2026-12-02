@@ -1,0 +1,157 @@
+#+TITLE: Track B: scope and structure, first survey
+#+AUTHOR: Claude Chat, for Cliff
+#+DATE: 2026-12-02
+
+Research for the forum entry
+[[file:forum.org::#track-b/scope-and-structure][track-b/scope-and-structure]].
+Survey of (1) the long fields (original XML in =perseus-aa/xml= and
+=data/perseus/objects.json=) and (2) the local checkouts of
+=PerseusDL/canonical_pdlrefwk= and =canonical-pdlrefwk=, with a view to
+(3) integration with the graph. The IDI corpus was not examined.
+Counts are from ad hoc scripts on 2026-12-02 (not committed); treat
+them as a map, not a measurement.
+
+* 0. Sources for the long fields
+
+=perseus-aa/xml= holds the original A&A metadata: one file per type
+(=VaseArtifact.xml= &c., 5,859 =<artifact>= records), =ArtifactImg*.xml=
+(63,119 image records, 62,232 with captions), =AAKeywords.xml= and the
+DTDs, in two copies: =original/= and a cleaned top level. The long
+fields are =#PCDATA= holding entity-escaped Perseus P4 markup.
+
+=data/perseus/objects.json= (used by the pilot and everything below)
+has the same records and the same fields filled, but *has lost
+almost all non-ASCII characters*: 3,904 in the XML against 30 in the
+JSON, and those 30 are mojibake. "Dörpfeld" is "Drpfeld",
+"Schlörb" is "Schlrb", "Théodore" is "Thodore". The "dropped-
+diacritic keys" the pilot flagged (=Blmel=, =Ssserott=,
+=Vierneisel-Schlrb=) are this conversion damage, not corpus errors.
+The cleaned top-level XML has its own defect: ç has become U+1DD7
+("Franᷗois Vase", 163 times in the vase file); =original/= is
+correct. So the order of trust is =original/=, then the cleaned XML,
+then the JSON, and Track B should parse =original/=.
+
+Not yet used by the graph: =AAKeywords.xml=, 22,489 keyword
+assignments (789 distinct keywords) in classes such as Clothing,
+Actions, Objects, Animals, Weapons, Divinities, Attributes. "Actions"
+includes holding (715), wearing, carrying. Nothing in =paa_graph_kb=
+reads this file. The image captions (in =images.json=, template 24)
+describe the scene in each view: 645 mention a maenad.
+
+* 1. Long fields
+
+5,859 records: Sculpture 2,003, Vase 1,909, Coin 1,305, Building 424,
+Gem 140, Site 78. Long free-text fields hold about 7.9M characters,
+mostly =essay_text= (471 vases, 2.6M), =decoration_description= (1,111
+vases, 2.1M), =subject_description= (1,212 sculptures, 0.7M), and
+site, building and coin descriptions. They carry legacy markup, not
+TEI: =P=, =hi=, =bibl=, =rs=, =foreign=, and in essays =PBibRef=,
+=OBibRef=, =VaseRef=, =Note=.
+
+What is in them, by kind:
+
+- *Catalogue entries.* =essay_text= is entries from five exhibition
+  catalogues, keyed by =essay_number=: Caskey & Beazley (173), Moon
+  (127), Buitron (78), Shapiro (67), "RW" = Williams, Johns Hopkins
+  (23). A sample of 80 essays, matched on normalized 8-word windows,
+  found every one verbatim in the corresponding TEI work in
+  =canonical_pdlrefwk= (Moon 22/22, C&B 18/18, Shapiro 15/15, Buitron
+  14/14, RW 11/11). These are the "excerpts from reference works":
+  a second copy of text that already exists in TEI.
+- *Attribution authorities.* =primary_citation= (1,299 records) is
+  mostly Beazley: ARV² 731, Addenda 309, Para 247, ABV 207, then FR,
+  Trendall, Amyx, CVA. =beazley_number= (1,122) holds Beazley Archive
+  (BAPD) vase numbers.
+- *References to other objects.* =<rs type="vase|sculpture|building">=
+  (1,194, e.g. "Athens NM 2012") in descriptive fields, and =VaseRef=
+  (1,957) in essays. Comparanda by collection and accession number:
+  already tagged, not yet resolved.
+- *Bibliography.* =sources_used= / =other_bibliography= (~12,700
+  =<bibl>=): the subject of the existing pilot and the Tier-0 task.
+  In essays, =PBibRef= (2,004) and =OBibRef= (673); the distinction
+  between them is not yet established.
+- *Primary-text citations.* 1,613 =<bibl>= in descriptive fields, only
+  256 with an =n= in Perseus abbreviation form (=Hom.=, =Paus.=,
+  =Apollod.=, =Hdt.= ...); the rest are bare text.
+
+* 2. Reference works (=PerseusDL/canonical_pdlrefwk=)
+
+Checkout last merged 2026-06-18. Its README warns that its sources
+are possibly under copyright and must be cleared case by case; that
+applies to the A&A catalogues below, which date from the 1980s and
+1990s. A distinct repository, =PerseusDL/canonical-pdlrefwk= (hyphen;
+CC BY-SA 4.0, last merged 2025-01), holds the openly licensed works:
+LSJ (Middle Liddell), Allen & Greenough, Zoëga, and Smith's three
+dictionaries (Greek and Roman Antiquities, Geography, Biography and
+Mythology). The Smith dictionaries are A&A-relevant and free of the
+copyright question.
+
+Two populations: =data/= holds 11 works converted for CapiTainS
+(=__cts__.xml=, =refsDecl=); =pdlrefwk/= holds the rest unconverted.
+All files are in the TEI P5 namespace.
+
+A&A-relevant works found, all present:
+
+| Work                                              | VIAF id      | Where     |
+|---------------------------------------------------+--------------+-----------|
+| Moon, Greek Vase-Painting in Midwestern Coll.     | viaf127577   | data/     |
+| Caskey & Beazley, Attic Vase Paintings, MFA       | viaf54232695 | pdlrefwk/ |
+| Shapiro, Greek Vases from Southern Collections    | viaf61665480 | pdlrefwk/ |
+| Buitron-Oliver, Attic Vase Painting in New Eng.   | viaf17286815 | pdlrefwk/ |
+| Buitron-Oliver, Douris                            | viaf17286815 | pdlrefwk/ |
+| Williams, Archaeological Coll. of Johns Hopkins   | viaf110696082| pdlrefwk/ |
+| Oakley, Achilles Painter                          | viaf114145308| pdlrefwk/ |
+| Neils, Phintias and Euthymides                    | viaf56646848 | pdlrefwk/ |
+| Padgett, Harrow Painter; Kleophrades Painter      | viaf58944394 | pdlrefwk/ |
+| Matheson, Polygnotos and His Group                | viaf73991910 | pdlrefwk/ |
+| Stewart, One Hundred Greek Sculptors              | viaf308434599| pdlrefwk/ |
+| Lawton, Attic Document Reliefs                    | viaf22290782 | pdlrefwk/ |
+| Boegehold, Three Court Days                       | viaf27085472 | pdlrefwk/ |
+| Stillwell, Princeton Encyclopedia of Class. Sites | viaf110579934| pdlrefwk/ |
+| Platner & Ashby, Topographical Dict. of Rome      | viaf27195339 | pdlrefwk/ |
+| Peck, Harper's Dictionary of Class. Antiquities   | viaf288254787| pdlrefwk/ |
+| Reisner, Giza Necropolis (selections)             | viaf46814080 | pdlrefwk/ |
+| Martin, Overview of Classical Greek History       | viaf108815313| pdlrefwk/ |
+| Perseus Encyclopedia                              | sec00007     | pdlrefwk/ |
+
+So of the five catalogues duplicated in =essay_text=, only Moon is
+CTS-ready. Entry numbering for the join: Moon, Shapiro and Buitron
+number entries in =n=; most Caskey & Beazley cards have an empty =n=;
+Williams interleaves entry and page numbers.
+
+The reference works are citation /sources/ as well as targets:
+=<bibl n="Paus. ...">= and the like are dense (Perseus Encyclopedia
+~21,800 to Pausanias, ~7,300 to Apollodorus, ~5,100 to Herodotus;
+PECS ~1,600 in all, led by Strabo, Pausanias, Livy, Pliny). Their
+=<ref>= elements are internal cross-references (C&B to its own
+numbers and plates, PECS to its own sites, Stewart to its testimonia,
+the Encyclopedia to its own entries), not links to A&A records.
+
+* 3. Implications for integration
+
+- The essay duplication turns "excerpts from reference works" from an
+  extraction problem into a linking problem: record -> catalogue
+  entry. That link needs stable entry identifiers, i.e. CTS
+  conversion of four of the five catalogues (C&B, Shapiro, Buitron,
+  Williams) in the upstream repository.
+- Object-to-object references (=rs=, =VaseRef=) are a small,
+  pre-tagged version of the IDI entity-linking problem: resolve
+  "collection + number" strings against the graph (Perseus records
+  plus harvested museums, e.g. the 62 Perseus-Met equivalences).
+- Beazley references (=primary_citation=, =beazley_number=) are the
+  natural source for the =AttributeAssignment= in
+  =track-a/attribution-qualifiers=, and BAPD numbers are identifiers
+  for the graph in their own right.
+- The Tier-0 task's diacritic-normalization step treats a symptom:
+  matching against the original XML should remove most of that gap.
+- =AAKeywords.xml= (with Actions as a class) and per-image captions
+  are the richest iconographic data Perseus has, and the closest
+  thing to David's "maenads holding wine vessels": keywords per
+  object, captions per image. Not Track B as defined, but worth
+  bringing into the graph through the subject convention.
+- Copyright: the catalogue text in =essay_text= comes from works in
+  the possibly-in-copyright repository, a further reason for the
+  graph to link to entries rather than store the text.
+- Primary-text citations, in the records and in the reference works,
+  resolve to CTS passages via Perseus abbreviation tables: the same
+  cascade as NVS and the Schmidt work.
