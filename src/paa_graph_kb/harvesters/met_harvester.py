@@ -28,8 +28,9 @@ EXS = Namespace("https://aa.perseus.org/staging/")
 
 
 def _iri(value: str) -> URIRef:
-    """URIRef that survives Turtle serialization: Met URLs can contain spaces and other illegal IRI characters."""
-    return URIRef(quote(str(value), safe="/:?#[]@!$&'()*+,;=%-._~"))
+    """URIRef that survives Turtle serialization and strict parsers (GraphDB/RDF4J): Met URLs can contain
+    spaces, brackets and other characters that are not legal in an IRI outside an IPv6 host."""
+    return URIRef(quote(str(value), safe="/:?#@!$&'()*+,;=%-._~"))
 
 
 def _lit(text: str) -> Literal:

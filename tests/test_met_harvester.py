@@ -193,3 +193,12 @@ def test_urls_with_spaces_serialize(sample_object_data):
     s = EXS["o/met:254904"]
     assert (s, STG.primaryImage, URIRef("https://images.metmuseum.org/CRDImages/gr/original/DP1%20%2074.51.825.jpg")) in g
     g.serialize(format="turtle")  # must not raise
+
+
+def test_brackets_in_urls_are_percent_encoded():
+    """GraphDB rejects '[' and ']' in an IRI path ("Invalid IRI value") although rdflib accepts them."""
+    d = {"objectID": 1, "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/LC-08_170_69b].jpg"}
+    g = Graph()
+    met_object_to_staging(g, MetObject.model_validate(d))
+    assert (EXS["o/met:1"], STG.primaryImage,
+            URIRef("https://images.metmuseum.org/CRDImages/gr/original/LC-08_170_69b%5D.jpg")) in g
