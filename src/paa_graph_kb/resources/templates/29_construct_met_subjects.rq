@@ -11,23 +11,21 @@ PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 # Convention decided in docs/forum.org (track-a/subject-convention):
 # the object P65_shows_visual_item an E36_Visual_Item, which
 # la:represents_instance_of_type each subject type (Horses, Men, ...). The
-# type has a local IRI with owl:sameAs to its AAT and Wikidata URIs.
+# type has a local IRI with owl:sameAs to its Getty and Wikidata IRIs.
 #
 # Why not P129_is_about on the object: its domain is E89 (propositional
 # object), so inference would classify every physical object as one.
 #
-# One visual item per object carries all of that object's subjects. A subject
-# type IRI is a hash of the lowercased term, so "Horses" is one type across
-# every object and, later, every museum that uses the same term.
+# One visual item per object carries all of that object's subjects.
 #
-# The Met's "AAT" tag field holds links from three Getty vocabularies: AAT
-# (most), IA (Iconography Authority, e.g. mythological figures) and a few ULAN.
-# All are kept as owl:sameAs. The Met gives them in the ".../page/..." form;
-# other templates use ".../aat/...", and owl:sameAs only joins identical IRIs,
-# so AAT is normalised here. IA and ULAN are left as given (the person
-# templates keep ULAN in the ".../page/ulan/..." form), and so is Wikidata (the
-# Met supplies ".../wiki/Q..." page URLs). The project has no single rule yet
-# for canonical Getty and Wikidata IRI forms.
+# Subject type IRI (track-a/external-iri-canonicalization): a hash of the
+# tag's Getty concept IRI (AAT, ULAN or TGN) when it has one, so "Horse" and
+# "Horses" with the same AAT term are one type, and homonyms with different
+# AAT terms stay apart; otherwise a hash of the lowercased term. The Met's
+# "AAT" tag field also holds Getty Iconography Authority links, which have no
+# linked-data concept IRI (only a web page), so IA-linked terms are keyed on
+# the term. External IRIs arrive canonical from staging
+# (paa_graph_kb.vocabularies.external_iris), so no normalisation happens here.
 # ============================================================================
 
 CONSTRUCT {
@@ -39,7 +37,7 @@ CONSTRUCT {
 
   ?type a crm:E55_Type ;
         rdfs:label ?term ;
-        owl:sameAs ?aat , ?wikidata .
+        owl:sameAs ?getty , ?wikidata .
 }
 WHERE {
   ?s a stg:Object ;
@@ -48,11 +46,14 @@ WHERE {
      stg:hasSubject ?tag .
   ?tag stg:subject ?term .
 
-  OPTIONAL { ?tag stg:subjectAAT ?aatRaw }
+  OPTIONAL { ?tag stg:subjectAAT ?getty }
   OPTIONAL { ?tag stg:subjectWikidata ?wikidata }
+
+  BIND( IF(BOUND(?getty) && REGEX(STR(?getty), "^http://vocab\\.getty\\.edu/(aat|ulan|tgn)/"),
+           STR(?getty),
+           LCASE(STR(?term))) AS ?typeKey )
 
   BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT("met", ":", STR(?oid))))) AS ?obj )
   BIND( IRI(CONCAT("https://aa.perseus.org/id/visual/", SHA256(CONCAT("subjects|", "met", ":", STR(?oid))))) AS ?visual )
-  BIND( IRI(CONCAT("https://aa.perseus.org/id/type/subject/", SHA256(LCASE(STR(?term))))) AS ?type )
-  BIND( IRI(REPLACE(STR(?aatRaw), "^http://vocab.getty.edu/page/aat/", "http://vocab.getty.edu/aat/")) AS ?aat )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/type/subject/", SHA256(?typeKey))) AS ?type )
 }
