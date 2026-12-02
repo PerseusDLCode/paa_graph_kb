@@ -163,6 +163,37 @@ shapes; the AAT object-type gap; GraphDB load; the three untested
 utility scripts. Needs Claude Chat review and Cliff's decision before
 the templates are considered settled.
 
+[2026-12-02] Finding: attribution qualifiers, surfaced while building
+the demo page (Claude Code). Query: Attic vases with an image, grouped
+by ULAN-identified maker, over the staged Met graph. The Met gives
+Makron's ULAN (500008500) to every one of these wordings: "Makron",
+"Attributed to Makron", "Attributed as Follower of Makron",
+"Attributed to a follower of Makron", "Attributed to the Followers of
+Makron", "Attributed as School of Makron", "Attributed to the School
+of Makron" (one further record has a malformed combined string). The
+query's top row, Makron with 195 vases, therefore mixes attribution
+levels a vase scholar would keep apart.
+
+Effect on the current mapping: under the ULAN-else-name-hash person
+IRI scheme (templates 26/27), all of these collapse to one
+=E21_Person=, which is right for identity. The wording survives only
+as extra =rdfs:label= / primary-name values on that person. It is not
+recorded as a qualifier on the production, where "follower of" or
+"school of" belongs, and =stg:personPrefix= / =stg:personSuffix= are
+deliberately unmapped (see above). The Met's attribution level for a
+given object is therefore recoverable from staging but not from the
+Linked Art output.
+
+Open (needs Cliff, Claude Chat review; touches shared templates, so
+review-gated): how to represent the qualifier, e.g. on the
+=PC14_carried_out_by= role assignment that template 27 already
+builds, or as a typed attribution on the production, and whether the
+existing HAM/Perseus templates (17, 21) should adopt the same
+convention. Not started. Natural to settle together with the subjects
+convention, since both decide how Met agents and subjects are
+modelled. The demo page (private artifact, source in the gitignored
+=data/demo/=) presents this as a question for the room.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
