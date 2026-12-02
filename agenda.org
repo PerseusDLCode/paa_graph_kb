@@ -194,6 +194,40 @@ convention, since both decide how Met agents and subjects are
 modelled. The demo page (private artifact, source in the gitignored
 =data/demo/=) presents this as a question for the room.
 
+[2026-12-02] Met data loaded into GraphDB (repository =demo=). Two
+named graphs, loaded with =src/paa_graph_kb/graphdb/load_to_graph.sh=
+(there is no Makefile target for Met):
+- =http://aa.perseus.org/graph/linkedart/Met= : 1,181,937 triples
+  (33,629 objects, 1,266 persons, 54,800 digital objects)
+- =http://aa.perseus.org/graph/staging/Met= : 1,340,660 triples
+Counts match the files exactly. The Attic-vases query (above) was run
+in GraphDB over the staging graph and returns the same counts as the
+rdflib run (Makron 195, then 45, 38, 35, 33). Not done: the 62
+Perseus-to-Met accession matches are not loaded into the equivalences
+graph, and the Met graph names are not in =graphdb_env.example= or the
+graphdb README.
+
+Two defects in the Met data stopped or polluted the first load attempts
+(fixed on =feature/track-a/met-iri-brackets=, with tests):
+- An image URL containing =]= made GraphDB's strict IRI parser reject
+  the Linked Art file ("Invalid IRI value"); rdflib accepts it. Met
+  URLs are now percent-encoded (brackets included) when IRIs are built.
+- The Met writes the text "(not assigned)" in the ULAN field of 42
+  artists and 42 constituents. It was staged as a relative IRI, which
+  GraphDB rejects. Worse, rdflib silently resolved it against the
+  staging file's path during CONSTRUCT, so the first Linked Art load put
+  =owl:sameAs <file:///...(not%20assigned)>= on 9 persons into GraphDB
+  (since cleared: that graph was dropped and reloaded). It also made
+  template 26 mint one shared person IRI for every artist with that
+  placeholder; fixed, the person count went from 1,259 to 1,266. Non-URL
+  text in a URL field is now treated as missing.
+
+Lesson for the next harvester: scan staged and Linked Art output for
+relative or non-absolute IRIs and for characters a strict parser
+rejects before loading; rdflib will not catch them. =load_to_graph.sh=
+now prints GraphDB's error message (it used to discard it) and uses a
+900 s timeout, overridable with =LOAD_TIMEOUT=.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority

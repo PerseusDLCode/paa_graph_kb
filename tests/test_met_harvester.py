@@ -193,3 +193,27 @@ def test_urls_with_spaces_serialize(sample_object_data):
     s = EXS["o/met:254904"]
     assert (s, STG.primaryImage, URIRef("https://images.metmuseum.org/CRDImages/gr/original/DP1%20%2074.51.825.jpg")) in g
     g.serialize(format="turtle")  # must not raise
+
+
+def test_brackets_in_urls_are_percent_encoded():
+    """GraphDB rejects '[' and ']' in an IRI path ("Invalid IRI value") although rdflib accepts them."""
+    d = {"objectID": 1, "primaryImage": "https://images.metmuseum.org/CRDImages/gr/original/LC-08_170_69b].jpg"}
+    g = Graph()
+    met_object_to_staging(g, MetObject.model_validate(d))
+    assert (EXS["o/met:1"], STG.primaryImage,
+            URIRef("https://images.metmuseum.org/CRDImages/gr/original/LC-08_170_69b%5D.jpg")) in g
+
+
+def test_placeholder_text_in_url_fields_is_dropped():
+    """The Met writes "(not assigned)" in ULAN fields; as an IRI that is relative, which GraphDB rejects and
+    rdflib silently resolves against the staging file's path."""
+    d = {"objectID": 1, "artistDisplayName": "Painter", "artistULAN_URL": "(not assigned)",
+         "constituents": [{"constituentID": 7, "name": "Painter", "constituentULAN_URL": "(not assigned)"}],
+         "tags": [{"term": "Men", "AAT_URL": "n/a"}], "additionalImages": ["(none)", "https://x.example/a.jpg"]}
+    obj = MetObject.model_validate(d)
+    assert obj.artistULAN_URL is None and obj.constituents[0].constituentULAN_URL is None
+    assert obj.tags[0].AAT_URL is None and obj.additionalImages == ["https://x.example/a.jpg"]
+    g = Graph()
+    met_object_to_staging(g, obj)
+    relative = [t for tr in g for t in tr if isinstance(t, URIRef) and ":" not in str(t)]
+    assert not relative
