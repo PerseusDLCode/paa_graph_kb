@@ -32,6 +32,118 @@ exists in the forum from this pass — not just "I looked it over."
 Depends on the forum review above: the report should be written from
 a reviewed record, not an unreviewed one.
 
+** TODO Guard the GraphDB targets that corrupt the HAM graph
+:PROPERTIES:
+:CUSTOM_ID: process/graphdb-guard-unsafe-targets
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+Urgent and small; can proceed before the Decision on
+[[file:docs/forum.org::#process/reproducible-graph-builds][docs/forum.org]].
+=make graphdb-run-constructs= (and =make graphdb-all=, which calls it)
+runs every template against the whole repository and appends the
+results to the HAM graph; run now, it would also write Met into it.
+Make both targets stop with a message pointing to the forum entry until
+the rebuild tasks below land. Until then, do not run them.
+
+Completion criterion: both targets exit non-zero with that message;
+merged to =dev=.
+
+** TODO Graph manifest and replace-only loader
+:PROPERTIES:
+:CUSTOM_ID: process/graph-manifest-loader
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:DEPENDS: process/graphdb-guard-unsafe-targets
+:END:
+Pending the Decision on
+[[file:docs/forum.org::#process/reproducible-graph-builds][docs/forum.org]];
+review-gated.
+1. A committed manifest: for each named graph, its IRI, its one source
+   file and the command that builds the file. Scripts and the Makefile
+   read graph names from it, not from =graphdb_env= or literals.
+2. A loader that replaces a graph with a Graph Store Protocol =PUT=,
+   after pre-load checks (absolute IRIs, strict-parser characters,
+   SHACL) and with post-load verification (graph count equals file
+   count). Share the IRI check with =track-a/shacl-coverage= rather
+   than writing it twice.
+3. A load log: graph, hash of the sorted N-Triples, triple count, git
+   commit, time.
+4. Makefile targets and the graphdb README use the loader; no
+   remaining path appends to a graph that should be replaced.
+
+Completion criterion: every graph in the manifest loads through the
+loader; loading the same file twice leaves the same triples; a file
+that fails a check is not loaded; tests cover the loader.
+
+** TODO Give the Perseus image Linked Art its own graph
+:PROPERTIES:
+:CUSTOM_ID: process/perseus-images-graph
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:DEPENDS: process/graph-manifest-loader
+:END:
+The HAM graph is today the only copy in GraphDB of the Perseus image
+Linked Art (63,119 visual items). Build
+=data/linkedart/perseus_images_linkedart.ttl= from Perseus image
+staging alone, add it to the manifest under its own graph, and load it.
+This must land before anything drops or rebuilds the HAM graph.
+
+Completion criterion: the visual items exist in the new graph; their
+count, and a sample of their triples, match what the HAM graph holds
+for them today (any difference explained).
+
+** TODO Rebuild the HAM graph from HAM staging alone
+:PROPERTIES:
+:CUSTOM_ID: process/rebuild-ham-graph
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:DEPENDS: process/perseus-images-graph
+:END:
+Build HAM Linked Art locally from HAM staging only, compare it with the
+current HAM graph minus its Perseus content, and account for every
+difference (the local file from July already differs by 16,218 triples
+in one direction). Then replace the graph through the loader and retire
+=run_constructs.sh=. Check that the 65 =la:equivalent= links applied in
+place on 2026-12-02 come out of the templates. Re-check
+=queries/research/01=, which labels sources by graph.
+
+Completion criterion: HAM graph rebuilt from its file, difference
+report in =docs/= with a pointer in the forum, =run_constructs.sh=
+removed, the guard from =process/graphdb-guard-unsafe-targets= lifted.
+
+** TODO Reproducible repository: config in git, full rebuild target
+:PROPERTIES:
+:CUSTOM_ID: process/repository-rebuild
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:DEPENDS: process/rebuild-ham-graph
+:END:
+Commit the =demo= repository configuration (ruleset
+=rdfsplus-optimized=, =disableSameAs=true=). Add a target that creates a
+fresh repository from it and loads every graph in the manifest. Run it
+once into a new repository and compare per-graph counts and load-log
+hashes with the current repository.
+
+Completion criterion: a full rebuild from a clean checkout plus the
+saved inputs matches the current repository graph by graph, or every
+difference is explained; the procedure is documented in the graphdb
+README.
+
+** TODO Dated snapshots of harvest caches
+:PROPERTIES:
+:CUSTOM_ID: process/harvest-snapshots
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+Pending the Decision (Cliff to choose where snapshots live; they are
+too large for git). Archive each harvest's API cache with its date,
+and record in the load log which snapshot a build used, so a graph can
+be rebuilt even after the museum's API data has changed.
+
+Completion criterion: the current Met and HAM caches archived and
+referenced from the load log; the procedure written down.
+
 * Track A — Harvesting
 
 ** ACTIVE Met harvester

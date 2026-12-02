@@ -472,3 +472,86 @@ Proposals:
 
 Open for Cliff: scope of the catalogue conversion and who does it;
 whether Giulia takes part (1) (meeting pending); the commentary model.
+
+** Process: reproducible graph builds and loads
+:PROPERTIES:
+:CUSTOM_ID: process/reproducible-graph-builds
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+
+Dropping and loading named graphs in GraphDB is not consistent or
+reproducible today. Goal: every graph can be rebuilt, from committed
+code plus saved inputs, by one command, with the same triples every
+time.
+
+**** Analysis
+[2026-12-02] Claude Code. What went wrong, found while loading the Met
+data:
+- The =linkedart/HAM= graph holds 2,053,348 triples; the local
+  =data/linkedart/ham_linkedart.ttl= holds 648,991. Not inference (the
+  count is the same with inference on and off; inferred triples never
+  enter named graphs). The graph is HAM (632,773 triples shared with
+  the file) plus all of Perseus's Linked Art: all 5,859 Perseus objects
+  (about 175k triples, duplicating =linkedart/Perseus=) and the Perseus
+  image records (63,119 visual items with identifiers, dimensions,
+  digital objects and rights, about 950k triples).
+- Cause: =src/paa_graph_kb/graphdb/run_constructs.sh= (=make
+  graphdb-run-constructs=, part of =make graphdb-all=) runs every
+  template against the whole repository with inference on, so Perseus
+  templates matched Perseus staging, and it POSTs every result into
+  =LINKEDART_GRAPH= (the HAM graph) without clearing it. Each run
+  appends; output of older template versions stays.
+- Consequences: the HAM graph is the only copy in GraphDB of the
+  Perseus image Linked Art, so dropping or rebuilding HAM would lose it;
+  Perseus objects appear in two graphs, and queries that name the
+  source by graph (=queries/research/01=) call them HAM; rerunning the
+  target now would also write Met into the HAM graph, because Met
+  staging is loaded.
+- Other drift of the same kind: loads elsewhere POST (append), so a
+  changed file needs a manual =DROP= first; I edited the HAM graph in
+  place (65 triples, =track-a/external-iri-canonicalization=) because
+  it could not be rebuilt; graph names live in =graphdb_env=, the
+  Makefile and several READMEs; the repository ruleset differed from
+  the docs.
+
+Proposal:
+1. Files are the record; GraphDB is a disposable copy. Every named
+   graph is loaded from exactly one file, and every file is built by
+   one command from one input.
+2. One committed manifest lists each graph: its IRI, its source file
+   and the command that builds the file. Scripts and the Makefile read
+   it. The Perseus image Linked Art gets its own graph.
+3. Build outside GraphDB with =run_constructs= over a single staging
+   file, as the Met already is. Retire =run_constructs.sh=.
+4. Replace, never append: load each graph with a Graph Store Protocol
+   =PUT=, which replaces the graph in one request (tested on GraphDB
+   11.3.0 with a scratch graph). No separate =DROP=, no leftovers, no
+   in-place edits.
+5. Check before loading (absolute IRIs, characters a strict parser
+   rejects, SHACL) and verify after (graph count equals file count).
+6. Log each load: graph, hash of the sorted N-Triples, triple count,
+   git commit, time. Sorted N-Triples because Turtle output order is
+   not stable.
+7. Commit the =demo= repository configuration (ruleset, =disableSameAs=)
+   and add a target that creates a fresh repository from it and loads
+   every graph in the manifest, so a full rebuild is routine.
+8. Keep each harvest's API cache (=data/met/objects=, the HAM cache) as
+   a dated snapshot outside git, and record which snapshot a build
+   used: the museum APIs change.
+
+Migration order: guard the unsafe targets now; put the Perseus image
+Linked Art in its own graph before anything touches the HAM graph;
+rebuild HAM from HAM staging alone and account for any difference from
+the current graph minus its Perseus content; move every graph to the
+manifest and =PUT= loads; then one full rebuild into a fresh repository,
+compared graph by graph with the current one.
+
+Open for Cliff: manifest format and location; graph IRI for the
+Perseus image Linked Art; where the load log lives (file or a metadata
+graph); where harvest snapshots are kept; whether the in-GraphDB
+construct path should exist at all.
+
+**** Decision
+[to be recorded]. Tasks, pending the Decision except the first, at
+[[file:../agenda.org::#process/graphdb-guard-unsafe-targets][agenda.org]].
