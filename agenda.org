@@ -85,6 +85,37 @@ Remaining for the completion criterion: SPARQL CONSTRUCT, SHACL
 validation and GraphDB load of the staged file; the three utility
 scripts (untested); and the AAT object-type gap.
 
+[2026-12-02] CONSTRUCT and SHACL results for the staged Met file.
+Ran the existing templates (=src/paa_graph_kb/resources/templates=)
+over =data/staging/met_staging.ttl=, giving 939,486 Linked Art
+triples in =data/linkedart/met_linkedart.ttl= (gitignored), then
+=paa_graph_kb.cli.validate_shacl= against
+=src/paa_graph_kb/shapes/linkedart.ttl=: conforms, no violations.
+Report in =data/met_shacl_report.txt=. This narrows the SPARQL
+CONSTRUCT and SHACL items above, but does not close them.
+
+Caveats on that result:
+- The shapes are thin: 5 node shapes covering objects, productions
+  and appellations only (all 33,629 objects were exercised). Nothing
+  checks dimensions, time-spans, acquisitions, persons, images or
+  classification. The CLI runs with =advanced=False= and RDFS
+  inference. "Conforms" means basic object/production structure only.
+- The templates were written for HAM and Perseus staging and do not
+  match several Met properties. Template 16 (persons) yields only 649
+  =E21_Person= from 2,751 staged persons (Met uses =hasPerson= /
+  =personName=); template 15 (images) yields nothing (Met stages
+  =hasImage= / =baseImageURL=). Met-only fields have no template at
+  all and are dropped at this step: geography levels, =isHighlight=,
+  =isTimelineWork=, tags with AAT/Wikidata links, and constituent
+  ULAN/Wikidata IDs. Templates 04, 13 and 18 (techniques, colors,
+  publications) and 19-25 (Perseus) yield nothing, as expected.
+
+Open: Met-specific CONSTRUCT templates (persons, images, subjects),
+and broader SHACL shapes. Both are Linked Art templates/shapes shared
+with Track B, so they fall under the review-gated pattern in the
+collaboration protocol: implement on a feature branch, Claude Chat
+review, Cliff decides. Not started.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
