@@ -177,3 +177,13 @@ def test_subjects_ignore_other_sources_and_untagged_objects():
     met_object_to_staging(g, obj(5, tags=subject_tags(("Horses", None, None))), source="ham")
     met_object_to_staging(g, obj(6))
     assert len(construct(g, "29_construct_met_subjects.rq")) == 0
+
+
+def test_subject_links_from_other_getty_vocabularies_are_kept_as_given():
+    """The Met's AAT_URL field also holds Iconography Authority (ia) and ULAN links."""
+    g = Graph()
+    ia = "http://vocab.getty.edu/page/ia/901001938"
+    met_object_to_staging(g, obj(1, tags=subject_tags(("Narcissus", ia, None))))
+    out = construct(g, "29_construct_met_subjects.rq")
+    narcissus = URIRef(f"https://aa.perseus.org/id/type/subject/{sha('narcissus')}")
+    assert (narcissus, OWL.sameAs, URIRef(ia)) in out

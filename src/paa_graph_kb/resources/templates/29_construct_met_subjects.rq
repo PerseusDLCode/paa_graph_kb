@@ -20,10 +20,14 @@ PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 # type IRI is a hash of the lowercased term, so "Horses" is one type across
 # every object and, later, every museum that uses the same term.
 #
-# The Met gives Getty links in the ".../page/aat/..." form; other templates use
-# ".../aat/...", and owl:sameAs only joins identical IRIs, so AAT is normalised
-# here. Wikidata is left as given (the Met supplies ".../wiki/Q..." page URLs),
-# as the person templates do.
+# The Met's "AAT" tag field holds links from three Getty vocabularies: AAT
+# (most), IA (Iconography Authority, e.g. mythological figures) and a few ULAN.
+# All are kept as owl:sameAs. The Met gives them in the ".../page/..." form;
+# other templates use ".../aat/...", and owl:sameAs only joins identical IRIs,
+# so AAT is normalised here. IA and ULAN are left as given (the person
+# templates keep ULAN in the ".../page/ulan/..." form), and so is Wikidata (the
+# Met supplies ".../wiki/Q..." page URLs). The project has no single rule yet
+# for canonical Getty and Wikidata IRI forms.
 # ============================================================================
 
 CONSTRUCT {
