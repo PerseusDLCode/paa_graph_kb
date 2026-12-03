@@ -61,6 +61,43 @@ disabled. Remove the guard in =process/rebuild-ham-graph=. Under
 but they only re-POST files already loaded; the template step itself
 never runs.
 
+** TODO Session handoff (2026-12-03): state not visible in git
+:PROPERTIES:
+:CUSTOM_ID: process/handoff-2026-12-03
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-03
+:END:
+Written at the end of a long Claude Code session so the next one starts
+from the record. Each item is either resolved here or moved into its
+own task.
+
+1. GraphDB is ahead of =dev=. The two Met graphs were built from
+   =feature/track-a/external-iri-canonicalization= (pushed, unmerged,
+   awaiting Claude Chat's Review), so =dev= cannot reproduce them until
+   it merges. The HAM graph had 65 links rewritten in place (forum,
+   =track-a/external-iri-canonicalization=) and also holds Perseus data
+   (=process/reproducible-graph-builds=). Do not run
+   =graphdb-run-constructs= or =graphdb-all= (guarded).
+2. Merged branches still exist and can be deleted:
+   =feature/track-a/met-client-subjects= (local and origin),
+   =feature/track-a/met-iri-brackets= and
+   =feature/process/graphdb-guard-unsafe-targets= (local only).
+3. Demo page for Greg, David and Giulia: private Claude artifact
+   https://claude.ai/artifact/KEShBfLY68ZnbuWfiL3SmW, source
+   =data/demo/paa_graph_kb_demo.html= (gitignored). Its figures predate
+   the equivalence-property change; the numbers still hold, but the page
+   does not mention =la:equivalent=.
+4. Everything under =data/= is gitignored and exists only on Cliff's
+   machine: the Met API cache (33,629 records), staging and Linked Art
+   files, equivalence links, demo source. See
+   =process/harvest-snapshots=.
+5. Waiting on Cliff: the Decision on
+   [[file:docs/forum.org::#process/reproducible-graph-builds][process/reproducible-graph-builds]];
+   five tasks depend on it.
+
+Completion criterion: items 1-4 resolved or covered by their own tasks;
+item 5 decided.
+
 ** TODO Graph manifest and replace-only loader
 :PROPERTIES:
 :CUSTOM_ID: process/graph-manifest-loader
