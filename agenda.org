@@ -193,6 +193,10 @@ be rebuilt even after the museum's API data has changed.
 Completion criterion: the current Met and HAM caches archived and
 referenced from the load log; the procedure written down.
 
+*** Decision <2026-12-03 Thu>
+Plan on using rclone to tufts.box.com, pending confirmation that Giulia
+will be able to access tufts box.
+
 * Track A — Harvesting
 
 ** ACTIVE Met harvester
@@ -217,6 +221,9 @@ and tests, moved the tests into =tests/=, registered the
 branch =feature/track-a/met-client-harvester= and its commit messages
 for details. A 5-object run produces valid staging Turtle and all
 tests pass.
+
+[2026-12-03 Thu] Giulia had continued her work elsewhere. We should
+keep our Met harvester for now; at some point we can reconcile it with hers.
 
 Still open (so this stays ACTIVE):
 - Full harvest of the Greek and Roman Art department (~34k objects)

@@ -818,6 +818,13 @@ Suggested order is the proposal's own migration order; nothing here
 changes it.
 
 **** Decision
+1. As Claude Chat suggests above.
+2. As Claude Chat suggests again.
+3. Keep the load log with the harvest snapshots.
+4. Decision on where to store snapshots pending confirmation Giulia
+   can access tufts.box.com.
+  
+
 [to be recorded]. Tasks, pending the Decision except the first, at
 [[file:../agenda.org::#process/graphdb-guard-unsafe-targets][agenda.org]].
 
