@@ -1,5 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
+
+# Disabled (agenda: process/graphdb-guard-unsafe-targets): this runs every template against the whole
+# repository and appends the results to LINKEDART_GRAPH (the HAM graph), which is how that graph came to
+# hold Perseus data. See docs/forum.org, process/reproducible-graph-builds.
+echo "❌ run_constructs.sh is disabled; see docs/forum.org, process/reproducible-graph-builds." >&2
+exit 1
+
 source "$(dirname "$0")/graphdb_env"
 
 TEMPLATES_DIR="${1:-..}"
