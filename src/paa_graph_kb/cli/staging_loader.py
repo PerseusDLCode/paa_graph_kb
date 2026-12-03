@@ -11,6 +11,7 @@ from rdflib.namespace import RDF, XSD
 from paa_graph_kb.clients.ham_client import HAMClient
 from paa_graph_kb.models.ham.models import HAMObject, HAMPerson, HAMPublication
 from paa_graph_kb.vocabularies import aat_mappings, geonames_mappings
+from paa_graph_kb.vocabularies.external_iris import canonical_iri
 
 STG = Namespace("https://aa.perseus.org/staging#")
 EXS = Namespace("https://aa.perseus.org/staging/")
@@ -333,7 +334,7 @@ def enrich_persons_with_authorities(g: Graph, client: HAMClient, limit: Optional
 
             if person.ulan_id:
                 # ULAN URIs: http://vocab.getty.edu/ulan/{id}
-                ulan_uri = URIRef(f"http://vocab.getty.edu/ulan/{person.ulan_id}")
+                ulan_uri = URIRef(canonical_iri(f"http://vocab.getty.edu/ulan/{person.ulan_id}"))
                 g.add((person_node, STG.ulanId, ulan_uri))
 
             if person.viaf_id:
@@ -343,7 +344,7 @@ def enrich_persons_with_authorities(g: Graph, client: HAMClient, limit: Optional
 
             if person.wikidata_id:
                 # Wikidata URIs: http://www.wikidata.org/entity/{id}
-                wikidata_uri = URIRef(f"http://www.wikidata.org/entity/{person.wikidata_id}")
+                wikidata_uri = URIRef(canonical_iri(f"http://www.wikidata.org/entity/{person.wikidata_id}"))
                 g.add((person_node, STG.wikidataId, wikidata_uri))
 
             if person.wikipedia_id:

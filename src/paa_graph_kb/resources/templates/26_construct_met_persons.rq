@@ -1,7 +1,7 @@
 PREFIX stg:  <https://aa.perseus.org/staging#>
 PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX la:   <https://linked.art/ns/terms/>
 
 # ============================================================================
 # Template 26: Met persons
@@ -29,7 +29,7 @@ CONSTRUCT {
           crm:P1_is_identified_by ?nameNode , ?sortNode ;
           crm:P3_has_note ?bio ;
           crm:P2_has_type ?genderType , ?cultureType ;
-          owl:sameAs ?ulan , ?wikidata .
+          la:equivalent ?ulan , ?wikidata .
 
   ?nameNode a crm:E33_E41_Linguistic_Appellation ;
             rdfs:label "Primary name"@en ;

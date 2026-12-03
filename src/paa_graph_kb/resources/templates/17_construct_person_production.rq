@@ -3,7 +3,7 @@ PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 PREFIX aat:  <http://vocab.getty.edu/aat/>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX la:   <https://linked.art/ns/terms/>
 
 # ============================================================================
 # Template 17: Person Production Relationships with AAT Role Classification
@@ -16,7 +16,7 @@ PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 # - Uses PC14_carried_out_by (property class) for qualified relationships
 # - Maps roles to Getty AAT URIs for standardized classification
 # - Supports attribution qualifiers (attributed to, workshop of, after, etc.)
-# - Links role types via owl:sameAs to AAT concepts
+# - Links role types via la:equivalent to AAT concepts
 #
 # Role Mapping Examples:
 # - Artist → aat:300025103
@@ -47,7 +47,7 @@ CONSTRUCT {
   # Role type with AAT classification
   ?roleType a crm:E55_Type ;
             rdfs:label ?role ;
-            owl:sameAs ?aatRole .
+            la:equivalent ?aatRole .
 
   # AAT role concept
   ?aatRole a crm:E55_Type ;

@@ -129,19 +129,18 @@ FILTER(
 #### 04_data_enrichment.rq
 **Show how matched objects combine data from both sources**
 
-Demonstrates the VALUE of entity resolution by showing how matched objects (linked via `owl:sameAs`) access properties from both HAM and Perseus graphs through OWL reasoning.
+Lists matched objects (those with an `owl:sameAs` link in the equivalences graph) and counts the properties each record has in its own graph. It does not combine the two records: `owl:sameAs` reasoning is disabled in the `demo` repository, and inferred triples never appear inside `GRAPH` patterns anyway. Checked 2026-12-02: all 20 results draw only on their own HAM graph and the equivalences graph.
 
 **Key features:**
 - Finds only matched objects (those in equivalences graph)
-- Counts total properties accessible via reasoning
+- Counts the properties each matched record has in its own graph
 - Shows which graphs contribute data
-- Proves data enrichment is working
 
 **Expected pattern:**
 - Perseus contributes: painter, decoration, Beazley number, shape/ware
 - HAM contributes: provenance, exhibitions, conservation, detailed classifications
 
-**This query proves owl:sameAs reasoning is working!**
+To combine both records, follow the `owl:sameAs` link explicitly, as `demos/02_perseus_getty_link.rq` does.
 
 ---
 
@@ -177,7 +176,7 @@ Retrieves IIIF (International Image Interoperability Framework) image service UR
 2. **Source identification** - Queries use `BIND` to identify whether data comes from HAM, Perseus, or equivalences
 3. **Optional matching** - Use `OPTIONAL` for properties that may not exist in all records
 4. **Case-insensitive search** - Use `LCASE()` and `CONTAINS()` for flexible matching
-5. **Reasoning-aware** - Queries leverage owl:sameAs inference automatically when enabled
+5. **Explicit identity links** - Queries follow `owl:sameAs` in the equivalences graph explicitly; `owl:sameAs` reasoning is disabled in the `demo` repository
 
 ## Graph Organization
 
@@ -218,8 +217,8 @@ Potential query additions:
 
 ## Technical Notes
 
-### OWL Reasoning
-GraphDB must have OWL-Horst reasoning enabled with `owl:sameAs` support for entity resolution queries to work correctly.
+### Reasoning
+The `demo` repository runs RDFS-Plus (Optimized) with `owl:sameAs` reasoning disabled. Inverse properties and class and property hierarchies are inferred; entity-resolution queries must follow `owl:sameAs` explicitly. See `docs/GRAPHDB_INFERENCING.md` ("Ruleset and owl:sameAs").
 
 ### Performance
 - Queries with `CONTAINS()` on large text fields may be slow

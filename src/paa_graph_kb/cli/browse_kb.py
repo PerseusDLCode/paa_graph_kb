@@ -79,7 +79,8 @@ def search_terms(
     query = f"""
     PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
     PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-    PREFIX owl: <http://www.w3.org/2002/07/owl#>
+    PREFIX la: <https://linked.art/ns/terms/>
+    PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
     SELECT DISTINCT ?entity ?label (SAMPLE(?entityType) AS ?entityTypeSample) (GROUP_CONCAT(?externalUri; SEPARATOR="\\n") AS ?externalUris)
     WHERE {{
@@ -94,7 +95,7 @@ def search_terms(
         ?entity a crm:E21_Person .
         BIND("Person" AS ?entityType)
       }}
-      OPTIONAL {{ ?entity owl:sameAs ?externalUri . }}
+      OPTIONAL {{ ?entity la:equivalent|skos:closeMatch|rdfs:seeAlso ?externalUri . }}
     }}
     GROUP BY ?entity ?label
     ORDER BY ?label

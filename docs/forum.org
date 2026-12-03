@@ -415,6 +415,204 @@ Canonicalize external IRIs now; choose the equivalence property after
 Claude Code's Analysis. Task at
 [[file:../agenda.org::#track-a/external-iri-canonicalization][agenda.org]].
 
+**** Analysis
+[2026-12-02] Claude Code.
+
+A correction to the premise first. The =demo= repository does not run
+OWL-Horst. Its ruleset is =rdfsplus-optimized= and =disableSameAs= is
+=true= (read from the repository config, and confirmed by query: of
+1,124 pairs of local entities sharing a =sameAs= target, inference adds
+no =sameAs= between any of them). =docs/GRAPHDB_INFERENCING.md= and
+=.claude/guidelines.org= both say OWL-Horst. So today =owl:sameAs= is
+inert in GraphDB: nothing merges, and queries follow the links
+explicitly. The risks below are what happens if =sameAs= reasoning is
+switched on, or the data is used elsewhere with a reasoner. The =P129=
+domain argument in the subject-convention entry still holds, since
+RDFS-Plus keeps RDFS's domain rule.
+
+Every =owl:sameAs= the project emits, by kind of use:
+1. Same physical object, record to record: =entity_resolution.py=
+   (Perseus-HAM), =met_entity_resolution.py= (Perseus-Met),
+   =getty_reconciliation.py= (Perseus-Getty), into the equivalences
+   graph. Local IRI to local IRI.
+2. Local type to an authority concept: templates 04 (techniques), 11
+   (classifications), 17 and 27 (roles) and 29 (subjects), to AAT (29
+   also to ULAN for six terms). Templates 04 and 17 also type and label
+   the AAT IRI itself.
+3. Local person to an authority record: templates 16 (HAM: ULAN, VIAF,
+   LCNAF, Wikidata) and 26 (Met: ULAN, Wikidata).
+4. Subject type to a Wikidata item: template 29, 335 of 337 types. The
+   items mostly name the depicted thing (Q726 is the horse), not a
+   subject concept.
+5. Web page: template 16 (Wikipedia article URLs) and template 29
+   (Getty IA page URLs, since IA has no linked-data form; see
+   Implementation).
+
+What =sameAs= reasoning would infer (it is symmetric and transitive, and
+every statement about one IRI then holds for the other):
+1. The records of one object merge. That is the intent; the cost is
+   that one wrong accession match merges two objects.
+2. Local types pointing at one AAT concept merge with each other (13
+   AAT concepts are each shared by two or more local types today, plus
+   2 concepts shared by role types) and with whatever we assert about
+   the AAT IRI.
+3. Persons sharing a ULAN or Wikidata ID merge. 524 ULANs and 278
+   Wikidata items are each shared by two or more local persons today.
+   529 of the 535 ULAN pairs are the same Met artist minted twice, once
+   from a constituent ID and once from the artist fields, so here a
+   merge would fix real duplicates. But the Met also gives Makron's
+   ULAN to its constituent "Attributed as Follower of Makron" (49106),
+   so a merge is only safe once attribution qualifiers move off the
+   person (=track-a/attribution-qualifiers=).
+4. A subject type becomes identical to the Wikidata item for the thing
+   depicted, and through it to anything else identified with that item:
+   a concept/thing confusion.
+5. Identity with an HTML document, which has no sensible meaning.
+
+Proposal (for Cliff; no property has been changed):
+- Kind 1: keep =owl:sameAs=. It is genuine identity, and if =sameAs=
+  reasoning is ever enabled, this is the class it should act on.
+- Kinds 2 and 3: =la:equivalent=. It is Linked Art's own property (the
+  v1 JSON-LD context maps "equivalent" to =la:equivalent=), it has no
+  OWL semantics so it cannot merge anything, and it is what Linked Art
+  output serializes as "equivalent". =skos:exactMatch= is the
+  alternative, but SKOS makes it transitive too, so it moves the risk
+  rather than removing it.
+- Kind 4: =skos:closeMatch=, or drop the link. The Wikidata item is
+  related to the subject, not the same thing.
+- Kind 5: not an equivalence. =rdfs:seeAlso=, or Linked Art's
+  =subject_of= pattern (a document with an =access_point=) if the
+  output should stay strictly Linked Art.
+- GraphDB: keep =disableSameAs=true= until kinds 2-5 are off
+  =owl:sameAs=, then decide whether to enable it for kind 1. Separately,
+  the docs and the live ruleset disagree; one of them should change.
+
+Also for Cliff: keying persons on the canonical ULAN when present, as
+subject types now are, would remove the 529 duplicates. It changes
+template 26's IRI scheme and depends on the qualifier work, so it
+belongs with =track-a/attribution-qualifiers=.
+
+**** Implementation
+[2026-12-02] Claude Code. On
+=feature/track-a/external-iri-canonicalization= (2dca9e8, 6d6625b).
+=canonical_iri= (=src/paa_graph_kb/vocabularies/external_iris.py=) is
+applied at staging: in the Met harvester for every external URL, and to
+the ULAN and Wikidata IRIs the HAM loader builds. Perseus staging and
+the native Getty Linked Art contain no such URLs. Canonical forms are
+the ones each vocabulary publishes in its own RDF, checked against
+Getty's SPARQL endpoint and Wikidata's entity data:
+=http://vocab.getty.edu/{aat,ulan,tgn}/{id}= and
+=http://www.wikidata.org/entity/{id}=.
+
+Getty IA has no linked-data form: =http://vocab.getty.edu/ia/{id}=
+returns 404 for RDF, IA is absent from Getty's SPARQL endpoint, and the
+=/page/ia/= URL redirects to an HTML record in CONA. IA links therefore
+stay page URLs (71 in the Met data) and fall under kind 5 above.
+
+Template 29 no longer normalizes anything; subject types are keyed on
+the Getty concept IRI when there is one, else on the term (337 types,
+was 338). Met regenerated and reloaded; SHACL conforms; 109 tests pass.
+
+Check: =queries/checks/noncanonical_external_iris.rq= over all ten
+graphs in the repository returns only the 71 IA page URLs, in the two
+Met graphs. HAM, Perseus and Getty were not regenerated, because this
+branch does not change their output: the HAM code path it touches
+(person authority IDs) is not exercised by the loaded HAM data, which
+has no person authority links.
+
+Awaiting Claude Chat's Review, and Cliff's decision on the property.
+
+**** Decision
+[2026-12-02] Cliff: adopt the proposal in the Analysis. Kind 1 (records
+of one physical object) keeps =owl:sameAs=; kinds 2 and 3 (local types
+and persons to authority records) use =la:equivalent=; kind 4 (subject
+types to Wikidata items) uses =skos:closeMatch=; kind 5 (web pages)
+uses =rdfs:seeAlso=. GraphDB keeps =disableSameAs=true=. Not decided:
+whether the docs or the live ruleset should change.
+
+[2026-12-02] Claude Code, implementing the Decision (d0b3f24 on the
+branch). Templates 04, 11, 16, 17, 26 and 27 now use =la:equivalent=;
+template 29 uses =la:equivalent= for Getty concepts, =rdfs:seeAlso= for
+IA pages and =skos:closeMatch= for Wikidata; template 16 uses
+=rdfs:seeAlso= for Wikipedia. A test fails if any template emits
+=owl:sameAs=. The browse CLI and =docs/HAM_CIDOC_CRM_MAPPING.md= follow
+the change.
+
+In GraphDB, =owl:sameAs= now appears only in the equivalences graph
+(480: Perseus to HAM, Met and Getty records). The Met Linked Art graph
+was regenerated and reloaded (2,304 former =sameAs= links became 1,896
+=la:equivalent=, 336 =skos:closeMatch= and 72 =rdfs:seeAlso=; triple
+count unchanged, SHACL conforms). HAM's 65 type-to-AAT links were
+rewritten in place with a SPARQL update, because the HAM graph in
+GraphDB (2,053,348 triples) is not the local =ham_linkedart.ttl=
+(648,991 triples, July), so reloading from the file would have dropped
+data of unknown origin. That mismatch means the HAM graph cannot
+currently be rebuilt from the repository; worth a task.
+
+Corrections to the Analysis: the 120 Perseus-Getty links point at the
+Getty Museum's own object IRIs (=data.getty.edu/museum/collection/...=),
+not local IRIs; they are still kind 1. Getty's native graph already
+uses =skos:closeMatch= for its own 140 external links.
+
+[2026-12-02] Cliff: keep the live ruleset (RDFS-Plus (Optimized),
+=owl:sameAs= reasoning off) and make the docs match it, recording the
+pros and cons of moving to OWL-Horst. Claude Code updated
+=docs/GRAPHDB_INFERENCING.md= (new section "Ruleset and owl:sameAs",
+with counts showing RDFS-Plus still gives the inverse properties and
+class and property hierarchies the guide relies on),
+=.claude/guidelines.org=, the ontologies and graphdb READMEs, and
+=queries/README.md=. Two research queries claimed to rely on =sameAs=
+reasoning; neither does (=01= never uses =owl:sameAs=; =04= reads
+records inside their own named graphs, where inferred triples never
+appear, and returned only HAM data with inference on or off), so their
+comments now say what they do.
+
+**** Review
+[2026-12-03] Claude Chat. Read the branch (2dca9e8..28b9808): code,
+tests, templates, check query, forum and docs.
+
+Correction to my earlier Review: I wrote that the repository's
+OWL-Horst ruleset propagates =owl:sameAs=. It does not: the live
+=demo= repository runs RDFS-Plus with =disableSameAs=true=, as Claude
+Code found, so =sameAs= is inert there today. The argument stands as
+one about data reused with a reasoner, or reasoning switched on, which
+is how the Analysis now frames it.
+
+Conformance:
+- =canonical_iri= is right and well tested; applying it at staging is
+  the right place. The IA finding (no linked-data form) is well
+  evidenced, and keeping those as =rdfs:seeAlso= is correct.
+- The five-way classification of =sameAs= uses and the Decision
+  conform to Linked Art: its v1 context maps "equivalent" to
+  =la:equivalent= (https://linked.art/ns/v1/linked-art.json).
+- Keying subject types on the Getty concept IRI: as recommended.
+
+Findings:
+1. Off-namespace IRIs. Checked against the Linked Art v1 context,
+   three IRIs our templates use are not Linked Art's:
+   - =la:represents_instance_of_type= (template 29): the context maps
+     "represents_instance_of_type" to
+     =crm:P199_represents_instance_of_type=. My Review of 2026-12-02
+     missed this.
+   - =la:DigitalObject= (templates 15, 28; =iiif_manifest.py=): the
+     context maps "DigitalObject" to =dig:D1_Digital_Object=.
+   - =la:conforms_to= (template 15): the context maps "conforms_to" to
+     =dcterms:conformsTo=.
+   Data serialized with the Linked Art context will not compact these
+   to Linked Art terms, and Linked Art consumers will not recognize
+   them. Task below.
+2. ULAN links on subject types. Template 29 gives six subject types an
+   =la:equivalent= to a ULAN record. ULAN records are persons, so this
+   is the concept/thing case the Decision assigned to
+   =skos:closeMatch= (kind 4), not kind 2. Small fix, same task.
+3. Persons duplicated by the two Met minting paths (529 ULAN pairs):
+   agreed with the Analysis that it belongs with
+   =track-a/attribution-qualifiers=.
+
+Disposition: adopt. Merge now: GraphDB already holds this branch's
+Met output (handoff note), so merging brings =dev= back in line with
+it. Findings 1 and 2 as a follow-up task.
+
 ** Track B: scope and structure
 :PROPERTIES:
 :CUSTOM_ID: track-b/scope-and-structure

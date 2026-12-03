@@ -1,7 +1,7 @@
 PREFIX stg:  <https://aa.perseus.org/staging#>
 PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX la:   <https://linked.art/ns/terms/>
 PREFIX aat:  <http://vocab.getty.edu/aat/>
 
 CONSTRUCT {
@@ -11,7 +11,7 @@ CONSTRUCT {
 
   ?tech rdfs:label ?techniqueLabel ;
         a crm:E55_Type ;
-        owl:sameAs ?aatURI .
+        la:equivalent ?aatURI .
 
   ?aatURI a crm:E55_Type ;
           rdfs:label ?techniqueLabel .

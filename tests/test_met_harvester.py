@@ -99,7 +99,7 @@ def test_staging_mapping(sample_object_data):
     assert len(list(g.objects(s, STG.hasImage))) == 2
     person = URIRef("https://aa.perseus.org/staging/person/met:161")
     assert (s, STG.hasPerson, person) in g
-    assert (person, STG.ulanId, URIRef("http://vocab.getty.edu/page/ulan/500028012")) in g
+    assert (person, STG.ulanId, URIRef("http://vocab.getty.edu/ulan/500028012")) in g
     assert not list(g.objects(s, STG.placeLabel))  # blanks produce no place triple
 
 
@@ -152,13 +152,13 @@ def test_full_record_round_trip(sample_object_data):
     assert (s, STG.placeLabel, Literal("Vulci, Etruria, Italy", lang="en")) in g
     assert (s, STG.metadataDate, Literal("2025-03-01T10:00:00.000Z", datatype=XSD.dateTime)) in g
     tag = next(g.objects(s, STG.hasSubject))
-    assert (tag, STG.subjectWikidata, URIRef("https://www.wikidata.org/wiki/Q41680")) in g
+    assert (tag, STG.subjectWikidata, URIRef("http://www.wikidata.org/entity/Q41680")) in g
     m = next(g.objects(s, STG.hasMeasurement))  # from `measurements`, not dimensionsParsed
     assert (m, STG.measurementType, Literal("Height")) in g and (m, STG.measurementUnit, Literal("cm")) in g
     person = URIRef("https://aa.perseus.org/staging/person/met:161")
     assert (person, STG.personPrefix, Literal("Attributed to")) in g
     assert (person, STG.personDateBegin, Literal(-560, datatype=XSD.integer)) in g
-    assert (person, STG.wikidataId, URIRef("https://www.wikidata.org/wiki/Q1")) in g
+    assert (person, STG.wikidataId, URIRef("http://www.wikidata.org/entity/Q1")) in g
     assert len(list(g.objects(s, STG.hasPerson))) == 1  # artist* merged onto the constituent, no duplicate node
     assert not list(g.objects(s, STG.dynasty))  # empty -> no triple
 
@@ -232,8 +232,24 @@ def test_each_subject_keeps_its_own_links():
     met_object_to_staging(g, MetObject.model_validate(d))
     by_term = {str(g.value(n, STG.subject)): n for n in g.objects(EXS["o/met:1"], STG.hasSubject)}
     assert set(by_term) == {"Horses", "Men", "Helmets"}
-    assert (by_term["Horses"], STG.subjectAAT, URIRef("http://vocab.getty.edu/page/aat/1")) in g
-    assert (by_term["Horses"], STG.subjectWikidata, URIRef("https://www.wikidata.org/wiki/Q726")) in g
-    assert (by_term["Men"], STG.subjectAAT, URIRef("http://vocab.getty.edu/page/aat/2")) in g
+    assert (by_term["Horses"], STG.subjectAAT, URIRef("http://vocab.getty.edu/aat/1")) in g
+    assert (by_term["Horses"], STG.subjectWikidata, URIRef("http://www.wikidata.org/entity/Q726")) in g
+    assert (by_term["Men"], STG.subjectAAT, URIRef("http://vocab.getty.edu/aat/2")) in g
     assert not list(g.objects(by_term["Men"], STG.subjectWikidata))
     assert not list(g.objects(by_term["Helmets"], STG.subjectAAT))
+
+
+def test_external_links_are_staged_canonical():
+    """Getty page URLs and Wikidata page URLs become the IRIs those vocabularies publish."""
+    d = {"objectID": 1, "objectWikidata_URL": "https://www.wikidata.org/wiki/Q1",
+         "artistDisplayName": "Painter", "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500008500",
+         "artistWikidata_URL": "https://www.wikidata.org/wiki/Q2",
+         "tags": [{"term": "Horses", "AAT_URL": "http://vocab.getty.edu/page/aat/300250751",
+                   "Wikidata_URL": "https://www.wikidata.org/wiki/Q726"}]}
+    g = Graph()
+    met_object_to_staging(g, MetObject.model_validate(d))
+    iris = {str(o) for o in g.objects() if isinstance(o, URIRef)}
+    assert {"http://www.wikidata.org/entity/Q1", "http://vocab.getty.edu/ulan/500008500",
+            "http://www.wikidata.org/entity/Q2", "http://vocab.getty.edu/aat/300250751",
+            "http://www.wikidata.org/entity/Q726"} <= iris
+    assert not [i for i in iris if "/page/" in i or "/wiki/" in i]

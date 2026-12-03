@@ -1,5 +1,5 @@
 # Find all objects attributed to a specific painter across HAM and Perseus collections
-# This query leverages owl:sameAs reasoning to combine data from both sources
+# It searches each source's graph separately; it does not use owl:sameAs.
 #
 # Usage: Search for painter names like "Berlin Painter", "Exekias", "Douris", etc.
 # The query shows how entity resolution enables cross-collection research

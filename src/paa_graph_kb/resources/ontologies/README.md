@@ -131,7 +131,7 @@ These create technical inconsistencies in strict OWL-DL:
 ✅ **YES, for GraphDB and most RDF stores** - they handle this fine
 ⚠️ **NO, for strict OWL-DL reasoners** - may cause inconsistency errors
 
-GraphDB with OWL-Horst reasoning handles these without issues.
+GraphDB's rule-based reasoning (the `demo` repository runs RDFS-Plus (Optimized)) handles these without issues.
 
 ## Loading into GraphDB
 
@@ -174,14 +174,14 @@ curl -X POST "$GRAPHDB_BASE/repositories/$REPOSITORY/statements?context=%3Chttp:
   --data-binary @src/paa_graph_kb/resources/ontologies/CIDOC_CRM_v7.1.3_Supplement.rdf
 ```
 
-## Enabling OWL Inferencing
+## Enabling Inferencing
 
-After loading the ontology, enable reasoning in GraphDB:
+After loading the ontology, check reasoning in GraphDB:
 
 1. Go to **Setup** → **Repositories**
-2. Edit your repository
-3. Set **Ruleset** to **"OWL-Horst (Optimized)"** or **"OWL-Max"**
-4. Save and **restart repository**
+2. Select your repository
+3. The project's `demo` repository uses **"RDFS-Plus (Optimized)"** with `owl:sameAs` reasoning disabled; this gives the inverse properties and hierarchies listed below
+4. For the trade-offs of moving to OWL-Horst, see `docs/GRAPHDB_INFERENCING.md` ("Ruleset and owl:sameAs"). Changing the ruleset recomputes all inferences.
 
 ### Benefits of Inferencing
 

@@ -2,7 +2,7 @@ PREFIX stg:  <https://aa.perseus.org/staging#>
 PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX aat:  <http://vocab.getty.edu/aat/>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX la:   <https://linked.art/ns/terms/>
 
 # ============================================================================
 # Template 27: Met person-production links for artists without a constituentID
@@ -31,7 +31,7 @@ CONSTRUCT {
 
   ?roleType a crm:E55_Type ;
             rdfs:label ?role ;
-            owl:sameAs ?aatRole .
+            la:equivalent ?aatRole .
 
   ?aatRole a crm:E55_Type ;
            rdfs:label ?aatLabel .

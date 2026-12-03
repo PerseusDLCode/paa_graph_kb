@@ -67,11 +67,11 @@
 | `deathyear` | `stg:personDeathYear` | 16 | `crm:E69_Death` → `crm:E52_Time-Span` → `crm:P82a_begin_of_the_begin` | ✅ |
 | `datebegin` | `stg:personDateBegin` | 16 | Captured but not in CRM | 🔍 |
 | `dateend` | `stg:personDateEnd` | 16 | Captured but not in CRM | 🔍 |
-| `lcnaf_id` | `stg:lcnafId` | 16 | `owl:sameAs` → LCNAF URI | ✅ |
-| `ulan_id` | `stg:ulanId` | 16 | `owl:sameAs` → Getty ULAN URI | ✅ |
-| `viaf_id` | `stg:viafId` | 16 | `owl:sameAs` → VIAF URI | ✅ |
-| `wikidata_id` | `stg:wikidataId` | 16 | `owl:sameAs` → Wikidata URI | ✅ |
-| `wikipedia_id` | `stg:wikipediaId` | 16 | `owl:sameAs` → Wikipedia URI | ✅ |
+| `lcnaf_id` | `stg:lcnafId` | 16 | `la:equivalent` → LCNAF URI | ✅ |
+| `ulan_id` | `stg:ulanId` | 16 | `la:equivalent` → Getty ULAN URI | ✅ |
+| `viaf_id` | `stg:viafId` | 16 | `la:equivalent` → VIAF URI | ✅ |
+| `wikidata_id` | `stg:wikidataId` | 16 | `la:equivalent` → Wikidata URI | ✅ |
+| `wikipedia_id` | `stg:wikipediaId` | 16 | `rdfs:seeAlso` → Wikipedia URI | ✅ |
 
 ## Textual Descriptions
 

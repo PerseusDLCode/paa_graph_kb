@@ -2,7 +2,7 @@ PREFIX stg:  <https://aa.perseus.org/staging#>
 PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX la:   <https://linked.art/ns/terms/>
 
 # Construct E21_Person entities with names, dates, places, and authority links
 # Maps HAM person records to CIDOC-CRM persons with rich biographical data
@@ -15,7 +15,8 @@ CONSTRUCT {
           crm:P92i_was_brought_into_existence_by ?birth ;
           crm:P93i_was_taken_out_of_existence_by ?death ;
           crm:P2_has_type ?genderType ;
-          owl:sameAs ?viafUri , ?ulanUri , ?wikidataUri , ?wikipediaUri , ?lcnafUri .
+          la:equivalent ?viafUri , ?ulanUri , ?wikidataUri , ?lcnafUri ;
+          rdfs:seeAlso ?wikipediaUri .
 
   # Primary name appellation
   ?nameNode a crm:E33_E41_Linguistic_Appellation ;
@@ -135,7 +136,9 @@ WHERE {
     BIND( IRI(CONCAT("https://aa.perseus.org/id/type/culture/", SHA256(LCASE(?culture)))) AS ?cultureType )
   }
 
-  # Authority identifiers (owl:sameAs links)
+  # Authority identifiers: la:equivalent for authority records, rdfs:seeAlso for the
+  # Wikipedia article (a web page, not an equivalent record). See forum
+  # track-a/external-iri-canonicalization.
   OPTIONAL { ?personStaging stg:viafId ?viafUri }
   OPTIONAL { ?personStaging stg:ulanId ?ulanUri }
   OPTIONAL { ?personStaging stg:wikidataId ?wikidataUri }
