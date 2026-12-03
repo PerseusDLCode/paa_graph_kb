@@ -914,3 +914,50 @@ Assessment questions:
 5. Target queries: a handful from David and Giulia (e.g. maenads
    holding wine vessels), run against keywords, captions and Met tags
    separately and together, to show what each contributes.
+
+** Track A: Giulia's review of the Met demo
+:PROPERTIES:
+:CUSTOM_ID: track-a/giulia-demo-review
+:ASSIGNEES: Cliff, Giulia, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-03
+:END:
+
+Giulia left four comments on the demo page (private artifact; see
+=process/handoff-2026-12-03=) on 2026-12-03. Claude Chat checked each
+against the Met cache (=data/met/objects=, 33,629 Greek and Roman
+records).
+
+**** Research
+[2026-12-03] Claude Chat.
+1. *Geography qualifiers.* The Met's =geographyType= ("made in",
+   "found", "said to be from") qualifies a place. In our harvest all
+   eleven Met geography fields (=geographyType=, =city=, =country=,
+   =region=, =excavation= &c.) are empty in every record, so nothing
+   is wrong in the current data. But the harvester folds any place
+   into one =stg:placeLabel=, and template 02 makes every
+   =placeLabel= the place of production; for other departments or
+   museums a findspot would become a production place. Fix before the
+   next harvest: task
+   [[file:../agenda.org::#track-a/met-geography-qualifiers][agenda.org]].
+2. *Object types from object names.* 14,304 objects (43%) have no AAT
+   object type. Splitting off "fragment(s)" and fixing plurals
+   recovers only 674. The main cause is that the hand-built
+   =OBJECT_TYPES= table lacks common terms (skyphos, intaglio, lamp,
+   jug, alabastron, stamnos ...). After normalization 2,564 distinct
+   names are unmapped; the top 38 cover half the gap, the top 404
+   cover 80%. Giulia's material/shape/type pattern holds for titles
+   ("Terracotta fragment of a neck-amphora (jar)", 1,803 titles)
+   rather than for =objectName=, which is already mostly shape plus
+   "fragment". Task, with Giulia reviewing the mappings:
+   [[file:../agenda.org::#track-a/met-object-types][agenda.org]].
+3. *Subjects from titles* ("Pompe with Eros and Dionysos"). A further
+   subject source alongside Met tags, Perseus keywords and captions:
+   extract figures and themes, match to Getty vocabularies or
+   Wikidata, with review. Folded into
+   [[file:../agenda.org::#track-a/perseus-keywords][track-a/perseus-keywords]]
+   as a source to assess.
+4. *A fixed set of attribution qualifiers* (by, attributed to,
+   workshop of, follower of, school of, manner of, near). This is
+   [[file:../agenda.org::#track-a/attribution-qualifiers][track-a/attribution-qualifiers]];
+   her list matches Beazley's levels and the qualifiers template 21
+   already handles for Perseus. Giulia to review its mapping table.

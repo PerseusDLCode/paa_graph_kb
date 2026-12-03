@@ -523,6 +523,12 @@ attribution. That needs Track B's abbreviation tier.
 Completion criterion: merged after Claude Chat's Review, with the
 Makron split recorded in the forum entry.
 
+[2026-12-03] Giulia proposed the same fixed qualifier set (by,
+attributed to, workshop of, follower of, school of, manner of, near)
+in a comment on the demo page; see
+[[file:docs/forum.org::#track-a/giulia-demo-review][docs/forum.org]],
+point 4. She reviews the step 1 mapping table before implementation.
+
 ** DONE Canonicalize external IRIs; propose equivalence property
 :PROPERTIES:
 :CUSTOM_ID: track-a/external-iri-canonicalization
@@ -679,6 +685,13 @@ queries, question 5. Pointer and short Analysis in the forum entry.
 Completion criterion: report in =docs/=, Analysis in the forum entry,
 and a modelling proposal for Cliff's Decision.
 
+[2026-12-03] Add Met object titles as a further subject source to
+assess (Giulia's suggestion, forum
+[[file:docs/forum.org::#track-a/giulia-demo-review][track-a/giulia-demo-review]],
+point 3): figures and themes named in titles ("Pompe with Eros and
+Dionysos"), matched to Getty vocabularies or Wikidata with review.
+Include them in the coverage comparison and the target queries.
+
 ** TODO Use Linked Art's own IRIs for represents, DigitalObject, conforms_to
 :PROPERTIES:
 :CUSTOM_ID: track-a/linked-art-namespaces
@@ -710,6 +723,69 @@ image templates.
 
 Completion criterion: no off-context =la:= IRIs in templates, code,
 shapes or queries; the test passes; Met reloaded.
+
+** TODO Map Met object names to AAT object types
+:PROPERTIES:
+:CUSTOM_ID: track-a/met-object-types
+:ASSIGNEES: Claude Code, Giulia
+:SOURCE: chat/2026-12-03
+:END:
+See
+[[file:docs/forum.org::#track-a/giulia-demo-review][docs/forum.org]],
+point 2. AAT reconciliation conventions are shared infrastructure, so
+review-gated.
+
+1. Normalize =objectName= (strip "fragment(s)" and part words such as
+   "rim", "handle"; singularize Greek plurals such as "kylikes",
+   "skyphoi") and count the unmapped names after normalization.
+   Record fragment status separately rather than losing it: propose
+   how (e.g. an additional classification), checking the AAT concept
+   and the Linked Art pattern rather than assuming them.
+2. For the unmapped names covering 80% of unmapped objects (about
+   400), propose AAT candidates from Getty's SPARQL endpoint (label
+   and alternative-label matches, restricted to the object-genre
+   facets), with confidence and the matched label, as a CSV under
+   =docs/= or =data/reconciliation/= (committed if small).
+3. Giulia reviews the CSV: accept, correct or reject each row.
+4. Move =OBJECT_TYPES= out of code into a data file (CSV) that the
+   reviewed rows extend, keeping provenance (who reviewed, when).
+5. Regenerate Met staging and Linked Art, reload, report the new
+   coverage.
+
+Completion criterion: reviewed mappings merged; object-type coverage
+reported before and after; tests pass.
+
+** TODO Keep Met geography qualifiers with their places
+:PROPERTIES:
+:CUSTOM_ID: track-a/met-geography-qualifiers
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-03
+:END:
+See
+[[file:docs/forum.org::#track-a/giulia-demo-review][docs/forum.org]],
+point 1. Not urgent for the Greek and Roman data (no geography
+values), but must land before harvesting another department or
+museum. Template 02 is shared, so review-gated.
+
+1. Stage each Met place as a node that keeps its qualifier
+   (=geographyType=) with its levels, as tags already are, instead of
+   one flat =placeLabel=.
+2. Map by qualifier following Linked Art's documentation: place of
+   production on the =Production= only for "made in" (and decide, and
+   record, what an unqualified place means); findspots ("found",
+   "excavated") on the event Linked Art prescribes for finding an
+   object; "said to be from" and similar as the weaker claim Linked
+   Art's assertion patterns allow. Cite the Linked Art pages used in
+   the forum entry.
+3. Check what template 02 assumes for HAM and Perseus places, and
+   keep their output unchanged unless the analysis shows it was wrong
+   there too.
+4. Test with a handful of Met records from departments that use
+   =geographyType= (fetch them as fixtures).
+
+Completion criterion: qualifier-aware staging and templates merged
+after Claude Chat's Review; fixtures cover each qualifier; HAM and
+Perseus output unchanged or differences explained.
 
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
