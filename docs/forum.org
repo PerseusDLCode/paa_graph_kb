@@ -555,3 +555,90 @@ construct path should exist at all.
 **** Decision
 [to be recorded]. Tasks, pending the Decision except the first, at
 [[file:../agenda.org::#process/graphdb-guard-unsafe-targets][agenda.org]].
+
+** Track A: Perseus JSON lost non-ASCII characters
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-json-encoding
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-02
+:DISPOSITION: adopt
+:END:
+
+=data/perseus/objects.json=, the input to Perseus staging and to Track
+B, has lost almost all non-ASCII characters: 3,904 in the original
+XML, 30 in the JSON, and those 30 are mojibake ("Dörpfeld" ->
+"Drpfeld", "Schlörb" -> "Schlrb", "Théodore" -> "Thodore").
+
+**** Research
+[2026-12-02] Claude Chat. Details in
+[[file:track_b_scope_research.org][track_b_scope_research.org]],
+section 0. Provenance: =objects.json= is gitignored and nothing in
+this repo produces it. It matches =perseus-aa/json/artifacts/full_records/artifacts.json=,
+which already has the loss in its first commit (2025-04-01); no
+converter is committed there either. Of the two XML copies in
+=perseus-aa/xml=, =original/= is correct; the cleaned top-level copy
+has its own defect (ç became U+1DD7, "Franᷗois Vase"). The live
+CollectionBuilder site (=perseus-aa.github.io/_data/metadata-*.csv=)
+shows a mixture of correct and stripped forms, so the damage is
+public.
+
+Constraint for any fix: Perseus object IRIs hash =source:aa_N=
+(template 19), and the =aa_N= ids were assigned by the lost converter
+in an order that is not the XML file order (Buildings first). A
+regeneration must carry the existing ids over, not renumber, or every
+Perseus IRI and the Perseus-Met equivalences change.
+
+**** Decision
+[2026-12-02] Cliff: fix it. Task at
+[[file:../agenda.org::#track-a/perseus-json-encoding][agenda.org]].
+
+** Track A: assessing the Perseus keywords (AAKeywords.xml)
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-keywords
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+
+=perseus-aa/xml/original/AAKeywords.xml= is an iconographic index
+that nothing in the graph uses yet. David knows of it; its
+significance became clear at the meeting with him, Greg and Giulia.
+Question: what is it worth in this graph, and how should it be
+modelled?
+
+**** Research
+[2026-12-02] Claude Chat. First look:
+- 22,489 assignments of 789 distinct keywords to 2,503 artifacts
+  (Vase 1,398, Sculpture 578, Coin 494; 33 names do not match a
+  record), median 7 per artifact, max 117.
+- 12 classes: Clothing 4,778, Actions 4,275, Objects 3,311, Animals
+  2,296, Weapons 2,121, Divinities 2,068, Attributes 1,688, Plants
+  981, Furniture 373, Food 296, Buildings 199, Athletic 103.
+- Actions are a class of their own (holding 715, wearing 710,
+  carrying 335, running, dancing, fighting ...). But there is no
+  class for human or mythological figure types: no maenad, satyr,
+  silen; =thyrsos= (81) is the nearest proxy. Divinities are named.
+- Per artifact, a bag: nothing binds an action to its agent or
+  object ("holding" + "thyrsos" + "Dionysos" does not say who holds
+  what).
+- Hygiene: some keywords are URL-encoded (=shield%20device=,
+  =panther%20skin=); case and number variants not yet checked.
+- Complementary source: 62,232 image captions (in =images.json=,
+  template 24) describe the scene per view and do name figures (645
+  mention a maenad).
+
+Assessment questions:
+1. Coverage and quality: per type and period; vocabulary hygiene.
+2. Reconciliation: match rates of the 789 keywords to AAT, the Getty
+   Iconography Authority and Iconclass, per class.
+3. Fit with the subject convention (=track-a/subject-convention=):
+   Divinities, Animals, Objects, Plants fit "represents instance of
+   type"; Actions and Attributes ("holding", "seated", "naked") are
+   not things represented. Options: separate classification on the
+   visual item, Iconclass-style compound notation, or leave actions
+   to captions and image analysis.
+4. Concordance: the 62 Perseus-Met equivalences give two independent
+   subject indexings of the same objects. Compare Perseus keywords
+   with Met tags there: agreement, gaps, granularity.
+5. Target queries: a handful from David and Giulia (e.g. maenads
+   holding wine vessels), run against keywords, captions and Met tags
+   separately and together, to show what each contributes.

@@ -584,6 +584,70 @@ is not part of this task. Review-gated.
 Completion criterion: shapes and check merged after Review, with a
 violations report per source in =docs/= and a pointer in the forum.
 
+** TODO Regenerate Perseus JSON from the original XML
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-json-encoding
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-02
+:END:
+See
+[[file:docs/forum.org::#track-a/perseus-json-encoding][docs/forum.org]].
+Replace the uncommitted, lost conversion with a committed, tested one.
+
+1. A converter in =paa_graph_kb= (with a Makefile target) that reads
+   =perseus-aa/xml/original/*Artifact.xml= (not the cleaned top-level
+   copies) and writes =objects.json= and the per-type files in the
+   current shape (same keys), so =perseus_staging_loader.py= and the
+   Makefile work unchanged. Long fields keep their P4 markup as
+   strings, entity-unescaped as now. Resolve any entity references
+   the DTDs declare; report any left unresolved.
+2. Carry over the existing =aa_N= ids: match each XML record to its
+   current JSON record (type + name with non-ASCII stripped; break
+   the 2 duplicate names by other fields) and keep its id. Fail
+   loudly on any record that does not match exactly one. Do not
+   renumber.
+3. Verify against the current JSON, field by field: identical except
+   for restored characters. Classify and report every other
+   difference (the survey saw ~250 in =sources_used= and ~260 in
+   =essay_text= after whitespace normalization) rather than
+   assuming they are encoding.
+4. Do the same for =images.json= (=ArtifactImg*.xml=, captions)
+   if it has the same loss; check first.
+5. Regenerate Perseus staging and Linked Art, reload the Perseus
+   graphs, and confirm the object IRIs are unchanged and the
+   Perseus-Met and Perseus-HAM equivalences still resolve.
+
+Out of scope, for Cliff: fixing =perseus-aa/json= and the live
+CollectionBuilder site (=perseus-aa.github.io=). Note in the forum
+entry what they would need.
+
+Completion criterion: converter and tests merged; non-ASCII counts
+match the original XML; IRIs unchanged; a short Implementation note
+in the forum entry. Not review-gated (no template or URI-scheme
+change), unless step 2 or 5 turns up a reason it should be.
+
+** TODO Assess the Perseus keywords for the graph
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-keywords
+:ASSIGNEES: Claude Code, Claude Chat
+:SOURCE: chat/2026-12-02
+:DEPENDS: track-a/perseus-json-encoding
+:END:
+See
+[[file:docs/forum.org::#track-a/perseus-keywords][docs/forum.org]]
+for the Research and the five assessment questions. Analysis only: no
+templates, no graph writes until Cliff decides on a model.
+
+Claude Code: answer questions 1, 2 and 4 with committed scripts and
+a report in =docs/= (counts, match rates per class, the Perseus-Met
+concordance on the 62 linked objects), read from the original XML.
+Claude Chat: question 3 (modelling options against Linked Art and
+the subject convention) and, once David and Giulia supply target
+queries, question 5. Pointer and short Analysis in the forum entry.
+
+Completion criterion: report in =docs/=, Analysis in the forum entry,
+and a modelling proposal for Cliff's Decision.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
