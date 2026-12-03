@@ -51,7 +51,8 @@ Entity Resolution:
 
 **Load HAM data:**
 ```bash
-make graphdb-all                    # Load HAM staging + run constructs
+make graphdb-all                    # DISABLED: appends every template's output to the HAM graph;
+                                    # see docs/forum.org, process/reproducible-graph-builds
 ```
 
 **Load Perseus data:**

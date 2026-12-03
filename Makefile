@@ -12,7 +12,7 @@ export
 	getty-bundle \
 	graphdb-load-perseus-staging graphdb-load-perseus-linkedart graphdb-load-links \
 	graphdb-load-getty \
-	graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-all
+	graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-all graphdb-guard
 
 # Configuration
 PYTHON := python
@@ -78,17 +78,17 @@ help:
 	@echo "GraphDB Loading:"
 	@echo "  make graphdb-load-ontology           - Load CIDOC-CRM ontology"
 	@echo "  make graphdb-load-ham-staging        - Load HAM staging"
-	@echo "  make graphdb-run-constructs          - Run HAM transforms in GraphDB"
+	@echo "  make graphdb-run-constructs          - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
 	@echo "  make graphdb-load-perseus-staging    - Load Perseus staging"
 	@echo "  make graphdb-load-perseus-linkedart  - Load Perseus Linked Art"
 	@echo "  make graphdb-load-getty              - Load Getty Linked Art (JSON-LD)"
 	@echo "  make graphdb-load-links              - Load all reconciliation links"
 	@echo ""
 	@echo "Complete Workflows:"
-	@echo "  make graphdb-ham-all                 - Load/Transform HAM data"
+	@echo "  make graphdb-ham-all                 - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
 	@echo "  make graphdb-perseus-all             - Load Perseus data"
 	@echo "  make graphdb-getty-all               - Load Getty data"
-	@echo "  make graphdb-all                     - Load EVERYTHING"
+	@echo "  make graphdb-all                     - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
 
 setup:
 	@echo "Installing paa_graph_kb package..."
@@ -179,10 +179,16 @@ graphdb-load-ontology: $(GRAPHDB_ENV)
 graphdb-load-ham-staging: $(HAM_STAGING) $(GRAPHDB_ENV)
 	@bash src/paa_graph_kb/graphdb/load_staging.sh $(HAM_STAGING)
 
-graphdb-run-constructs: $(GRAPHDB_ENV)
+# Guard (agenda: process/graphdb-guard-unsafe-targets). Listed first among the prerequisites below so it
+# stops make before anything else runs; remove it when process/rebuild-ham-graph lands.
+graphdb-guard:
+	@echo "❌ graphdb-run-constructs, graphdb-ham-all and graphdb-all are disabled. They run every template against the whole GraphDB repository and append the results to the HAM graph, which already holds Perseus data this way (see docs/forum.org, process/reproducible-graph-builds). Load single graphs with src/paa_graph_kb/graphdb/load_to_graph.sh until the replace-only loader lands." >&2
+	@exit 1
+
+graphdb-run-constructs: graphdb-guard $(GRAPHDB_ENV)
 	@bash src/paa_graph_kb/graphdb/run_constructs.sh $(TEMPLATES_DIR)
 
-graphdb-ham-all: graphdb-load-ham-staging graphdb-run-constructs
+graphdb-ham-all: graphdb-guard graphdb-load-ham-staging graphdb-run-constructs
 
 # GraphDB: Load Perseus
 graphdb-load-perseus-staging: $(PERSEUS_OBJECTS_TTL) $(PERSEUS_IMAGES_TTL) $(GRAPHDB_ENV)
@@ -222,7 +228,7 @@ graphdb-load-links: $(GRAPHDB_ENV)
 	fi
 
 # GraphDB: Load All
-graphdb-all: graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-load-links
+graphdb-all: graphdb-guard graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-load-links
 	@echo "✅ All datasets loaded."
 
 clean:

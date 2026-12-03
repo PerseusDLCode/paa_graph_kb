@@ -33,4 +33,4 @@ The project provides several CLI tools accessible via `pdm run` or the installed
 *   `paa-run-constructs`: Apply SPARQL CONSTRUCT templates.
 *   `paa-staging-loader`: Load and transform staging data.
 
-See the `Makefile` for common workflow commands (e.g., `make local-all`, `make graphdb-all`).
+See the `Makefile` for common workflow commands (e.g., `make local-all`). `make graphdb-all` and `make graphdb-run-constructs` are disabled for now; see `docs/forum.org`, `process/reproducible-graph-builds`.

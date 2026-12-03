@@ -32,7 +32,7 @@ exists in the forum from this pass — not just "I looked it over."
 Depends on the forum review above: the report should be written from
 a reviewed record, not an unreviewed one.
 
-** TODO Guard the GraphDB targets that corrupt the HAM graph
+** DONE Guard the GraphDB targets that corrupt the HAM graph
 :PROPERTIES:
 :CUSTOM_ID: process/graphdb-guard-unsafe-targets
 :ASSIGNEES: Claude Code
@@ -48,6 +48,18 @@ the rebuild tasks below land. Until then, do not run them.
 
 Completion criterion: both targets exit non-zero with that message;
 merged to =dev=.
+
+[2026-12-03] Done on =feature/process/graphdb-guard-unsafe-targets=. A
+=graphdb-guard= target is the first prerequisite of
+=graphdb-run-constructs=, =graphdb-ham-all= and =graphdb-all=, so make
+stops before anything runs (checked: all three exit non-zero with the
+message, and per-graph counts in GraphDB are unchanged).
+=run_constructs.sh= also refuses when called directly. The Makefile
+help, the root README and the graphdb README say the targets are
+disabled. Remove the guard in =process/rebuild-ham-graph=. Under
+=make -j= other loads in =graphdb-all= could start alongside the guard,
+but they only re-POST files already loaded; the template step itself
+never runs.
 
 ** TODO Graph manifest and replace-only loader
 :PROPERTIES:
