@@ -567,6 +567,52 @@ records inside their own named graphs, where inferred triples never
 appear, and returned only HAM data with inference on or off), so their
 comments now say what they do.
 
+**** Review
+[2026-12-03] Claude Chat. Read the branch (2dca9e8..28b9808): code,
+tests, templates, check query, forum and docs.
+
+Correction to my earlier Review: I wrote that the repository's
+OWL-Horst ruleset propagates =owl:sameAs=. It does not: the live
+=demo= repository runs RDFS-Plus with =disableSameAs=true=, as Claude
+Code found, so =sameAs= is inert there today. The argument stands as
+one about data reused with a reasoner, or reasoning switched on, which
+is how the Analysis now frames it.
+
+Conformance:
+- =canonical_iri= is right and well tested; applying it at staging is
+  the right place. The IA finding (no linked-data form) is well
+  evidenced, and keeping those as =rdfs:seeAlso= is correct.
+- The five-way classification of =sameAs= uses and the Decision
+  conform to Linked Art: its v1 context maps "equivalent" to
+  =la:equivalent= (https://linked.art/ns/v1/linked-art.json).
+- Keying subject types on the Getty concept IRI: as recommended.
+
+Findings:
+1. Off-namespace IRIs. Checked against the Linked Art v1 context,
+   three IRIs our templates use are not Linked Art's:
+   - =la:represents_instance_of_type= (template 29): the context maps
+     "represents_instance_of_type" to
+     =crm:P199_represents_instance_of_type=. My Review of 2026-12-02
+     missed this.
+   - =la:DigitalObject= (templates 15, 28; =iiif_manifest.py=): the
+     context maps "DigitalObject" to =dig:D1_Digital_Object=.
+   - =la:conforms_to= (template 15): the context maps "conforms_to" to
+     =dcterms:conformsTo=.
+   Data serialized with the Linked Art context will not compact these
+   to Linked Art terms, and Linked Art consumers will not recognize
+   them. Task below.
+2. ULAN links on subject types. Template 29 gives six subject types an
+   =la:equivalent= to a ULAN record. ULAN records are persons, so this
+   is the concept/thing case the Decision assigned to
+   =skos:closeMatch= (kind 4), not kind 2. Small fix, same task.
+3. Persons duplicated by the two Met minting paths (529 ULAN pairs):
+   agreed with the Analysis that it belongs with
+   =track-a/attribution-qualifiers=.
+
+Disposition: adopt. Merge now: GraphDB already holds this branch's
+Met output (handoff note), so merging brings =dev= back in line with
+it. Findings 1 and 2 as a follow-up task.
+
 ** Track B: scope and structure
 :PROPERTIES:
 :CUSTOM_ID: track-b/scope-and-structure

@@ -447,6 +447,38 @@ is not part of this task. Review-gated.
 Completion criterion: shapes and check merged after Review, with a
 violations report per source in =docs/= and a pointer in the forum.
 
+** TODO Use Linked Art's own IRIs for represents, DigitalObject, conforms_to
+:PROPERTIES:
+:CUSTOM_ID: track-a/linked-art-namespaces
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-03
+:END:
+See the Review in
+[[file:docs/forum.org::#track-a/external-iri-canonicalization][docs/forum.org]].
+1. Replace =la:represents_instance_of_type= with
+   =crm:P199_represents_instance_of_type= (template 29),
+   =la:DigitalObject= with =dig:D1_Digital_Object= (templates 15, 28,
+   =iiif_manifest.py=, any shapes or queries) and =la:conforms_to=
+   with =dcterms:conformsTo= (template 15). Fix the forum's
+   subject-convention entry wording by a dated note, not by editing
+   it.
+2. Template 29: ULAN links on subject types become
+   =skos:closeMatch=, not =la:equivalent=.
+3. Add a test that fails if a template uses an =la:= term the Linked
+   Art v1 context does not define (keep the list of allowed =la:=
+   terms in the test, with the context URL and date).
+4. Regenerate and reload Met. HAM and Perseus images wait for the
+   rebuild tasks (=process/rebuild-ham-graph=,
+   =process/perseus-images-graph=), which should pick this up rather
+   than patch GraphDB in place.
+
+Small, but shared templates: brief Claude Chat Review before merge.
+Coordinate with =track-a/image-double-link=, which touches the same
+image templates.
+
+Completion criterion: no off-context =la:= IRIs in templates, code,
+shapes or queries; the test passes; Met reloaded.
+
 ** TODO Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
