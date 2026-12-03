@@ -197,6 +197,42 @@ referenced from the load log; the procedure written down.
 Plan on using rclone to tufts.box.com, pending confirmation that Giulia
 will be able to access tufts box.
 
+** TODO Move the live perseus-aa repositories to PerseusDLCode
+:PROPERTIES:
+:CUSTOM_ID: process/perseus-aa-migration
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-03
+:END:
+The =perseus-aa= organization holds the static-site era work; much of
+it is scaffolding or superseded. Triage (Claude Chat, 2026-12-03, from
+the 16 public repositories):
+
+- Move (GitHub transfer, so old URLs redirect): =xml= first, now
+  =paa-xml= (the only
+  trustworthy source; =track-a/perseus-json-encoding= reads it); then
+  =images=, =manifest-compiler= and =manifests= if the live images
+  and IIIF manifests still depend on them.
+- Do not move; regenerate from the new converter and archive in
+  place: =json=, =rdf=, =csv= (all carry the encoding loss).
+- Archive in place: =transformers= and =site-generator= (one-commit
+  templates), =cb-site-poc=, =cbsite=, =webpages=, =rdf-compiler=
+  (replaced by =paa_graph_kb=), and =utils= after moving anything
+  worth keeping into =paa_graph_kb= (not =convert_entities.py=, which
+  has the =&ccedil;= bug).
+- Leave for now: =perseus-aa.github.io= (an organization Pages site
+  only serves from its own organization, so moving it changes the
+  public URL) and =airtable-to-cb=, which builds it. Revisit when the
+  new site replaces it.
+
+[2026-12-03] =xml= transferred and renamed: now
+=PerseusDLCode/paa-xml=. Still to do: point local clones at the new
+remote (=git remote set-url origin
+https://github.com/PerseusDLCode/paa-xml.git=), and check Giulia's
+read access.
+
+Completion criterion: =xml= transferred (done); every other repository
+moved, archived or explicitly left, with the outcome noted here.
+
 * Track A — Harvesting
 
 ** ACTIVE Met harvester
@@ -675,6 +711,51 @@ order as object ids do. Note that the long fields hold escaped P4
 markup that itself contains second-level entity references
 (=&amp;eacute;= in the XML, =&eacute;= in the field string); resolve
 those too when the field markup is parsed, or record that they remain.
+
+[2026-12-03] Priority: do this next, ahead of
+=track-a/linked-art-namespaces= and the process tasks. Giulia's
+research works on the long descriptive fields, which are the fields
+the loss damaged most. (Cliff, via Claude Chat.)
+
+How to run it, on top of the steps above and the provenance note:
+
+- *Source.* Read the XML from a directory given by a Makefile variable
+  =PERSEUS_XML_DIR= (and a CLI argument), pointing at =original/= in a
+  clone of =PerseusDLCode/paa-xml= (https://github.com/PerseusDLCode/paa-xml,
+  transferred from =perseus-aa/xml= on 2026-12-03; same history, HEAD
+  bdce67e). Cliff's existing local clone is at
+  =~/repos/gh/perseus-aa/xml= (remote not yet updated); document the
+  variable rather than hard-coding a path. Do not copy the XML into
+  this repository, and never read the top-level "entities resolved"
+  files.
+- *Entities.* One small module: resolve named entities from
+  =html.entities.html5= plus =koppa= (U+03DF) and =longs= (U+017F),
+  leave the XML built-ins, and raise on anything else, naming the
+  entity and file. Unit tests, including =&ccedil;= -> U+00E7 and a
+  record with an unknown entity.
+- *Ids.* Carry the existing =aa_N= over by matching to the current
+  =objects.json=, as step 2 says; stop on any record that does not
+  match exactly one. Cliff has been asked whether the intermediate
+  =<object xml:id="aa_N">= document that the old conversion used still
+  exists; if he supplies it, use it to check the matching, not to
+  replace it.
+- *Outputs.* The same files and keys as now (=objects.json= and the
+  per-type files, =images.json=), so the staging loader and Makefile
+  work unchanged; a Make target builds them.
+- *Verification, reported in the forum entry's Implementation
+  section* (pointers and summary counts; detail in a =docs/= report):
+  non-ASCII counts per field against the original XML; the field-by-
+  field comparison with the old JSON, with every non-encoding
+  difference classified; Perseus object IRIs unchanged; Perseus-HAM,
+  -Met and -Getty equivalences still resolving; image ids checked the
+  same way.
+- *Graphs.* Regenerate Perseus staging and Linked Art. Load them with
+  the existing per-graph targets, replacing the Perseus graphs (drop
+  then load, or PUT); do not run the guarded targets, and do not touch
+  the HAM graph, which still holds the Perseus image Linked Art until
+  =process/perseus-images-graph= lands.
+- *Review.* Brief Claude Chat Review before merge: the id carry-over
+  is what every Perseus IRI depends on.
 
 ** TODO Assess the Perseus keywords for the graph
 :PROPERTIES:
