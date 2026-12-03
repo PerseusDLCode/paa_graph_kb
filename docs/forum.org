@@ -750,6 +750,73 @@ Perseus image Linked Art; where the load log lives (file or a metadata
 graph); where harvest snapshots are kept; whether the in-GraphDB
 construct path should exist at all.
 
+**** Research
+[2026-12-03] Claude Chat. Recommendations on the five open questions,
+for Cliff's Decision. I agree with the Analysis and the proposal as a
+whole; principle 1 (files are the record, GraphDB a disposable copy)
+is the one everything else follows from.
+
+1. *Manifest format and location.* TOML, at
+   =src/paa_graph_kb/graphdb/graphs.toml=. Python reads it with the
+   standard library (=tomllib=), so no new dependency; it takes
+   comments, which a manifest needs. One table per graph: =iri=,
+   =file=, =build= (the name of the Make target that builds the file,
+   not a shell command, so the manifest does not duplicate the
+   Makefile), =layer=, =source=, and a one-line =description=. The
+   Makefile and scripts get graph IRIs from a small CLI over the
+   manifest; =graphdb_env= keeps only connection settings
+   (=GRAPHDB_BASE=, =REPOSITORY=). RDF would be the more principled
+   format but buys nothing here that TOML does not.
+
+2. *Graph IRI for the Perseus image Linked Art.*
+   =http://aa.perseus.org/graph/linkedart/Perseus-images=, and, since
+   every graph is being reloaded anyway, rename the image staging graph
+   from =graph/images/Perseus= to =graph/staging/Perseus-images=. Then
+   every graph follows =graph/{layer}/{source}= (layers: =staging=,
+   =linkedart=; plus =equivalences= and the ontology graph), and
+   "which graphs are Linked Art" is a prefix test. The rename touches
+   the queries and READMEs that name the old graph; the manifest task
+   should sweep them. (Graph names are =http:=, entity IRIs =https:=.
+   I would leave that alone: graph names are internal, and changing
+   them buys nothing.)
+
+3. *Where the load log lives.* An append-only JSON Lines file, one
+   line per load (graph, file, sorted-N-Triples hash, triple count,
+   git commit, snapshot used, time), kept with the harvest snapshots
+   (question 4) rather than in git, where every load would be a
+   commit. Not in GraphDB: by principle 1 the repository can be thrown
+   away, and the log must survive that. The last line per graph says
+   what is loaded now, which is what the full-rebuild comparison
+   needs. A metadata graph built from the log could come later if
+   anyone wants to query provenance in SPARQL; not now.
+
+4. *Where harvest snapshots are kept.* Cliff's call, since it is about
+   storage he controls. Requirements: backed up; readable by Giulia
+   and any machine that rebuilds; private by default. Bulk
+   redistribution of museum API data depends on each museum's terms
+   (the Met's open-access data is CC0; HAM's API terms need checking
+   before anything is shared beyond the project). Format: one dated
+   archive per harvest, =<source>-<YYYY-MM-DD>.tar.zst=, with its
+   SHA-256 recorded in the load log. The load log lives beside the
+   snapshots.
+
+5. *Whether the in-GraphDB build path should exist.* No: retire it,
+   as the proposal says. Building outside GraphDB with rdflib over one
+   staging file is deterministic, testable and independent of the
+   server's ruleset; the in-GraphDB path made output depend on
+   whatever else was loaded and on inference, and appended. GraphDB
+   stays the place to load, query and validate. If rdflib becomes
+   too slow for a large source, use an embedded store (e.g.
+   pyoxigraph) inside the same build step, not the served repository.
+   One check follows, for =process/rebuild-ham-graph=: the old path
+   ran templates with inference on, so confirm that no template
+   depends on inferred triples (subclass or subproperty matches) to
+   produce its output. Any difference that does depend on inference
+   will show up in that task's difference report; name it as such.
+
+Suggested order is the proposal's own migration order; nothing here
+changes it.
+
 **** Decision
 [to be recorded]. Tasks, pending the Decision except the first, at
 [[file:../agenda.org::#process/graphdb-guard-unsafe-targets][agenda.org]].
