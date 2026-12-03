@@ -516,7 +516,7 @@ attribution. That needs Track B's abbreviation tier.
 Completion criterion: merged after Claude Chat's Review, with the
 Makron split recorded in the forum entry.
 
-** ACTIVE Canonicalize external IRIs; propose equivalence property
+** DONE Canonicalize external IRIs; propose equivalence property
 :PROPERTIES:
 :CUSTOM_ID: track-a/external-iri-canonicalization
 :ASSIGNEES: Claude Code
