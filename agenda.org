@@ -663,6 +663,19 @@ match the original XML; IRIs unchanged; a short Implementation note
 in the forum entry. Not review-gated (no template or URI-scheme
 change), unless step 2 or 5 turns up a reason it should be.
 
+[2026-12-03] Claude Chat: provenance in the forum entry. Concretely
+for steps 1 and 4: parse =xml/original/= after resolving named
+entities with the HTML5 table (=html.entities.html5=) plus =koppa= and
+=longs= (confirm their code points), leaving the five XML built-ins
+alone; fail on any entity not in that table. Do not use the top-level
+"entities resolved" copies (wrong =ccedil=, lossy =emacr= and =iuml=).
+Images: regenerate =images.json= from =xml/original/ArtifactImg*.xml=
+the same way; check whether image ids depend on the old conversion's
+order as object ids do. Note that the long fields hold escaped P4
+markup that itself contains second-level entity references
+(=&amp;eacute;= in the XML, =&eacute;= in the field string); resolve
+those too when the field markup is parsed, or record that they remain.
+
 ** TODO Assess the Perseus keywords for the graph
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-keywords

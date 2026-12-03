@@ -864,6 +864,44 @@ Perseus IRI and the Perseus-Met equivalences change.
 [2026-12-02] Cliff: fix it. Task at
 [[file:../agenda.org::#track-a/perseus-json-encoding][agenda.org]].
 
+**** Research addendum
+[2026-12-03] Claude Chat. Provenance, from the local clones of the
+=perseus-aa= repositories.
+
+- The original records (=perseus-aa/xml/original/=, first commit
+  2025-01-07) are not damaged: they carry non-ASCII characters as
+  named entities (=Furtw&auml;ngler=, =Fran&ccedil;ois=; 49 distinct
+  entities, 302,273 references), declared only in the Perseus P4 DTD
+  (=http://www.perseus.tufts.edu/DTD/1.0/PersProse.dtd=), which no
+  longer resolves.
+- The XML-to-JSON conversion was never committed anywhere. It predates
+  February 2025: =perseus-aa/rdf-compiler= (2025-02-24) already reads
+  JSON, and =perseus-aa/rdf= artifact Turtle from that date already
+  has the loss ("Drpfeld", "Franois").
+- The loss is what a parser does when it cannot load the DTD and
+  skips undefined entities. Reproduced on a snippet in the originals'
+  form: =xmltodict= (expat) and =lxml= with =recover=True= both give
+  "Furtwngler" and "Franois"; =ElementTree= and strict =lxml= refuse.
+  Every entity class is dropped the same way, consistent with that.
+- Second lineage: the image data (=ArtifactImg*.xml= -> =images.json=,
+  =rdf/images.ttl=) came from the "entities resolved" copy (commit
+  bdce67e, 2025-02-01). Its resolver mapped =&ccedil;= to U+1DD7
+  (combining c cedilla; 213 cases), reduced =&emacr;= and =&iuml;= to
+  plain "e" and "i", and left 16 entities unresolved (=koppa=, =longs=,
+  =oslash=, =gbreve=, =Rcaron=, =inodot=, =cedil= and punctuation such
+  as =lsqb=, =colon=). So =images.json= is damaged differently, and the
+  top-level XML copies should not be used.
+- Downstream copies of the artifact loss: =perseus-aa/rdf=,
+  =perseus-aa/json=, =data/perseus/objects.json=,
+  =data/perseus/perseus_linked_art.ttl= and the live site's AirTable
+  CSVs. The site CSVs also contain correct characters (2,024 non-ASCII),
+  presumably from the image side or hand edits.
+- A correct resolution needs no DTD: 47 of the 49 entities are in the
+  standard HTML5 named-entity table; the other two are =koppa= (11)
+  and =longs= (5), for which the code points should be confirmed
+  against Perseus's own entity declarations if they can be found (the
+  likely values are U+03DF and U+017F).
+
 ** Track A: assessing the Perseus keywords (AAKeywords.xml)
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-keywords
