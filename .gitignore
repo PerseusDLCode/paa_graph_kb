@@ -183,3 +183,6 @@ src/paa_graph_kb/graphdb/graphdb_env
 # Generated data (staging, linkedart, equivalences)
 # All generated TTL files live in data/ subdirectories
 data/
+
+# Claude Chat handoffs to Claude Code (see .claude/collaboration-protocol.org)
+inbox/

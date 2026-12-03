@@ -288,6 +288,39 @@ None of this replaces the sync-before-edit habit with tooling — see
 "What This Protocol Does Not Cover" below on why that discipline
 stays social rather than automated for now.
 
+** Claude Chat's inbox
+
+Claude Chat works on Cliff's clone through remote tools, which cannot
+commit (git cannot delete its own lock files from there) and cannot
+write under =.claude/=. And the clone is often checked out on a
+feature branch that Claude Code is using, where coordination edits do
+not belong. So Claude Chat hands work to Claude Code through an
+=inbox/= directory at the repository root (gitignored). Adopted
+2026-12-03.
+
+- *When Claude Chat uses it.* For any coordination-file change
+  (forum entries, Reviews, agenda tasks, notes) when the checkout is
+  not on a clean =dev= or a Claude Code session may be active, and for
+  any change under =.claude/=. When the checkout is on a clean =dev=
+  and no session is active, Claude Chat may still edit =agenda.org=
+  and =docs/forum.org= in place and say so; those edits stay
+  uncommitted until Cliff or Claude Code commits them.
+- *What a handoff file looks like.* One org file per handoff, named
+  =inbox/<what>_<YYYY-MM-DD>.org=. At the top: which branch the
+  changes go on, exactly where each piece goes (file, heading, before
+  or after what), and the commit message. Then the text, ready to
+  paste.
+- *What Claude Code does.* At the start of every session, before
+  other work, check =inbox/=. Apply each file as its instructions
+  say, verbatim apart from fixing org syntax; commit; push per the
+  hygiene rules above; then delete the file. Never commit =inbox/=
+  itself. If a file's instructions conflict with the current state
+  (a heading moved, a task already done), apply what still makes
+  sense and say what was skipped, in the same commit message or a
+  dated note.
+- *Cliff* can apply a file himself the same way, or tell Claude Code
+  to.
+
 * What This Protocol Does Not Cover
 
 - *Automatic syncing*: no tooling pushes changes between
