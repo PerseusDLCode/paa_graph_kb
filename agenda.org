@@ -837,7 +837,9 @@ Charles, Alison Babeu and Lisa Cerrato: 12 questions on the conventions
 stop, NFC, the =!= runs, the repairs, the possible slips), the 50-span
 sample, the 35 repairs, the 14 possible slips and all 3,288 spans with
 context. Their answers decide any changes before merge. The workbook is
-generated locally (=data/reports/=, gitignored).
+generated locally (=data/reports/=, gitignored); rebuild it after any
+change with =make perseus-greek-review PERSEUS_XML_DIR=...=
+(=src/paa_graph_kb/utils/perseus_greek_review.py=).
 
 ** TODO Normalize whitespace in text-keyed IRI hashes
 :PROPERTIES:

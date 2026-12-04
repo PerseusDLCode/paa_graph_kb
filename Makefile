@@ -8,7 +8,7 @@ export
 
 .PHONY: help setup setup-env setup-graphdb staging linkedart-local validate \
 	graphdb-load-ham-staging graphdb-run-constructs graphdb-load-ontology local-all clean \
-	perseus-json perseus-staging-objects perseus-staging-images perseus-staging-all entity-resolution \
+	perseus-json perseus-greek-review perseus-staging-objects perseus-staging-images perseus-staging-all entity-resolution \
 	getty-bundle \
 	graphdb-load-perseus-staging graphdb-load-perseus-linkedart graphdb-load-links \
 	graphdb-load-getty \
@@ -76,6 +76,7 @@ help:
 	@echo "Data Generation:"
 	@echo "  make staging             - Generate HAM staging from API"
 	@echo "  make perseus-json        - Regenerate Perseus JSON from the XML (needs PERSEUS_XML_DIR)"
+	@echo "  make perseus-greek-review - Greek conversion review workbook (needs PERSEUS_XML_DIR)"
 	@echo "  make perseus-staging-all - Generate Perseus staging (objects + images)"
 	@echo "  make linkedart-local     - Transform all staging to Linked Art (rdflib)"
 	@echo "  make entity-resolution   - Generate Perseus-HAM links"
@@ -123,6 +124,13 @@ perseus-json:
 		--xml-dir $(PERSEUS_XML_DIR) \
 		--out-dir $(DATA_DIR)/perseus \
 		$(if $(PERSEUS_OLD_OBJECTS),--check-ids $(PERSEUS_OLD_OBJECTS),)
+
+# Review workbook for the Greek conversion (agenda: track-a/perseus-greek-unicode)
+perseus-greek-review:
+	@test -n "$(PERSEUS_XML_DIR)" || { echo "❌ Set PERSEUS_XML_DIR to original/ in a clone of PerseusDLCode/paa-xml" >&2; exit 1; }
+	$(PYTHON) -m paa_graph_kb.utils.perseus_greek_review \
+		--xml-dir $(PERSEUS_XML_DIR) \
+		--out $(DATA_DIR)/reports/perseus_greek_review.xlsx
 
 # Perseus Staging
 perseus-staging-objects: $(PERSEUS_OBJECTS_JSON)
