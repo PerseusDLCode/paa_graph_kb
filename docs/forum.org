@@ -902,6 +902,108 @@ Perseus IRI and the Perseus-Met equivalences change.
   against Perseus's own entity declarations if they can be found (the
   likely values are U+03DF and U+017F).
 
+**** Implementation
+[2026-12-04] Claude Code, on =feature/track-a/perseus-json-encoding=.
+Converter, entity module, comparison script and tests; report with all
+counts in [[file:perseus_json_regeneration.org][perseus_json_regeneration.org]].
+
+- Ids: the old =aa_N= follow a rule (records numbered across the
+  =*Artifact.xml= files in file-name order, each in document order). The
+  converter numbers by it and checks every record against the old JSON:
+  5,859 of 5,859 match exactly one old record, same id. The intermediate
+  =xml:id= document is not in any =perseus-aa= repository; the earliest
+  JSON copy (=perseus-aa/utils=, 2025-01-31) equals the current one.
+- Every old record is the original XML with entities dropped (and long
+  text re-wrapped); nothing else differs. Non-ASCII characters per field
+  now match the XML exactly (4,112; old 27).
+- Third entity outside HTML5: =&epig-rough;= (184, inscriptions), mapped
+  to U+0370 (heta), which the originals also use directly for the same
+  formula. *For Cliff/Claude Chat:* confirm U+0370, and =koppa= U+03DF,
+  =longs= U+017F.
+- Object IRIs unchanged (5,859); all 300 Perseus IRIs in the equivalence
+  graph resolve. 1,867 text-hashed IRIs changed (142 restored characters,
+  1,725 whitespace only). Perseus staging, images and Linked Art graphs
+  replaced; =linkedart/HAM= untouched. Image name matching: +37 objects
+  once =process/perseus-images-graph= rebuilds that Linked Art.
+
+**** Review
+[2026-12-04] Claude Chat. Read bd024fc: converter, entity module,
+comparison script, tests, report, Makefile and =dotenv= changes; checked
+the resolved Perseus entities in context in the new =objects.json=.
+
+Conformance: the work does what the task asked, and the verification is
+better than asked. Deriving the =aa_N= rule (file-name order, document
+order) and confirming it by content match on all 5,859 records is a
+stronger check than the intermediate document would have been. Object
+IRIs unchanged, equivalences intact, non-ASCII counts equal to the XML
+(4,112), and "every old record = XML with entities dropped" closes the
+provenance question. The entity module is right in design: XML
+built-ins kept, numeric references before parsing, unknown entities
+raise. Correction to my provenance note: I counted 49 entity names and
+missed =epig-rough= because my pattern excluded hyphens; there are 50.
+
+Findings:
+
+1. *=dotenv= template broken (fix before merge).* The old last line had
+   no trailing newline, so the new comment was appended to it:
+   =OBJ_DIR = data/ham/objects# original/ in a clone of ...=. In an
+   unquoted dotenv value a =#= not preceded by whitespace is part of
+   the value, so anyone who runs =make setup-env= gets a broken
+   =OBJ_DIR=. Put the comment and =PERSEUS_XML_DIR= on their own lines.
+
+2. *=koppa= should be archaic koppa, capital.* All 11 occurrences are
+   in Greek capitals (=*= marks capitals in the surrounding Beta Code):
+   six coin legends (Kroton: =&koppa;*R*O=, =&koppa;*R*O*T*O*N=;
+   =*A*R*K*A*D*I&koppa;*O*N=) and five in a vase inscription (a horse's
+   name, =*K*A*L*I*&koppa;*O*M*E[...]=). The letter in those
+   inscriptions is the Q-shaped archaic koppa, so U+03D8 GREEK LETTER
+   ARCHAIC KOPPA (Ϙ), not U+03DF (ϟ, the numeral form). Consistent with
+   =epig-rough= -> U+0370, also a capital. Checked in =paa-xml/original=.
+
+3. *=longs= is medial sigma: map to U+03C3 (σ).* All 5 occurrences are
+   in one note (VaseArtifact.xml): "what Wilamowitz pointed to was
+   [ſſ] for [tt], not [ſ] for [ſſ]. The single sigma for the double is
+   common." So it is sigma, and long s (historically the non-final form
+   of s) was the P4 encoder's way of forcing the medial form at the end
+   of a word. Plain Beta Code =s= would be wrong: a Beta Code converter
+   applies the final-sigma rule and would print "σς" and "ς". Insert
+   U+03C3 directly, as the converter already does for heta and koppa,
+   so a later Beta Code conversion passes it through.
+
+4. *The Greek is Beta Code (open, not for this branch).* Greek in the
+   long fields is Beta Code inside =<foreign lang="Greek">= (=*R*O*N*B*O*S
+   *A*N*E*Q*E*K*E*N=), with only the three Perseus entities as Unicode.
+   For Giulia's work, search, display and any NLP, it should become
+   Unicode Greek: a separate step after this converter, with the usual
+   Perseus Beta Code rules. Proposed as a new task for Cliff's Decision.
+
+5. *Text-hashed IRIs depend on whitespace (minor, follow-up).* 1,725 of
+   the 1,867 changed IRIs changed only because line-wrapping went away.
+   Nothing outside the graph refers to them, so no harm now, but
+   normalizing whitespace in the hash keys (templates 19-25) would keep
+   any future re-wrap from changing identities. Candidate for
+   =process/graph-manifest-loader= or a small task of its own.
+
+6. Housekeeping: delete the stale =data/perseus/artifacts.json= and
+   =objects.json~= (damaged copies, nothing reads them). The Perseus
+   image Linked Art in =linkedart/HAM= is now behind the staging (182
+   restored captions); already covered by =process/perseus-images-graph=.
+
+7. *Punctuation entities inside Greek (no change on this branch).* All
+   58 punctuation entities in the originals (=lpar= 5, =rpar= 4, =lsqb=
+   17, =rsqb= 15, =colon= 7, =sol= 5, =verbar= 2 of 3) are inside Greek
+   =foreign= spans, where they mark literal punctuation in Beta Code:
+   =lu/xn&lpar;oi&rpar;=, =&lsqb;*Eu&rsqb;rusqe/nes=, =&sol;= as a line
+   divider. Resolving them to ASCII here is correct as characters, but
+   in Beta Code =( ) / |= are breathings, acute and iota subscript, so
+   the distinction the encoders made is gone from the JSON. The Beta
+   Code task (=track-a/perseus-greek-unicode=) must therefore work from
+   the XML, converting Greek spans while these entities are still
+   entities; it does not need this branch changed.
+
+Disposition: adopt. Merge after fixes 1-3. Finding 4 is now
+=track-a/perseus-greek-unicode=; 5 a follow-up.
+
 ** Track A: assessing the Perseus keywords (AAKeywords.xml)
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-keywords

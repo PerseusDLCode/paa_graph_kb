@@ -8,7 +8,7 @@ export
 
 .PHONY: help setup setup-env setup-graphdb staging linkedart-local validate \
 	graphdb-load-ham-staging graphdb-run-constructs graphdb-load-ontology local-all clean \
-	perseus-staging-objects perseus-staging-images perseus-staging-all entity-resolution \
+	perseus-json perseus-staging-objects perseus-staging-images perseus-staging-all entity-resolution \
 	getty-bundle \
 	graphdb-load-perseus-staging graphdb-load-perseus-linkedart graphdb-load-links \
 	graphdb-load-getty \
@@ -35,6 +35,11 @@ HAM_STAGING := $(STAGING_DIR)/ham_staging.ttl
 HAM_LINKEDART := $(LINKEDART_DIR)/ham_linkedart.ttl
 
 # Perseus data files
+# PERSEUS_XML_DIR: original/ in a clone of https://github.com/PerseusDLCode/paa-xml
+# (set it in .env or on the command line). PERSEUS_OLD_OBJECTS, if set: an old
+# objects.json the regenerated ids must match (see perseus_xml_to_json.py).
+PERSEUS_XML_DIR ?=
+PERSEUS_OLD_OBJECTS ?=
 PERSEUS_OBJECTS_JSON ?= $(DATA_DIR)/perseus/objects.json
 PERSEUS_IMAGES_JSON ?= $(DATA_DIR)/perseus/images.json
 PERSEUS_OBJECTS_TTL := $(STAGING_DIR)/perseus_objects.ttl
@@ -70,6 +75,7 @@ help:
 	@echo ""
 	@echo "Data Generation:"
 	@echo "  make staging             - Generate HAM staging from API"
+	@echo "  make perseus-json        - Regenerate Perseus JSON from the XML (needs PERSEUS_XML_DIR)"
 	@echo "  make perseus-staging-all - Generate Perseus staging (objects + images)"
 	@echo "  make linkedart-local     - Transform all staging to Linked Art (rdflib)"
 	@echo "  make entity-resolution   - Generate Perseus-HAM links"
@@ -109,6 +115,14 @@ $(HAM_STAGING):
 		--params $(HAM_PARAMS) \
 		--limit $(HAM_LIMIT) \
 		--out $(HAM_STAGING)
+
+# Perseus JSON, from the original XML (agenda: track-a/perseus-json-encoding)
+perseus-json:
+	@test -n "$(PERSEUS_XML_DIR)" || { echo "❌ Set PERSEUS_XML_DIR to original/ in a clone of PerseusDLCode/paa-xml" >&2; exit 1; }
+	$(PYTHON) -m paa_graph_kb.cli.perseus_xml_to_json \
+		--xml-dir $(PERSEUS_XML_DIR) \
+		--out-dir $(DATA_DIR)/perseus \
+		$(if $(PERSEUS_OLD_OBJECTS),--check-ids $(PERSEUS_OLD_OBJECTS),)
 
 # Perseus Staging
 perseus-staging-objects: $(PERSEUS_OBJECTS_JSON)

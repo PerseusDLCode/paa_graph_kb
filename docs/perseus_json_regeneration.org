@@ -1,0 +1,226 @@
+#+TITLE: Perseus JSON regenerated from the original XML
+#+DATE: [2026-12-04 Fri]
+
+Verification report for =track-a/perseus-json-encoding= (agenda and
+=docs/forum.org=). Converter: =src/paa_graph_kb/cli/perseus_xml_to_json.py=;
+entities: =src/paa_graph_kb/utils/perseus_entities.py=; this comparison:
+=src/paa_graph_kb/utils/perseus_json_compare.py=; tests:
+=tests/test_perseus_xml_to_json.py=.
+
+* How to run
+
+#+begin_example
+make perseus-json PERSEUS_XML_DIR=/path/to/paa-xml/original \
+                  PERSEUS_OLD_OBJECTS=/path/to/old/objects.json   # optional id check
+python -m paa_graph_kb.utils.perseus_json_compare \
+    --xml-dir /path/to/paa-xml/original --old-dir OLD --new-dir data/perseus
+#+end_example
+
+Source: =original/= of https://github.com/PerseusDLCode/paa-xml at bdce67e.
+The old JSON, staging and Linked Art are kept (locally, gitignored) in
+=data/backup/perseus-before-encoding-fix-2026-12-03/=.
+
+* Findings
+
+- *Ids.* The old =aa_N= ids follow a rule: records numbered from 1 across
+  the =*Artifact.xml= files in file-name order (Building, Coin, Gem,
+  Sculpture, Site, Vase), each in document order. The converter assigns
+  ids by that rule and, with =--check-ids=, matches every record to the
+  old JSON by content (old loss simulated); all 5,859 match exactly one
+  old record, with the same id.
+- *Intermediate document.* No copy of the =<object xml:id="aa_N">= document
+  was found in the history of any of the 17 =perseus-aa= repositories.
+  The earliest JSON form (=perseus-aa/utils= 425d94c, 2025-01-31,
+  =data/artifacts.json=, key =xml:id=) is identical to the current
+  =objects.json=, so it is not an independent check; the rule above is.
+  =utils/src/utils/compile_images.xq= shows that the conversion ran in
+  eXist (=collection('/db/data/perseus/aa')=).
+- *What the old conversion did.* Every old record equals the original XML
+  with all named entities (except the XML built-ins) dropped, after
+  whitespace normalization: 5,859 of 5,859. Besides the loss it re-wrapped
+  long text with newlines; the new JSON keeps the originals' whitespace.
+- *Entities.* 47 names from the HTML5 table, plus three Perseus ones:
+  =koppa= (11) -> U+03D8 GREEK LETTER ARCHAIC KOPPA, =longs= (5) -> U+03C3
+  GREEK SMALL LETTER SIGMA (medial sigma; see below), and =epig-rough=
+  (184, mostly vase inscriptions) -> U+0370 GREEK CAPITAL LETTER HETA,
+  because the originals write the same formula with =&#x370;= twice.
+  Code points confirmed in Claude Chat's Review (2026-12-04); the first
+  run used U+03DF and U+017F. Second-level references inside the P4
+  field markup (=&amp;uuml;= in the XML) are resolved too.
+- *Image join.* An object's =image= field lists the images whose
+  ImageNames =name= is the object's name. The old join compared raw
+  strings; the new one normalizes whitespace, which adds images to 6
+  objects (listed below). =#text= separator entries are not reproduced.
+
+- *Koppa and long s, revised (2026-12-04).* After the Review, =koppa= maps
+  to U+03D8 (all 11 are in Greek capitals: Kroton coin legends and a
+  vase inscription) and =longs= to U+03C3 (all 5 are in one VaseArtifact
+  note, where the encoders used long s to force medial sigma). Rerun:
+  ids 5,859 of 5,859 match; =objects.json= now has 11 U+03D8 and 5 U+03C3,
+  no U+03DF or U+017F. The comparison output below is unchanged (it
+  counts characters, not code points), so it stands for both runs.
+  GraphDB was not reloaded after this change: the Perseus graphs still
+  hold U+03DF and U+017F in these 16 places until the next reload.
+
+* Graph results (2026-12-04)
+
+- Perseus object IRIs (=/id/thing/=, template 19): 5,859 before and
+  after, identical sets. Staging subjects identical; triple counts
+  unchanged (staging 131,004; Linked Art 138,225).
+- 1,867 IRIs hashed from text changed: 142 because characters were
+  restored, 1,725 because only the old line-wrapping went away.
+- Equivalences: all Perseus IRIs in the link files (HAM 118, Met 62,
+  Getty 120) exist in the new Linked Art; in GraphDB all 300 Perseus IRIs
+  in =graph/equivalences= are typed in =graph/linkedart/Perseus=.
+- GraphDB: =staging/Perseus=, =images/Perseus= and =linkedart/Perseus=
+  dropped and reloaded from the new files. =images/Perseus= has one
+  triple fewer (541,482): the old =imageName "None"= of 1998.01.0233.
+  =linkedart/HAM= was not touched; it still holds the old Perseus image
+  Linked Art until =process/perseus-images-graph=. Rebuilt from the new
+  names, 4,754 objects match an image name (old 4,717; +37, -0).
+
+* Not done here (for Cliff)
+
+- =perseus-aa/json=, =perseus-aa/rdf=, =perseus-aa/csv= and the live
+  CollectionBuilder site: regenerate from this converter's output; the
+  site's AirTable CSVs would need their text fields replaced, keeping
+  any hand edits (they contain 2,024 non-ASCII characters of their own).
+- =data/perseus/artifacts.json= and =objects.json~= are still the old,
+  damaged copies (nothing reads them).
+
+* Comparison output
+** Non-ASCII characters per field (objects.json)
+
+| field | XML | new | old |
+|-
+| essay_text | 1140 | 1140 | 0 |
+| other_bibliography | 724 | 724 | 6 |
+| donor | 516 | 516 | 0 |
+| sources_used | 424 | 424 | 10 |
+| decoration_description | 260 | 260 | 1 |
+| collection | 231 | 231 | 0 |
+| entered_by | 208 | 208 | 0 |
+| inscriptions | 143 | 143 | 1 |
+| comparanda | 83 | 83 | 0 |
+| subject_description | 56 | 56 | 0 |
+| material_description | 44 | 44 | 2 |
+| name | 42 | 42 | 0 |
+| collection_history | 38 | 38 | 2 |
+| form_style_description | 33 | 33 | 0 |
+| commentary | 31 | 31 | 0 |
+| date_description | 19 | 19 | 2 |
+| condition_description | 18 | 18 | 0 |
+| exploration | 18 | 18 | 0 |
+| other_notes | 16 | 16 | 0 |
+| inscription | 9 | 9 | 0 |
+| painter | 9 | 9 | 0 |
+| findspot | 5 | 5 | 0 |
+| obverse_legend | 5 | 5 | 0 |
+| summary | 4 | 4 | 0 |
+| graffiti | 4 | 4 | 0 |
+| inscription_bibliography | 4 | 4 | 2 |
+| description | 4 | 4 | 0 |
+| history | 3 | 3 | 0 |
+| plan | 3 | 3 | 0 |
+| shape_description | 3 | 3 | 0 |
+| condit | 2 | 2 | 0 |
+| reverse_legend | 2 | 2 | 0 |
+| primary_citation | 2 | 2 | 0 |
+| title | 2 | 2 | 0 |
+| accession_number | 1 | 1 | 0 |
+| reverse_type | 1 | 1 | 0 |
+| technique | 1 | 1 | 0 |
+| physical | 1 | 1 | 0 |
+| shape | 1 | 1 | 1 |
+| attributed_by | 1 | 1 | 0 |
+| relief | 1 | 1 | 0 |
+| total | 4112 | 4112 | 27 |
+
+** objects.json, field by field
+
+311616 field values compared; fields with any change:
+
+| field | characters | identical | whitespace only |
+|-
+| accession_number | 1 | 5780 |  |
+| attributed_by | 1 | 1908 |  |
+| collection | 228 | 5553 |  |
+| collection_history | 27 | 5290 | 464 |
+| commentary | 22 | 1283 |  |
+| comparanda | 53 | 5527 | 201 |
+| condit | 1 | 5478 | 302 |
+| condition_description | 13 | 5768 |  |
+| context |  | 5780 | 1 |
+| date_description | 12 | 5732 | 37 |
+| decoration_description | 123 | 802 | 984 |
+| description | 2 | 76 |  |
+| dimensions |  | 5581 | 200 |
+| donor | 516 | 5265 |  |
+| entered_by | 177 | 5682 |  |
+| essay_text | 261 | 1438 | 210 |
+| exploration | 11 | 67 |  |
+| findspot | 5 | 5776 |  |
+| form_style_description | 25 | 2118 |  |
+| graffiti | 4 | 3981 | 67 |
+| history | 2 | 422 |  |
+| inscription | 10 | 2133 |  |
+| inscription_bibliography | 2 | 2141 |  |
+| inscriptions | 82 | 1595 | 232 |
+| material_description | 41 | 5708 | 32 |
+| name | 42 | 5817 |  |
+| obverse_legend | 5 | 1300 |  |
+| other_bibliography | 339 | 4990 | 530 |
+| other_notes | 12 | 5769 |  |
+| painter | 9 | 1900 |  |
+| physical | 1 | 77 |  |
+| plan | 1 | 423 |  |
+| primary_citation | 2 | 3581 | 469 |
+| relief | 1 | 1908 |  |
+| reverse_legend | 5 | 1300 |  |
+| reverse_type | 1 | 1304 |  |
+| shape_description | 3 | 1612 | 294 |
+| sources_used | 258 | 4901 | 700 |
+| subject_description | 34 | 2109 |  |
+| summary | 4 | 5411 | 444 |
+| technique | 1 | 2142 |  |
+| title | 1 | 2142 |  |
+
+Other differences: 0
+
+
+Old records equal to the XML with entities dropped (whitespace-normalized): 5859 of 5859.
+
+** objects.json, image lists
+
+Same image ids, same order: 5853 of 5859.
+
+- aa_2601 'Athens, NM 2953': 1 -> 2 images (+1, -0)
+- aa_2612 'Athens, NM 2961': 1 -> 2 images (+1, -0)
+- aa_2613 'Athens, NM 2952': 1 -> 2 images (+1, -0)
+- aa_2618 'Athens, NM 2946': 1 -> 2 images (+1, -0)
+- aa_2624 'Athens, NM 2958': 1 -> 2 images (+1, -0)
+- aa_3350 'Boston 1991.534': 0 -> 15 images (+15, -0)
+
+** Per-type files
+
+- buildings.json: {'characters': 34, 'identical': 7537}; other: 0
+- coins.json: {'characters': 570, 'identical': 33363}; other: 0
+- gems.json: {'identical': 2442}; other: 0
+- sculptures.json: {'characters': 548, 'identical': 62960}; other: 0
+- sites.json: {'characters': 61, 'identical': 1103}; other: 0
+- vases.json: {'characters': 1125, 'identical': 38400, 'whitespace only': 5167}; other: 0
+
+** images.json
+
+63119 old, 63119 new; same id set: True; same order: False.
+
+| field | characters | identical | other | whitespace only |
+|-
+| archive_number |  | 63073 |  | 46 |
+| caption | 182 | 62937 |  |  |
+| credits | 52 | 63067 |  |  |
+| name |  | 63118 | 1 |  |
+
+Other differences: 1
+
+- 1998.01.0233 name: [None, 'Athens, NM 3221'] -> 'Athens, NM 3221'
