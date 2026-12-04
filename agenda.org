@@ -831,6 +831,14 @@ entry; sample, repairs and exceptions in =docs/perseus_greek_unicode.org=.
 Waiting on Cliff's (and Giulia's) check of the sample and Claude Chat's
 Review.
 
+[2026-12-04] Cliff sent a review workbook (as a Google Sheet) to Greg,
+Charles, Alison Babeu and Lisa Cerrato: 12 questions on the conventions
+(koppa, heta, long s, underdot, digamma, Leiden marks, final sigma, high
+stop, NFC, the =!= runs, the repairs, the possible slips), the 50-span
+sample, the 35 repairs, the 14 possible slips and all 3,288 spans with
+context. Their answers decide any changes before merge. The workbook is
+generated locally (=data/reports/=, gitignored).
+
 ** TODO Normalize whitespace in text-keyed IRI hashes
 :PROPERTIES:
 :CUSTOM_ID: track-a/normalized-hash-keys
