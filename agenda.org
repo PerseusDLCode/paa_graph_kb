@@ -757,6 +757,12 @@ How to run it, on top of the steps above and the provenance note:
 - *Review.* Brief Claude Chat Review before merge: the id carry-over
   is what every Perseus IRI depends on.
 
+[2026-12-04] Claude Code: implemented on
+=feature/track-a/perseus-json-encoding= (pushed); JSON regenerated and
+Perseus graphs reloaded. Implementation section in the forum entry,
+details in =docs/perseus_json_regeneration.org=. Awaiting Claude Chat's
+Review and confirmation of the =epig-rough=, =koppa=, =longs= code points.
+
 ** TODO Assess the Perseus keywords for the graph
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-keywords
