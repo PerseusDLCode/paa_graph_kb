@@ -999,3 +999,52 @@ records).
    [[file:../agenda.org::#track-a/attribution-qualifiers][track-a/attribution-qualifiers]];
    her list matches Beazley's levels and the qualifiers template 21
    already handles for Perseus. Giulia to review its mapping table.
+
+** Track A: Beta Code Greek to Unicode in the Perseus records
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-greek-unicode
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-04
+:DISPOSITION: adopt
+:END:
+
+Greek in the original Perseus A&A records is Beta Code inside
+=<foreign lang="Greek">= (=*R*O*N*B*O*S *A*N*E*Q*E*K*E*N=,
+=OI(/DE ME A)QLOFO/ROU=). Giulia's research, search, display and any
+NLP need Unicode Greek.
+
+**** Research
+[2026-12-04] Claude Chat, from =paa-xml/original=.
+- Scope: 3,274 Greek spans in 1,159 records, about 74,000 characters.
+  By file: Vase 2,244, Coin 656, Sculpture 322, Building 50, Site 2. By
+  field: =inscriptions= 1,102, =essay_text= 796, =reverse_legend= 421,
+  =inscription= 279, =decoration_description= 268, =obverse_legend=
+  203, =graffiti= 69, then smaller. The =lang= attribute varies:
+  ="Greek"= 2,640, =Greek= (unquoted) 623, ="greek"= 6, =greek= 5; the
+  element is =foreign= or =Foreign=.
+- Two registers: epigraphic texts and legends in capitals
+  (=*R*O*N*B*O*S=), and accented lowercase quotations in the essays
+  (=SU/GGONOS A)MFOTE/RWN=). Both are Beta Code.
+- The encoders already escaped literal punctuation inside Greek: all 58
+  punctuation entities in the originals (=&lpar;= =&rpar;= =&lsqb;=
+  =&rsqb;= =&colon;= =&sol;= =&verbar;=) are inside Greek spans
+  (=lu/xn&lpar;oi&rpar;= = λύχν(οι); =&lsqb;*Eu&rsqb;rusqe/nes=;
+  =&sol;= as line divider). In Beta Code the bare characters are
+  diacritics, so conversion must run while these are still entities.
+  The current JSON has resolved them to ASCII, so convert from the XML,
+  not from the JSON.
+- Unescaped epigraphic marks also occur and are not Beta Code: =|= as a
+  line divider between words (=*S | *P*R*O*S...=), Leiden brackets and
+  parentheses (=*E*U*F*H*R*O(*U)=), =[...]= for lacunae. In Beta Code a
+  breathing on a capital follows the asterisk (=*(A=), and iota
+  subscript follows a vowel directly, so these can be told apart, but
+  only with tests built from the actual spans.
+- Three Perseus entities are already Unicode in the regenerated JSON
+  (heta U+0370, archaic koppa U+03D8, medial sigma U+03C3) and must
+  pass through unchanged; U+03C3 in particular must not be turned into
+  final sigma.
+
+**** Decision
+[2026-12-04] Cliff: convert all the Beta Code to Unicode, soon, before
+Giulia works on these texts. Task at
+[[file:../agenda.org::#track-a/perseus-greek-unicode][agenda.org]].

@@ -757,6 +757,53 @@ How to run it, on top of the steps above and the provenance note:
 - *Review.* Brief Claude Chat Review before merge: the id carry-over
   is what every Perseus IRI depends on.
 
+** TODO Convert Beta Code Greek to Unicode in the Perseus records
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-greek-unicode
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-04
+:DEPENDS: track-a/perseus-json-encoding
+:END:
+See
+[[file:docs/forum.org::#track-a/perseus-greek-unicode][docs/forum.org]]
+for the Research and Decision. Priority: next after
+=track-a/perseus-json-encoding= is merged; Giulia works on these texts.
+
+1. Do it inside the converter (=perseus_xml_to_json.py=), on the XML:
+   find every Greek =foreign= span (any case of element and =lang=
+   value, quoted or not), convert its Beta Code to Unicode *before* the
+   named entities are resolved, treating =&lpar;= =&rpar;= =&lsqb;=
+   =&rsqb;= =&colon;= =&sol;= =&verbar;= as literal punctuation; then
+   resolve entities as now. Text outside Greek spans is untouched.
+2. Use an established Beta Code converter rather than writing one, if
+   one handles Perseus/TLG conventions (capital asterisk with
+   diacritics before the letter, final sigma, iota subscript,
+   diaeresis); wrap it so the epigraphic marks in the Research
+   (spaced =|=, Leiden brackets and parentheses, =[...]=) pass through,
+   and so U+0370, U+03D8 and U+03C3 pass through unchanged. Output NFC.
+3. Tests from real spans: at least one per pattern in the Research,
+   including =lu/xn&lpar;oi&rpar;= -> λύχν(οι),
+   =&lsqb;*Eu&rsqb;rusqe/nes= -> [Εὐ]ρυσθένης, an all-capitals
+   inscription, the =&longs;&longs;= note (σσ, not σς), and a span with
+   a spaced =|=.
+4. Report: spans converted, any span that fails or still contains ASCII
+   letters afterwards (listed), and a random sample of 50 spans as
+   before/after pairs for Cliff and Giulia to check by eye.
+5. Decide, and record, whether the converted text replaces the Beta
+   Code in the JSON or sits beside it; the default is to replace,
+   since the XML keeps the Beta Code. Keep the =foreign= markup and
+   normalize =lang= only if that is free; the P5 =xml:lang= migration
+   is out of scope.
+6. Regenerate Perseus staging and Linked Art and reload the Perseus
+   graphs as before; check object IRIs are unchanged.
+
+Review-gated: Claude Chat Review before merge, plus Cliff's (and if
+possible Giulia's) check of the sample.
+
+Completion criterion: no Beta Code left in Greek spans (or every
+exception listed and explained); tests pass; sample checked by Cliff;
+graphs reloaded with IRIs unchanged.
+
 ** TODO Assess the Perseus keywords for the graph
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-keywords
