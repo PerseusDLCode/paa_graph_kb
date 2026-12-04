@@ -131,6 +131,9 @@ perseus-greek-review:
 	$(PYTHON) -m paa_graph_kb.utils.perseus_greek_review \
 		--xml-dir $(PERSEUS_XML_DIR) \
 		--out $(DATA_DIR)/reports/perseus_greek_review.xlsx
+	$(PYTHON) -m paa_graph_kb.utils.perseus_greek_review \
+		--xml-dir $(PERSEUS_XML_DIR) --psi-only \
+		--out $(DATA_DIR)/reports/perseus_greek_review_psi.xlsx
 
 # Perseus Staging
 perseus-staging-objects: $(PERSEUS_OBJECTS_JSON)

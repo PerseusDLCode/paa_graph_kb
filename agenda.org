@@ -841,6 +841,14 @@ generated locally (=data/reports/=, gitignored); rebuild it after any
 change with =make perseus-greek-review PERSEUS_XML_DIR=...=
 (=src/paa_graph_kb/utils/perseus_greek_review.py=).
 
+[2026-12-04] Claude Chat's Review in the forum entry: adopt, pending the
+reviewers. Psi-or-upsilon list added to the report and workbook
+(=make perseus-greek-review= also writes the sheet on its own,
+=data/reports/perseus_greek_review_psi.xlsx=, to add to the Google
+Sheet). Before merge: Cliff's decisions on Review findings 1 (Y for
+upsilon) and 3 (lowercase letters in capitals), the agreed per-span
+repairs added, the workbook rebuilt.
+
 ** TODO Normalize whitespace in text-keyed IRI hashes
 :PROPERTIES:
 :CUSTOM_ID: track-a/normalized-hash-keys

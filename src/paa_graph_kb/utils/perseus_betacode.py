@@ -31,6 +31,7 @@ Output is NFC. Converted spans get a normalized ``<foreign lang="Greek">``.
 from __future__ import annotations
 
 import argparse
+import html
 import random
 import re
 import unicodedata
@@ -38,6 +39,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from beta_code import beta_code_to_greek  # type: ignore[import-untyped]
+
+from paa_graph_kb.utils.perseus_entities import resolve_entities
 
 GREEK_SPAN = re.compile(
     r"&lt;foreign\s+lang\s*=\s*(?:&quot;)*\s*(?:greek|gr)\s*(?:&quot;)*\s*&gt;"
@@ -133,6 +136,30 @@ def to_unicode(beta: str) -> str:
     return re.sub(r"[-]", lambda m: saved[ord(m.group(0)) - _PUA], greek)
 
 
+def final_text(greek: str) -> str:
+    """
+    A converted span as the JSON holds it: entities in the raw XML resolved,
+    the escaped P4 markup unescaped (as parsing does), then the entities
+    inside that markup resolved.
+    """
+    return resolve_entities(html.unescape(resolve_entities(greek)))
+
+
+def psi_words(text: str, width: int = 12) -> list[str]:
+    """
+    The words with psi in a span, for checking Y typed for upsilon.
+
+    Inscriptions without word division are cut to ``width`` characters
+    either side of the psi.
+    """
+    words = []
+    for word in text.split():
+        for m in re.finditer("[Ψψ]", word):
+            start, end = max(0, m.start() - width), m.end() + width
+            words.append(("…" if start else "") + word[start:end] + ("…" if end < len(word) else ""))
+    return words
+
+
 def convert_greek_spans(raw: str) -> str:
     """Convert every Greek span in a raw Perseus XML document."""
     return GREEK_SPAN.sub(lambda m: OPEN_TAG + to_unicode(m.group(1)) + CLOSE_TAG, raw)
@@ -146,6 +173,11 @@ class Span:
     file: str
     beta: str
     greek: str
+
+    @property
+    def text(self) -> str:
+        """The converted span as the JSON holds it."""
+        return final_text(self.greek)
 
     @property
     def repaired(self) -> bool:
@@ -179,7 +211,7 @@ def collect(xml_dir: Path) -> list[Span]:
 def report(spans: list[Span], sample: int, seed: int) -> str:
     def row(s: Span) -> str:
         cell = lambda t: t.replace("|", "\\vert{}")  # noqa: E731
-        return f"| {s.file} | ={cell(s.beta)}= | {cell(s.greek)} |"
+        return f"| {s.file} | ={cell(s.beta)}= | {cell(s.text)} |"
 
     by_file: dict[str, int] = {}
     for s in spans:
@@ -194,6 +226,11 @@ def report(spans: list[Span], sample: int, seed: int) -> str:
     ):
         lines += ["", f"* {title} ({len(chosen)})", "", "| file | Beta Code | Unicode |", "|-"]
         lines += [row(s) for s in chosen]
+    psi = [(s, w) for s in spans for w in psi_words(s.text)]
+    lines += ["", f"* Psi or upsilon? ({len({id(s) for s, _ in psi})} spans, {len(psi)} occurrences)", "",
+              "Y is psi in Beta Code, but the encoders sometimes typed Y for upsilon.", "",
+              "| file | word | Beta Code |", "|-"]
+    lines += [f"| {s.file} | {w} | ={s.beta.replace('|', chr(92) + 'vert{}')}= |" for s, w in psi]
     return "\n".join(lines) + "\n"
 
 

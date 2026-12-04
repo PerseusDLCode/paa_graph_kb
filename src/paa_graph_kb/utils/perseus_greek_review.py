@@ -30,6 +30,7 @@ from paa_graph_kb.utils.perseus_betacode import (
     GREEK_SPAN,
     collect,
     convert_greek_spans,
+    psi_words,
     repair,
     to_unicode,
 )
@@ -200,10 +201,32 @@ def _span_row(i: int, r: dict[str, Any], extra: tuple[str, ...] = ()) -> list[An
     return [i, r["id"], r["name"], r["field"], r["beta"], *extra, r["unicode"], r["context"]]
 
 
+def _psi_sheet(wb: Any, title: str, psi: list[tuple[dict[str, Any], str]]) -> None:
+    _table(wb.create_sheet(title),
+           ["#", "Object", "Object name", "Field", "Word with Ψ", "Beta Code (as encoded)",
+            "In context (⟦converted span⟧)", "Psi or upsilon?", "Correction / comment"],
+           [5, 11, 24, 16, 26, 38, 60, 14, 40],
+           [[i, r["id"], r["name"], r["field"], w, r["beta"], r["context"], None, None]
+            for i, (r, w) in enumerate(psi, start=1)],
+           inputs=(8, 9), greek=(5,), choices="Psi,Upsilon,Other,Unsure")
+
+
+def build_psi_only(all_rows: list[dict[str, Any]], out: Path) -> None:
+    """Just the psi sheet, to add to a workbook already sent."""
+    psi = [(r, w) for r in all_rows for w in psi_words(r["unicode"])]
+    wb = Workbook()
+    _psi_sheet(wb, f"Psi or upsilon ({len(psi)})", psi)
+    wb.remove(wb.active)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    wb.save(out)
+    print(f"✅ {out}: {len(psi)} words with psi")
+
+
 def build(all_rows: list[dict[str, Any]], out: Path) -> None:
     sample = random.Random(SEED).sample(all_rows, min(SAMPLE, len(all_rows)))
     repaired = [r for r in all_rows if r["span"].repaired]
     slips = [r for r in all_rows if r["span"].mixed_case]
+    psi = [(r, w) for r in all_rows for w in psi_words(r["unicode"])]
     conventions = [
         (q.format(n_repaired=len(repaired), n_slips=len(slips)), b, u) for q, b, u in CONVENTIONS
     ]
@@ -212,6 +235,7 @@ def build(all_rows: list[dict[str, Any]], out: Path) -> None:
         "sample": f"Sample ({len(sample)})",
         "repairs": f"Repairs ({len(repaired)})",
         "slips": f"Possible slips ({len(slips)})",
+        "psi": f"Psi or upsilon ({len(psi)})",
     }
 
     wb = Workbook()
@@ -238,6 +262,7 @@ def build(all_rows: list[dict[str, Any]], out: Path) -> None:
            _SPAN_HEAD + ["What should it be?", "Comment"], _SPAN_WIDTHS + [30, 40],
            [_span_row(i, r) + [None, None] for i, r in enumerate(slips, start=1)],
            inputs=(8, 9), greek=(6,))
+    _psi_sheet(wb, tabs["psi"], psi)
     _table(wb.create_sheet("All spans"),
            _SPAN_HEAD + ["Comment"], _SPAN_WIDTHS + [40],
            [_span_row(i, r) + [None] for i, r in enumerate(all_rows, start=1)],
@@ -266,6 +291,9 @@ def build(all_rows: list[dict[str, Any]], out: Path) -> None:
          "Passages with encoder slips that were corrected automatically before conversion."),
         (tabs["slips"],
          "Passages with a lowercase letter inside a word in capitals, left as encoded."),
+        (tabs["psi"],
+         "Every word with Ψ. In Beta Code Y is psi, but the encoders sometimes typed Y for "
+         "upsilon (ΔΙΟΝΨΣΟΣ). Which is meant?"),
         ("All spans",
          "Every converted passage, for searching or for spotting problems we missed (use the "
          "filter)."),
@@ -285,7 +313,8 @@ def build(all_rows: list[dict[str, Any]], out: Path) -> None:
         readme.append(list(line))
     progress_row = readme.max_row
     for key, col, n in [("conventions", "E", len(conventions)), ("sample", "H", len(sample)),
-                        ("repairs", "I", len(repaired)), ("slips", "H", len(slips))]:
+                        ("repairs", "I", len(repaired)), ("slips", "H", len(slips)),
+                        ("psi", "H", len(psi))]:
         name = tabs[key]
         readme.append([name, f"=COUNTA('{name}'!{col}2:{col}{n + 1})&\" of {n} answered\""])
     for row in readme.iter_rows():
@@ -307,8 +336,10 @@ def main() -> None:
     parser.add_argument("--xml-dir", type=Path, required=True,
                         help="original/ in a clone of PerseusDLCode/paa-xml")
     parser.add_argument("--out", type=Path, required=True, help="The .xlsx to write")
+    parser.add_argument("--psi-only", action="store_true",
+                        help="Write only the psi sheet (to add to a workbook already sent)")
     args = parser.parse_args()
-    build(rows(args.xml_dir), args.out)
+    (build_psi_only if args.psi_only else build)(rows(args.xml_dir), args.out)
 
 
 if __name__ == "__main__":

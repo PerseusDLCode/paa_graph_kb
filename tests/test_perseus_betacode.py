@@ -8,7 +8,13 @@ import unicodedata
 
 import pytest
 
-from paa_graph_kb.utils.perseus_betacode import convert_greek_spans, repair, to_unicode
+from paa_graph_kb.utils.perseus_betacode import (
+    convert_greek_spans,
+    final_text,
+    psi_words,
+    repair,
+    to_unicode,
+)
 from paa_graph_kb.utils.perseus_entities import resolve_entities
 
 
@@ -97,3 +103,15 @@ def test_spans_found_in_any_spelling_and_tag_normalized() -> None:
 def test_span_never_crosses_a_real_element() -> None:
     raw = "<a>&lt;foreign lang=Greek&gt;*E*N</a><b>x&lt;/foreign&gt;</b>"
     assert convert_greek_spans(raw) == raw
+
+
+def test_final_text_is_what_the_json_holds() -> None:
+    # The report showed ΚΑΛΙ&koppa;ΟΜΕ before this (Claude Chat's Review, finding 2a).
+    assert final_text(to_unicode("*K*A*L*I*&koppa;*O*M*E[...]")) == "ΚΑΛΙϘΟΜΕ[...]"
+    assert final_text(to_unicode("*E*U*Q*H&lt;lb&gt;*N*I*A")) == "ΕΥΘΗ<lb>ΝΙΑ"
+
+
+def test_psi_words() -> None:
+    assert psi_words("ΔΙΟΝΨΣΟΣ ΚΑΙ χέρνιψ") == ["ΔΙΟΝΨΣΟΣ", "χέρνιψ"]
+    # unbroken inscriptions are cut around each psi
+    assert psi_words("ΑΓΑΘΟΚΛΕΙΑΝΘΨΓΑΤΕΡΑΔΑΜΑΤΡΙ", width=3) == ["…ΑΝΘΨΓΑΤ…"]

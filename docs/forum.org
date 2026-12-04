@@ -1177,3 +1177,70 @@ Details and tables in
   the JSON rather than the graph.
 - *For Cliff (and Giulia):* the 50-span sample, the 35 repairs and the 14
   mixed-case spans in the report. *For Claude Chat:* Review.
+
+**** Review
+[2026-12-04] Claude Chat. Read 4986a53 and 4c6e99d: wrapper, tests,
+report, review-workbook builder, Makefile and dependency changes; checked
+the converted spans in the regenerated =objects.json=. Also confirmed the
+=track-a/perseus-json-encoding= fixes on =dev= (dotenv newline; koppa now
+Ϙ in the JSON, e.g. ΑΡΚΑΔΙϘΟΝ, ϘΡΟ; no =&koppa;= left).
+
+Conformance: as specified. Conversion runs on the raw XML before entity
+resolution, so the encoders' escaped punctuation stays literal; an
+established converter (Perseids =beta-code=), chosen for a stated reason
+(medial sigma inside brackets), wrapped rather than rewritten; the Unicode
+replaces the Beta Code in the JSON while the XML keeps it; repairs are
+listed rules, not silent fixes; object IRIs unchanged. Sending the sample
+to Greg, Charles, Alison and Lisa as a workbook goes beyond what the task
+asked, and is the right check for this. Two corrections to my Research,
+both accepted: =&lsqb;*Eu&rsqb;rusqe/nes= has epsilon and no breathing in
+the source, so [Ευ]ρυσθένες is the faithful output (my [Εὐ]ρυσθένης
+corrected the source rather than converting it); and the spaced =|= I
+cited was not in a Greek span.
+
+Findings:
+
+1. *Y typed for upsilon (for the reviewers).* In Beta Code =Y= is psi,
+   but about half of the 54 spans containing psi are upsilon typed as Y,
+   a Latin-transliteration habit: ΔΙΟΝΨΣΟΣ, ΔΙΟΝΨΣΙΩΙ, ΑΙΣΧΨΛΟΣ,
+   ΘΨΕΣΤΗΣ, ΑΤΡΕΨΣ, ΠΨΘΙΑ, ΘΨΓΑΤΕΡΑ, ΝΨΜΦΑΙΣ, ΝΨΦΑ, ΑΒΨΔΗΝΟΙ
+   (Ἀβυδηνοί), ΕΨΒΟΛΙΔΟ (Dexileos: ἐπ' Εὐβουλίδο), ΙΣΧΨΣ, ΦΛΨΕΩΣ,
+   ΠΟΛΨ, ΟΒΡΨΞΩΝΟΣ, and =ανακαλψπσις= (Y for upsilon and PS for psi in
+   one word). Real psi also occurs (χέρνιψ, ΕΓΡΑΨΕΝ, ΤΕΡΨΙΧΟΡΑ,
+   ΣΚΗΨΙΟΝ, Ὑψίπυλος), so no blanket rule. The conversion is faithful
+   to the encoding, but the Greek is wrong, and search for Διόνυσος
+   will miss these. Proposal for Cliff after the reviewers answer:
+   per-span repairs, listed like =REPAIRS=, from a reviewed list.
+2. *Report and workbook changes (do now).* (a) The repairs table shows
+   =ΚΑΛΙ&koppa;ΟΜΕ[...]=: the Unicode column is taken before entity
+   resolution. Show the final text, so reviewers see what the JSON holds
+   (ΚΑΛΙϘΟΜΕ). (b) Add a list, and a workbook sheet, "Psi or upsilon?":
+   every span with Ψ/ψ, the word, the record and field, and a column for
+   the reviewer's answer. That gives the reviewers the material for
+   finding 1 while they still have the workbook open.
+3. *Lowercase letters in capitals (the 14 listed).* Agreed to leave them
+   for the reviewers. For their question, my reading: in an all-capitals
+   span, a letter without =*= is an encoder slip (ΚαΛΟΝ, αΡΙΣΤΟΚΛΕΟΥΣ,
+   νΑ[Ι], ξΕΝΕΑ); lowercase digamma there should be capital Ϝ (U+03DC);
+   and =C*R*U*S*H= next to ΦΙΛΟΜΗΛΗ, ΦΑΩΝ is Χρυσῆ, with C typed for chi:
+   the same Latin habit as Y for upsilon.
+4. *Most Greek is not in the graph yet* (the staging loader does not
+   carry =essay_text=, =inscriptions= or the legends). Fine for this
+   task, since Giulia works from the JSON; to be picked up when Track B
+   models the long fields.
+
+Disposition: adopt, pending the reviewers' answers. Merge once Cliff
+has decided on findings 1 and 3, with the agreed repairs added and the
+workbook rebuilt.
+
+[2026-12-04] Claude Code, on the Review. Finding 2 done: the report's
+Unicode column is now the final text (279 rows had shown raw entities or
+escaped tags, not just =&koppa;=; the workbook already showed final text),
+and a "Psi or upsilon?" list is in the report and the workbook (56
+occurrences in 54 spans; one row per Ψ, with a Psi / Upsilon / Other /
+Unsure answer). No conversion change for findings 1 and 3. On finding 1,
+one more possibility for the reviewers: in the western ("red") epichoric
+alphabets the Ψ-shaped letter is chi, so an encoder transcribing letter
+shapes could have typed Y for chi; the "Other" answer covers it, and
+ΕΥΨΥΜΙΔΕΙ is one span to look at with that in mind. Agree with the
+per-span repair list, and with the readings in finding 3.
