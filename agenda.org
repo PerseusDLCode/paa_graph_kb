@@ -804,6 +804,49 @@ Completion criterion: no Beta Code left in Greek spans (or every
 exception listed and explained); tests pass; sample checked by Cliff;
 graphs reloaded with IRIs unchanged.
 
+** TODO Normalize whitespace in text-keyed IRI hashes
+:PROPERTIES:
+:CUSTOM_ID: track-a/normalized-hash-keys
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-04
+:END:
+=.claude/guidelines.org= says deterministic IRIs hash "normalized
+literal text, for notes/appellations". The templates do not normalize:
+every text-keyed hash is =SHA256(... LCASE(STR(?x)))=, about 30 of them
+across templates 01, 02, 04, 06, 08, 09, 11, 12, 14, 17, 19-22, 24 and
+26-28. Re-wrapping the source changed 1,725 Perseus IRIs on 2026-12-04
+(Review of =track-a/perseus-json-encoding=, finding 5), and for type
+keys (shape, ware, technique, role, culture, Met person names) a stray
+double space would split one type into two. URI-scheme change, so
+review-gated.
+
+1. Inventory every =SHA256= in the templates whose input includes a
+   literal (not an id or URL); list them in the forum Implementation
+   note, with which are types, which notes or names.
+2. Use one normalization for all of them: lowercase, whitespace runs
+   collapsed to one space, trimmed. In SPARQL, e.g.
+   =REPLACE(REPLACE(LCASE(STR(?x)), "\\s+", " "), "^ | $", "")=; keep
+   the exact expression identical everywhere. Labels and text content
+   keep the source text: only the hash key is normalized.
+3. A test that reads every template and fails if a literal-keyed
+   =SHA256= does not use that expression, and unit tests for the
+   expression (newlines, tabs, leading and trailing space).
+4. Unicode normalization: SPARQL has none, so check that staging emits
+   NFC (the Perseus converter does; check the HAM and Met staging) and
+   record the result.
+5. Regenerate and reload Perseus and Met; report how many IRIs change
+   per graph and confirm object IRIs (=/id/thing/=) do not. HAM: leave
+   to =process/rebuild-ham-graph=, which rebuilds it anyway; note there
+   that it must use the normalized templates.
+
+Order: after =track-a/perseus-greek-unicode= (which also regenerates
+Perseus), and before =track-a/attribution-qualifiers=, which builds on
+the Met person IRIs this changes.
+
+Completion criterion: one normalization used by every literal-keyed
+hash, enforced by a test; Perseus and Met reloaded with object IRIs
+unchanged; Claude Chat Review recorded.
+
 ** TODO Assess the Perseus keywords for the graph
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-keywords
