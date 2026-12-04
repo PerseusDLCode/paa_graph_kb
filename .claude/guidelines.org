@@ -13,13 +13,12 @@ across sessions and tracks.
 
 * Programming
 
-- Python, targeting >=3.12 per =pyproject.toml=; use a current stable
-  release rather than an older one absent a stated reason.
 - Dependency management is =pdm=. Add/remove dependencies with =pdm
   add=/=pdm remove= so =pyproject.toml= and =pdm.lock= update together —
   don't hand-edit the dependency list.
-- Lint with =ruff=, type-check with =mypy=, both already configured in
-  =pyproject.toml= (=pdm run lint=, =pdm run typecheck=).
+- Before committing code, run =pdm run lint= (=ruff check=) and
+  =pdm run typecheck= (=mypy src=), and fix what they report in the code
+  you touched. Nothing else enforces this: there is no hook or CI.
 - Use a feature branch per task
   (=feature/CUSTOM_ID-short-description=); never commit
   implementation work directly to =main=. Full convention, including

@@ -4,7 +4,7 @@ Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-s
 
 ## Project Coordination
 
-@.claude/collaboration-protocol.org
+@.claude/protocol-essentials.org
 @.claude/guidelines.org
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.

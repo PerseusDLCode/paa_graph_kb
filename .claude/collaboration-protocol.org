@@ -13,6 +13,11 @@ with two changes: a second human participant, and two parallel
 workstreams (Track A, museum harvesting; Track B, commentary
 annotation) sharing one coordination pair rather than one thread.
 
+=.claude/protocol-essentials.org= is the summary of this protocol that
+=CLAUDE.md= loads into every Claude Code session. When this file changes,
+update the summary in the same commit if the change affects it; where the
+two differ, this file wins.
+
 ** Participants and Roles
 
 - Cliff :: Project lead and decision-maker. Reviews proposals, sets
