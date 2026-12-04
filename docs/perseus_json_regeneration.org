@@ -10,13 +10,13 @@ entities: =src/paa_graph_kb/utils/perseus_entities.py=; this comparison:
 * How to run
 
 #+begin_example
-make perseus-json PERSEUS_XML_DIR=/path/to/paa-xml/original \
+make perseus-json PERSEUS_XML_DIR=/path/to/paa_xml/original \
                   PERSEUS_OLD_OBJECTS=/path/to/old/objects.json   # optional id check
 python -m paa_graph_kb.utils.perseus_json_compare \
-    --xml-dir /path/to/paa-xml/original --old-dir OLD --new-dir data/perseus
+    --xml-dir /path/to/paa_xml/original --old-dir OLD --new-dir data/perseus
 #+end_example
 
-Source: =original/= of https://github.com/PerseusDLCode/paa-xml at bdce67e.
+Source: =original/= of https://github.com/PerseusDLCode/paa_xml at bdce67e.
 The old JSON, staging and Linked Art are kept (locally, gitignored) in
 =data/backup/perseus-before-encoding-fix-2026-12-03/=.
 
