@@ -4,6 +4,9 @@ The rules every Claude Code session needs. The full protocol is
 =.claude/collaboration-protocol.org=: *read it before editing
 =agenda.org= or =docs/forum.org=, or before applying an =inbox/= file.*
 
+This file summarizes =.claude/collaboration-protocol.org=. Where they
+differ, the full protocol wins; change both together.
+
 - *Cliff decides.* Claude Chat and Giulia propose, Claude Code
   implements, Cliff approves. Giulia may settle small Track-A-local
   questions; anything touching shared infrastructure (GraphDB schema,

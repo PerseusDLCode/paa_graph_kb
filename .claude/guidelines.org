@@ -16,6 +16,9 @@ across sessions and tracks.
 - Dependency management is =pdm=. Add/remove dependencies with =pdm
   add=/=pdm remove= so =pyproject.toml= and =pdm.lock= update together —
   don't hand-edit the dependency list.
+- Before committing code, run =pdm run lint= (=ruff check=) and
+  =pdm run typecheck= (=mypy src=), and fix what they report in the code
+  you touched. Nothing else enforces this: there is no hook or CI.
 - Use a feature branch per task
   (=feature/CUSTOM_ID-short-description=); never commit
   implementation work directly to =main=. Full convention, including
