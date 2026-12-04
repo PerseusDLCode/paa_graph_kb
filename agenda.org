@@ -253,6 +253,11 @@ remote (=git remote set-url origin
 https://github.com/PerseusDLCode/paa-xml.git=), and check Giulia's
 read access.
 
+[2026-12-04] Renamed on GitHub to =PerseusDLCode/paa_xml= (new naming
+convention); the old names redirect. References in this repository
+updated on =feature/process/paa-xml-rename=. The remote to set is now
+=https://github.com/PerseusDLCode/paa_xml.git=.
+
 Completion criterion: =xml= transferred (done); every other repository
 moved, archived or explicitly left, with the outcome noted here.
 
