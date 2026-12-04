@@ -1,0 +1,24 @@
+#+TITLE: Collaboration protocol: essentials loaded every session
+
+The rules every Claude Code session needs. The full protocol is
+=.claude/collaboration-protocol.org=: *read it before editing
+=agenda.org= or =docs/forum.org=, or before applying an =inbox/= file.*
+
+- *Cliff decides.* Claude Chat and Giulia propose, Claude Code
+  implements, Cliff approves. Giulia may settle small Track-A-local
+  questions; anything touching shared infrastructure (GraphDB schema,
+  CIDOC-CRM/Linked Art templates, AAT reconciliation, the URI scheme)
+  goes through Cliff and is review-gated (Claude Chat Review before merge).
+- *Two files.* =docs/forum.org= is deliberation: why, decisions, no
+  implementation detail (pointers to code or =docs/= reports instead).
+  =agenda.org= (repo root) is tasks, each with a completion criterion.
+  Link them by =CUSTOM_ID= (=track-a/=, =track-b/=, =process/=).
+- *Inbox first.* At the start of every session, before other work,
+  check =inbox/= and apply each handoff file as the protocol says.
+- *Git.* Implementation on =feature/CUSTOM_ID-short-description=, never
+  on =main=/=dev=; check =git branch -a= first. Coordination-file edits
+  go to =dev=, except that a task's DONE-marking and Analysis go on the
+  same branch as its implementation and merge with it.
+- *Hygiene.* Sync before editing coordination files; stay additive (new
+  headings, dated notes), never rewrite another participant's text;
+  push coordination-file commits on =dev= promptly.
