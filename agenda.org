@@ -657,7 +657,8 @@ is not part of this task. Review-gated.
 Completion criterion: shapes and check merged after Review, with a
 violations report per source in =docs/= and a pointer in the forum.
 
-** TODO Regenerate Perseus JSON from the original XML
+** DONE Regenerate Perseus JSON from the original XML
+CLOSED: [2026-12-04 Fri]
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-json-encoding
 :ASSIGNEES: Claude Code
@@ -770,6 +771,10 @@ rerun (counts unchanged; see the report). GraphDB Perseus graphs not
 reloaded for these 16 characters: Cliff's call whether to reload before
 merge or leave it to =track-a/perseus-greek-unicode=, which reloads them
 anyway. Merge is Cliff's call.
+
+[2026-12-04] Merged to =dev= (593f6ea) at Cliff's request. GraphDB
+not reloaded for the koppa/longs change; =track-a/perseus-greek-unicode=
+reloads the Perseus graphs.
 
 ** TODO Convert Beta Code Greek to Unicode in the Perseus records
 :PROPERTIES:
