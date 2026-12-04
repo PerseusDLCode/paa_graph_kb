@@ -12,7 +12,9 @@ export
 	getty-bundle \
 	graphdb-load-perseus-staging graphdb-load-perseus-linkedart graphdb-load-links \
 	graphdb-load-getty \
-	graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-all graphdb-guard
+	graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-all graphdb-guard \
+	met-staging met-entity-resolution equivalences ontology \
+	graphdb-load graphdb-load-met graphdb-check
 
 # Configuration
 PYTHON := python
@@ -51,9 +53,21 @@ PERSEUS_IMAGES_LINKEDART := $(LINKEDART_DIR)/perseus_images_linkedart.ttl
 GETTY_OBJECTS_DIR := $(DATA_DIR)/getty/objects
 GETTY_BUNDLE := $(STAGING_DIR)/getty_bundle.json
 
+# Met data files
+MET_STAGING := $(STAGING_DIR)/met_staging.ttl
+MET_LINKEDART := $(LINKEDART_DIR)/met_linkedart.ttl
+
 # Reconciliation Links
 PERSEUS_HAM_LINKS := $(RECONCILIATION_DIR)/perseus_ham_links.ttl
 PERSEUS_GETTY_LINKS := $(RECONCILIATION_DIR)/perseus_getty_links.ttl
+PERSEUS_MET_LINKS := $(RECONCILIATION_DIR)/perseus_met_links.ttl
+EQUIVALENCES := $(RECONCILIATION_DIR)/equivalences.ttl
+
+# The ontology graph's one file (CIDOC-CRM and companions, merged)
+ONTOLOGY_TTL := $(DATA_DIR)/ontology/cidoc_crm.ttl
+
+# GraphDB loads: every graph through the loader, by its name in graphs.toml
+LOADER := $(PYTHON) -m paa_graph_kb.graphdb.loader
 
 # Legacy aliases for backwards compatibility
 STAGING_FILE := $(HAM_STAGING)
@@ -80,21 +94,27 @@ help:
 	@echo "  make linkedart-local     - Transform all staging to Linked Art (rdflib)"
 	@echo "  make entity-resolution   - Generate Perseus-HAM links"
 	@echo "  make getty-bundle        - Bundle cached Getty JSON-LDs into single file"
+	@echo "  make met-staging         - Stage the Met API cache"
+	@echo "  make equivalences        - Merge the Perseus-HAM, -Getty and -Met links into one file"
+	@echo "  make ontology            - Merge CIDOC-CRM and companions into one file"
 	@echo ""
-	@echo "GraphDB Loading:"
+	@echo "GraphDB Loading (each replaces a graph with its file; see src/paa_graph_kb/graphdb/graphs.toml):"
+	@echo "  make graphdb-load GRAPHS=\"a b\"     - Load graphs by name (python -m paa_graph_kb.graphdb.manifest list)"
+	@echo "  make graphdb-check GRAPHS=\"a b\"    - Run the pre-load checks only"
 	@echo "  make graphdb-load-ontology           - Load CIDOC-CRM ontology"
 	@echo "  make graphdb-load-ham-staging        - Load HAM staging"
-	@echo "  make graphdb-run-constructs          - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
-	@echo "  make graphdb-load-perseus-staging    - Load Perseus staging"
+	@echo "  make graphdb-load-perseus-staging    - Load Perseus staging (objects and images)"
 	@echo "  make graphdb-load-perseus-linkedart  - Load Perseus Linked Art"
+	@echo "  make graphdb-load-met                - Load Met staging and Linked Art"
 	@echo "  make graphdb-load-getty              - Load Getty Linked Art (JSON-LD)"
-	@echo "  make graphdb-load-links              - Load all reconciliation links"
+	@echo "  make graphdb-load-links              - Load the equivalences graph"
+	@echo "  make graphdb-run-constructs          - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
 	@echo ""
 	@echo "Complete Workflows:"
 	@echo "  make graphdb-ham-all                 - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
 	@echo "  make graphdb-perseus-all             - Load Perseus data"
 	@echo "  make graphdb-getty-all               - Load Getty data"
-	@echo "  make graphdb-all                     - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
+	@echo "  make graphdb-all                     - Load every graph not locked in graphs.toml"
 
 setup:
 	@echo "Installing paa_graph_kb package..."
@@ -148,6 +168,39 @@ $(GETTY_BUNDLE):
 		--input-dir $(GETTY_OBJECTS_DIR) \
 		--output $(GETTY_BUNDLE)
 
+# Met: staging from the API cache (MET_OBJ_DIR), Linked Art from staging
+met-staging: $(MET_STAGING)
+$(MET_STAGING):
+	@mkdir -p $(STAGING_DIR)
+	$(PYTHON) -m paa_graph_kb.utils.met_staging_from_cache --out $(MET_STAGING)
+
+$(MET_LINKEDART): $(MET_STAGING)
+	@mkdir -p $(LINKEDART_DIR)
+	$(PYTHON) -m paa_graph_kb.run_constructs \
+		--staging $(MET_STAGING) \
+		--templates $(TEMPLATES_DIR) \
+		--out $(MET_LINKEDART)
+
+# Entity Resolution (Perseus <-> Met)
+met-entity-resolution: $(PERSEUS_MET_LINKS)
+$(PERSEUS_MET_LINKS): $(PERSEUS_OBJECTS_TTL) $(MET_STAGING)
+	@mkdir -p $(RECONCILIATION_DIR)
+	$(PYTHON) -m paa_graph_kb.utils.met_entity_resolution \
+		--perseus-staging $(PERSEUS_OBJECTS_TTL) \
+		--met-staging $(MET_STAGING) \
+		--out $(PERSEUS_MET_LINKS) \
+		--unmatched $(RECONCILIATION_DIR)/perseus_met_unmatched.txt
+
+# The equivalences graph's one file: every links file, merged
+equivalences: $(EQUIVALENCES)
+$(EQUIVALENCES): $(PERSEUS_HAM_LINKS) $(PERSEUS_GETTY_LINKS) $(PERSEUS_MET_LINKS)
+	$(PYTHON) -m paa_graph_kb.utils.merge_rdf --out $@ $^
+
+# The ontology graph's one file
+ontology: $(ONTOLOGY_TTL)
+$(ONTOLOGY_TTL): $(CIDOC_CRM_FILE) $(CIDOC_CRM_PC_FILE) $(CIDOC_CRM_SUPP_FILE)
+	$(PYTHON) -m paa_graph_kb.utils.merge_rdf --out $@ $^
+
 # Entity Resolution (Perseus <-> HAM)
 entity-resolution: $(PERSEUS_HAM_LINKS)
 $(PERSEUS_HAM_LINKS): $(PERSEUS_OBJECTS_TTL) $(HAM_STAGING)
@@ -174,29 +227,27 @@ $(PERSEUS_LINKEDART): $(PERSEUS_OBJECTS_TTL)
 		--templates $(TEMPLATES_DIR) \
 		--out $(PERSEUS_LINKEDART)
 
-# GraphDB: Load Ontology
-graphdb-load-ontology: $(GRAPHDB_ENV)
-	@bash -c 'source $(GRAPHDB_ENV) && \
-		curl -s -f -X POST "$$GRAPHDB_BASE/repositories/$$REPOSITORY/statements?context=%3Chttp://www.cidoc-crm.org/cidoc-crm/%3E" \
-		-H "Content-Type: application/rdf+xml" \
-		--data-binary "@$(CIDOC_CRM_FILE)" && echo "✅ Main ontology loaded"'
-	@bash -c 'source $(GRAPHDB_ENV) && \
-		curl -s -f -X POST "$$GRAPHDB_BASE/repositories/$$REPOSITORY/statements?context=%3Chttp://www.cidoc-crm.org/cidoc-crm/%3E" \
-		-H "Content-Type: application/rdf+xml" \
-		--data-binary "@$(CIDOC_CRM_PC_FILE)" && echo "✅ Property Classes loaded"'
-	@bash -c 'source $(GRAPHDB_ENV) && \
-		curl -s -f -X POST "$$GRAPHDB_BASE/repositories/$$REPOSITORY/statements?context=%3Chttp://www.cidoc-crm.org/cidoc-crm/%3E" \
-		-H "Content-Type: application/rdf+xml" \
-		--data-binary "@$(CIDOC_CRM_SUPP_FILE)" && echo "✅ Supplement loaded"'
+# GraphDB: every load goes through the loader (src/paa_graph_kb/graphdb/loader.py),
+# which checks the file, replaces the graph (never appends), verifies the count
+# and logs the load. Graph names and files: src/paa_graph_kb/graphdb/graphs.toml.
+graphdb-load: $(GRAPHDB_ENV)
+	@test -n "$(GRAPHS)" || { echo "❌ Set GRAPHS to graph names from graphs.toml" >&2; exit 1; }
+	$(LOADER) load $(GRAPHS)
 
-# GraphDB: Load HAM
+graphdb-check:
+	@test -n "$(GRAPHS)" || { echo "❌ Set GRAPHS to graph names from graphs.toml" >&2; exit 1; }
+	$(LOADER) check $(GRAPHS)
+
+graphdb-load-ontology: $(ONTOLOGY_TTL) $(GRAPHDB_ENV)
+	$(LOADER) load ontology
+
 graphdb-load-ham-staging: $(HAM_STAGING) $(GRAPHDB_ENV)
-	@bash src/paa_graph_kb/graphdb/load_staging.sh $(HAM_STAGING)
+	$(LOADER) load ham-staging
 
 # Guard (agenda: process/graphdb-guard-unsafe-targets). Listed first among the prerequisites below so it
 # stops make before anything else runs; remove it when process/rebuild-ham-graph lands.
 graphdb-guard:
-	@echo "❌ graphdb-run-constructs, graphdb-ham-all and graphdb-all are disabled. They run every template against the whole GraphDB repository and append the results to the HAM graph, which already holds Perseus data this way (see docs/forum.org, process/reproducible-graph-builds). Load single graphs with src/paa_graph_kb/graphdb/load_to_graph.sh until the replace-only loader lands." >&2
+	@echo "❌ graphdb-run-constructs and graphdb-ham-all are disabled. They run every template against the whole GraphDB repository and append the results to the HAM graph, which already holds Perseus data this way (see docs/forum.org, process/reproducible-graph-builds). Load graphs with make graphdb-load GRAPHS=..." >&2
 	@exit 1
 
 graphdb-run-constructs: graphdb-guard $(GRAPHDB_ENV)
@@ -204,13 +255,11 @@ graphdb-run-constructs: graphdb-guard $(GRAPHDB_ENV)
 
 graphdb-ham-all: graphdb-guard graphdb-load-ham-staging graphdb-run-constructs
 
-# GraphDB: Load Perseus
 graphdb-load-perseus-staging: $(PERSEUS_OBJECTS_TTL) $(PERSEUS_IMAGES_TTL) $(GRAPHDB_ENV)
-	@bash -c 'source $(GRAPHDB_ENV) && src/paa_graph_kb/graphdb/load_to_graph.sh $(PERSEUS_OBJECTS_TTL) "$$PERSEUS_STAGING_GRAPH"'
-	@bash -c 'source $(GRAPHDB_ENV) && src/paa_graph_kb/graphdb/load_to_graph.sh $(PERSEUS_IMAGES_TTL) "$$PERSEUS_IMAGES_GRAPH"'
+	$(LOADER) load perseus-staging perseus-images-staging
 
 graphdb-load-perseus-linkedart: $(PERSEUS_LINKEDART) $(GRAPHDB_ENV)
-	@bash -c 'source $(GRAPHDB_ENV) && src/paa_graph_kb/graphdb/load_to_graph.sh $(PERSEUS_LINKEDART) "$$PERSEUS_LINKEDART_GRAPH"'
+	$(LOADER) load perseus-linkedart
 
 $(PERSEUS_IMAGES_LINKEDART): $(PERSEUS_IMAGES_TTL)
 	@echo "Building Perseus images Linked Art from staging..."
@@ -223,27 +272,20 @@ $(PERSEUS_IMAGES_LINKEDART): $(PERSEUS_IMAGES_TTL)
 
 graphdb-perseus-all: graphdb-load-perseus-staging graphdb-load-perseus-linkedart
 
-# GraphDB: Load Getty
+graphdb-load-met: $(MET_STAGING) $(MET_LINKEDART) $(GRAPHDB_ENV)
+	$(LOADER) load met-staging met-linkedart
+
 graphdb-load-getty: $(GETTY_BUNDLE) $(GRAPHDB_ENV)
-	@echo "Loading Getty JSON-LD into GraphDB..."
-	@bash -c 'source $(GRAPHDB_ENV) && \
-		src/paa_graph_kb/graphdb/load_to_graph.sh $(GETTY_BUNDLE) "urn:graph:getty" "application/ld+json"'
+	$(LOADER) load getty
 
-graphdb-getty-all:getty-bundle graphdb-load-getty
+graphdb-getty-all: getty-bundle graphdb-load-getty
 
-# GraphDB: Load Links
-graphdb-load-links: $(GRAPHDB_ENV)
-	@echo "Loading reconciliation links..."
-	@if [ -f "$(PERSEUS_HAM_LINKS)" ]; then \
-		bash -c 'source $(GRAPHDB_ENV) && src/paa_graph_kb/graphdb/load_to_graph.sh $(PERSEUS_HAM_LINKS) "$$EQUIVALENCES_GRAPH"'; \
-	fi
-	@if [ -f "$(PERSEUS_GETTY_LINKS)" ]; then \
-		bash -c 'source $(GRAPHDB_ENV) && src/paa_graph_kb/graphdb/load_to_graph.sh $(PERSEUS_GETTY_LINKS) "$$EQUIVALENCES_GRAPH"'; \
-	fi
+graphdb-load-links: $(EQUIVALENCES) $(GRAPHDB_ENV)
+	$(LOADER) load equivalences
 
-# GraphDB: Load All
-graphdb-all: graphdb-guard graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-load-links
-	@echo "✅ All datasets loaded."
+# Every graph that graphs.toml does not lock
+graphdb-all: $(GRAPHDB_ENV)
+	$(LOADER) load --all
 
 clean:
 	rm -rf $(STAGING_DIR) $(LINKEDART_DIR) $(RECONCILIATION_DIR)

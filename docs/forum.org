@@ -828,6 +828,57 @@ changes it.
 [to be recorded]. Tasks, pending the Decision except the first, at
 [[file:../agenda.org::#process/graphdb-guard-unsafe-targets][agenda.org]].
 
+**** Implementation: manifest and loader
+[2026-12-04] Claude Code, on =feature/process/graph-manifest-loader=
+(task =process/graph-manifest-loader=). Review-gated.
+
+- Manifest =src/paa_graph_kb/graphdb/graphs.toml= as decided (TOML, one
+  table per graph: =iri=, =file=, =build= as a Make target, =layer=,
+  =source=, =description=), plus optional =shacl=, =shacl_enforce= and
+  =locked=. CLI: =python -m paa_graph_kb.graphdb.manifest list | iri | file=.
+  =graphdb_env= keeps only the connection.
+- Loader =src/paa_graph_kb/graphdb/loader.py=: refuses locked graphs;
+  parses the file; stops on IRIs a strict parser rejects (shared check,
+  =utils/iri_check.py=, for =track-a/shacl-coverage=) and on SHACL
+  violations; replaces the graph with a Graph Store Protocol =PUT=;
+  checks the graph's count against the file's; appends to a JSON Lines
+  load log. Every Make load target now goes through it; the two scripts
+  that appended (=load_to_graph.sh=, =load_staging.sh=) are removed.
+- One file per graph: the equivalences graph and the ontology graph had
+  several; =make equivalences= and =make ontology= now merge them into
+  one file each. The Met had no Make targets; added =met-staging=, its
+  Linked Art file and =met-entity-resolution=. Regenerating the
+  Perseus–HAM and Perseus–Met links from today's staging gives files
+  identical to those loaded.
+- Renamed =graph/images/Perseus= to =graph/staging/Perseus-images=
+  (Decision 2): loaded under the new name, identical content checked by
+  hash, old graph dropped; READMEs updated. No query named it.
+- Live run: all 8 unlocked graphs loaded through the loader in under two
+  minutes, every count equal to its file; repository size unchanged
+  (6,057,334). Loading the equivalences graph again left the same
+  triples (same hash of the graph as downloaded). =linkedart/HAM= is
+  locked in the manifest until =process/rebuild-ham-graph=: loading it
+  from its file would delete the Perseus image Linked Art.
+
+For Cliff:
+1. *Perseus Linked Art fails SHACL*: 7,279 violations, mostly E22
+   without a production. The graph loaded today has them too. Set to
+   =shacl_enforce = false= (report and log, load anyway) until you decide
+   whether to fix the data or the shapes; Met conforms and is enforced.
+2. *Getty graph name*: kept as =urn:graph:getty=. Decision 2's
+   =graph/{layer}/{source}= pattern would make it
+   =graph/linkedart/Getty=; not renamed without a decision.
+3. *Load log*: =$PAA_LOAD_LOG=, default =data/graphdb_load_log.jsonl=,
+   until the snapshot location is settled; =snapshot= is null for now.
+   Its hash is of the loader's own sorted N-Triples, so a GraphDB export
+   can differ in spelling (it escapes tabs in literals, rdflib does not)
+   while holding the same triples.
+4. Local copies of =graphdb_env= still list the old graph names; only the
+   guarded =run_constructs.sh= reads them, and it goes in
+   =process/rebuild-ham-graph=.
+5. Not part of this task: =make clean= deletes =data/reconciliation/=,
+   which holds the hand-made AAT mapping files.
+
 ** Track A: Perseus JSON lost non-ASCII characters
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-json-encoding

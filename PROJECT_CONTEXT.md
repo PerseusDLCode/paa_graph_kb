@@ -75,7 +75,8 @@ Allow scalable query and reasoning in a triplestore.
 
 **Files**
 - `graphdb_env.example`: connection variables for local GraphDB instance.
-- `graphdb/load_staging.sh`: uploads staging triples into a named graph.
+- `graphdb/graphs.toml`: the named graphs, each with its one source file.
+- `graphdb/loader.py`: checks a file and replaces its graph (`make graphdb-load GRAPHS=...`).
 - `graphdb/run_constructs.sh`: template stub for executing CONSTRUCT → INSERT transformations (for interactive use via Workbench or REST).
 - `graphdb/README.md`: operational guidance and next steps.
 
@@ -137,7 +138,9 @@ Allow scalable query and reasoning in a triplestore.
 │       ├── graphdb
 │       │   ├── README.md
 │       │   ├── graphdb_env.example
-│       │   ├── load_staging.sh
+│       │   ├── graphs.toml
+│       │   ├── loader.py
+│       │   ├── manifest.py
 │       │   └── run_constructs.sh
 │       ├── harvesters
 │       │   ├── __init__.py

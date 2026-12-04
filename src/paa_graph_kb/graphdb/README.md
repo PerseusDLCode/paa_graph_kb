@@ -27,59 +27,47 @@ cp src/paa_graph_kb/graphdb/graphdb_env.example src/paa_graph_kb/graphdb/graphdb
 # Edit graphdb_env to set GRAPHDB_BASE, REPOSITORY
 ```
 
-### 2. Named Graphs Organization
+### 2. Named Graphs
 
-Data is loaded into separate named graphs for clarity and querying:
+Every named graph is loaded from exactly one file, listed in
+[graphs.toml](graphs.toml) with the Make target that builds it. Files are the
+record; GraphDB is a disposable copy (docs/forum.org,
+process/reproducible-graph-builds). To see them:
 
+```bash
+python -m paa_graph_kb.graphdb.manifest list
+python -m paa_graph_kb.graphdb.manifest iri perseus-staging    # one graph's IRI
 ```
-HAM Data:
-  http://aa.perseus.org/graph/staging/HAM         - HAM staging data
-  http://aa.perseus.org/graph/linkedart/HAM       - HAM CRM (Linked Art)
 
-Perseus Data:
-  http://aa.perseus.org/graph/staging/Perseus     - Perseus staging objects
-  http://aa.perseus.org/graph/images/Perseus      - Perseus staging images
-  http://aa.perseus.org/graph/linkedart/Perseus   - Perseus CRM (Linked Art)
-
-Entity Resolution:
-  http://aa.perseus.org/graph/equivalences        - owl:sameAs statements
-```
+Graph IRIs follow `http://aa.perseus.org/graph/{layer}/{source}`: `staging/HAM`,
+`staging/Perseus`, `staging/Perseus-images`, `staging/Met`, `linkedart/HAM`,
+`linkedart/Perseus`, `linkedart/Met`, plus `graph/equivalences` (identity links
+between collections), `urn:graph:getty` (Getty Linked Art) and the ontology graph
+`http://www.cidoc-crm.org/cidoc-crm/`. `graphdb_env` holds only the connection
+(`GRAPHDB_BASE`, `REPOSITORY`).
 
 ## Loading Data to GraphDB
 
-### Option 1: Using Makefile (Recommended)
+Every load goes through the loader, which for each graph:
 
-**Load HAM data:**
+1. refuses a graph that `graphs.toml` marks `locked` (today `ham-linkedart`,
+   which also holds Perseus data; see the manifest);
+2. parses the file and stops on any IRI a strict parser rejects, and on SHACL
+   violations where the manifest names shapes;
+3. replaces the graph with a Graph Store Protocol `PUT` (never appends);
+4. checks that the graph's triple count equals the file's;
+5. appends a line to the load log (`$PAA_LOAD_LOG`, default
+   `data/graphdb_load_log.jsonl`): graph, file, SHA-256 of the sorted N-Triples,
+   triple count, git commit, time.
+
 ```bash
-make graphdb-all                    # DISABLED: appends every template's output to the HAM graph;
-                                    # see docs/forum.org, process/reproducible-graph-builds
+make graphdb-load GRAPHS="perseus-staging perseus-linkedart"   # by name
+make graphdb-check GRAPHS=met-linkedart                        # checks only
+make graphdb-all                                               # every unlocked graph
+make graphdb-load-perseus-staging                              # named targets build the file first
 ```
 
-**Load Perseus data:**
-```bash
-make graphdb-load-all-perseus       # Load all Perseus data + equivalences
-```
-
-**Individual Perseus targets:**
-```bash
-make graphdb-load-perseus-staging   # Objects + images staging
-make graphdb-load-perseus-linkedart # Perseus CRM data
-make graphdb-load-equivalences      # Entity links (owl:sameAs)
-```
-
-### Option 2: Manual Loading
-
-**Load any TTL file to a named graph:**
-```bash
-src/paa_graph_kb/graphdb/load_to_graph.sh <file.ttl> <graph-uri>
-```
-
-**Example:**
-```bash
-src/paa_graph_kb/graphdb/load_to_graph.sh \
-  data/staging/perseus_objects.ttl \
-  "http://aa.perseus.org/graph/staging/Perseus"
-```
+or directly: `python -m paa_graph_kb.graphdb.loader load NAME ...`.
 
 ## Querying Multi-Source Data
 
