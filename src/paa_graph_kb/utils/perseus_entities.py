@@ -1,7 +1,7 @@
 """
 Resolve the named character entities in the original Perseus A&A XML.
 
-The originals (``paa-xml/original/``) declare their entities only through
+The originals (``paa_xml/original/``) declare their entities only through
 the Perseus P4 DTD, which no longer resolves; parsers that skip undefined
 entities silently drop the characters (the old JSON's loss; see
 docs/forum.org, track-a/perseus-json-encoding). This module resolves them

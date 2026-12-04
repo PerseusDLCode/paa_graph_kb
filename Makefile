@@ -35,7 +35,7 @@ HAM_STAGING := $(STAGING_DIR)/ham_staging.ttl
 HAM_LINKEDART := $(LINKEDART_DIR)/ham_linkedart.ttl
 
 # Perseus data files
-# PERSEUS_XML_DIR: original/ in a clone of https://github.com/PerseusDLCode/paa-xml
+# PERSEUS_XML_DIR: original/ in a clone of https://github.com/PerseusDLCode/paa_xml
 # (set it in .env or on the command line). PERSEUS_OLD_OBJECTS, if set: an old
 # objects.json the regenerated ids must match (see perseus_xml_to_json.py).
 PERSEUS_XML_DIR ?=
@@ -118,7 +118,7 @@ $(HAM_STAGING):
 
 # Perseus JSON, from the original XML (agenda: track-a/perseus-json-encoding)
 perseus-json:
-	@test -n "$(PERSEUS_XML_DIR)" || { echo "❌ Set PERSEUS_XML_DIR to original/ in a clone of PerseusDLCode/paa-xml" >&2; exit 1; }
+	@test -n "$(PERSEUS_XML_DIR)" || { echo "❌ Set PERSEUS_XML_DIR to original/ in a clone of PerseusDLCode/paa_xml" >&2; exit 1; }
 	$(PYTHON) -m paa_graph_kb.cli.perseus_xml_to_json \
 		--xml-dir $(PERSEUS_XML_DIR) \
 		--out-dir $(DATA_DIR)/perseus \
