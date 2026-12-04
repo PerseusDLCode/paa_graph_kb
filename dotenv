@@ -1,5 +1,6 @@
 HAM_APIKEY=my_ham_key
 CONTACT=cwulfman@princeton.edu
 HAM_API_BASE=https://api.harvardartmuseums.org
-OBJ_DIR = data/ham/objects# original/ in a clone of https://github.com/PerseusDLCode/paa-xml (make perseus-json)
+OBJ_DIR = data/ham/objects
+# original/ in a clone of https://github.com/PerseusDLCode/paa-xml (make perseus-json)
 PERSEUS_XML_DIR=/path/to/paa-xml/original

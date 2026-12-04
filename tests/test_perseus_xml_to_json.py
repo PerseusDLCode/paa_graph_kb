@@ -27,7 +27,11 @@ def test_xml_builtins_left_alone():
 
 
 def test_perseus_extras():
-    assert resolve_entities("&koppa;&longs;&epig-rough;") == "ϟſͰ"
+    assert resolve_entities("&koppa;&longs;&epig-rough;") == "\u03d8\u03c3\u0370"
+
+
+def test_longs_is_medial_sigma_not_final():
+    assert resolve_entities("&longs;&longs;") == "\u03c3\u03c3"
 
 
 def test_as_refs_writes_numeric_references():

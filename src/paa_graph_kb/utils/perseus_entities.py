@@ -18,11 +18,16 @@ from html.entities import html5
 
 XML_BUILTINS = frozenset({"amp", "lt", "gt", "quot", "apos"})
 
-# Perseus entities missing from HTML5. Code points to be confirmed against
-# Perseus's own declarations if they can be found.
+# Perseus entities missing from HTML5 (code points confirmed in Claude
+# Chat's Review, 2026-12-04; see docs/forum.org).
 PERSEUS_EXTRA = {
-    "koppa": "ϟ",  # GREEK SMALL LETTER KOPPA
-    "longs": "ſ",  # LATIN SMALL LETTER LONG S
+    # GREEK LETTER ARCHAIC KOPPA: every occurrence is in Greek capitals
+    # (coin legends, a vase inscription), the Q-shaped epigraphic letter.
+    "koppa": "\u03d8",
+    # GREEK SMALL LETTER SIGMA: the encoders used long s to force medial
+    # sigma at the end of a word ("[ss] for [tt]"). Inserted as Unicode so
+    # a later Beta Code conversion cannot apply the final-sigma rule.
+    "longs": "\u03c3",
     # GREEK CAPITAL LETTER HETA: the originals also write this
     # inscription formula with &#x370; directly.
     "epig-rough": "Ͱ",

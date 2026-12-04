@@ -40,15 +40,27 @@ The old JSON, staging and Linked Art are kept (locally, gitignored) in
   whitespace normalization: 5,859 of 5,859. Besides the loss it re-wrapped
   long text with newlines; the new JSON keeps the originals' whitespace.
 - *Entities.* 47 names from the HTML5 table, plus three Perseus ones:
-  =koppa= (11) -> U+03DF, =longs= (5) -> U+017F, and =epig-rough= (184,
-  mostly vase inscriptions) -> U+0370 GREEK CAPITAL LETTER HETA, because
-  the originals write the same formula with =&#x370;= twice. *All three
-  code points to be confirmed.* Second-level references inside the P4
+  =koppa= (11) -> U+03D8 GREEK LETTER ARCHAIC KOPPA, =longs= (5) -> U+03C3
+  GREEK SMALL LETTER SIGMA (medial sigma; see below), and =epig-rough=
+  (184, mostly vase inscriptions) -> U+0370 GREEK CAPITAL LETTER HETA,
+  because the originals write the same formula with =&#x370;= twice.
+  Code points confirmed in Claude Chat's Review (2026-12-04); the first
+  run used U+03DF and U+017F. Second-level references inside the P4
   field markup (=&amp;uuml;= in the XML) are resolved too.
 - *Image join.* An object's =image= field lists the images whose
   ImageNames =name= is the object's name. The old join compared raw
   strings; the new one normalizes whitespace, which adds images to 6
   objects (listed below). =#text= separator entries are not reproduced.
+
+- *Koppa and long s, revised (2026-12-04).* After the Review, =koppa= maps
+  to U+03D8 (all 11 are in Greek capitals: Kroton coin legends and a
+  vase inscription) and =longs= to U+03C3 (all 5 are in one VaseArtifact
+  note, where the encoders used long s to force medial sigma). Rerun:
+  ids 5,859 of 5,859 match; =objects.json= now has 11 U+03D8 and 5 U+03C3,
+  no U+03DF or U+017F. The comparison output below is unchanged (it
+  counts characters, not code points), so it stands for both runs.
+  GraphDB was not reloaded after this change: the Perseus graphs still
+  hold U+03DF and U+017F in these 16 places until the next reload.
 
 * Graph results (2026-12-04)
 

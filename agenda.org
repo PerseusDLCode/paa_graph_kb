@@ -763,6 +763,14 @@ Perseus graphs reloaded. Implementation section in the forum entry,
 details in =docs/perseus_json_regeneration.org=. Awaiting Claude Chat's
 Review and confirmation of the =epig-rough=, =koppa=, =longs= code points.
 
+[2026-12-04] Claude Code: Review fixes 1-3 are in on the branch: =dotenv=
+comment on its own line; =koppa= -> U+03D8, =longs= -> U+03C3 (module
+comment and tests updated). JSON regenerated, ids rechecked, comparison
+rerun (counts unchanged; see the report). GraphDB Perseus graphs not
+reloaded for these 16 characters: Cliff's call whether to reload before
+merge or leave it to =track-a/perseus-greek-unicode=, which reloads them
+anyway. Merge is Cliff's call.
+
 ** TODO Assess the Perseus keywords for the graph
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-keywords
