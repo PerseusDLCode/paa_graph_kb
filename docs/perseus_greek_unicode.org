@@ -1,0 +1,201 @@
+#+TITLE: Perseus Greek: Beta Code converted to Unicode
+#+DATE: [2026-12-04 Fri]
+
+Report for =track-a/perseus-greek-unicode= (agenda and =docs/forum.org=).
+Conversion: =src/paa_graph_kb/utils/perseus_betacode.py=, called by
+=src/paa_graph_kb/cli/perseus_xml_to_json.py= on the raw XML before
+entities are resolved; tests: =tests/test_perseus_betacode.py=. Source:
+=original/= of https://github.com/PerseusDLCode/paa-xml at bdce67e.
+
+* How to run
+
+#+begin_example
+make perseus-json PERSEUS_XML_DIR=/path/to/paa-xml/original
+python -m paa_graph_kb.utils.perseus_betacode \
+    --xml-dir /path/to/paa-xml/original > report.org   # the tables below
+#+end_example
+
+* Findings
+
+- *Converter.* The Perseids =beta-code= package (MIT, =pdm add beta-code=):
+  its table plus a longest-match lookup. Chosen over =betacode= because
+  it keeps sigma medial inside a bracketed word (=ka[s]ka= -> κα[σ]κα).
+  Neither handles digamma, underdot or this corpus's epigraphic marks, and
+  both turn an existing σ into ς; the wrapper (module docstring) adds
+  =v= (ϝ) and =?= (underdot), keeps entities and escaped tags out of the
+  conversion, treats =( ) / \ = | + ?= as literal unless attached to a
+  letter, and decides final sigma itself. Output NFC.
+- *Spans.* 3,288: the 3,274 in the artifact files that the forum Research
+  counted, plus 14 in image captions (=ArtifactImg*.xml=, also written to
+  =images.json=). Spelled =foreign= / =Foreign=, =lang= quoted, unquoted,
+  doubly quoted or spaced, =Greek= / =greek= / =gr=. Other languages
+  (Latin, Aramaic, Etruscan, Lycian ...) are not touched.
+- *Nothing left.* No converted span has an ASCII letter, =*= or backtick
+  outside entities and escaped tags.
+- *Repairs.* 35 spans had encoder slips that left a stray =*= or a
+  misplaced diacritic (=*A*S* X*A*I=, =**=, =*[S]=, =)*Anti/nomos=, one
+  backtick for a grave accent); each rule is listed in =REPAIRS= in the
+  module, and each span is listed below.
+- *Not changed, for checking.* 14 spans have a lowercase letter before a
+  capital, mostly a letter typed without its =*= in a capitals
+  inscription (=*KA*L*O*N= -> ΚαΛΟΝ). Lowercase digamma in capitals
+  (=*O*G*Av*R*F=) and =C= for what may be =X= (=C*R*U*S*H= -> ξΡΥΣΗ)
+  are here too. Left as encoded; listed below.
+- *Forum Research corrections.* =&lsqb;*Eu&rsqb;rusqe/nes= has epsilon and
+  no breathing in the source, so it gives [Ευ]ρυσθένες (not
+  [Εὐ]ρυσθένης). No Greek span has a spaced =|=: the only one in the
+  artifacts is in English ("Scratches like | | | : :"); the unescaped
+  marks that do occur are Leiden brackets, parentheses after capitals,
+  =?= (underdot) and =!= (left as is).
+- *Replace, not beside.* The Unicode replaces the Beta Code in the JSON
+  (the default in the task): the XML keeps the Beta Code. Converted spans
+  are written =<foreign lang="Greek">= whatever their original spelling.
+
+* Results (2026-12-04)
+
+- JSON: all 5,859 ids match. Compared with the JSON before this change,
+  1,470 field values in =objects.json= (not counting its image lists) and 13 captions in =images.json= changed,
+  and none differs outside a Greek span.
+- Graphs: staging (131,004 triples), images (541,482) and Linked Art
+  (138,225) have the same triple counts as before; the 5,859 object IRIs
+  (=/id/thing/=) are unchanged; 108 text-hashed IRIs changed (notes whose
+  text holds Greek). Most Greek is in long fields the staging loader does
+  not carry (=essay_text=, =inscriptions=, legends), so it is in the JSON
+  but not yet in the graph. =staging/Perseus=, =images/Perseus= and
+  =linkedart/Perseus= were cleared and reloaded; all 300 Perseus IRIs in
+  =graph/equivalences= are typed in =linkedart/Perseus=. This reload also
+  brought in the koppa (U+03D8) and long s (U+03C3) fix.
+- Previous files kept locally (gitignored) in
+  =data/backup/perseus-before-greek-unicode-2026-12-04/=.
+
+* Conversion output
+
+Spans converted: 3288
+
+- ArtifactImg1987_1991.xml: 11
+- ArtifactImg1992_1998.xml: 2
+- ArtifactImg1999_PS.xml: 1
+- BuildingArtifact.xml: 50
+- CoinArtifact.xml: 656
+- SculptureArtifact.xml: 322
+- SiteArtifact.xml: 2
+- VaseArtifact.xml: 2244
+
+** Spans with ASCII letters or * left (0)
+
+| file | Beta Code | Unicode |
+|-
+
+** Spans repaired before conversion (35)
+
+| file | Beta Code | Unicode |
+|-
+| CoinArtifact.xml | =*E*P*I*M* E*L*A*N*I*P*P*O= | ΕΠΙΜ ΕΛΑΝΙΠΠΟ |
+| CoinArtifact.xml | =*D*O*M*I*T*I*A*N*O*S *K*A*I*S*A*R *S*E*B *U*I*O* E*T *Q= | ΔΟΜΙΤΙΑΝΟΣ ΚΑΙΣΑΡ ΣΕΒ ΥΙΟ ΕΤ Θ |
+| CoinArtifact.xml | =*A*U*T *K*A*I*S*A*R *T*A*I*A* A*D*R *A*N*T*W*N*I*N= | ΑΥΤ ΚΑΙΣΑΡ ΤΑΙΑ ΑΔΡ ΑΝΤΩΝΙΝ |
+| SculptureArtifact.xml | =*L*U*S*I*S*[T]*R*A*T*H *P*A*N*A*Q*H*N*A*I*S = | ΛΥΣΙΣ[Τ]ΡΑΤΗ ΠΑΝΑΘΗΝΑΙΣ  |
+| SculptureArtifact.xml | =*M*N*E*M*A *F*I*L*O*I *M*E[...]&lt;lb&gt;*P*A*T*E*R* *E*P*E*Q*E*K*E *Q*A*N*O*N*T[*I]&lt;lb&gt;*X*O*U*N *D*E *F*I*L*E *M*E*T*E*R= | ΜΝΕΜΑ ΦΙΛΟΙ ΜΕ[...]&lt;lb&gt;ΠΑΤΕΡ ΕΠΕΘΕΚΕ ΘΑΝΟΝΤ[Ι]&lt;lb&gt;ΧΟΥΝ ΔΕ ΦΙΛΕ ΜΕΤΕΡ |
+| SculptureArtifact.xml | =*A*I*P*E*I*A*N *S*T*E*I*X*W*N *A*T*R*A*P*O*N *C*E*N*E *F*R*A*Z*E*O *S*H*M*A&lt;lb&gt;*P*E*N*T*E *X*A*S*I*G*N*H*T*W*N *O*I *G*E*N*E*H*N *E*L*I*P*O*N&lt;lb&gt;[*W]*N [*I]*E*R*W*N *E*M*O*L*E*N *P*U*M*A*T*O*S *B*A*S*I*L*E*I*A *A*I*[D]*A*O&lt;lb&gt;*G*H*R*A*I *U*P*O*L*L*I*P*A*R*W*I *Q*U*M*O*N *A*P*O*P*R*O*L*I*P*W*N.= | ΑΙΠΕΙΑΝ ΣΤΕΙΧΩΝ ΑΤΡΑΠΟΝ ΞΕΝΕ ΦΡΑΖΕΟ ΣΗΜΑ&lt;lb&gt;ΠΕΝΤΕ ΧΑΣΙΓΝΗΤΩΝ ΟΙ ΓΕΝΕΗΝ ΕΛΙΠΟΝ&lt;lb&gt;[Ω]Ν [Ι]ΕΡΩΝ ΕΜΟΛΕΝ ΠΥΜΑΤΟΣ ΒΑΣΙΛΕΙΑ ΑΙ[Δ]ΑΟ&lt;lb&gt;ΓΗΡΑΙ ΥΠΟΛΛΙΠΑΡΩΙ ΘΥΜΟΝ ΑΠΟΠΡΟΛΙΠΩΝ. |
+| SculptureArtifact.xml | =[*S*E*M*A *T*O*D...] *G*E *F*I*L*E*S *P*A*I*D*O*S *K*A*T*E*Q*E*K*E*N *KA*L*O*N *I*D*E*N *A*V*U*T*A*R *F*A*I*D*I*M*O*S *E*R*G*A*S*A[*T* O...]= | [ΣΕΜΑ ΤΟΔ...] ΓΕ ΦΙΛΕΣ ΠΑΙΔΟΣ ΚΑΤΕΘΕΚΕΝ ΚαΛΟΝ ΙΔΕΝ ΑϜΥΤΑΡ ΦΑΙΔΙΜΟΣ ΕΡΓΑΣΑ[Τ Ο...] |
+| SculptureArtifact.xml | =*D*E*C*I*L*E*W*S *L*U*S*A*N*I*O*U *Q*O*R*I*K*I*O*S&lt;lb&gt;*E*G*E*N*E*T*O* E*P*I *T*E*I*S*A*N*D*R*O *A*R*X*O*N*T*O*S&lt;lb&gt;*A*P*E*Q*A*N*E *E*P' *E*Y*B*O*L*I*D*O&lt;lb&gt;*E*P' *K*O*R*I*N*Q*W*I *T*W*N *P*E*N*T*E *I*P*P*E*W*N= | ΔΕΞΙΛΕΩΣ ΛΥΣΑΝΙΟΥ ΘΟΡΙΚΙΟΣ&lt;lb&gt;ΕΓΕΝΕΤΟ ΕΠΙ ΤΕΙΣΑΝΔΡΟ ΑΡΧΟΝΤΟΣ&lt;lb&gt;ΑΠΕΘΑΝΕ ΕΠ' ΕΨΒΟΛΙΔΟ&lt;lb&gt;ΕΠ' ΚΟΡΙΝΘΩΙ ΤΩΝ ΠΕΝΤΕ ΙΠΠΕΩΝ |
+| SculptureArtifact.xml | =*K*I*O*[S]= | ΚΙΟ[Σ] |
+| SculptureArtifact.xml | =[...]*[D]*H*M*O*S, *A*Q*H*N*A, *H*R*A*K*L*H*S= | [...][Δ]ΗΜΟΣ, ΑΘΗΝΑ, ΗΡΑΚΛΗΣ |
+| SculptureArtifact.xml | =*Q*E*[*O*I]= | ΘΕ[ΟΙ] |
+| SculptureArtifact.xml | =[*A*G*A]*Q*H* [*T*H*]*X*H= | [ΑΓΑ]ΘΗ [ΤΗ]ΧΗ |
+| SculptureArtifact.xml | =[...]*R*A*T*E*S *K*A*I *D*E*M*O&lt;lb&gt;[...]*I*M**U*L*O*U *U*I*H *A*N*E&lt;lb&gt;[...]= | [...]ΡΑΤΕΣ ΚΑΙ ΔΕΜΟ&lt;lb&gt;[...]ΙΜΥΛΟΥ ΥΙΗ ΑΝΕ&lt;lb&gt;[...] |
+| SculptureArtifact.xml | =*N*Y*F*A*[*I*S]&lt;lb&gt;*O*I*D*A*N*E*Q*E*S*A*N *E*R*M*A*I*O*S [*P*A]*R*M*E*N[*W*N]&lt;lb&gt;*E*P*O*R*O*S *E*R*M*W*N [*S*W]*T*H*R*I*S&lt;lb&gt;*S*W*S*I*A*S *H*R*U*T [...]*M*H*S&lt;lb&gt;*C*E*N*O*K*R*A*T*H*S *H*R*A*K*L*E*I*D*H*S&lt;lb&gt;*L*U*D*O*S [*S*T]*E*F*A*N*O*S= | ΝΨΦΑ[ΙΣ]&lt;lb&gt;ΟΙΔΑΝΕΘΕΣΑΝ ΕΡΜΑΙΟΣ [ΠΑ]ΡΜΕΝ[ΩΝ]&lt;lb&gt;ΕΠΟΡΟΣ ΕΡΜΩΝ [ΣΩ]ΤΗΡΙΣ&lt;lb&gt;ΣΩΣΙΑΣ ΗΡΥΤ [...]ΜΗΣ&lt;lb&gt;ΞΕΝΟΚΡΑΤΗΣ ΗΡΑΚΛΕΙΔΗΣ&lt;lb&gt;ΛΥΔΟΣ [ΣΤ]ΕΦΑΝΟΣ |
+| SculptureArtifact.xml | =[*S*H*M*A* T*O*D'*E*U*S*E*B*I]*A*S *E*P' *A*R*I*S*T*O*M*A*X*H*S *T*A*F*O*I&lt;lb&gt;[*E*I*Q' *E*R*M*H*S *A*N*A*G]*O*I *T*O*S *A*G*A*Q*O*S *F*Q*I*M*E*N*O*S= | [ΣΗΜΑ ΤΟΔ'ΕΥΣΕΒΙ]ΑΣ ΕΠ' ΑΡΙΣΤΟΜΑΧΗΣ ΤΑΦΟΙ&lt;lb&gt;[ΕΙΘ' ΕΡΜΗΣ ΑΝΑΓ]ΟΙ ΤΟΣ ΑΓΑΘΟΣ ΦΘΙΜΕΝΟΣ |
+| SculptureArtifact.xml | =[*D*H*M*H*T*]*H*R= | [ΔΗΜΗΤ]ΗΡ |
+| SculptureArtifact.xml | =*A*L*K*I*M*A*X*O*S *M'*A*N*E[*S]*Q*E*K*E *D*I*O*S *K*O*R*E*I* T*O*D' *A*G*A*L*M*A&lt;lb&gt;*E*U*X*O*L*E*N *E*S*Q*L*O *D*E *P*A*T*R*O*S *H*U*S *X*A*I*R*I*O*N*O*S *E*P*E*U*X*E*T*A*I N*A[*I]= | ΑΛΚΙΜΑΧΟΣ Μ'ΑΝΕ[Σ]ΘΕΚΕ ΔΙΟΣ ΚΟΡΕΙ ΤΟΔ' ΑΓΑΛΜΑ&lt;lb&gt;ΕΥΧΟΛΕΝ ΕΣΘΛΟ ΔΕ ΠΑΤΡΟΣ ΗΥΣ ΧΑΙΡΙΟΝΟΣ ΕΠΕΥΧΕΤΑΙ νΑ[Ι] |
+| SculptureArtifact.xml | =*P*A*L*A*D*I *A*Q*A*N*A*I*A*I *L*U*S*O*N *A*N*E*Q*E*K*E*N *A*P*A*R*X*E*N&lt;lb&gt;*H*O*N *A*U*T*O *K*T[*E*A]*N*O*N *T*E*I *D*E *Q*E*O*I *X*A*R*I*E*N&lt;lb&gt;*Q*E*B*A*D*E*S *E*P[*O*I*E*S*E*N *H*O *K]*U*[*R]*N*O *P*A*I*S *T*O*D *A*G*A*L*M*A= | ΠΑΛΑΔΙ ΑΘΑΝΑΙΑΙ ΛΥΣΟΝ ΑΝΕΘΕΚΕΝ ΑΠΑΡΧΕΝ&lt;lb&gt;ΗΟΝ ΑΥΤΟ ΚΤ[ΕΑ]ΝΟΝ ΤΕΙ ΔΕ ΘΕΟΙ ΧΑΡΙΕΝ&lt;lb&gt;ΘΕΒΑΔΕΣ ΕΠ[ΟΙΕΣΕΝ ΗΟ Κ]Υ[Ρ]ΝΟ ΠΑΙΣ ΤΟΔ ΑΓΑΛΜΑ |
+| SculptureArtifact.xml | =[*K*U]*D*H*N*W*R *K*U*D*H*N*O*R*O*S *A*L*W*P*E*K*H*Q*E*N *E*G*R*A*M*M*A*T*E*U*E*N&lt;lb&gt;*A*B*Y*D*H*N*O*I *P*R*O*C*E*N*O*I *K*A*I *E*U*E*R*G*E*T*A*I *A*Q*H*N*A*I*W*N&lt;lb&gt;*M*H*S*T*W*R *L*E*W*M*H*S*T*O*R*O*S *P*R*O*K*L*E*H*S *L*E*W*M*H*S*T*O*R*O*S&lt;lb&gt;*A*R*I*S*T*H*I*D*H*S *D*I*A*G*O*R*O*U *D*H*M*O*F*A*N*H*S *D*I*A*G*O*R*O*U&lt;lb&gt;*[*S]*A*T*U*R*O*S *D*I*A*G*O*R*O*U *K*A*I *T*O*U*T*W*N *E*K*G*O*N*O*I&lt;lb&gt;[*E*D]*O*C*E*N *T*H*I *B*O*U*L*H*I *E*R*E*C*Q*E*I*S *E*P*R*U*T&lt;lb&gt;[*A*N]*E*U*E *K*U*D*H*N*W*R *K*U*D*H[*N*O]*R[*O*S *A*L*W*P*E*K&lt;lb&gt;*H*Q*E*N *E*G*R*A*M*M*A*T*E*U*E ...]= | [ΚΥ]ΔΗΝΩΡ ΚΥΔΗΝΟΡΟΣ ΑΛΩΠΕΚΗΘΕΝ ΕΓΡΑΜΜΑΤΕΥΕΝ&lt;lb&gt;ΑΒΨΔΗΝΟΙ ΠΡΟΞΕΝΟΙ ΚΑΙ ΕΥΕΡΓΕΤΑΙ ΑΘΗΝΑΙΩΝ&lt;lb&gt;ΜΗΣΤΩΡ ΛΕΩΜΗΣΤΟΡΟΣ ΠΡΟΚΛΕΗΣ ΛΕΩΜΗΣΤΟΡΟΣ&lt;lb&gt;ΑΡΙΣΤΗΙΔΗΣ ΔΙΑΓΟΡΟΥ ΔΗΜΟΦΑΝΗΣ ΔΙΑΓΟΡΟΥ&lt;lb&gt;[Σ]ΑΤΥΡΟΣ ΔΙΑΓΟΡΟΥ ΚΑΙ ΤΟΥΤΩΝ ΕΚΓΟΝΟΙ&lt;lb&gt;[ΕΔ]ΟΞΕΝ ΤΗΙ ΒΟΥΛΗΙ ΕΡΕΞΘΕΙΣ ΕΠΡΥΤ&lt;lb&gt;[ΑΝ]ΕΥΕ ΚΥΔΗΝΩΡ ΚΥΔΗ[ΝΟ]Ρ[ΟΣ ΑΛΩΠΕΚ&lt;lb&gt;ΗΘΕΝ ΕΓΡΑΜΜΑΤΕΥΕ ...] |
+| SculptureArtifact.xml | =*F*A*R*Q*E*N*E *E*N* *A*K*R*O*P*O*L*E*I *T*E*L*E*S**I*N*O*S *A*G*A*L*M'*A*N*E*Q*E*K*E*N&lt;lb&gt;*K*E*T*I*O*S *H*O*I *X*A*I*R*O*S*A *D*I*D*O*I*E*S *A*L*O *A*N*A*Q*E*N*A*I= | ΦΑΡΘΕΝΕ ΕΝ ΑΚΡΟΠΟΛΕΙ ΤΕΛΕΣΙΝΟΣ ΑΓΑΛΜ'ΑΝΕΘΕΚΕΝ&lt;lb&gt;ΚΕΤΙΟΣ ΗΟΙ ΧΑΙΡΟΣΑ ΔΙΔΟΙΕΣ ΑΛΟ ΑΝΑΘΕΝΑΙ |
+| SculptureArtifact.xml | =*Q*E*O*S* *T*U*X*A&lt;lb&gt;*H*I*E*R*A* X*R*E*M*A*T*A* Q*E*S*S*P*I*E*W&lt;lb&gt;*N *D*I*O*P*E*I*Q*E*O*S *A*R*X*O*N*T*O*S *E*N&lt;lb&gt;*H*E*R*A*I*W*I *L*E*B*E*T*E*S *T*R*I*A*K*O*N&lt;lb&gt;*T*A *P*E*N*T*E *E*X*I*N*O*S *O*B*E*L*I*S*S*K*W&lt;lb&gt;*N *D*A*R*X*M*A*I *T*R*I*A*K*O*N*T*A *P*E*N&lt;lb&gt;*T*E* *X*A*L*K*I*A *P*L*A*T*E*A *P*E*N*T*E&lt;lb&gt;*S*K*O*F*O*I *D*O*W*D*E*K*A *U*D*R*I*A*I *H*N&lt;lb&gt;*D*E*K*A *S*T*A*N*M*N*O*I *X*A*L*K*I*W*I *T&lt;lb&gt;*T*R*I*S *F*I*A*L*A *E*P*A*R*M*A *K*O*T*O*S *X&lt;lb&gt;*A*L*K*I*A *P*O*D*A*N*I*P*T*E*R*E*S *H*C&lt;lb&gt;*K*R*A*T*E*R*E*S *T*R*I*S *X*A*L*K*I*O*I *V*O*I&lt;lb&gt;*N*O*X*O*I*A* X*A*L*K*I*A *P*E*N*T*E *K*A*I&lt;lb&gt;*D*E*K*A *P*E*L*E*K*E*E*S *O*K*T*O *A*C*I*N&lt;lb&gt;*O*S *H*A*M*A *K*O*R*T*O*N *K*A*L*K*I*O*N *H*M&lt;lb&gt;*I*T*T*A *K*A*L*K*I*A *Q*R*A*G*A*N*A *D*I*P*L&lt;lb&gt;*O*A *K*R*A*T*E*U*T*A*I *T*R*I*P*L*O*A*I *K*R*E&lt;lb&gt;*A*G*R*A*I *O*K*T*O *T*U*R*O*K*N*A*S*S*T*I*D*E*S&lt;lb&gt;*T*R*I*S *V*A*G*A*N*W *D*U*O *P*O*U*R*A*U*M*A&lt;lb&gt;*F*R*U*N*O*P*E*P*E*I*O*N *L*A*N*P*T*E*R*W*X&lt;lb&gt;*O*I *S*I*D*A*R*I*O*I *T*R*I*S *K*L*I*N*A*I *P*E*N*T&lt;lb&gt;*T*E *K*L*I*N*T*E*R*E*S *P*E*N*T*E*K*O*N&lt;lb&gt;*T*A *D*U*G*A*S*T*R*O*N *U*K*T*A*S *E*P*A*R&lt;lb&gt;*M*A *K*A*L*K*I*O*N *T*R*E*P*E*D*D*A*I *D*D*D&lt;lb&gt;*M*A*X*A*I*R*A*I *D*E*K*A *S*I*F*A*I*S *L*E*B*E*T*E*S&lt;lb&gt;*T*R*I*S *O*B*E*L*I*S*K*W*N *D*A*R*X*M*A*I *T*R*I*S&lt;lb&gt;*E*N* K*R*E*I*S*U*I *L*E*B*E*T*E *D*U*O *O *O*B*E*L*I*S*K*W&lt;lb&gt;*N *D*A*R*X*M*A*W *D*U*O= | ΘΕΟΣ ΤΥΧΑ&lt;lb&gt;ΗΙΕΡΑ ΧΡΕΜΑΤΑ ΘΕΣΣΠΙΕΩ&lt;lb&gt;Ν ΔΙΟΠΕΙΘΕΟΣ ΑΡΧΟΝΤΟΣ ΕΝ&lt;lb&gt;ΗΕΡΑΙΩΙ ΛΕΒΕΤΕΣ ΤΡΙΑΚΟΝ&lt;lb&gt;ΤΑ ΠΕΝΤΕ ΕΧΙΝΟΣ ΟΒΕΛΙΣΣΚΩ&lt;lb&gt;Ν ΔΑΡΧΜΑΙ ΤΡΙΑΚΟΝΤΑ ΠΕΝ&lt;lb&gt;ΤΕ ΧΑΛΚΙΑ ΠΛΑΤΕΑ ΠΕΝΤΕ&lt;lb&gt;ΣΚΟΦΟΙ ΔΟΩΔΕΚΑ ΥΔΡΙΑΙ ΗΝ&lt;lb&gt;ΔΕΚΑ ΣΤΑΝΜΝΟΙ ΧΑΛΚΙΩΙ Τ&lt;lb&gt;ΤΡΙΣ ΦΙΑΛΑ ΕΠΑΡΜΑ ΚΟΤΟΣ Χ&lt;lb&gt;ΑΛΚΙΑ ΠΟΔΑΝΙΠΤΕΡΕΣ ΗΞ&lt;lb&gt;ΚΡΑΤΕΡΕΣ ΤΡΙΣ ΧΑΛΚΙΟΙ ϜΟΙ&lt;lb&gt;ΝΟΧΟΙΑ ΧΑΛΚΙΑ ΠΕΝΤΕ ΚΑΙ&lt;lb&gt;ΔΕΚΑ ΠΕΛΕΚΕΕΣ ΟΚΤΟ ΑΞΙΝ&lt;lb&gt;ΟΣ ΗΑΜΑ ΚΟΡΤΟΝ ΚΑΛΚΙΟΝ ΗΜ&lt;lb&gt;ΙΤΤΑ ΚΑΛΚΙΑ ΘΡΑΓΑΝΑ ΔΙΠΛ&lt;lb&gt;ΟΑ ΚΡΑΤΕΥΤΑΙ ΤΡΙΠΛΟΑΙ ΚΡΕ&lt;lb&gt;ΑΓΡΑΙ ΟΚΤΟ ΤΥΡΟΚΝΑΣΣΤΙΔΕΣ&lt;lb&gt;ΤΡΙΣ ϜΑΓΑΝΩ ΔΥΟ ΠΟΥΡΑΥΜΑ&lt;lb&gt;ΦΡΥΝΟΠΕΠΕΙΟΝ ΛΑΝΠΤΕΡΩΧ&lt;lb&gt;ΟΙ ΣΙΔΑΡΙΟΙ ΤΡΙΣ ΚΛΙΝΑΙ ΠΕΝΤ&lt;lb&gt;ΤΕ ΚΛΙΝΤΕΡΕΣ ΠΕΝΤΕΚΟΝ&lt;lb&gt;ΤΑ ΔΥΓΑΣΤΡΟΝ ΥΚΤΑΣ ΕΠΑΡ&lt;lb&gt;ΜΑ ΚΑΛΚΙΟΝ ΤΡΕΠΕΔΔΑΙ ΔΔΔ&lt;lb&gt;ΜΑΧΑΙΡΑΙ ΔΕΚΑ ΣΙΦΑΙΣ ΛΕΒΕΤΕΣ&lt;lb&gt;ΤΡΙΣ ΟΒΕΛΙΣΚΩΝ ΔΑΡΧΜΑΙ ΤΡΙΣ&lt;lb&gt;ΕΝ ΚΡΕΙΣΥΙ ΛΕΒΕΤΕ ΔΥΟ Ο ΟΒΕΛΙΣΚΩ&lt;lb&gt;Ν ΔΑΡΧΜΑΩ ΔΥΟ |
+| SculptureArtifact.xml | =*D*[*E]*N*O*M[...]= | Δ[Ε]ΝΟΜ[...] |
+| SculptureArtifact.xml | =[*K*A*L*L*I*M*A*X*O*S *M'*A*N]*E*Q*E*K*E*N *A*F*I*D*N*A*I*O[*S] *T*A*Q*E*N*A*I*A*I&lt;lb&gt;*A*N[*G*E*L*O*N *A*Q]*A*N*A*T*O*N *H*O*I *O[*L*U*M*P*O*I *H*E*D*R*A*S *E*P]*E*X*O*I*S*I*N&lt;lb&gt;[*N*I*K*E*S*A*S *P*O*L*E]*M*A*R*X*O[*S] *A*Q*E*N*A*I*O*N *T*O*N *A*G*O*N*A&lt;lb&gt;*T*O*N *M*A[*L *A*R*I*S*T*E*U*O*N *H]*E*L*E*N *O*N*O*M[*A *M*E*N *K*A*L*L*I*S*T*O*N&lt;lb&gt;*P*A*I*S*I*N *A*Q*E*N*A*I*O*N *M*N[*E*M*E*A *D*E* *H*E*S *A*R*E*T*E*S]= | [ΚΑΛΛΙΜΑΧΟΣ Μ'ΑΝ]ΕΘΕΚΕΝ ΑΦΙΔΝΑΙΟ[Σ] ΤΑΘΕΝΑΙΑΙ&lt;lb&gt;ΑΝ[ΓΕΛΟΝ ΑΘ]ΑΝΑΤΟΝ ΗΟΙ Ο[ΛΥΜΠΟΙ ΗΕΔΡΑΣ ΕΠ]ΕΧΟΙΣΙΝ&lt;lb&gt;[ΝΙΚΕΣΑΣ ΠΟΛΕ]ΜΑΡΧΟ[Σ] ΑΘΕΝΑΙΟΝ ΤΟΝ ΑΓΟΝΑ&lt;lb&gt;ΤΟΝ ΜΑ[Λ ΑΡΙΣΤΕΥΟΝ Η]ΕΛΕΝ ΟΝΟΜ[Α ΜΕΝ ΚΑΛΛΙΣΤΟΝ&lt;lb&gt;ΠΑΙΣΙΝ ΑΘΕΝΑΙΟΝ ΜΝ[ΕΜΕΑ ΔΕ ΗΕΣ ΑΡΕΤΕΣ] |
+| SculptureArtifact.xml | =)*Anaskafai` e)n *Braurw=ni th=s )*Attikh=s= | Ἀνασκαφαὶ ἐν Βραυρῶνι τῆς Ἀττικῆς |
+| VaseArtifact.xml | =*D*A[*M]*A*S* X*A*I[*R*E] *S*O*S*I*S= | ΔΑ[Μ]ΑΣ ΧΑΙ[ΡΕ] ΣΟΣΙΣ |
+| VaseArtifact.xml | =*K*A*L*I*&koppa;*O*M*E[...]= | ΚΑΛΙ&koppa;ΟΜΕ[...] |
+| VaseArtifact.xml | =[*N*I*]K*O*S*Q*E*N*E*S *E*P*O*I*E*S[*E*N]= | [ΝΙ]ΚΟΣΘΕΝΕΣ ΕΠΟΙΕΣ[ΕΝ] |
+| VaseArtifact.xml | =*K*L*U*T*I*O*S, *U*G*I*E*A, *A*S*S*T*E*R*O*P*H, *X*R*U*S*O*Q*E*M*I*S, *L*I*P*A*R*A, *H*R*A*K*L*H*S, *I*O*L*E*W*S, *A*R*N*I*O*P*H, *M*H*D*E*A, *E*L*E*R*A, *F*I*L*O*K*T*H*T*H*S, *A*K*A*M*A*S, *I*P*P*O*Q*W*N, *A*N*T*I*O*X*O*S, *K*L*U*M*E*N*O*S, *O*I*N*[E]*U*S, *D*H*M*O*F*W*N, [*X*R*U*S]*I*S= | ΚΛΥΤΙΟΣ, ΥΓΙΕΑ, ΑΣΣΤΕΡΟΠΗ, ΧΡΥΣΟΘΕΜΙΣ, ΛΙΠΑΡΑ, ΗΡΑΚΛΗΣ, ΙΟΛΕΩΣ, ΑΡΝΙΟΠΗ, ΜΗΔΕΑ, ΕΛΕΡΑ, ΦΙΛΟΚΤΗΤΗΣ, ΑΚΑΜΑΣ, ΙΠΠΟΘΩΝ, ΑΝΤΙΟΧΟΣ, ΚΛΥΜΕΝΟΣ, ΟΙΝ[Ε]ΥΣ, ΔΗΜΟΦΩΝ, [ΧΡΥΣ]ΙΣ |
+| VaseArtifact.xml | =)*Anti/nomos= | Ἀντίνομος |
+| VaseArtifact.xml | =)*Anti/qeos= | Ἀντίθεος |
+| VaseArtifact.xml | =)/*Egretos= | Ἔγρετος |
+| VaseArtifact.xml | =*Y* S*T*A*T*E*R*I= | Ψ ΣΤΑΤΕΡΙ |
+| VaseArtifact.xml | =*S*U*R*I*S*K*O*S* E*G*R*A*F*S*E*N= | ΣΥΡΙΣΚΟΣ ΕΓΡΑΦΣΕΝ |
+| VaseArtifact.xml | =[A*R]*X*W*N*K*A*L*L*I*M*H*D*H*S*= | [αΡ]ΧΩΝΚΑΛΛΙΜΗΔΗΣ |
+| VaseArtifact.xml | =*K*E**F[*H]*M*O*[*S]= | ΚΕΦ[Η]ΜΟ[Σ] |
+
+** Lowercase letter before a capital (not changed) (14)
+
+| file | Beta Code | Unicode |
+|-
+| CoinArtifact.xml | =V*A *H= | ϝΑ Η |
+| CoinArtifact.xml | =*D*H*M*A*R*X*I *E*C  U*P*A *T= | ΔΗΜΑΡΧΙ ΕΞ  υΠΑ Τ |
+| SculptureArtifact.xml | =*E*R*G*O*N A*R*I*S*T*O*K*L*E*O*U*S= | ΕΡΓΟΝ αΡΙΣΤΟΚΛΕΟΥΣ |
+| SculptureArtifact.xml | =...*P]*O*L*U*Z*A*L*O*S *M*A N*E*Q*H*K[*E*N] ...]*O*N *A*E*S *E*U*O*N*U*M *A*P*O*L*L[*O*N]= | ...Π]ΟΛΥΖΑΛΟΣ ΜΑ νΕΘΗΚ[ΕΝ] ...]ΟΝ ΑΕΣ ΕΥΟΝΥΜ ΑΠΟΛΛ[ΟΝ] |
+| SculptureArtifact.xml | =[*S*E*M*A *T*O*D...] *G*E *F*I*L*E*S *P*A*I*D*O*S *K*A*T*E*Q*E*K*E*N *KA*L*O*N *I*D*E*N *A*V*U*T*A*R *F*A*I*D*I*M*O*S *E*R*G*A*S*A[*T* O...]= | [ΣΕΜΑ ΤΟΔ...] ΓΕ ΦΙΛΕΣ ΠΑΙΔΟΣ ΚΑΤΕΘΕΚΕΝ ΚαΛΟΝ ΙΔΕΝ ΑϜΥΤΑΡ ΦΑΙΔΙΜΟΣ ΕΡΓΑΣΑ[Τ Ο...] |
+| SculptureArtifact.xml | =*Z*W*P*U*R*O*S*E*U*X*H*N&lt;lb&gt;C*E*N*E*A= | ΖΩΠΥΡΟΣΕΥΧΗΝ&lt;lb&gt;ξΕΝΕΑ |
+| SculptureArtifact.xml | =*A*L*K*I*M*A*X*O*S *M'*A*N*E[*S]*Q*E*K*E *D*I*O*S *K*O*R*E*I* T*O*D' *A*G*A*L*M*A&lt;lb&gt;*E*U*X*O*L*E*N *E*S*Q*L*O *D*E *P*A*T*R*O*S *H*U*S *X*A*I*R*I*O*N*O*S *E*P*E*U*X*E*T*A*I N*A[*I]= | ΑΛΚΙΜΑΧΟΣ Μ'ΑΝΕ[Σ]ΘΕΚΕ ΔΙΟΣ ΚΟΡΕΙ ΤΟΔ' ΑΓΑΛΜΑ&lt;lb&gt;ΕΥΧΟΛΕΝ ΕΣΘΛΟ ΔΕ ΠΑΤΡΟΣ ΗΥΣ ΧΑΙΡΙΟΝΟΣ ΕΠΕΥΧΕΤΑΙ νΑ[Ι] |
+| VaseArtifact.xml | =*A*N*TE*R*E*A*S *E*U*F*O*R*B*O*S .*P*A*T*L*I. *I*E*N... *P*I*S*T*O...*L*E*O*N *K*E*G*E*S *O*N.*M*O*S= | ΑΝΤεΡΕΑΣ ΕΥΦΟΡΒΟΣ .ΠΑΤΛΙ. ΙΕΝ... ΠΙΣΤΟ...ΛΕΟΝ ΚΕΓΕΣ ΟΝ.ΜΟΣ |
+| VaseArtifact.xml | =*O*G*Av*R*F= | ΟΓΑϝΡΦ |
+| VaseArtifact.xml | =*D*I*D*I*Av*O*S= | ΔΙΔΙΑϝΟΣ |
+| VaseArtifact.xml | =V*I*F*I*T*O*S= | ϝΙΦΙΤΟΣ |
+| VaseArtifact.xml | =V*I*O*L*A= | ϝΙΟΛΑ |
+| VaseArtifact.xml | =C*R*U*S*H, *F*I*L*O*M*H*L*H, *F*A*W*N *K*A*L*O*S, *E*R*O*S *K*A*L*O*S= | ξΡΥΣΗ, ΦΙΛΟΜΗΛΗ, ΦΑΩΝ ΚΑΛΟΣ, ΕΡΟΣ ΚΑΛΟΣ |
+| VaseArtifact.xml | =[A*R]*X*W*N*K*A*L*L*I*M*H*D*H*S*= | [αΡ]ΧΩΝΚΑΛΛΙΜΗΔΗΣ |
+
+** Random sample (50)
+
+| file | Beta Code | Unicode |
+|-
+| VaseArtifact.xml | =*P*E*R*I*Q*O*S= | ΠΕΡΙΘΟΣ |
+| VaseArtifact.xml | =*S*I*M*O*N= | ΣΙΜΟΝ |
+| BuildingArtifact.xml | =[-- *B*A*S*I*L]*E*W*S *A*R*I[*A*R*A*Q*O*U --]= | [-- ΒΑΣΙΛ]ΕΩΣ ΑΡΙ[ΑΡΑΘΟΥ --] |
+| VaseArtifact.xml | =&epig-rough;*O *P*A*I*S *K*A*L*O[*S]= | &epig-rough;Ο ΠΑΙΣ ΚΑΛΟ[Σ] |
+| CoinArtifact.xml | =*L*E*U*K*I*P*P*O*S= | ΛΕΥΚΙΠΠΟΣ |
+| SculptureArtifact.xml | =*M*A*L*Q*A*K*H *D*H*M*O*T*E*L*O*U*S *D*H*M*O*T*E*L*H*S *Q*U*M*O*K*L*E*O*U*S *P*R*A*S*I*W*S *D*H*M*O*K*R*A*T*E*I*A *D*H*M*O*T*E*L*O*U= | ΜΑΛΘΑΚΗ ΔΗΜΟΤΕΛΟΥΣ ΔΗΜΟΤΕΛΗΣ ΘΥΜΟΚΛΕΟΥΣ ΠΡΑΣΙΩΣ ΔΗΜΟΚΡΑΤΕΙΑ ΔΗΜΟΤΕΛΟΥ |
+| VaseArtifact.xml | =*A*R*T*E*M*I*S= | ΑΡΤΕΜΙΣ |
+| CoinArtifact.xml | =[*L *A*I*L *P*I*G*R*H*S *A*S*I*A*R*X*H*S *G] *A*N*E*Q*H*K*E*N= | [Λ ΑΙΛ ΠΙΓΡΗΣ ΑΣΙΑΡΧΗΣ Γ] ΑΝΕΘΗΚΕΝ |
+| CoinArtifact.xml | =*A*Q*L*A= | ΑΘΛΑ |
+| VaseArtifact.xml | =*K*R*H*T*H= | ΚΡΗΤΗ |
+| VaseArtifact.xml | =*P*O*S*E*I*D*O*N= | ΠΟΣΕΙΔΟΝ |
+| SculptureArtifact.xml | =*L*U*S*I*S*[T]*R*A*T*H *P*A*N*A*Q*H*N*A*I*S = | ΛΥΣΙΣ[Τ]ΡΑΤΗ ΠΑΝΑΘΗΝΑΙΣ  |
+| VaseArtifact.xml | =*K*A*L*O*S= | ΚΑΛΟΣ |
+| SculptureArtifact.xml | =AI)ETO/S= | αἰετός |
+| VaseArtifact.xml | =*E*K*A*T*H= | ΕΚΑΤΗ |
+| VaseArtifact.xml | =[*Alki]max[os...]= | [Αλκι]μαχ[ος...] |
+| VaseArtifact.xml | =*P*E*I*Q*O= | ΠΕΙΘΟ |
+| CoinArtifact.xml | =*P*A*N= | ΠΑΝ |
+| VaseArtifact.xml | =*K*A*L*O[*S]= | ΚΑΛΟ[Σ] |
+| VaseArtifact.xml | =*H*R*M*O= | ΗΡΜΟ |
+| CoinArtifact.xml | =*A*D*E*L*F*W*N= | ΑΔΕΛΦΩΝ |
+| VaseArtifact.xml | =*H*I*E*R*O*N *E*P*O*I*E*S*E*N= | ΗΙΕΡΟΝ ΕΠΟΙΕΣΕΝ |
+| SculptureArtifact.xml | =*X*H*R*A*M*U*E*S *M*A*N*E*Q*H*K*E *Q*H*I *P*E*R*I*K*A*L*L*E*S *A*G*A*L*M*A= | ΧΗΡΑΜΥΕΣ ΜΑΝΕΘΗΚΕ ΘΗΙ ΠΕΡΙΚΑΛΛΕΣ ΑΓΑΛΜΑ |
+| VaseArtifact.xml | =*H*O*P*A*I*S *K*A*L*O*S= | ΗΟΠΑΙΣ ΚΑΛΟΣ |
+| VaseArtifact.xml | =*A*Q*E[*N]*A*S= | ΑΘΕ[Ν]ΑΣ |
+| VaseArtifact.xml | =sh/mata= | σήματα |
+| BuildingArtifact.xml | =BASILEU/S *OROFE/RNHS BASIL]E/WS *)ARI[ARA/QOU...= | βασιλεύς Οροφέρνης βασιλ]έως Ἀρι[αράθου... |
+| VaseArtifact.xml | =*X*E*U*X*E= | ΧΕΥΧΕ |
+| VaseArtifact.xml | =*T= | Τ |
+| VaseArtifact.xml | =*D*H*M*H*T*H*R= | ΔΗΜΗΤΗΡ |
+| VaseArtifact.xml | =*F*A*U*L*O*S= | ΦΑΥΛΟΣ |
+| SculptureArtifact.xml | =e)pimelhtai/= | ἐπιμεληταί |
+| ArtifactImg1987_1991.xml | =*A= | Α |
+| VaseArtifact.xml | =*A*Q*E*N*A*A= | ΑΘΕΝΑΑ |
+| VaseArtifact.xml | =*Lusidi/ke= | Λυσιδίκε |
+| VaseArtifact.xml | =*K*A*L*E= | ΚΑΛΕ |
+| VaseArtifact.xml | =*K*O*R*O*N*E= | ΚΟΡΟΝΕ |
+| CoinArtifact.xml | =*K*A*I*S*A*R *A*U*R*H*L*I*O*S= | ΚΑΙΣΑΡ ΑΥΡΗΛΙΟΣ |
+| VaseArtifact.xml | =*E*U*Q*I*P*P*O*S= | ΕΥΘΙΠΠΟΣ |
+| CoinArtifact.xml | =*A*Q*E= | ΑΘΕ |
+| VaseArtifact.xml | =*L*O*N= | ΛΟΝ |
+| VaseArtifact.xml | =*Ptw\vert{}o/dwros= | Πτῳόδωρος |
+| SculptureArtifact.xml | =*P*L*A*N*G*W*N= | ΠΛΑΝΓΩΝ |
+| CoinArtifact.xml | =*K*U= | ΚΥ |
+| CoinArtifact.xml | =*X*A*L*K*I*D*E*W*N= | ΧΑΛΚΙΔΕΩΝ |
+| VaseArtifact.xml | =*N*I*K*O*S*Q*E*N*E*S*E*M*P*O*I*E*S*E*N= | ΝΙΚΟΣΘΕΝΕΣΕΜΠΟΙΕΣΕΝ |
+| VaseArtifact.xml | =*A[*N*D]*R*O*M*A[*X*E]= | Α[ΝΔ]ΡΟΜΑ[ΧΕ] |
+| SculptureArtifact.xml | =OI(/DE ME A)QLOFO/ROU R(W/MHS I)/SON E)/SXON, E)GW\ DE\= | οἵδε με ἀθλοφόρου ῥώμης ἴσον ἔσχον, ἐγὼ δὲ |
+| VaseArtifact.xml | =*E*P*I*K*T*E*T*O*S= | ΕΠΙΚΤΕΤΟΣ |
+| SculptureArtifact.xml | =*E*N*Q*A*D*E *T*H*M *P*A*S*H*S *A*R*E*T*H*S *E*P*I *T*E*R[*M*A *M*O*L*O*U*S]*A*N *M*N*H*S*A*R*E*T*H*G *K*A*T*E*X*E *F*E*R*S*E*F*O*N*H*S *Q*L*A*M*O*S= | ΕΝΘΑΔΕ ΤΗΜ ΠΑΣΗΣ ΑΡΕΤΗΣ ΕΠΙ ΤΕΡ[ΜΑ ΜΟΛΟΥΣ]ΑΝ ΜΝΗΣΑΡΕΤΗΓ ΚΑΤΕΧΕ ΦΕΡΣΕΦΟΝΗΣ ΘΛΑΜΟΣ |

@@ -4,8 +4,8 @@
 [metadata]
 groups = ["default", "dev"]
 strategy = []
-lock_version = "4.5.0"
-content_hash = "sha256:15e0ee5f771cfe74991b963e989da59f93b8c5c61a658b94bbbb48887f1179ba"
+lock_version = "4.6.0"
+content_hash = "sha256:fb3fbf1210968138fe22f1db070b20150650046ddc2f80ab311511aec5ae4237"
 
 [[metadata.targets]]
 requires_python = ">=3.12"
@@ -17,6 +17,15 @@ summary = ""
 files = [
     {file = "annotated_types-0.7.0-py3-none-any.whl", hash = "sha256:1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53"},
     {file = "annotated_types-0.7.0.tar.gz", hash = "sha256:aff07c09a53a08bc8cfccb9c85b05f1aa9a2a6f23728d790723543408344ce89"},
+]
+
+[[package]]
+name = "beta-code"
+version = "1.1.1"
+summary = ""
+files = [
+    {file = "beta_code-1.1.1-py3-none-any.whl", hash = "sha256:c65017358740c7b825044375757cce642439bba20794dd6a19c484a6f1b72893"},
+    {file = "beta_code-1.1.1.tar.gz", hash = "sha256:d1057f73fd6eab24659638cd39594044bbf3661c40e2d96214586c74e2de5136"},
 ]
 
 [[package]]
@@ -452,6 +461,10 @@ files = [
     {file = "pydantic_core-2.41.5-cp314-cp314t-win32.whl", hash = "sha256:b4ececa40ac28afa90871c2cc2b9ffd2ff0bf749380fbdf57d165fd23da353aa"},
     {file = "pydantic_core-2.41.5-cp314-cp314t-win_amd64.whl", hash = "sha256:80aa89cad80b32a912a65332f64a4450ed00966111b6615ca6816153d3585a8c"},
     {file = "pydantic_core-2.41.5-cp314-cp314t-win_arm64.whl", hash = "sha256:35b44f37a3199f771c3eaa53051bc8a70cd7b54f333531c59e29fd4db5d15008"},
+    {file = "pydantic_core-2.41.5-graalpy312-graalpy250_312_native-macosx_10_12_x86_64.whl", hash = "sha256:7da7087d756b19037bc2c06edc6c170eeef3c3bafcb8f532ff17d64dc427adfd"},
+    {file = "pydantic_core-2.41.5-graalpy312-graalpy250_312_native-macosx_11_0_arm64.whl", hash = "sha256:aabf5777b5c8ca26f7824cb4a120a740c9588ed58df9b2d196ce92fba42ff8dc"},
+    {file = "pydantic_core-2.41.5-graalpy312-graalpy250_312_native-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:c007fe8a43d43b3969e8469004e9845944f1a80e6acd47c150856bb87f230c56"},
+    {file = "pydantic_core-2.41.5-graalpy312-graalpy250_312_native-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:76d0819de158cd855d1cbb8fcafdf6f5cf1eb8e470abe056d5d161106e38062b"},
     {file = "pydantic_core-2.41.5.tar.gz", hash = "sha256:08daa51ea16ad373ffd5e7606252cc32f07bc72b28284b6bc9c6df804816476e"},
 ]
 
@@ -557,7 +570,7 @@ version = "7.5.0"
 extras = ["html"]
 summary = ""
 dependencies = [
-    "html5rdf",
+    "html5rdf; extra == \"html\"",
     "rdflib==7.5.0",
 ]
 files = [

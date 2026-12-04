@@ -1150,3 +1150,30 @@ NLP need Unicode Greek.
 [2026-12-04] Cliff: convert all the Beta Code to Unicode, soon, before
 Giulia works on these texts. Task at
 [[file:../agenda.org::#track-a/perseus-greek-unicode][agenda.org]].
+
+**** Implementation
+[2026-12-04] Claude Code, on =feature/track-a/perseus-greek-unicode=.
+Details and tables in
+[[file:perseus_greek_unicode.org][perseus_greek_unicode.org]].
+
+- Converter: the Perseids =beta-code= package (MIT), wrapped for this
+  corpus: entities and escaped tags kept out of the conversion, epigraphic
+  marks literal unless attached to a letter, digamma and underdot added,
+  final sigma decided by the wrapper. Runs in =perseus_xml_to_json.py= on
+  the raw XML, before entities are resolved.
+- 3,288 spans converted (the Research's 3,274, plus 14 in image
+  captions); none has Beta Code left. 35 had stray =*= or misplaced
+  diacritics, repaired by listed rules; 14 with a lowercase letter inside
+  a capitals word are left as encoded and listed for checking.
+- Decision for step 5: the Unicode *replaces* the Beta Code in the JSON
+  (the XML keeps it); converted spans get a normalized
+  =<foreign lang="Greek">=.
+- Two Research details did not hold: =&lsqb;*Eu&rsqb;rusqe/nes= gives
+  [Ευ]ρυσθένες (epsilon, no breathing, in the source), and no Greek span
+  has a spaced =|= (tested on a constructed case).
+- Object IRIs unchanged; 108 text-hashed IRIs changed. Perseus graphs
+  reloaded, including the koppa/long s fix. Most Greek is in long fields
+  the staging loader does not carry yet, so it reaches Giulia through
+  the JSON rather than the graph.
+- *For Cliff (and Giulia):* the 50-span sample, the 35 repairs and the 14
+  mixed-case spans in the report. *For Claude Chat:* Review.

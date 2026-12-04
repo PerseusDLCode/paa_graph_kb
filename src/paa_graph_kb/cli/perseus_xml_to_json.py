@@ -24,7 +24,9 @@ exactly one old record, with the same id.
 
 Text is kept as in the originals: named entities resolved (see
 utils/perseus_entities.py), also inside the escaped P4 markup of the
-long fields; whitespace untouched.
+long fields; whitespace untouched. Greek is the exception: its Beta Code
+is converted to Unicode (utils/perseus_betacode.py) before entities are
+resolved, replacing the Beta Code (the XML keeps it).
 """
 
 from __future__ import annotations
@@ -38,6 +40,7 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
+from paa_graph_kb.utils.perseus_betacode import convert_greek_spans
 from paa_graph_kb.utils.perseus_entities import XML_BUILTINS, resolve_entities
 
 Record = dict[str, Any]
@@ -71,15 +74,16 @@ def read_records(path: Path, lossy: bool = False) -> list[Record]:
     """
     Parse one Perseus XML file into a list of {field: text or None}.
 
-    Entities are resolved before parsing, and again in each field (the
-    escaped P4 markup carries its own entity references). With ``lossy``,
+    Greek Beta Code is converted first, then entities are resolved before
+    parsing, and again in each field (the escaped P4 markup carries its own
+    entity references). With ``lossy``,
     simulate the old conversion instead (for matching to the old JSON).
     """
     raw = path.read_text(encoding="utf-8")
     if lossy:
         raw = drop_entities(raw)
     else:
-        raw = resolve_entities(raw, path.name, as_refs=True)
+        raw = resolve_entities(convert_greek_spans(raw), path.name, as_refs=True)
     root = ET.fromstring(raw.encode("utf-8"))
     records = []
     for elem in root:

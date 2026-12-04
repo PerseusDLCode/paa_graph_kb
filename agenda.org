@@ -823,6 +823,14 @@ Completion criterion: no Beta Code left in Greek spans (or every
 exception listed and explained); tests pass; sample checked by Cliff;
 graphs reloaded with IRIs unchanged.
 
+[2026-12-04] Claude Code: implemented on
+=feature/track-a/perseus-greek-unicode= (pushed). 3,288 spans converted,
+none with Beta Code left; JSON regenerated (ids match), Perseus graphs
+reloaded, object IRIs unchanged. Implementation section in the forum
+entry; sample, repairs and exceptions in =docs/perseus_greek_unicode.org=.
+Waiting on Cliff's (and Giulia's) check of the sample and Claude Chat's
+Review.
+
 ** TODO Normalize whitespace in text-keyed IRI hashes
 :PROPERTIES:
 :CUSTOM_ID: track-a/normalized-hash-keys
