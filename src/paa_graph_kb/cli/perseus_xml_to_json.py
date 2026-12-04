@@ -3,7 +3,7 @@ Convert the original Perseus A&A XML to the JSON the staging loader reads.
 
 Replaces the old, uncommitted conversion, which dropped every non-ASCII
 character (docs/forum.org, track-a/perseus-json-encoding). Reads
-``original/`` in a clone of PerseusDLCode/paa-xml -- never the top-level
+``original/`` in a clone of PerseusDLCode/paa_xml -- never the top-level
 "entities resolved" copies -- and writes, in the old files' shapes:
 
 - ``objects.json``: every artifact record, all its fields (empty -> null),
@@ -206,7 +206,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument(
         "--xml-dir", type=Path, required=True,
-        help="original/ in a clone of PerseusDLCode/paa-xml",
+        help="original/ in a clone of PerseusDLCode/paa_xml",
     )
     parser.add_argument("--out-dir", type=Path, required=True, help="Where to write the JSON")
     parser.add_argument(

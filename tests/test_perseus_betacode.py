@@ -1,6 +1,6 @@
 """Tests for the Beta Code conversion of Greek in the Perseus XML.
 
-Inputs are real spans from paa-xml/original (raw XML, entities not yet
+Inputs are real spans from paa_xml/original (raw XML, entities not yet
 resolved) unless marked otherwise.
 """
 

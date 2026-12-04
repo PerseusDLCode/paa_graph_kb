@@ -7,7 +7,7 @@ from docs/perseus_greek_unicode.org (same seed), the repaired spans, the
 possible encoder slips, and every converted span, each with its object,
 field and surrounding text. Rebuild after changing the conversion:
 
-    make perseus-greek-review PERSEUS_XML_DIR=/path/to/paa-xml/original
+    make perseus-greek-review PERSEUS_XML_DIR=/path/to/paa_xml/original
 
 Needs openpyxl (dev dependency group).
 """
@@ -334,7 +334,7 @@ def build(all_rows: list[dict[str, Any]], out: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build the Greek conversion review workbook")
     parser.add_argument("--xml-dir", type=Path, required=True,
-                        help="original/ in a clone of PerseusDLCode/paa-xml")
+                        help="original/ in a clone of PerseusDLCode/paa_xml")
     parser.add_argument("--out", type=Path, required=True, help="The .xlsx to write")
     parser.add_argument("--psi-only", action="store_true",
                         help="Write only the psi sheet (to add to a workbook already sent)")

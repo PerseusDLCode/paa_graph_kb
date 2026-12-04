@@ -5,14 +5,14 @@ Report for =track-a/perseus-greek-unicode= (agenda and =docs/forum.org=).
 Conversion: =src/paa_graph_kb/utils/perseus_betacode.py=, called by
 =src/paa_graph_kb/cli/perseus_xml_to_json.py= on the raw XML before
 entities are resolved; tests: =tests/test_perseus_betacode.py=. Source:
-=original/= of https://github.com/PerseusDLCode/paa-xml at bdce67e.
+=original/= of https://github.com/PerseusDLCode/paa_xml at bdce67e.
 
 * How to run
 
 #+begin_example
-make perseus-json PERSEUS_XML_DIR=/path/to/paa-xml/original
+make perseus-json PERSEUS_XML_DIR=/path/to/paa_xml/original
 python -m paa_graph_kb.utils.perseus_betacode \
-    --xml-dir /path/to/paa-xml/original > report.org   # the tables below
+    --xml-dir /path/to/paa_xml/original > report.org   # the tables below
 #+end_example
 
 * Findings
