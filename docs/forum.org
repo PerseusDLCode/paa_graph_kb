@@ -1150,3 +1150,73 @@ NLP need Unicode Greek.
 [2026-12-04] Cliff: convert all the Beta Code to Unicode, soon, before
 Giulia works on these texts. Task at
 [[file:../agenda.org::#track-a/perseus-greek-unicode][agenda.org]].
+
+** Process: harvest and integration protocol
+:PROPERTIES:
+:CUSTOM_ID: process/harvest-integration-protocol
+:ASSIGNEES: Cliff, Claude Chat
+:SOURCE: chat/2026-12-05
+:END:
+
+One protocol for updating harvests from every museum source (HAM, the
+Getty, the Met, later others), each on its own schedule and also on
+demand; and one for integrating updates, so that changes that add or
+remove records, or set off inference cascades, are tried before the live
+graph changes. Team-level discussion in the =paa_project= issue
+"Harvest and integration protocol" (with #7, shared data spaces).
+
+**** Research
+[2026-12-05] Claude Chat.
+
+Why our Met harvest is complete and the dashboard's is not: the
+dashboard's GitHub Action caps the harvest step at 320 minutes, at 4
+requests a second, with three short retries (2, 4, 8 s) on a 403, and
+resumes from its cache the next month; ours ran from Cliff's machine
+with patient retries (backoff to 60 s) and no time limit. The Met's
+bot protection is also likely harsher on GitHub's cloud addresses.
+
+Change signals (checked 2026-12-05):
+- Met: =GET /public/collection/v1/objects?metadataDate=YYYY-MM-DD=
+  returns objects with updated data after that date
+  (https://metmuseum.github.io); a fresh ID list catches removals.
+- Getty: Museum Collection ActivityStream,
+  https://data.getty.edu/museum/collection/activity-stream (creates,
+  updates, deletes; https://data.getty.edu/museum/collection/docs/).
+- HAM: records carry a last-update date; whether the API filters on it
+  is unchecked.
+
+Proposal, harvesting:
+- One command for every source, e.g. =paa-harvest <source> [--since
+  auto|DATE] [--full]=: resumable, rate-limited, patient retries.
+- Every run writes a complete dated snapshot (previous + changed −
+  removed) with a manifest of counts and added/changed/removed IDs, to
+  the shared data space (=process/harvest-snapshots=).
+- Scheduling per source plus manual runs, via a self-hosted GitHub
+  Actions runner on a Tufts machine (question for Peter): GitHub
+  schedules and a manual Run button, a Tufts network address, Box
+  access, no 6-hour limit. The Met dashboard would read the snapshots.
+
+Proposal, integrating (each new snapshot gives a candidate build):
+1. Rebuild staging and Linked Art into =builds/<date>-<sha>/=.
+2. Check with the loader's checks (IRIs, SHACL, counts).
+3. Diff against the current build per graph (sorted N-Triples): IRIs
+   added/removed; types, classifications and equivalences changed;
+   removed objects that other data refers to.
+4. Dry run: load into a scratch GraphDB repository with the live
+   configuration; run a fixed set of reference queries and compare
+   results and inferred-triple counts with the live repository.
+5. Review and promote through a pull request per candidate build (the
+   diff report as its description, review by assignment, merge =
+   promote). Literal-only updates may be promoted without review.
+
+Two design consequences:
+- Text corrections are not harmless today: notes and descriptions get
+  IRIs hashed from their text, so a typo fix replaces a node. Keying
+  descriptive nodes on object + field instead would make them harmless
+  (note on =track-a/normalized-hash-keys=).
+- Removed records need a policy: delete, or keep the last version
+  marked withdrawn so Perseus links and annotations do not dangle.
+  Cliff leans towards keeping and marking.
+
+**** Decision
+[pending] After team discussion (=paa_project= issue).

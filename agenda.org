@@ -216,6 +216,15 @@ be rebuilt even after the museum's API data has changed.
 Completion criterion: the current Met and HAM caches archived and
 referenced from the load log; the procedure written down.
 
+[2026-12-05] The snapshot layout and the harvest protocol are under
+discussion: =paa_project= issues #7 (shared data spaces) and "Harvest
+and integration protocol", and forum
+[[file:docs/forum.org::#process/harvest-integration-protocol][process/harvest-integration-protocol]].
+Box (tufts.box.com via rclone) is the planned private store, still
+pending confirmation that collaborators outside Tufts can reach it
+(Decision on =process/reproducible-graph-builds=, item 4); Met
+snapshots may also be published openly (CC0). Do not start until those settle.
+
 *** Decision <2026-12-03 Thu>
 Plan on using rclone to tufts.box.com, pending confirmation that Giulia
 will be able to access tufts box.
@@ -893,6 +902,14 @@ the Met person IRIs this changes.
 Completion criterion: one normalization used by every literal-keyed
 hash, enforced by a test; Perseus and Met reloaded with object IRIs
 unchanged; Claude Chat Review recorded.
+
+[2026-12-05] Before starting, see
+[[file:docs/forum.org::#process/harvest-integration-protocol][process/harvest-integration-protocol]]:
+it proposes keying descriptive nodes (notes, descriptions) on object +
+field rather than on their text, so that text corrections in a harvest
+update do not replace nodes. If adopted, it changes this task's scope;
+wait for Cliff's Decision there before implementing the hash change for
+those templates.
 
 ** TODO Assess the Perseus keywords for the graph
 :PROPERTIES:
