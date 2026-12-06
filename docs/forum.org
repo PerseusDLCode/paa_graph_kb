@@ -1220,3 +1220,57 @@ Two design consequences:
 
 **** Decision
 [pending] After team discussion (=paa_project= issue).
+
+** Track A: AAT mappings audit and shared vocabulary tables
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-vocabulary-tables
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-05
+:DISPOSITION: adopt
+:END:
+
+The AAT mappings in =src/paa_graph_kb/vocabularies/aat_mappings.py= (142
+entries: 35 object types, 38 materials, 26 cultures, 16 classifications,
+27 techniques) were written in one session (436a37f, 2025-11-04) from
+memory and never checked against the AAT.
+
+**** Research
+[2026-12-05] Claude Chat. All 124 distinct IDs were looked up in Getty's
+SPARQL endpoint (=gvp:prefLabelGVP=) and the labels compared with the
+terms. About 86 entries are plausible (some need an expert: greek ->
+"Hellenic", statuette -> "figures (representations)"); about 22 point
+at a real concept that is wrong; 24 have no AAT label at all. Examples:
+- Cultures: etruscan -> "Nyanga (language)", phoenician -> "Gnathian
+  (pottery style)", mesopotamian -> "Late Bronze Age", korean -> "oasis
+  settlements"; roman (300220890) and cypriot (300020207) have no label.
+  In the Met data alone those cover 5,194 (Roman) and 2,840 (Cypriot)
+  objects.
+- Object types: hydria -> "mastoi", lekythos -> "neck amphorae", pyxis ->
+  "portfolios (containers)", jar -> "Containers (hierarchy name)";
+  oinochoe (300199042) has no label.
+- Materials: lead -> "manganese", tin -> "cadmium (metal)", pigment ->
+  "bronze (metal)", faience -> "weather tile", granite -> "pietra di
+  paragone".
+- Techniques: forging -> "origami", watercolor painting ->
+  "cinematography", dyeing -> "repoussé", repoussé -> "drawing
+  (metalworking)"; red figure (300252548) and black figure (300252547)
+  have no label.
+The role IDs hard-coded in templates 17 and 27 come from the same kind of
+source (one already found wrong: "attributed" -> the "style of"
+concept). Together with the lookup bug Giulia's dashboard found
+(substring matching, first key wins), the AAT links in the graph cannot
+be relied on until this is fixed. A wrong link is worse than none.
+
+Note for running the check: neither Claude Chat's container nor the
+remote shell reaches vocab.getty.edu, and long GET queries are refused
+(403); a POST to =https://vocab.getty.edu/sparql.json= with
+=query=...= works.
+
+**** Decision
+[2026-12-05] Cliff: adopt. The mapping tables become a shared,
+human-revisable, version-controlled dataset, like the harvest snapshots
+(=paa_project= issue to follow: a =paa_vocabularies= repository,
+reviewed by pull request, checked against Getty in CI). Until that
+repository exists, the tables live as CSV in =paa_graph_kb= in the
+format below, ready to move. Task at
+[[file:../agenda.org::#track-a/aat-audit][agenda.org]].

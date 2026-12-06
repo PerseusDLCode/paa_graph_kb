@@ -277,6 +277,52 @@ moved, archived or explicitly left, with the outcome noted here.
 
 * Track A — Harvesting
 
+** TODO Audit every AAT ID; move the mappings to reviewed CSV tables
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-audit
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-05
+:END:
+Urgent: ahead of other Track A work. See
+[[file:docs/forum.org::#track-a/aat-vocabulary-tables][docs/forum.org]].
+
+1. Inventory every AAT ID the project emits or looks up: the five tables
+   in =aat_mappings.py=, IDs hard-coded in templates (role cascade in 17
+   and 27, and any others), Python code and tests. List them in the
+   report with where each is used.
+2. Fetch each ID's current Getty preferred label (and whether it
+   exists) with a committed script, by POST to the Getty SPARQL
+   endpoint. Report per entry: term, ID, Getty label, verdict (plausible
+   / wrong concept / no such concept).
+3. Write the tables as CSV, one per category (object_types, materials,
+   cultures, classifications, techniques, roles), columns: =source_term=
+   (normalized), =scope= (=all= or a source), =aat_id=, =aat_label= (as
+   fetched), =match= (exact / broader / related), =status= (proposed /
+   reviewed / rejected), =reviewer=, =date=, =note=. Every existing row
+   starts as =proposed=; rows judged wrong or missing get a proposed
+   replacement ID (with its Getty label) or none, and a note. Location:
+   =src/paa_graph_kb/vocabularies/aat/=, read through one loader so the
+   path can later point at the =paa_vocabularies= repository.
+4. A check (script and test) that every =aat_id= exists in the AAT and
+   its current label equals =aat_label=; it must be runnable in CI
+   later.
+5. Replace =aat_mappings.py= lookups and hard-coded template IDs with
+   the CSV tables. Until rows are =reviewed=, link only rows whose ID
+   exists and whose verdict is plausible; drop links for the rest (no
+   link rather than a wrong one), and count what was dropped.
+6. Do not fix the substring lookup here unless it falls out naturally;
+   that is =track-a/met-object-types=. Regenerate and reload the Met,
+   Perseus and Getty Linked Art graphs (HAM via its rebuild task), and
+   report how many AAT links were removed or changed per graph.
+
+Review-gated (AAT reconciliation is shared infrastructure). The review
+of the tables themselves (accepting proposals) is Cliff's, Giulia's and
+the classicists' work, after this task.
+
+Completion criterion: audit report in =docs/=; CSV tables and loader;
+the Getty check; no unverified or nonexistent ID emitted; graphs
+reloaded; Claude Chat Review recorded.
+
 ** ACTIVE Met harvester
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-client
@@ -606,6 +652,14 @@ attributed to, workshop of, follower of, school of, manner of, near)
 in a comment on the demo page; see
 [[file:docs/forum.org::#track-a/giulia-demo-review][docs/forum.org]],
 point 4. She reviews the step 1 mapping table before implementation.
+
+[2026-12-05] The role and qualifier AAT IDs move into the =roles= table
+in =track-a/aat-audit=; take them from there, and check each qualifier
+concept's ID against the table's Getty label rather than copying it.
+Giulia's metadata audit has a ready attribution-level table (attributed
+1,874; near 93; manner of 69; by 52; signed 42; workshop/circle 19;
+copy 16; follower/school 14; 86 distinct prefix wordings), useful for
+step 1.
 
 ** DONE Canonicalize external IRIs; propose equivalence property
 :PROPERTIES:
@@ -1007,6 +1061,12 @@ review-gated.
 
 Completion criterion: reviewed mappings merged; object-type coverage
 reported before and after; tests pass.
+
+[2026-12-05] Depends on =track-a/aat-audit=, which moves the tables to
+CSV (this task's step 4) and removes wrong IDs. Build the object-type
+and material work on those CSV tables; materials join this task's
+scope (Giulia's audit: compound media, quarries as places, gem
+materials). The lookup fix (whole words, longest match) stays here.
 
 ** TODO Keep Met geography qualifiers with their places
 :PROPERTIES:
