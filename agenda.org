@@ -153,6 +153,14 @@ Completion criterion: every graph in the manifest loads through the
 loader; loading the same file twice leaves the same triples; a file
 that fails a check is not loaded; tests cover the loader.
 
+[2026-12-04] Claude Code: implemented on
+=feature/process/graph-manifest-loader= (pushed); Implementation in the
+forum entry. Every graph but =linkedart/HAM= (locked until
+=process/rebuild-ham-graph=) loaded through the loader with counts
+verified; a second load left the same triples; =images/Perseus= renamed
+to =staging/Perseus-images=. Awaiting Claude Chat's Review, and Cliff on
+the Perseus SHACL violations and the Getty graph name.
+
 ** TODO Give the Perseus image Linked Art its own graph
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-images-graph

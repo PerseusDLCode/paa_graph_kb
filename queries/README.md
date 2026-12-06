@@ -189,7 +189,7 @@ HAM Data:
 
 Perseus Data:
   http://aa.perseus.org/graph/staging/Perseus     - Perseus staging objects
-  http://aa.perseus.org/graph/images/Perseus      - Perseus staging images
+  http://aa.perseus.org/graph/staging/Perseus-images - Perseus staging images
   http://aa.perseus.org/graph/linkedart/Perseus   - Perseus CRM (Linked Art)
 
 Entity Resolution:
