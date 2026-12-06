@@ -15,13 +15,14 @@ from pathlib import Path
 from rdflib import Graph
 
 from paa_graph_kb.graphdb.manifest import FORMATS
+from paa_graph_kb.utils.rdf_parse import parse_graph
 
 
 def merge(inputs: list[Path], out: Path) -> int:
     """Write the union of ``inputs`` to ``out``; returns the triple count."""
     graph = Graph()
     for path in inputs:
-        graph.parse(path, format=FORMATS[path.suffix][0])
+        graph += parse_graph(path, FORMATS[path.suffix][0])
     out.parent.mkdir(parents=True, exist_ok=True)
     graph.serialize(out, format="turtle")
     return len(graph)

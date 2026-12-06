@@ -43,10 +43,12 @@ from typing import Any, Protocol
 
 import requests  # type: ignore[import-untyped]
 from dotenv import dotenv_values
-from rdflib import Graph
+from rdflib import BNode, Graph
+from rdflib.compare import to_canonical_graph
 
 from paa_graph_kb.graphdb.manifest import GraphSpec, load_manifest
 from paa_graph_kb.utils.iri_check import check_graph
+from paa_graph_kb.utils.rdf_parse import parse_graph
 
 GRAPHDB_ENV = Path(__file__).with_name("graphdb_env")
 DEFAULT_LOG = Path("data/graphdb_load_log.jsonl")
@@ -109,8 +111,7 @@ def prepare(spec: GraphSpec, root: Path, workdir: Path) -> Prepared:
     path = root / spec.file
     if not path.exists():
         raise LoadError(f"{spec.name}: {spec.file} not found (build it with: make {spec.build})")
-    graph = Graph()
-    graph.parse(path, format=spec.rdf_format)
+    graph = parse_graph(path, spec.rdf_format)
 
     problems = check_graph(graph)
     if problems:
@@ -129,6 +130,8 @@ def prepare(spec: GraphSpec, root: Path, workdir: Path) -> Prepared:
         if not conforms and spec.shacl_enforce:
             raise LoadError(f"{spec.name}: does not conform to {spec.shacl}:\n{str(report)[:2000]}")
 
+    if any(isinstance(t, BNode) for triple in graph for t in triple):
+        graph = to_canonical_graph(graph)  # rdflib relabels blank nodes on every parse
     lines = sorted_ntriples(graph)
     out = workdir / f"{spec.name}.nt"
     out.write_text("".join(line + "\n" for line in lines), encoding="utf-8")

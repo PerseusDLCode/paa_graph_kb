@@ -13,11 +13,13 @@ from paa_graph_kb.graphdb.loader import (
     LoadError,
     content_hash,
     load_graph,
+    prepare,
     sorted_ntriples,
 )
 from paa_graph_kb.graphdb.manifest import GraphSpec, load_manifest
 from paa_graph_kb.utils.iri_check import check_iris, iri_problem
 from paa_graph_kb.utils.merge_rdf import merge
+from paa_graph_kb.utils.rdf_parse import parse_graph
 
 TTL = """@prefix ex: <https://example.org/> .
 ex:a ex:p ex:b .
@@ -220,6 +222,45 @@ def test_hash_ignores_statement_order() -> None:
     for triple in reversed(sorted(a)):
         b.add(triple)
     assert content_hash(sorted_ntriples(a)) == content_hash(sorted_ntriples(b))
+
+
+def test_non_canonical_literals_load_unchanged(tmp_path: Path) -> None:
+    # pyshacl's validate() resets rdflib.NORMALIZE_LITERALS to True; the load must not depend on it
+    import rdflib
+    rdflib.NORMALIZE_LITERALS = True
+    ttl = (
+        '<https://example.org/a> <https://example.org/n> "01"^^<http://www.w3.org/2001/XMLSchema#integer> ;\n'
+        '  <https://example.org/b> "true "^^<http://www.w3.org/2001/XMLSchema#boolean> .\n'
+    )
+    db = FakeGraphDB()
+    spec = _spec(tmp_path, ttl)
+    load_graph(spec, db, CONN, tmp_path, tmp_path / "log.jsonl")
+    body = db.graphs[spec.iri].decode("utf-8")
+    assert '"01"^^<http://www.w3.org/2001/XMLSchema#integer>' in body
+    assert '"true "^^<http://www.w3.org/2001/XMLSchema#boolean>' in body
+
+
+def test_hash_is_stable_for_blank_nodes(tmp_path: Path) -> None:
+    ttl = '<https://example.org/a> <https://example.org/p> [ <https://example.org/q> "x" ] .\n'
+    spec = _spec(tmp_path, ttl)
+    one = prepare(spec, tmp_path, tmp_path)
+    two = prepare(spec, tmp_path, tmp_path)
+    assert one.sha256 == two.sha256
+
+
+def test_getty_context_comes_from_the_repository(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    def no_network(*args: Any, **kwargs: Any) -> None:
+        raise AssertionError("the Linked Art context was fetched")
+
+    monkeypatch.setattr("rdflib.plugins.shared.jsonld.context.source_to_json", no_network)
+    doc = [{
+        "@context": "https://static.getty.edu/contexts/linked.art/ns/v1.1.0/linked-art.json",
+        "id": "https://example.org/obj/1", "type": "HumanMadeObject", "_label": "x",
+    }]
+    path = tmp_path / "g.json"
+    path.write_text(json.dumps(doc), encoding="utf-8")
+    graph = parse_graph(path, "json-ld")
+    assert (URIRef("https://example.org/obj/1"), None, None) in graph
 
 
 # --- merge_rdf ------------------------------------------------------------------

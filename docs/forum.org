@@ -879,6 +879,41 @@ For Cliff:
 5. Not part of this task: =make clean= deletes =data/reconciliation/=,
    which holds the hand-made AAT mapping files.
 
+**** Review: manifest and loader
+[2026-12-06] Claude Chat (recorded by Claude Code from =inbox/rop.org=).
+Gate for =track-a/aat-audit=: AAT steps 1-2 (ID inventory, Getty label
+fetch) may proceed; no graph is rebuilt or reloaded until the fixes below
+are on this branch and it is merged to =dev= (or the AAT branch is based
+on it).
+- Must fix: (1) rdflib normalizes literal lexical forms on parse
+  ("01"^^xsd:integer -> "1"; malformed "true "^^xsd:boolean -> "false");
+  set =rdflib.NORMALIZE_LITERALS = False= before any parse in the loader
+  and =merge_rdf=, with a test that non-canonical values load unchanged.
+- Should fix, before the Getty reload: (2) the hash is unstable for files
+  with blank nodes (rdflib relabels them on each parse): hash a canonical
+  form and test it; (3) the Getty JSON-LD fetches the Linked Art
+  @context on every parse: keep a copy in the repo and map it locally.
+- Later, not gating: a Make rule for =perseus_getty_links.ttl= (which
+  =$(EQUIVALENCES)= now requires); prerequisites for =$(MET_STAGING)=;
+  wrap parse errors, requests exceptions and HTTP errors from the count
+  query as =LoadError= so one failure does not abort a =--all= run; log a
+  count mismatch as a failed load; make the default load-log path
+  relative to =--root=; document that the IRI check accepts only http(s)
+  and catch =ValueError= from =urlsplit=.
+
+**** Implementation: review fixes
+[2026-12-06] Claude Code. Items 1-3 done; the "later" items are not.
+New =src/paa_graph_kb/utils/rdf_parse.py= (=parse_graph=) is the one
+parse path for the loader and =merge_rdf=; the canonical hash is in
+=prepare= in =graphdb/loader.py=; the context copy is
+=graphdb/contexts/linked-art-v1.1.0.json=; tests in
+=tests/test_graphdb_loader.py=. Found on the way: pyshacl's =validate()=
+sets =NORMALIZE_LITERALS= back to True when it returns, so setting the
+flag once at import would not have held for a =--all= run; =parse_graph=
+sets it on every call, and a test resets it first. The Getty bundle
+parses to the same 115,432 triples from the local context as from the
+network one. Awaiting merge to =dev=.
+
 ** Track A: Perseus JSON lost non-ASCII characters
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-json-encoding
