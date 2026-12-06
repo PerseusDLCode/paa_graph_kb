@@ -331,6 +331,11 @@ Completion criterion: audit report in =docs/=; CSV tables and loader;
 the Getty check; no unverified or nonexistent ID emitted; graphs
 reloaded; Claude Chat Review recorded.
 
+[2026-12-06] Claude Code: steps 1 and 2 done on =feature/track-a/aat-audit=
+(inventory and Getty check scripts in =src/paa_graph_kb/utils/=; report in
+=docs/aat_audit_2026-12-06.org=). Steps 3-6 follow; no graph is reloaded
+before the table and loader work is in.
+
 ** ACTIVE Met harvester
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-client

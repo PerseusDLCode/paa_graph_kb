@@ -1,0 +1,421 @@
+#+TITLE: AAT ID audit
+#+DATE: [2026-12-06 Sun]
+
+Task =track-a/aat-audit=, steps 1 and 2; see [[file:forum.org::#track-a/aat-vocabulary-tables][docs/forum.org]].
+Labels fetched 2026-12-06 from =https://vocab.getty.edu/sparql.json= with
+=src/paa_graph_kb/utils/aat_check.py=; the inventory comes from
+=src/paa_graph_kb/utils/aat_inventory.py=. Rerun both to refresh this table.
+
+* Summary
+192 distinct IDs in 367 places (187 distinct outside tests). One row per term and ID per place below. A verdict of
+/plausible/ means the Getty label is a sensible reading of the term (several still need an expert); /wrong concept/ means the ID is a real
+concept that means something else; /no such concept/ means the endpoint holds no triples for the ID. Verdicts are Claude Code's reading of the label
+and parent string, for Cliff, Giulia and the classicists to review.
+
+| Place | plausible | wrong concept | no such concept |
+|-
+| Cultures | 12 | 7 | 7 |
+| Materials | 27 | 6 | 5 |
+| Object types | 28 | 4 | 3 |
+| Classifications | 15 | 0 | 1 |
+| Techniques | 11 | 8 | 8 |
+| Role cascade (templates 17, 27) | 6 | 2 | 0 |
+| Technique table in template 04 | 14 | 10 | 7 |
+| Classification table in template 11 | 30 | 5 | 2 |
+| Other IDs hard-coded in templates | 21 | 8 | 0 |
+| Hand-made files in data/reconciliation/ (local-only) | 44 | 15 | 9 |
+| Other code, comments and demo queries | 7 | 3 | 2 |
+
+* Findings beyond the tables
+- The role cascade is among the wrong IDs: "maker" -> aat:300386167 is /ghee/; "attributed" -> aat:300404285 is the qualifier /style of/; the default role aat:300386174 is /creators/ (plausible).
+- Template 20 types Perseus iconography notes with aat:300435430, which is /dimensions description/; template 08 types commentaries with aat:300056130, /color (perceived attribute)/; template 22 types vessel forms with aat:300266639, /clothing/. Demo query =queries/demos/04_iconography_enrichment.rq= selects notes by that ID, so it moves with template 20.
+- aat:300250751 (/horses/ in the Met's own subject tags, used as a test fixture) and aat:300003094 occur only in tests and are reported absent by the endpoint. The Met supplies the first as a page URL, so check it against the Getty web page before treating it as retired; the loader's reconciliation of Met subjects (=track-a/met-subjects=) takes IDs from the Met rather than from our tables.
+- The techniques are defined twice: =aat_mappings.TECHNIQUES= (used by the Met harvester and staging loader) and the table in template 04 / =data/reconciliation/techniques_aat_manual.txt= (used by SPARQL); they disagree (e.g. wheel thrown aat:300053141 vs wheel-made aat:300053143, black glaze aat:300404385 vs aat:300014910). The classification table in template 11 mirrors =classifications_aat_manual.txt= alongside =aat_mappings.CLASSIFICATIONS=.
+- =data/reconciliation/= is gitignored: the manual files exist only on Cliff's machine.
+
+* Tables
+** Cultures
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| african | 300411894 | Dominican Spanish (language dialect) | wrong concept | aat_mappings.py:48 |
+| american | 300107956 | American (North American) | plausible | aat_mappings.py:42 |
+| andean | 300016480 | Nkole | wrong concept | aat_mappings.py:45 |
+| british | 300111159 | British (modern) (english -> British (modern): needs an expert) | plausible | aat_mappings.py:38 |
+| chinese | 300018322 | Chinese (culture or style) | plausible | aat_mappings.py:24 |
+| cypriot | 300020207 | (none) | no such concept | aat_mappings.py:21 |
+| dutch | 300020929 | Netherlandish (dutch -> Netherlandish: needs an expert) | plausible | aat_mappings.py:35 |
+| egyptian | 300020251 | Egyptian (ancient) | plausible | aat_mappings.py:18, aat_mappings.py:49 |
+| english | 300111159 | British (modern) (english -> British (modern): needs an expert) | plausible | aat_mappings.py:39 |
+| etruscan | 300389007 | Nyanga (language) | wrong concept | aat_mappings.py:17 |
+| flemish | 300111158 | (none) | no such concept | aat_mappings.py:36 |
+| french | 300111188 | French (culture or style) | plausible | aat_mappings.py:33 |
+| german | 300111192 | German (culture, style, period) | plausible | aat_mappings.py:34 |
+| greek | 300386130 | Hellenic (greek -> "Hellenic": needs an expert) | plausible | aat_mappings.py:15 |
+| indian | 300018863 | Indian (South Asian) | plausible | aat_mappings.py:27 |
+| italian | 300111198 | Italian (culture or style) | plausible | aat_mappings.py:32 |
+| japanese | 300018295 | (none) | no such concept | aat_mappings.py:25 |
+| korean | 300387317 | oasis settlements | wrong concept | aat_mappings.py:26 |
+| mesoamerican | 300017825 | <Native Highland Mexican and Guatemalan styles> | wrong concept | aat_mappings.py:44 |
+| mesopotamian | 300019278 | Late Bronze Age | wrong concept | aat_mappings.py:19 |
+| native american | 300107957 | (none) | no such concept | aat_mappings.py:43 |
+| persian | 300020305 | (none) | no such concept | aat_mappings.py:28 |
+| phoenician | 300020174 | Gnathian (pottery style) | wrong concept | aat_mappings.py:20 |
+| roman | 300220890 | (none) | no such concept | aat_mappings.py:16 |
+| spanish | 300111215 | Spanish (culture or style) | plausible | aat_mappings.py:37 |
+| tibetan | 300018175 | (none) | no such concept | aat_mappings.py:29 |
+
+** Materials
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| alabaster | 300011130 | (none) | no such concept | aat_mappings.py:60 |
+| basalt | 300011158 | (none) | no such concept | aat_mappings.py:59 |
+| bone | 300011798 | bone (material) | plausible | aat_mappings.py:83 |
+| bronze | 300010957 | bronze (metal) | plausible | aat_mappings.py:63 |
+| ceramic | 300010657 | side-cut brick | wrong concept | aat_mappings.py:74 |
+| clay | 300010439 | clay | plausible | aat_mappings.py:73 |
+| copper | 300011020 | copper (metal) | plausible | aat_mappings.py:64 |
+| cotton | 300243429 | (none) | no such concept | aat_mappings.py:91 |
+| earthenware | 300140803 | earthenware | plausible | aat_mappings.py:77 |
+| faience | 300010698 | weather tile | wrong concept | aat_mappings.py:76 |
+| glass | 300010797 | glass (material) | plausible | aat_mappings.py:95 |
+| gold | 300011021 | gold (metal) | plausible | aat_mappings.py:65 |
+| granite | 300011224 | pietra di paragone | wrong concept | aat_mappings.py:57 |
+| ink | 300015012 | ink | plausible | aat_mappings.py:101 |
+| iron | 300011002 | iron (metal) | plausible | aat_mappings.py:67 |
+| ivory | 300011857 | ivory (material) | plausible | aat_mappings.py:82 |
+| lead | 300011025 | manganese | wrong concept | aat_mappings.py:68 |
+| leather | 300011845 | leather | plausible | aat_mappings.py:85 |
+| limestone | 300011286 | limestone | plausible | aat_mappings.py:56 |
+| linen | 300014069 | linen (material) | plausible | aat_mappings.py:92 |
+| marble | 300011443 | marble (rock) | plausible | aat_mappings.py:55 |
+| oil paint | 300015050 | oil paint (paint) | plausible | aat_mappings.py:98 |
+| paper | 300014109 | paper (fiber product) | plausible | aat_mappings.py:87 |
+| parchment | 300011851 | parchment (animal material) | plausible | aat_mappings.py:86 |
+| pigment | 300010957 | bronze (metal) | wrong concept | aat_mappings.py:102 |
+| porcelain | 300010662 | porcelain (material) | plausible | aat_mappings.py:75 |
+| sandstone | 300011452 | (none) | no such concept | aat_mappings.py:58 |
+| shell | 300011829 | shell (animal material) | plausible | aat_mappings.py:84 |
+| silk | 300243428 | silk (textile) | plausible | aat_mappings.py:89 |
+| silver | 300011029 | silver (metal) | plausible | aat_mappings.py:66 |
+| stoneware | 300140807 | (none) | no such concept | aat_mappings.py:78 |
+| tempera | 300015062 | tempera | plausible | aat_mappings.py:99 |
+| terracotta | 300010669 | terracotta (clay material) | plausible | aat_mappings.py:72 |
+| textile | 300014063 | textiles (visual works) | plausible | aat_mappings.py:88 |
+| tin | 300011018 | cadmium (metal) | wrong concept | aat_mappings.py:69 |
+| watercolor | 300015045 | watercolor (paint) | plausible | aat_mappings.py:100 |
+| wood | 300011914 | wood (plant material) | plausible | aat_mappings.py:81 |
+| wool | 300243430 | wool (textile) | plausible | aat_mappings.py:90 |
+
+** Object types
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| amphora | 300148696 | amphorae (storage vessels) | plausible | aat_mappings.py:157 |
+| book | 300028051 | books | plausible | aat_mappings.py:189 |
+| bowl | 300203596 | bowls (vessels) | plausible | aat_mappings.py:154 |
+| bust | 300047625 | (none) | no such concept | aat_mappings.py:168 |
+| capital | 300001662 | capitals (column components) | plausible | aat_mappings.py:193 |
+| coin | 300037222 | coins (money) | plausible | aat_mappings.py:182 |
+| column | 300001571 | columns (architectural elements) | plausible | aat_mappings.py:192 |
+| cup | 300043202 | cups (drinking vessels) | plausible | aat_mappings.py:155 |
+| drawing | 300033973 | drawings (visual works) | plausible | aat_mappings.py:186 |
+| figurine | 300189808 | figures (representations) (statuette/figurine -> "figures (representations)": needs an expert) | plausible | aat_mappings.py:170 |
+| frieze | 300009426 | (none) | no such concept | aat_mappings.py:194 |
+| furniture | 300037680 | furniture | plausible | aat_mappings.py:179 |
+| hydria | 300198903 | mastoi | wrong concept | aat_mappings.py:159 |
+| jar | 300045611 | Containers (hierarchy name) | wrong concept | aat_mappings.py:153 |
+| jewelry | 300209286 | jewelry | plausible | aat_mappings.py:180 |
+| krater | 300198855 | kraters | plausible | aat_mappings.py:158 |
+| kylix | 300198842 | kylikes | plausible | aat_mappings.py:156 |
+| landscape | 300015636 | landscapes (visual works) | plausible | aat_mappings.py:175 |
+| lekythos | 300198850 | neck amphorae | wrong concept | aat_mappings.py:161 |
+| manuscript | 300028569 | manuscripts (documents) | plausible | aat_mappings.py:188 |
+| medal | 300046025 | medals | plausible | aat_mappings.py:183 |
+| oinochoe | 300199042 | (none) | no such concept | aat_mappings.py:160 |
+| painting | 300033618 | paintings (visual works) | plausible | aat_mappings.py:173 |
+| portrait | 300015637 | portraits | plausible | aat_mappings.py:174 |
+| print | 300041273 | prints (visual works) | plausible | aat_mappings.py:187 |
+| pyxis | 300198929 | portfolios (containers) | wrong concept | aat_mappings.py:162 |
+| relief | 300047230 | reliefs (sculptures) | plausible | aat_mappings.py:167 |
+| sarcophagus | 300005947 | sarcophagi (coffins) | plausible | aat_mappings.py:195 |
+| sculpture | 300047090 | sculpture (visual works) | plausible | aat_mappings.py:165 |
+| statue | 300047600 | statues | plausible | aat_mappings.py:166 |
+| statuette | 300189808 | figures (representations) (statuette/figurine -> "figures (representations)": needs an expert) | plausible | aat_mappings.py:169 |
+| still life | 300015638 | still lifes | plausible | aat_mappings.py:176 |
+| textile | 300014063 | textiles (visual works) | plausible | aat_mappings.py:181 |
+| vase | 300132254 | vases | plausible | aat_mappings.py:152 |
+| vessel | 300193015 | vessels (containers) | plausible | aat_mappings.py:151 |
+
+** Classifications
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| arms and armor | 300036754 | (none) | no such concept | aat_mappings.py:210 |
+| books | 300028051 | books | plausible | aat_mappings.py:215 |
+| coins | 300037222 | coins (money) | plausible | aat_mappings.py:212 |
+| decorative arts | 300054168 | decorative arts (discipline) | plausible | aat_mappings.py:206 |
+| drawings | 300033973 | drawings (visual works) | plausible | aat_mappings.py:203 |
+| furniture | 300037680 | furniture | plausible | aat_mappings.py:207 |
+| jewelry | 300209286 | jewelry | plausible | aat_mappings.py:209 |
+| manuscripts | 300028569 | manuscripts (documents) | plausible | aat_mappings.py:214 |
+| medals | 300046025 | medals | plausible | aat_mappings.py:213 |
+| musical instruments | 300041620 | musical instruments | plausible | aat_mappings.py:211 |
+| paintings | 300033618 | paintings (visual works) | plausible | aat_mappings.py:202 |
+| photographs | 300046300 | photographs | plausible | aat_mappings.py:205 |
+| prints | 300041273 | prints (visual works) | plausible | aat_mappings.py:204 |
+| sculpture | 300047090 | sculpture (visual works) | plausible | aat_mappings.py:201 |
+| textiles | 300014063 | textiles (visual works) | plausible | aat_mappings.py:208 |
+| vessels | 300193015 | vessels (containers) | plausible | aat_mappings.py:200 |
+
+** Techniques
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| assemblage | 300047896 | installations (visual works) | wrong concept | aat_mappings.py:133 |
+| black figure | 300252547 | (none) | no such concept | aat_mappings.py:110 |
+| black glaze | 300404385 | glazing (painting technique) | wrong concept | aat_mappings.py:108 |
+| carving | 300053149 | carving (processes) | plausible | aat_mappings.py:131 |
+| casting | 300053104 | casting (process) | plausible | aat_mappings.py:116 |
+| chasing | 300053839 | (none) | no such concept | aat_mappings.py:119 |
+| drawing | 300033973 | drawings (visual works) | plausible | aat_mappings.py:128 |
+| dyeing | 300054023 | repoussé | wrong concept | aat_mappings.py:145 |
+| embroidery | 300264024 | embroidery (visual works) | plausible | aat_mappings.py:143 |
+| engraving | 300053225 | engraving (printing process) (intaglio -> engraving: needs an expert) | plausible | aat_mappings.py:118, aat_mappings.py:139 |
+| etching | 300053225 | engraving (printing process) (intaglio -> engraving: needs an expert) | wrong concept | aat_mappings.py:136 |
+| forging | 300054058 | origami (paperworking process) | wrong concept | aat_mappings.py:117 |
+| fresco | 300053358 | (none) | no such concept | aat_mappings.py:125 |
+| gilding | 300053789 | gilding (technique) | plausible | aat_mappings.py:121 |
+| hand built | 300053143 | (none) | no such concept | aat_mappings.py:112 |
+| lithography | 300041379 | lithographs | plausible | aat_mappings.py:138 |
+| modeling | 300053147 | (none) | no such concept | aat_mappings.py:132 |
+| oil painting | 300054216 | painting (image-making) | plausible | aat_mappings.py:124 |
+| red figure | 300252548 | (none) | no such concept | aat_mappings.py:109 |
+| repoussé | 300054031 | drawing (metalworking) | wrong concept | aat_mappings.py:120 |
+| slip | 300191948 | (none) | no such concept | aat_mappings.py:113 |
+| tapestry | 300205002 | tapestries | plausible | aat_mappings.py:144 |
+| tempera painting | 300054379 | (none) | no such concept | aat_mappings.py:126 |
+| watercolor painting | 300054227 | cinematography | wrong concept | aat_mappings.py:127 |
+| weaving | 300053643 | hand weaving | plausible | aat_mappings.py:142 |
+| wheel thrown | 300053141 | rocker stamping | wrong concept | aat_mappings.py:111 |
+| woodcut | 300041405 | woodcuts (prints) | plausible | aat_mappings.py:137 |
+
+** Role cascade (templates 17, 27)
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| artist | 300025103 | artists (visual artists) ("constituent" -> artists: needs an expert) | plausible | 17_construct_person_production.rq:93, 27_construct_met_person_production.rq:67 |
+| attributed | 300404285 | style of (attribution qualifier) | wrong concept | 17_construct_person_production.rq:97, 27_construct_met_person_production.rq:71 |
+| author | 300025492 | authors | plausible | 17_construct_person_production.rq:94, 27_construct_met_person_production.rq:68 |
+| constituent | 300025103 | artists (visual artists) ("constituent" -> artists: needs an expert) | plausible | 17_construct_person_production.rq:96, 27_construct_met_person_production.rq:70 |
+| donor | 300025234 | collectors (donor/owner -> collectors: needs an expert) | plausible | 17_construct_person_production.rq:99, 27_construct_met_person_production.rq:73 |
+| maker | 300386167 | ghee | wrong concept | 17_construct_person_production.rq:95, 27_construct_met_person_production.rq:69 |
+| owner | 300025234 | collectors (donor/owner -> collectors: needs an expert) | plausible | 17_construct_person_production.rq:100, 27_construct_met_person_production.rq:74 |
+| workshop | 300404274 | workshop of (attribution qualifier) | plausible | 17_construct_person_production.rq:98, 27_construct_met_person_production.rq:72 |
+
+** Technique table in template 04
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| albumen silver print | 300127121 | albumen prints | plausible | 04_construct_techniques.rq:60 |
+| black glaze | 300014910 | enamel (fused coating) | wrong concept | 04_construct_techniques.rq:38 |
+| black-figure | 300020098 | (none) | no such concept | 04_construct_techniques.rq:31 |
+| carved | 300053149 | carving (processes) | plausible | 04_construct_techniques.rq:51 |
+| cast | 300053104 | casting (process) | plausible | 04_construct_techniques.rq:43 |
+| cast and hammered | 300053104 | casting (process) | plausible | 04_construct_techniques.rq:45 |
+| cast, lost-wax process | 300053113 | lost-wax process | plausible | 04_construct_techniques.rq:44 |
+| core-formed glass | 300053932 | glassblowing | wrong concept | 04_construct_techniques.rq:55 |
+| embroidery | 300264024 | embroidery (visual works) | plausible | 04_construct_techniques.rq:54 |
+| engraving | 300053225 | engraving (printing process) (intaglio -> engraving: needs an expert) | plausible | 04_construct_techniques.rq:49 |
+| free-blown glass | 300053932 | glassblowing | plausible | 04_construct_techniques.rq:56 |
+| hammered | 300053854 | boulle work | wrong concept | 04_construct_techniques.rq:46 |
+| handmade | 300138675 | (none) | no such concept | 04_construct_techniques.rq:57 |
+| intaglio | 300053225 | engraving (printing process) (intaglio -> engraving: needs an expert) | plausible | 04_construct_techniques.rq:50 |
+| mixed technique | 300054285 | (none) | no such concept | 04_construct_techniques.rq:58 |
+| mold-made | 300053137 | calendering | wrong concept | 04_construct_techniques.rq:36 |
+| molded | 300053137 | calendering | wrong concept | 04_construct_techniques.rq:37 |
+| painted | 300054216 | painting (image-making) | plausible | 04_construct_techniques.rq:53 |
+| platinum print | 300127104 | photographic prints | plausible | 04_construct_techniques.rq:61 |
+| red-figure | 300020201 | Red-figure | plausible | 04_construct_techniques.rq:32 |
+| redware | 300010797 | glass (material) | wrong concept | 04_construct_techniques.rq:41 |
+| relief | 300047230 | reliefs (sculptures) | plausible | 04_construct_techniques.rq:52 |
+| repoussé | 300053676 | glazing (installing glass) | wrong concept | 04_construct_techniques.rq:48 |
+| stamped | 300053864 | plastering | wrong concept | 04_construct_techniques.rq:47 |
+| struck | 300053851 | (none) | no such concept | 04_construct_techniques.rq:42 |
+| stucco | 300014922 | plaster (composite coating) (stucco -> plaster: needs an expert) | plausible | 04_construct_techniques.rq:59 |
+| underglazed, painted | 300379231 | acres | wrong concept | 04_construct_techniques.rq:40 |
+| unglazed | 300379230 | moon knives | wrong concept | 04_construct_techniques.rq:39 |
+| wheel-made | 300053143 | (none) | no such concept | 04_construct_techniques.rq:35 |
+| white ground | 300020360 | (none) | no such concept | 04_construct_techniques.rq:33 |
+| white-ground | 300020360 | (none) | no such concept | 04_construct_techniques.rq:34 |
+
+** Classification table in template 11
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| amulets | 300266585 | amulets | plausible | 11_construct_classification.rq:40 |
+| architectural elements | 300000885 | architectural elements | plausible | 11_construct_classification.rq:47 |
+| armor | 300036745 | armor | plausible | 11_construct_classification.rq:48 |
+| artists' tools | 300024841 | tools (broader than the terms) | plausible | 11_construct_classification.rq:44 |
+| cameos | 300123526 | (none) | no such concept | 11_construct_classification.rq:39 |
+| coins | 300037222 | coins (money) | plausible | 11_construct_classification.rq:33 |
+| figurines | 300189808 | figures (representations) (statuette/figurine -> "figures (representations)": needs an expert) | plausible | 11_construct_classification.rq:60 |
+| fragments | 300117130 | fragments (object portions) | plausible | 11_construct_classification.rq:36 |
+| furnishings | 300037680 | furniture | plausible | 11_construct_classification.rq:46 |
+| gems | 300011172 | gems (worked stones) | plausible | 11_construct_classification.rq:38 |
+| inscriptions | 300028702 | inscriptions | plausible | 11_construct_classification.rq:50 |
+| jewelry | 300209286 | jewelry | plausible | 11_construct_classification.rq:37 |
+| lighting devices | 300037592 | lamps (lighting devices) | plausible | 11_construct_classification.rq:41 |
+| material specimens | 300028877 | seals (artifacts) | wrong concept | 11_construct_classification.rq:51 |
+| measuring devices | 300024841 | tools (broader than the terms) | wrong concept | 11_construct_classification.rq:52 |
+| medals and medallions | 300046025 | medals | plausible | 11_construct_classification.rq:61 |
+| mirrors | 300037682 | mirrors | plausible | 11_construct_classification.rq:42 |
+| mosaics | 300015342 | mosaics (visual works) | plausible | 11_construct_classification.rq:62 |
+| ostraca | 300028879 | tablets (information artifacts) (ostraca -> tablets: broader) | plausible | 11_construct_classification.rq:55 |
+| paintings | 300033618 | paintings (visual works) | plausible | 11_construct_classification.rq:63 |
+| photographs | 300046300 | photographs | plausible | 11_construct_classification.rq:64 |
+| plaques | 300247097 | (none) | no such concept | 11_construct_classification.rq:65 |
+| prints | 300041273 | prints (visual works) | plausible | 11_construct_classification.rq:66 |
+| reliefs | 300047230 | reliefs (sculptures) | plausible | 11_construct_classification.rq:59 |
+| riding equipment | 300208279 | runarounds | wrong concept | 11_construct_classification.rq:67 |
+| ritual implements | 300404591 | utilitarian objects | wrong concept | 11_construct_classification.rq:68 |
+| sculpture | 300047090 | sculpture (visual works) | plausible | 11_construct_classification.rq:35 |
+| seals | 300028877 | seals (artifacts) | plausible | 11_construct_classification.rq:53 |
+| statues | 300047600 | statues | plausible | 11_construct_classification.rq:57 |
+| statuettes | 300312262 | statuettes (free-standing sculpture) | plausible | 11_construct_classification.rq:58 |
+| tablets | 300028879 | tablets (information artifacts) (ostraca -> tablets: broader) | plausible | 11_construct_classification.rq:54 |
+| textile arts | 300014063 | textiles (visual works) | plausible | 11_construct_classification.rq:45 |
+| tools and equipment | 300024841 | tools (broader than the terms) | plausible | 11_construct_classification.rq:43 |
+| unidentified | 300404126 | subjects (content of works) | wrong concept | 11_construct_classification.rq:69 |
+| vases | 300132254 | vases | plausible | 11_construct_classification.rq:56 |
+| vessels | 300193015 | vessels (containers) | plausible | 11_construct_classification.rq:34 |
+| weapons and ammunition | 300036926 | weapons | plausible | 11_construct_classification.rq:49 |
+
+** Other IDs hard-coded in templates
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+|  | 300055642 | size (general extent) | plausible | 07_construct_dimensions.rq:43 |
+|  | 300386174 | creators | plausible | 17_construct_person_production.rq:101, 27_construct_met_person_production.rq:75 |
+| # - Add P2_has_type for dimension types (height: aat:300055644, width: aat:300055647, etc.) | 300055644 | height | plausible | 07_construct_dimensions.rq:23 |
+| # - Add P2_has_type for dimension types (height: aat:300055644, width: aat:300055647, etc.) | 300055647 | width | plausible | 07_construct_dimensions.rq:23 |
+| # - After → aat:300404387 | 300404387 | creating (artistic activity) | wrong concept | 17_construct_person_production.rq:27 |
+| # - Artist → aat:300025103 | 300025103 | artists (visual artists) ("constituent" -> artists: needs an expert) | plausible | 17_construct_person_production.rq:22 |
+| # - Attributed to → aat:300404285 | 300404285 | style of (attribution qualifier) | wrong concept | 17_construct_person_production.rq:25 |
+| # - Author → aat:300025492 | 300025492 | authors | plausible | 17_construct_person_production.rq:23 |
+| # - Donor → aat:300025234 | 300025234 | collectors (donor/owner -> collectors: needs an expert) | plausible | 17_construct_person_production.rq:24 |
+| # - Workshop of → aat:300404274 | 300404274 | workshop of (attribution qualifier) | plausible | 17_construct_person_production.rq:26 |
+| # alt text | 300418049 | brief texts ("alt text" -> "brief texts": broader, needs an expert) | plausible | 15_construct_images.rq:49 |
+| # attribution qualifier | 300056109 | attribution | plausible | 21_construct_perseus_painter.rq:25 |
+| # bibliography | 300026497 | bibliographies | plausible | 23_construct_perseus_sources.rq:18 |
+| # caption | 300435416 | descriptive note | plausible | 15_construct_images.rq:43 |
+| # ceramic ware | 300010662 | porcelain (material) | plausible | 22_construct_perseus_shape_ware.rq:21 |
+| # commentaries | 300056130 | color (perceived attribute) | wrong concept | 08_construct_descriptions.rq:21 |
+| # condition report | 300435429 | materials/technique description | wrong concept | 20_construct_perseus_iconography.rq:30 |
+| # crm:P2_has_type aat:300055644 ;  # height | 300055644 | height | plausible | 07_construct_dimensions.rq:28 |
+| # crm:P91_has_unit aat:300379098 . # centimeters | 300379098 | centimeters | plausible | 07_construct_dimensions.rq:30 |
+| # description | 300080091 | description (activity) | plausible | 15_construct_images.rq:55 |
+| # description (activity) | 300080102 | biographies (literary genre) | wrong concept | 20_construct_perseus_iconography.rq:24 |
+| # descriptions (narrative texts) | 300435416 | descriptive note | plausible | 08_construct_descriptions.rq:16, 08_construct_descriptions.rq:31 |
+| # dimensions (AAT: physical attributes) | 300055642 | size (general extent) | plausible | 07_construct_dimensions.rq:40 |
+| # height | 300055644 | height | plausible | 15_construct_images.rq:36 |
+| # iconography (literary subject) | 300435430 | dimensions description | wrong concept | 20_construct_perseus_iconography.rq:18 |
+| # labels (identifying marks) | 300411884 | Old Spanish (language) | wrong concept | 08_construct_descriptions.rq:26 |
+| # pixels | 300266190 | pixels | plausible | 15_construct_images.rq:33, 15_construct_images.rq:39 |
+| # vessel forms | 300266639 | clothing | wrong concept | 22_construct_perseus_shape_ware.rq:16 |
+| # width | 300055647 | width | plausible | 15_construct_images.rq:30 |
+
+** Hand-made files in data/reconciliation/ (local-only)
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+| albumen silver print | 300127121 | albumen prints | plausible | techniques_aat_manual.txt:49 |
+| amulets | 300266585 | amulets | plausible | classifications_aat_manual.txt:21 |
+| architectural elements | 300000885 | architectural elements | plausible | classifications_aat_manual.txt:34 |
+| armor | 300036745 | armor | plausible | classifications_aat_manual.txt:37 |
+| artists' tools | 300024841 | tools (broader than the terms) | plausible | classifications_aat_manual.txt:27 |
+| black glaze | 300014910 | enamel (fused coating) | wrong concept | techniques_aat_manual.txt:15 |
+| black-figure | 300020098 | (none) | no such concept | techniques_aat_manual.txt:8 |
+| cameos | 300123526 | (none) | no such concept | classifications_aat_manual.txt:20 |
+| carved | 300053149 | carving (processes) | plausible | techniques_aat_manual.txt:32 |
+| cast | 300053104 | casting (process) | plausible | techniques_aat_manual.txt:22 |
+| cast and hammered | 300053104 | casting (process) | plausible | techniques_aat_manual.txt:24 |
+| cast, lost-wax process | 300053113 | lost-wax process | plausible | techniques_aat_manual.txt:23 |
+| coins | 300037222 | coins (money) | plausible | classifications_aat_manual.txt:8 |
+| core-formed glass | 300053932 | glassblowing | wrong concept | techniques_aat_manual.txt:40 |
+| embroidery | 300264024 | embroidery (visual works) | plausible | techniques_aat_manual.txt:37 |
+| engraving | 300053225 | engraving (printing process) (intaglio -> engraving: needs an expert) | plausible | techniques_aat_manual.txt:28 |
+| figurines | 300189808 | figures (representations) (statuette/figurine -> "figures (representations)": needs an expert) | plausible | classifications_aat_manual.txt:55 |
+| fragments | 300117130 | fragments (object portions) | plausible | classifications_aat_manual.txt:15 |
+| free-blown glass | 300053932 | glassblowing | plausible | techniques_aat_manual.txt:41 |
+| furnishings | 300037680 | furniture | plausible | classifications_aat_manual.txt:33 |
+| gems | 300011172 | gems (worked stones) | plausible | classifications_aat_manual.txt:19 |
+| hammered | 300053854 | boulle work | wrong concept | techniques_aat_manual.txt:25 |
+| handmade | 300138675 | (none) | no such concept | techniques_aat_manual.txt:44 |
+| inscriptions | 300028702 | inscriptions | plausible | classifications_aat_manual.txt:41 |
+| intaglio | 300053225 | engraving (printing process) (intaglio -> engraving: needs an expert) | plausible | techniques_aat_manual.txt:29 |
+| jewelry | 300209286 | jewelry | plausible | classifications_aat_manual.txt:18 |
+| lighting devices | 300037592 | lamps (lighting devices) | plausible | classifications_aat_manual.txt:24 |
+| material specimens | 300028877 | seals (artifacts) | wrong concept | classifications_aat_manual.txt:44 |
+| measuring devices | 300024841 | tools (broader than the terms) | wrong concept | classifications_aat_manual.txt:47 |
+| medals and medallions | 300046025 | medals | plausible | classifications_aat_manual.txt:58 |
+| mirrors | 300037682 | mirrors | plausible | classifications_aat_manual.txt:25 |
+| mixed technique | 300054285 | (none) | no such concept | techniques_aat_manual.txt:45 |
+| mold-made | 300053137 | calendering | wrong concept | techniques_aat_manual.txt:13 |
+| molded | 300053137 | calendering | wrong concept | techniques_aat_manual.txt:14 |
+| mosaics | 300015342 | mosaics (visual works) | plausible | classifications_aat_manual.txt:59 |
+| ostraca | 300028879 | tablets (information artifacts) (ostraca -> tablets: broader) | plausible | classifications_aat_manual.txt:50 |
+| painted | 300054216 | painting (image-making) | plausible | techniques_aat_manual.txt:36 |
+| paintings | 300033618 | paintings (visual works) | plausible | classifications_aat_manual.txt:60 |
+| photographs | 300046300 | photographs | plausible | classifications_aat_manual.txt:61 |
+| plaques | 300247097 | (none) | no such concept | classifications_aat_manual.txt:62 |
+| platinum print | 300127104 | photographic prints | plausible | techniques_aat_manual.txt:50 |
+| prints | 300041273 | prints (visual works) | plausible | classifications_aat_manual.txt:63 |
+| red-figure | 300020201 | Red-figure | plausible | techniques_aat_manual.txt:9 |
+| redware | 300010797 | glass (material) | wrong concept | techniques_aat_manual.txt:18 |
+| relief | 300047230 | reliefs (sculptures) | plausible | techniques_aat_manual.txt:33 |
+| reliefs | 300047230 | reliefs (sculptures) | plausible | classifications_aat_manual.txt:54 |
+| repoussé | 300053676 | glazing (installing glass) | wrong concept | techniques_aat_manual.txt:27 |
+| riding equipment | 300208279 | runarounds | wrong concept | classifications_aat_manual.txt:64 |
+| ritual implements | 300404591 | utilitarian objects | wrong concept | classifications_aat_manual.txt:65 |
+| sculpture | 300047090 | sculpture (visual works) | plausible | classifications_aat_manual.txt:14 |
+| seals | 300028877 | seals (artifacts) | plausible | classifications_aat_manual.txt:48 |
+| stamped | 300053864 | plastering | wrong concept | techniques_aat_manual.txt:26 |
+| statues | 300047600 | statues | plausible | classifications_aat_manual.txt:52 |
+| statuettes | 300312262 | statuettes (free-standing sculpture) | plausible | classifications_aat_manual.txt:53 |
+| struck | 300053851 | (none) | no such concept | techniques_aat_manual.txt:21 |
+| stucco | 300014922 | plaster (composite coating) (stucco -> plaster: needs an expert) | plausible | techniques_aat_manual.txt:46 |
+| tablets | 300028879 | tablets (information artifacts) (ostraca -> tablets: broader) | plausible | classifications_aat_manual.txt:49 |
+| textile arts | 300014063 | textiles (visual works) | plausible | classifications_aat_manual.txt:30 |
+| tools and equipment | 300024841 | tools (broader than the terms) | plausible | classifications_aat_manual.txt:26 |
+| underglazed, painted | 300379231 | acres | wrong concept | techniques_aat_manual.txt:17 |
+| unglazed | 300379230 | moon knives | wrong concept | techniques_aat_manual.txt:16 |
+| unidentified | 300404126 | subjects (content of works) | wrong concept | classifications_aat_manual.txt:66 |
+| vases | 300132254 | vases | plausible | classifications_aat_manual.txt:51 |
+| vessels | 300193015 | vessels (containers) | plausible | classifications_aat_manual.txt:11 |
+| weapons and ammunition | 300036926 | weapons | plausible | classifications_aat_manual.txt:38 |
+| wheel-made | 300053143 | (none) | no such concept | techniques_aat_manual.txt:12 |
+| white ground | 300020360 | (none) | no such concept | techniques_aat_manual.txt:10 |
+| white-ground | 300020360 | (none) | no such concept | techniques_aat_manual.txt:11 |
+
+** Other code, comments and demo queries
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+|  | 300011443 | marble (rock) | plausible | external_iris.py:4 |
+|  | 300020301 | (none) | no such concept | aat_reconciliation.py:175 |
+|  | 300026497 | bibliographies | plausible | analyze_bibliographies.py:41, 03_bibliography_enrichment.rq:16 |
+|  | 300053140 | (none) | no such concept | aat_reconciliation.py:174 |
+|  | 300055644 | height | plausible | iiif_manifest.py:105 |
+|  | 300055647 | width | plausible | iiif_manifest.py:104 |
+|  | 300386130 | Hellenic (greek -> "Hellenic": needs an expert) | plausible | aat_mappings.py:272 |
+|  | 300435429 | materials/technique description | wrong concept | 01_getty_data_sample.rq:35 |
+|  | 300435430 | dimensions description | wrong concept | 04_iconography_enrichment.rq:16 |
+| # aat:300026497 = "bibliography (documents)" | 300026497 | bibliographies | plausible | analyze_bibliographies.py:32 |
+| # Retrieves Linguistic Objects classified as "bibliography" (AAT:300026497). | 300026497 | bibliographies | plausible | 03_bibliography_enrichment.rq:7 |
+| # These are classified with AAT:300435430 (Iconographic descriptions). | 300435430 | dimensions description | wrong concept | 04_iconography_enrichment.rq:7 |
+
+** Tests (fixtures; not emitted)
+| Term | AAT ID | Getty label | Verdict | Used at |
+|-
+|  | 300010669 | terracotta (clay material) | plausible | test_met_harvester.py:96 |
+|  | 300011443 | marble (rock) | plausible | test_external_iris.py:10, test_external_iris.py:10, test_external_iris.py:11 (+3) |
+|  | 300025928 | men (male humans) | plausible | test_met_templates.py:143, test_met_templates.py:167, test_met_templates.py:173 |
+|  | 300250751 | (none) | no such concept | test_met_harvester.py:247, test_met_harvester.py:253, test_met_templates.py:141 (+6) |
+|  | 300343813 | studying (test fixture (Met tag value), not emitted) | wrong concept | test_met_harvester.py:45 |
+| # "Greek" from "Greek, Attic" | 300386130 | Hellenic (greek -> "Hellenic": needs an expert) | plausible | test_met_harvester.py:95 |
+| # a ship's bow | 300003094 | (none) | no such concept | test_met_templates.py:186 |
+| # keyed on the AAT concept, not the term | 300250751 | (none) | no such concept | test_met_templates.py:166 |
+| # the weapon | 300037216 | slings (projectile weapons) (test fixture: "Bow" (weapon) is not a sling; fixture only) | wrong concept | test_met_templates.py:185 |
+| # x", "http://vocab.getty.edu/aat/300011443"), | 300011443 | marble (rock) | plausible | test_external_iris.py:15, test_external_iris.py:15 |
+
