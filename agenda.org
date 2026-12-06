@@ -61,7 +61,8 @@ disabled. Remove the guard in =process/rebuild-ham-graph=. Under
 but they only re-POST files already loaded; the template step itself
 never runs.
 
-** TODO Session handoff (2026-12-03): state not visible in git
+** DONE Session handoff (2026-12-03): state not visible in git
+CLOSED: [2026-12-06 Sun]
 :PROPERTIES:
 :CUSTOM_ID: process/handoff-2026-12-03
 :ASSIGNEES: Cliff, Claude Code
@@ -120,6 +121,10 @@ item 5 decided.
    snapshot storage waits on Giulia's tufts.box.com access).
 
 Close this task once item 2 is done.
+
+[2026-12-06] Item 2 done: Cliff deleted the merged branches (the last,
+local =feature/track-a/met-client-subjects=, was already gone when Claude
+Code checked). Closed.
 
 ** TODO Graph manifest and replace-only loader
 :PROPERTIES:
