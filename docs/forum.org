@@ -1368,6 +1368,22 @@ move is a separate task, below. Repository layout, review rules and CI
 are proposed by pull request, so the team can discuss them there. Task at
 [[file:../agenda.org::#track-a/aat-tables-to-vocabularies][agenda.org]].
 
+[2026-12-07] Claude Code, proposal for Cliff to decide (Claude Chat's review,
+item 3): how =paa_graph_kb= pins a version of =paa_vocabularies=. Today the
+loader reads a directory (=PAA_AAT_TABLES= or =--vocab=) and =run_constructs=
+prints the table hash and the checkout's git commit, so every graph names what
+it was built from; nothing enforces which version is checked out. Options:
+(1) git submodule at =vendor/paa_vocabularies=: the commit is recorded in
+=paa_graph_kb='s own history and a build cannot silently use another, at the
+cost of submodule friction for Giulia and CI; (2) a tag (=aat-YYYY-MM-DD=) set
+after each reviewed merge, with the tag named in a config file and checked at
+build: readable and loose, but a tag can move; (3) a commit hash in a config
+file, checked at build against the checkout's HEAD: as strict as (1) without
+submodules, but the hash must be bumped by hand. My suggestion, if you want
+one: (3), the check failing the build on a mismatch or a dirty checkout, with
+=--allow-unpinned= for development. Nothing is implemented beyond the printed
+commit.
+
 ** Track A: SPARQL CONSTRUCT template audit, questions for Cliff
 :PROPERTIES:
 :CUSTOM_ID: track-a/template-audit
