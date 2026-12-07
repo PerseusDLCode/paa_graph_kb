@@ -84,7 +84,7 @@ def main() -> None:
         (out / "golden").mkdir(parents=True, exist_ok=True)
         fixture.serialize(out / "staging.ttl", format="turtle")
         for rq in sorted(TEMPLATES.glob("*.rq")):
-            result = (fixture + as_graph()).query(rq.read_text()).graph  # the staging fixture plus the AAT tables
+            result = (fixture + as_graph(Path(__file__).parent.parent / "aat")).query(rq.read_text()).graph  # the staging fixture plus the AAT tables
             result.bind("crm", "http://www.cidoc-crm.org/cidoc-crm/")
             result.bind("la", "https://linked.art/ns/terms/")
             result.bind("rdfs", "http://www.w3.org/2000/01/rdf-schema#")

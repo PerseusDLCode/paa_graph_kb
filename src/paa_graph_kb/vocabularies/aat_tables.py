@@ -57,8 +57,12 @@ class Row:
 def tables_dir(root: Path | None = None) -> Path:
     path = root or os.getenv("PAA_AAT_TABLES")
     if not path:
-        raise RuntimeError("AAT tables not configured: set PAA_AAT_TABLES to the aat/ directory of a "
-                           "paa_vocabularies checkout, or pass --vocab")
+        message = ("AAT tables not configured: set PAA_AAT_TABLES to the aat/ directory of a "
+                   "paa_vocabularies checkout, or pass --vocab")
+        sibling = Path.cwd().parent / "paa_vocabularies" / "aat"
+        if sibling.is_dir():
+            message += f"\nA checkout is at {sibling}: export PAA_AAT_TABLES={sibling}"
+        raise RuntimeError(message)
     return Path(path)
 
 
@@ -119,19 +123,23 @@ def tables_version(root: Path | None = None) -> str:
 
 
 def tables_provenance(root: Path | None = None) -> str:
-    """The table hash and, when the tables are in a git checkout, its commit ("+dirty" if edited)."""
+    """The table hash and the checkout's commit ("+dirty" if edited; "unknown" if the tables are not in a git
+    checkout or git is absent, so that a graph built from an untracked copy says so)."""
     version = f"sha256 {tables_version(root)}"
     directory = str(tables_dir(root))
 
     def git(*args: str) -> str | None:
-        done = subprocess.run(["git", "-C", directory, *args], capture_output=True, text=True)
+        try:
+            done = subprocess.run(["git", "-C", directory, *args], capture_output=True, text=True)
+        except OSError:  # git is not installed
+            return None
         return done.stdout.strip() if done.returncode == 0 else None
 
     commit = git("rev-parse", "HEAD")
-    if commit:
-        dirty = git("status", "--porcelain", "--", ".")
-        version += f"; paa_vocabularies commit {commit}" + ("+dirty" if dirty else "")
-    return version
+    if not commit:
+        return version + "; paa_vocabularies commit unknown"
+    dirty = git("status", "--porcelain", "--", ".")
+    return version + f"; paa_vocabularies commit {commit}" + ("+dirty" if dirty else "")
 
 
 def as_graph(root: Path | None = None) -> Graph:

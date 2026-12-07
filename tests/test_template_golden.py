@@ -31,7 +31,7 @@ def staging(request: pytest.FixtureRequest) -> Iterator[tuple[str, Graph]]:
         mp.setattr(rdflib, "NORMALIZE_LITERALS", True)
         g = Graph()
         g.parse(FIXTURES / request.param / "staging.ttl", format="turtle")
-        g += as_graph()  # the AAT tables, as run_constructs --vocab joins them
+        g += as_graph(FIXTURES.parent / "aat")  # the fixture tables, as run_constructs --vocab joins them
         yield request.param, g
 
 

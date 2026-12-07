@@ -92,11 +92,20 @@ def test_tables_must_be_configured(monkeypatch: pytest.MonkeyPatch) -> None:
         aat_tables.tables_dir()
 
 
+def test_unconfigured_error_names_a_sibling_checkout(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (tmp_path / "paa_vocabularies" / "aat").mkdir(parents=True)
+    (tmp_path / "paa_graph_kb").mkdir()
+    monkeypatch.delenv("PAA_AAT_TABLES")
+    monkeypatch.chdir(tmp_path / "paa_graph_kb")
+    with pytest.raises(RuntimeError, match="export PAA_AAT_TABLES=.*paa_vocabularies/aat"):
+        aat_tables.tables_dir()
+
+
 def test_provenance_names_the_checkout_commit(tmp_path: Path) -> None:
     import subprocess
 
     root = write(tmp_path, "cultures", "a,all,300000001,one,exact,proposed,,,")
-    assert "commit" not in aat_tables.tables_provenance(root)  # not a git checkout (or tmp is outside one)
+    assert aat_tables.tables_provenance(root).endswith("paa_vocabularies commit unknown")  # not a checkout
     git = ["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@t"]
     subprocess.run([*git, "init", "-q"], check=True)
     subprocess.run([*git, "add", "."], check=True)
