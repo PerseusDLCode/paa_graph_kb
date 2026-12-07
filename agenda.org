@@ -429,6 +429,12 @@ Review. Pinning options are a forum note under =track-a/aat-vocabulary-tables=
 for Cliff to decide. Left in =paa_vocabularies=: the =*.ttl=, unmatched and
 bibliography files (not AAT tables).
 
+[2026-12-07] Claude Code: PR 1 merged by Cliff (=main= at ac36d0e; its tree is
+identical to e63cb3c, table hash bbc0d7d7...), so the byte-identical Met graph
+stands; the =paa_graph_kb= tests also pass (251) against the merged =main=.
+Remaining: Claude Chat Review of
+=feature/track-a/aat-tables-to-vocabularies=, Cliff's pinning decision, merge.
+
 ** TODO Met classifications with no AAT mapping :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-classification-mapping
