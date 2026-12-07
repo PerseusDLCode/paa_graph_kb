@@ -364,7 +364,8 @@ track-a/template-restructure) and the Review of the tables' content by Cliff,
 Giulia and the classicists; this task stays TODO until step 6. Raw material for
 Giulia: =docs/review_for_giulia_2026-12-07.org=.
 
-** TODO Move the AAT tables into paa_vocabularies
+** DONE Move the AAT tables into paa_vocabularies
+CLOSED: [2026-12-07 Mon]
 :PROPERTIES:
 :CUSTOM_ID: track-a/aat-tables-to-vocabularies
 :ASSIGNEES: Claude Code
@@ -434,6 +435,26 @@ identical to e63cb3c, table hash bbc0d7d7...), so the byte-identical Met graph
 stands; the =paa_graph_kb= tests also pass (251) against the merged =main=.
 Remaining: Claude Chat Review of
 =feature/track-a/aat-tables-to-vocabularies=, Cliff's pinning decision, merge.
+
+[2026-12-07] Claude Code: the Review is done, its three changes are in, and
+=feature/track-a/aat-tables-to-vocabularies= is merged into =dev= (Cliff's
+call); the pinning decision is in the forum. This task's completion criterion
+is met (PR merged in =paa_vocabularies=; the loader reads it; identical Met
+graph; no AAT tables left in =paa_graph_kb=); the hash-in-config pinning is the
+next task below, and the follow-ups are separate items.
+
+** TODO Pin the paa_vocabularies version in a config file :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/vocabularies-pin
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+Cliff's decision (forum, =track-a/aat-vocabulary-tables=): a commit hash in a
+small config file in =paa_graph_kb=, checked by =run_constructs= against the
+checkout's HEAD; warn on mismatch or a dirty checkout, no submodule. Completion:
+the config file exists with the current =paa_vocabularies= commit; a build from
+another commit prints a warning naming both; a test covers match, mismatch and
+"commit unknown"; bumping the hash is documented where the tables are.
 
 ** TODO Integration test of the AAT lookup against the full tables :trackA:
 :PROPERTIES:

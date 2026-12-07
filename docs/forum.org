@@ -1471,6 +1471,12 @@ explicitly; the unconfigured error names a sibling checkout; provenance says
 =run_constructs=, and for the =paa_vocabularies= pull request of (5) and (6).
 Awaiting Cliff's decision on pinning and the merge.
 
+**** Decision
+[2026-12-07] Cliff: the README reads as expected. Pinning: a commit hash in a
+small config file that =run_constructs= checks against the checkout (warn on
+mismatch), not a submodule (agreeing with Claude Chat's view and Claude Code's
+suggestion). The branch is merged into =dev=.
+
 ** Track A: SPARQL CONSTRUCT template audit, questions for Cliff
 :PROPERTIES:
 :CUSTOM_ID: track-a/template-audit
