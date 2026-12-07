@@ -435,6 +435,48 @@ stands; the =paa_graph_kb= tests also pass (251) against the merged =main=.
 Remaining: Claude Chat Review of
 =feature/track-a/aat-tables-to-vocabularies=, Cliff's pinning decision, merge.
 
+** TODO Integration test of the AAT lookup against the full tables :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-lookup-integration-test
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+The 22-row fixture cannot catch an interaction with the full tables (the
+"ring" to "measuring devices" bug appeared only once they were merged). Add a
+test marked =@pytest.mark.vocab=, run only when =PAA_AAT_TABLES_FULL= points at
+a =paa_vocabularies= checkout: it runs the lookup over the HAM and Met staging
+terms and compares link counts with a recorded baseline. Run it locally before
+each merge that touches lookups or tables. Completion: the test exists, is
+skipped without the variable, and passes on =paa_vocabularies= =main=.
+
+** TODO One run_constructs.py :process:
+:PROPERTIES:
+:CUSTOM_ID: process/single-run-constructs
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+There are two (=src/paa_graph_kb/run_constructs.py= and
+=src/paa_graph_kb/cli/run_constructs.py=) and the AAT-tables change had to edit
+both. Make one a thin wrapper of the other. Completion: one implementation;
+both entry points still work; tests pass.
+
+** TODO paa_vocabularies: CI that tolerates Getty outages; generated files out :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/vocabularies-ci-and-cleanup
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+After =track-a/aat-tables-to-vocabularies= merges. A pull request in
+=paa_vocabularies= (Cliff reviews): (5) =tools/aat_check.py= tells "Getty
+unreachable or 5xx" (one retry, then a warning, neutral exit) from "ID absent or
+label differs" (a failure); the workflow runs on PRs touching =aat/**= plus a
+weekly scheduled run that catches Getty-side label changes and retirements;
+(6) delete =equivalences.ttl=, =perseus_*_links.ttl= and
+=perseus_met_unmatched.txt= (generated; they belong with the harvest snapshots
+or are rebuilt), keep =bibliography_abbreviations_manual.txt= (later with the
+AAT tables' columns when Track B takes it up). Cliff also checks that the README
+says a proposed row links and that reviewed means a named reviewer and a date.
+
 ** TODO Met classifications with no AAT mapping :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-classification-mapping

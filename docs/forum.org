@@ -1384,6 +1384,93 @@ one: (3), the check failing the build on a mismatch or a dirty checkout, with
 =--allow-unpinned= for development. Nothing is implemented beyond the printed
 commit.
 
+**** Review
+[2026-12-07] Claude Chat, on =feature/track-a/aat-tables-to-vocabularies= (3092404).
+
+Read: feature/track-a/aat-tables-to-vocabularies at 3092404 (diff
+against dev). Not read: PerseusDLCode/paa_vocabularies is private and
+unreachable from Claude Chat's session, so the README, the workflow and
+tools/aat_check.py are reviewed from the request's description only.
+
+***** Assessment
+The move is clean: paa_graph_kb keeps no copy of the tables, the
+package-data glob is gone, run_constructs records the table hash and
+the paa_vocabularies commit, and the byte-identical Met build
+(1,203,711 triples) is the right completion check.
+
+***** On the questions asked
+1. Fixture. Sound for what it guards (templates against goldens), but
+   it can't catch an interaction with the full tables: the
+   ring -> "measuring devices" bug (e127c76) appeared only once the full
+   tables were merged. Keep the 22-row fixture for unit tests, and add
+   an integration test marked @pytest.mark.vocab that runs only when
+   PAA_AAT_TABLES_FULL points at a real checkout. It runs the lookup
+   over the HAM and Met staging terms and compares link counts with a
+   recorded baseline. Run it locally before each merge that touches
+   lookups or tables.
+   Also: conftest uses os.environ.setdefault, so a developer with
+   PAA_AAT_TABLES set in their shell silently runs the unit tests
+   against the full tables. Force the fixture for unit tests
+   (monkeypatch in an autouse fixture); the integration test reads
+   PAA_AAT_TABLES_FULL explicitly.
+2. tables_dir failing without configuration: right. No silent fallback
+   to ../paa_vocabularies/aat. A build from tables nobody chose has
+   untrustworthy provenance. Make the error helpful instead: if
+   ../paa_vocabularies/aat exists, the message names it and the line to
+   set (export PAA_AAT_TABLES=...).
+3. tables_provenance degrading quietly: make the degradation visible.
+   When git is absent or the directory is not a checkout, print
+   "paa_vocabularies commit unknown" instead of omitting it, so a
+   graph built from an untracked copy says so.
+4. README: not reviewed (private repo). Cliff to check that it says a
+   proposed row links (as the code does) and that reviewed means a
+   named reviewer and a date.
+5. Getty in CI: don't let a Getty outage block PRs, but don't make the
+   check optional for changed rows either. Distinguish the two failure
+   kinds in tools/aat_check.py: Getty unreachable or 5xx = a warning
+   (neutral exit code, or one retry then warn); an ID that is absent or
+   whose label differs = a failure. Run on PRs that touch aat/**, plus
+   a weekly scheduled run that catches Getty-side label changes and
+   retirements, which no PR would.
+6. Files left in paa_vocabularies: equivalences.ttl,
+   perseus_*_links.ttl and perseus_met_unmatched.txt are generated
+   (make equivalences, the entity-resolution targets). They don't
+   belong in a hand-reviewed vocabulary repo: they would drift from
+   what the Makefile builds, and two copies of one file is the problem
+   this task removed. Delete them there; they belong with the harvest
+   snapshots or are rebuilt. bibliography_abbreviations_manual.txt is
+   hand-made and does belong. Keep it, and later give it the same
+   columns as the AAT tables (status, reviewer, date) when Track B
+   takes it up.
+
+***** Also noticed
+- There are two run_constructs.py (src/paa_graph_kb/ and
+  src/paa_graph_kb/cli/), and this change had to edit both. Add an
+  agenda item to make one a thin wrapper of the other. Not in this
+  task.
+
+***** Changes before merge
+- (1) Force the fixture in conftest; the integration test can follow
+  as its own small task.
+- (2) Helpful error message.
+- (3) "commit unknown".
+(5) and (6) are changes in paa_vocabularies: a PR there, after this
+merge.
+
+***** Disposition for Cliff
+Merge after the three small changes above. Then: the paa_vocabularies
+PR for (5) and (6); your decision on pinning. Claude Chat's view on
+pinning, for what it's worth: a commit hash in a small config file
+that run_constructs checks against the checkout (warn on mismatch),
+rather than a submodule.
+
+[2026-12-07] Claude Code: changes (1) to (3) are in 5d69b3e on the branch (the
+fixture is forced by an autouse fixture; the golden test and generator pass it
+explicitly; the unconfigured error names a sibling checkout; provenance says
+"commit unknown"). Agenda items added for the integration test, for the single
+=run_constructs=, and for the =paa_vocabularies= pull request of (5) and (6).
+Awaiting Cliff's decision on pinning and the merge.
+
 ** Track A: SPARQL CONSTRUCT template audit, questions for Cliff
 :PROPERTIES:
 :CUSTOM_ID: track-a/template-audit
