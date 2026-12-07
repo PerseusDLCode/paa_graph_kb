@@ -356,6 +356,14 @@ which may not survive Getty's move to its new platform. Checking IDs
 (=aat_check=, the new =/sparql=) does not depend on it. When it goes, find the
 replacement for label search.
 
+[2026-12-07] Claude Code: =feature/track-a/aat-audit= and
+=feature/track-a/met-object-types-lookup= merged into =dev= after the Claude
+Chat Review (251 tests, lint and typecheck clean, =aat_check --tables= 0
+problems). Still open here: step 6 (regenerate and reload, phase 4 of
+track-a/template-restructure) and the Review of the tables' content by Cliff,
+Giulia and the classicists; this task stays TODO until step 6. Raw material for
+Giulia: =docs/review_for_giulia_2026-12-07.org=.
+
 ** TODO Move the AAT tables into paa_vocabularies
 :PROPERTIES:
 :CUSTOM_ID: track-a/aat-tables-to-vocabularies
