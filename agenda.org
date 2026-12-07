@@ -434,6 +434,26 @@ trouble with negative xsd:gYear. Belongs in phase 3 or after; do not let
 it delay phases 1-2. Plan:
 [[file:docs/forum.org::#track-a/template-restructure][docs/forum.org]].
 
+** TODO Thebes: an ambiguous place name with one mapping :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/geonames-ambiguous-places
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+vocabularies/geonames_mappings.py had "thebes" twice; a dict keeps the
+last key, so every Thebes has mapped to Thebes in Egypt, never Thebes
+in Greece (Thiva). The lint cleanup (447f5d4) commented out the Greek
+entry and kept that behaviour. For Greek pottery, Boeotian Thebes is
+likely the one meant more often. Task: (a) list every place term that
+currently maps to Thebes, Egypt, with source, object and context (find
+spot, culture, ware), and count how many look Greek; (b) find other
+ambiguous names in the table (same name, different places); (c)
+propose a rule that uses context (culture, source, co-occurring
+places) or leaves the place unmapped when it is ambiguous, rather than
+picking one. No change to the mapping until Cliff decides. Like the
+AAT tables, this table should move to paa_vocabularies with match and
+status columns.
+
 ** DONE Fix BIND-in-OPTIONAL and the VALUES/FILTER joins (phase 1)
 CLOSED: [2026-12-07 Mon]
 :PROPERTIES:
