@@ -18,6 +18,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import os
+import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -64,23 +65,37 @@ def load_table(name: str, root: Path | None = None) -> tuple[Row, ...]:
     return _read(tables_dir(root) / f"{name}.csv")
 
 
+def _tokens(text: str) -> tuple[str, ...]:
+    """Lower-cased words, each without its plural ending, so that "Coin" and "coins" compare equal."""
+    words = re.findall(r"[^\W_]+", text.lower())
+    return tuple(w[:-3] + "y" if w.endswith("ies") and len(w) > 4
+                 else w[:-1] if w.endswith("s") and not w.endswith(("ss", "us", "is")) and len(w) > 3
+                 else w for w in words)
+
+
+def _contains(words: tuple[str, ...], key: tuple[str, ...]) -> bool:
+    return bool(key) and any(words[i:i + len(key)] == key for i in range(len(words) - len(key) + 1))
+
+
 def get_aat_uri(term: str, category: str = "all", source: str | None = None, root: Path | None = None) -> str | None:
-    """AAT URI for a term (case-insensitive): an exact match first, then a partial one."""
+    """AAT URI for a term (case-insensitive).
+
+    The row whose term occurs in the given term as whole words (plural endings ignored) and is
+    longest wins, so "Bowl fragments" gets "fragments" and "red-figure kylix" gets "red-figure"; a
+    term never matches a longer key that merely contains it ("ring" is not "measuring devices").
+    On a tie the earlier category and row win.
+    """
     if not term:
         return None
-    wanted = term.lower().strip()
+    words = _tokens(term)
     names = CATEGORIES if category == "all" else (category,)
-    rows = [
-        r for n in names for r in load_table(n, root)
-        if r.links and r.scope in ("all", source or r.scope)
-    ]
-    for r in rows:
-        if r.source_term == wanted:
-            return AAT + r.aat_id
-    for r in rows:
-        if wanted in r.source_term or r.source_term in wanted:
-            return AAT + r.aat_id
-    return None
+    best: tuple[int, int, int, str] | None = None
+    for n, name in enumerate(names):
+        for i, r in enumerate(load_table(name, root)):
+            if r.links and r.scope in ("all", source or r.scope) and _contains(words, key := _tokens(r.source_term)):
+                rank = (-len(key), -len(r.source_term), n * 100000 + i, r.aat_id)
+                best = min(best, rank) if best else rank
+    return AAT + best[3] if best else None
 
 
 def get_aat_id(term: str, category: str = "all", source: str | None = None, root: Path | None = None) -> str | None:

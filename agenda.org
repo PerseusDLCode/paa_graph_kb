@@ -1236,6 +1236,13 @@ and material work on those CSV tables; materials join this task's
 scope (Giulia's audit: compound media, quarries as places, gem
 materials). The lookup fix (whole words, longest match) stays here.
 
+[2026-12-07] Claude Code: the lookup fix is done on
+=feature/track-a/met-object-types-lookup= (branched from =track-a/aat-audit=,
+merge after it): whole words, plural endings ignored, longest key. Figures and
+what stays open (Greek plurals, part words, compound media, head noun):
+[[file:docs/aat_audit_2026-12-06.org][docs/aat_audit_2026-12-06.org]], section
+"Lookup fix". Steps 1-5 of this task are untouched.
+
 ** TODO Keep Met geography qualifiers with their places
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-geography-qualifiers
