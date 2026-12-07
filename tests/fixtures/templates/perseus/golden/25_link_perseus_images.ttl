@@ -1,0 +1,44 @@
+@prefix la: <https://linked.art/ns/terms/> .
+
+<https://aa.perseus.org/id/thing/0a728b4f03ef2433a0cd575b7e0c24cdb2f855488a8021eb47f39931795f00bf> la:digitally_shown_by <https://aa.perseus.org/id/visual/839178151ed05d4056e87077736eac74deb9b632cadca9e426e04be922e580af>,
+        <https://aa.perseus.org/id/visual/ac1dfa7566be7bbf5f32d1473409644abda15597ced29ad4651c16c84ca8f102> .
+
+<https://aa.perseus.org/id/thing/0cbf76a7e87fd48a79aca2eef75f581340c39ab063e589c74ddd5d4d8fdf4047> la:digitally_shown_by <https://aa.perseus.org/id/visual/55aac6b25b992995a53c4aa7ef2e49e246f9ee039956882809967ae104569c9e>,
+        <https://aa.perseus.org/id/visual/6811837598110737e63f71f138a25e3168988befbe80cb643a2d1a9ec1048480>,
+        <https://aa.perseus.org/id/visual/6cfb07418d04c83d72c67e54c38d282246aa98a4de1dfba84669e056fbdf628c> .
+
+<https://aa.perseus.org/id/thing/2443cb55fa95ff43f7b4b68dba85dd3636dfe406b79e94ecca12b1dcd4a88350> la:digitally_shown_by <https://aa.perseus.org/id/visual/36ddbcae40ebb9b066a7a77da17dc4d4cb97e7c47f3dc36c122ec4c08d0d7563>,
+        <https://aa.perseus.org/id/visual/80d173195d34c186f0400c642bf1840c86c9e02e98df728642bc8c189c461f9c>,
+        <https://aa.perseus.org/id/visual/c55e8adc7a03350ca14edacaa3888d4e967f01acd57129edcb238a7fe0e46ae7> .
+
+<https://aa.perseus.org/id/thing/4aa2b25dc09c5d2f87675bce635b648936cd074e6f282d60dca3cdc35c4a8cef> la:digitally_shown_by <https://aa.perseus.org/id/visual/323762c756262982b1b6eebafa81c879ccc4872d222d7f558f5d81a6707627bf>,
+        <https://aa.perseus.org/id/visual/4642e79c9166fbede8decee09a5af1b0953f2a0f574e375656715086deba19b1>,
+        <https://aa.perseus.org/id/visual/aed19cc6e86cfa630517cc7fdb98b5431a448a995eadf36757a7215340523176> .
+
+<https://aa.perseus.org/id/thing/51cdae2bc64614d627e2f1ee16d5c5502a58b91c82d5ef72f6c372233d1e5c3a> la:digitally_shown_by <https://aa.perseus.org/id/visual/2e4b2ed7128637efa48e297ad58a67d8a61f275f82d7a3d1aa90e87ff1f920a2>,
+        <https://aa.perseus.org/id/visual/3c097a430ce33d567ca2c62af265e4a0133717cb6cd6cf290890bba713b1f20a>,
+        <https://aa.perseus.org/id/visual/c8ca997c62cc3d5e8336e342e09601efb87d170be5713b75cec197c632c00cc7> .
+
+<https://aa.perseus.org/id/thing/5fd3e735ada1f1e5772a14b559c5d2c8f0c9627d718be950e6af0ff06335548a> la:digitally_shown_by <https://aa.perseus.org/id/visual/4a8cf070438e7a39654b54a0a8ce161b32c149e749fec620724221baead5bddd>,
+        <https://aa.perseus.org/id/visual/95608ab1d344cde1083b1df2ccc255174675d6148aed35a61c76f3733185d488>,
+        <https://aa.perseus.org/id/visual/b553aded26436b0e2cb8b609a804af8b2733b219802d0d9913cb51f5c7fbb098> .
+
+<https://aa.perseus.org/id/thing/688d1a672e394fafe8fe5ad436b04392c581f116a376d778dc485d26369055d5> la:digitally_shown_by <https://aa.perseus.org/id/visual/ac478ff253b528fae2c37cf4b2a365c9a31f197d3beee8d19842da098574e8c8>,
+        <https://aa.perseus.org/id/visual/fe1b6666182ef8c479949017a54bc18d72529068825097374f995e74a5e56d05> .
+
+<https://aa.perseus.org/id/thing/6957db8138cefbe00bd40cfc5c310fad3bd709d15c62163ccdb11dfae331c1d6> la:digitally_shown_by <https://aa.perseus.org/id/visual/2f3ee32a1129e1f1e18c021578ff61a55e106035ad7195ebbfe41cfff9c9cbf6>,
+        <https://aa.perseus.org/id/visual/5fa50b02b870a0f51c057b99561c26b9062e8b8697b3981c0b171bdb5ec9cf20>,
+        <https://aa.perseus.org/id/visual/cbaf4bb3aef9035448a164c87bea318a4042b6c731085742c1f93328fcc9d915> .
+
+<https://aa.perseus.org/id/thing/b67c3d17170eae758d38972288e04e77d7e38f9ec337762d8ab8dcd7afda4020> la:digitally_shown_by <https://aa.perseus.org/id/visual/1432f3fd97a0463477b59f3e37bc22b27cf265c53c97e3b9f87968e355af3b95>,
+        <https://aa.perseus.org/id/visual/3cc432a940c05735ab9199f29adbf761713a80c1fa378543b22dfbd2f4b47bb8>,
+        <https://aa.perseus.org/id/visual/4847f95c12ad8a650556f7293d1db61de8ccfe8983de087c46f5374a0a0e4b5e> .
+
+<https://aa.perseus.org/id/thing/dc8b23f04ea010d4c2eb2b5ee20abfddaccdfdd6336434018449d548efc16f17> la:digitally_shown_by <https://aa.perseus.org/id/visual/1eca400e01007415e5c237e8a62470f483ccbefcb4056c666967c4fb5878ea5f>,
+        <https://aa.perseus.org/id/visual/50aebac590e72b641c939f27834403e22be8485b03f9b120221ff66e7dcd4e84>,
+        <https://aa.perseus.org/id/visual/dc1c0db119043e2bf78fb445690bf07bdd59d38aaa69cca81afa89fc8a9a9cfb> .
+
+<https://aa.perseus.org/id/thing/e7428f89866d780d8707406d7577e3c31d18f1220cf95b995cc3c8a11151757b> la:digitally_shown_by <https://aa.perseus.org/id/visual/aafdcf9c6e28079a5dd24ba8a29a0584358b275dd009a776139ea11a8881d86b>,
+        <https://aa.perseus.org/id/visual/c17dea3f1963c0feb3f00a2f53b417b02f04ba4fa6cb1b344b222a89d4bf2eec>,
+        <https://aa.perseus.org/id/visual/cd0d71c88a9dbb7f66d8c3d0a71d029edc74c0817416d01c85b4ef0e50104c2e> .
+

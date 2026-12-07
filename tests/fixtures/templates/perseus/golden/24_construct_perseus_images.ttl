@@ -1,0 +1,625 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix la: <https://linked.art/ns/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/visual/1432f3fd97a0463477b59f3e37bc22b27cf265c53c97e3b9f87968e355af3b95> a crm:E36_Visual_Item ;
+    rdfs:label "Side A: Theseus abducting Antiope"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/2618198121945fe6db643a5ba1c949dab7f80cb3a3391d3626b2c781cc4bf719>,
+        <https://aa.perseus.org/id/identifier/e99787ef2f1120e74561542677dbcf0ef3e77f74fc07c2113dae7fe1bc7bf6bd> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0248> .
+
+<https://aa.perseus.org/id/visual/1eca400e01007415e5c237e8a62470f483ccbefcb4056c666967c4fb5878ea5f> a crm:E36_Visual_Item ;
+    rdfs:label "Main panel: Poseidon greeting Theseus"@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy the Yale University Art Gallery" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0a586a6f342d78edf123a992d5903afbc1a60cff87e0b3b0404d324f9bbade13>,
+        <https://aa.perseus.org/id/identifier/fa105eb9d47f2b39cd3e89658524d415bad6b64f73569550f2b8875601187ba1> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.02.0360> .
+
+<https://aa.perseus.org/id/visual/2e4b2ed7128637efa48e297ad58a67d8a61f275f82d7a3d1aa90e87ff1f920a2> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle at left"@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of Harvard University Art Museums" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/843de9b1684616bc72531ecec8cec38a232f92ed6f1347abb78695b52e6387e2>,
+        <https://aa.perseus.org/id/identifier/cd02ea057441a15afca1ea222e3fd9cd927ccbf0ba96a2294ae016f3807a5c2d> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.01.1950> .
+
+<https://aa.perseus.org/id/visual/2f3ee32a1129e1f1e18c021578ff61a55e106035ad7195ebbfe41cfff9c9cbf6> a crm:E36_Visual_Item ;
+    rdfs:label "Main panel: winged figure on left"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/486c3eed3d77b7c24c4199eec1dccec4808b469698e537de539f27e67800a2be>,
+        <https://aa.perseus.org/id/identifier/d1546bb4382751dd2da390e354de607abcf2e1a214798155b209ef4d63d13578> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0163> .
+
+<https://aa.perseus.org/id/visual/323762c756262982b1b6eebafa81c879ccc4872d222d7f558f5d81a6707627bf> a crm:E36_Visual_Item ;
+    rdfs:label "Side B: oblique view from the right."@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of the Martin von Wagner Museum, Würzburg" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0bfe98a08b8afcce74aa1c3e33d7dbc3b0f6b28fb022dbf40c139f9447aa9ce5>,
+        <https://aa.perseus.org/id/identifier/38e1db122d4c63e0d20247c6af01760aed8539014a469352add8ba3fa5e66f55> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1992.09.0507> .
+
+<https://aa.perseus.org/id/visual/36ddbcae40ebb9b066a7a77da17dc4d4cb97e7c47f3dc36c122ec4c08d0d7563> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: side B"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/d509dd125d52f5844258f4e473aef4d3cfd8e069afb407d2c884bba5e5b5ad5d>,
+        <https://aa.perseus.org/id/identifier/d6691ebbb57616ba0f8896acf2abb05068b22b55e33bc1af9239a9ce0a319cf6> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0115> .
+
+<https://aa.perseus.org/id/visual/3c097a430ce33d567ca2c62af265e4a0133717cb6cd6cf290890bba713b1f20a> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle at rear"@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of Harvard University Art Museums" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/b8451c350c3e2009d56474f5369a53bfe3e877ab887c232b349954c2393e7ca8>,
+        <https://aa.perseus.org/id/identifier/dc3c0c42c186e2e56331ecc7b83c6e3abb705acde978e318e9427627442300cf> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.01.1949> .
+
+<https://aa.perseus.org/id/visual/3cc432a940c05735ab9199f29adbf761713a80c1fa378543b22dfbd2f4b47bb8> a crm:E36_Visual_Item ;
+    rdfs:label "Side A: Theseus abducting Antiope"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/6043ba465befa1f7457c73ae11253f9a2c5fc53eb73dba34bfd52cc785e0eea7>,
+        <https://aa.perseus.org/id/identifier/f620d622a5e893ac1dba710297a63d79aea39802246aca612ede06ccd46a6459> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0250> .
+
+<https://aa.perseus.org/id/visual/4642e79c9166fbede8decee09a5af1b0953f2a0f574e375656715086deba19b1> a crm:E36_Visual_Item ;
+    rdfs:label "Side B: overview."@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of the Martin von Wagner Museum, Würzburg" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0eaaa5c08df703657884ef62163023220ab1c7c39b39bf6d37063d54d02fcb0d>,
+        <https://aa.perseus.org/id/identifier/0fe5b482630f65e691ad7e70ac111e1d3635e9c0f4b0be512e3c72f90018b07b> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1992.09.0506> .
+
+<https://aa.perseus.org/id/visual/4847f95c12ad8a650556f7293d1db61de8ccfe8983de087c46f5374a0a0e4b5e> a crm:E36_Visual_Item ;
+    rdfs:label "Tondo: Theseus and rescued maiden"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/1df850d8435321352ec85bd61a9f03d77bfa3a1b91a2d20b7d8e2c8104c3d33a>,
+        <https://aa.perseus.org/id/identifier/6a44999ff8a47c2fcaea5423cb275ce28c13899df87e9375418245fe6331352c> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0249> .
+
+<https://aa.perseus.org/id/visual/4a8cf070438e7a39654b54a0a8ce161b32c149e749fec620724221baead5bddd> a crm:E36_Visual_Item ;
+    rdfs:label "Side A: oblique view from right."@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of the Martin von Wagner Museum, Würzburg" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/09f2e021a2bdbac9577260abf0b2394c89ab7470899a5de33d3dc4ce19714458>,
+        <https://aa.perseus.org/id/identifier/bcd7f090fc48b238936221471d37e016a8ad2a8931b21e09d58f899a9a43f38f> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1992.09.0389> .
+
+<https://aa.perseus.org/id/visual/50aebac590e72b641c939f27834403e22be8485b03f9b120221ff66e7dcd4e84> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle to left"@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy the Yale University Art Gallery" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/3aaed6e0e8c0129682125856c24c8e07a84d5084ef4593c7f64f62281b7427f8>,
+        <https://aa.perseus.org/id/identifier/e20f51799f54b574ee86f588edd5e1edf03bea476ea1ef3c43062c90ad2a15f5> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.02.0358> .
+
+<https://aa.perseus.org/id/visual/55aac6b25b992995a53c4aa7ef2e49e246f9ee039956882809967ae104569c9e> a crm:E36_Visual_Item ;
+    rdfs:label "Side B: scene at center"@en ;
+    dcterms:creator "Photograph by Brooke Hammerle, courtesy of the Museum of Art, RISD, Providence, RI" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/3e899bebb4e15ae0ec92b52bf777f7c98d8bc744db29930638a91b37cf1a85d5>,
+        <https://aa.perseus.org/id/identifier/82993372d491e0138779cca96e76c3d9c762ea1494c3707863a69bfe44842c22> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.03.0193> .
+
+<https://aa.perseus.org/id/visual/5fa50b02b870a0f51c057b99561c26b9062e8b8697b3981c0b171bdb5ec9cf20> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle rear"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/8ee4c38ab1bd379b437028cd183e5cb9217b9da93d7eaf3c4a94569ff019c5c2>,
+        <https://aa.perseus.org/id/identifier/9ac856f5ca1ee484e67ee382744084e9285c8a3e8f0a09e83706f929694ecec3> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0161> .
+
+<https://aa.perseus.org/id/visual/6811837598110737e63f71f138a25e3168988befbe80cb643a2d1a9ec1048480> a crm:E36_Visual_Item ;
+    rdfs:label "Side A: oblique from right"@en ;
+    dcterms:creator "Photograph by Brooke Hammerle, courtesy of the Museum of Art, RISD, Providence, RI" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/7d713b401c3c1c4ecf4050e187b0e171d05f0699ec73dd9851987a953dd4c9a7>,
+        <https://aa.perseus.org/id/identifier/8bf1c9b37494c0beaf17a7bd019d1d2af53991849848e668b4c68b945a211eaa> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.03.0192> .
+
+<https://aa.perseus.org/id/visual/6cfb07418d04c83d72c67e54c38d282246aa98a4de1dfba84669e056fbdf628c> a crm:E36_Visual_Item ;
+    rdfs:label "Side A: scene at center"@en ;
+    dcterms:creator "Photograph by Brooke Hammerle, courtesy of the Museum of Art, RISD, Providence, RI" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/48e3c7931c17e759f13f5069f1dd7caaf4294a410eb614295f9e83ff7bb24443>,
+        <https://aa.perseus.org/id/identifier/a3c3e5182516fc961b91314eb42166da8f865f8b7b2c070358ba7f3e02f8b578> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.03.0191> .
+
+<https://aa.perseus.org/id/visual/80d173195d34c186f0400c642bf1840c86c9e02e98df728642bc8c189c461f9c> a crm:E36_Visual_Item ;
+    rdfs:label "Side B: Demeter, Hermes, Persephone, Pluto"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/7d124ab5027dba91e43389dbf5144e6ca4165501401ec1f94a403aaa13f04822>,
+        <https://aa.perseus.org/id/identifier/e76c8bf34d1139d371e8a05a90bd8642800e942d263c228ff52344b3a8061089> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0116> .
+
+<https://aa.perseus.org/id/visual/839178151ed05d4056e87077736eac74deb9b632cadca9e426e04be922e580af> a crm:E36_Visual_Item ;
+    rdfs:label "Exterior: view from below"@en ;
+    dcterms:creator "Photograph courtesy of the Museum of Fine Arts, Boston" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/02d3cee1cb4fd2d93ee96fcba8df5b416a6ed27fb3dd98e4c2bac447d4ce5778>,
+        <https://aa.perseus.org/id/identifier/497b8063eff2542f40e729c678c2660822fc6993dac8d8763a8117327f39663f> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.24.0326> .
+
+<https://aa.perseus.org/id/visual/95608ab1d344cde1083b1df2ccc255174675d6148aed35a61c76f3733185d488> a crm:E36_Visual_Item ;
+    rdfs:label "Handle, side A at left."@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of the Martin von Wagner Museum, Würzburg" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0895c0e74e00df16194438bde3d67f2ff33b53d2ecc046f271c6ec6c24deb1a3>,
+        <https://aa.perseus.org/id/identifier/8be67646a2b16f06dac23bf3016b4d3d2fb632a7f117ce538a9f49a1355b47fa> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1992.09.0390> .
+
+<https://aa.perseus.org/id/visual/aafdcf9c6e28079a5dd24ba8a29a0584358b275dd009a776139ea11a8881d86b> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle to front"@en ;
+    dcterms:creator "Photograph by Brooke Hammerle, courtesy of the Museum of Art, RISD, Providence, RI" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/754e3a869866b7b4cde88f79dae3c91970cca800bec31c4239a2633081afcbbe>,
+        <https://aa.perseus.org/id/identifier/f8e858a5d326b8704375b84f4886701a885357e8c3207e7faa7a14163d74d8b0> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.03.0453> .
+
+<https://aa.perseus.org/id/visual/ac1dfa7566be7bbf5f32d1473409644abda15597ced29ad4651c16c84ca8f102> a crm:E36_Visual_Item ;
+    rdfs:label "Tondo: gorgoneion"@en ;
+    dcterms:creator "Photograph courtesy of the Museum of Fine Arts, Boston" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/3d0fc72ba7d92c71dce142779d83ac25f16ed9709f0cbdb1875d1d89f2be0c64>,
+        <https://aa.perseus.org/id/identifier/e283b7e619731dd7a02cb342824055945d02a2e2aec4de46a52ff309b29c8ffb> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.24.0327> .
+
+<https://aa.perseus.org/id/visual/ac478ff253b528fae2c37cf4b2a365c9a31f197d3beee8d19842da098574e8c8> a crm:E36_Visual_Item ;
+    rdfs:label "Three-dimensional approximation of the vase"@en ;
+    dcterms:creator "VRML world by Horn-yeu Shiaw" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/6832b63aed3223458370cf1d578fec039a077bb1f3a1d13aa52114af68083ce3>,
+        <https://aa.perseus.org/id/identifier/b815a187c1756a0ec000c7cedfbac586bcdcc3c7a9384bac48a5b0eaa7311a8d> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/2003.06.0028> .
+
+<https://aa.perseus.org/id/visual/aed19cc6e86cfa630517cc7fdb98b5431a448a995eadf36757a7215340523176> a crm:E36_Visual_Item ;
+    rdfs:label "Handle, side A at right."@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of the Martin von Wagner Museum, Würzburg" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/543ac5034383801dc24210e1015a2c47347c4d978cd4ec7ff5c5ac59abf122d9>,
+        <https://aa.perseus.org/id/identifier/6eff510fcb4bb86a8719ac6fc42eb924f85e1cfab66f27f3794750ae0d73ba4b> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1992.09.0508> .
+
+<https://aa.perseus.org/id/visual/b553aded26436b0e2cb8b609a804af8b2733b219802d0d9913cb51f5c7fbb098> a crm:E36_Visual_Item ;
+    rdfs:label "Side A: overview."@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of the Martin von Wagner Museum, Würzburg" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/44286b53338d3e015fd1bf934eb78186d59a719533daba5eeeb599f0460ad809>,
+        <https://aa.perseus.org/id/identifier/bbd9dff35c19e110aee01882a0f2f3242c5ebfa56a3bd056f38804b3d58240f8> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1992.09.0388> .
+
+<https://aa.perseus.org/id/visual/c17dea3f1963c0feb3f00a2f53b417b02f04ba4fa6cb1b344b222a89d4bf2eec> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle to rear"@en ;
+    dcterms:creator "Photograph by Brooke Hammerle, courtesy of the Museum of Art, RISD, Providence, RI" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/609a0fa8c7940ba25b9a1dbfb37a018d1e3f104a32ed72c9dc0482bda19408fa>,
+        <https://aa.perseus.org/id/identifier/726c1164397c3e940d0673bbd9e338bbdf91104602a00903edb75c90c28a7c31> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.03.0451> .
+
+<https://aa.perseus.org/id/visual/c55e8adc7a03350ca14edacaa3888d4e967f01acd57129edcb238a7fe0e46ae7> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: side A"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/1cf3fb465da99e03bbe9864d0cf1bc642d80aa118fd3562f9b22cd7c761c6cfc>,
+        <https://aa.perseus.org/id/identifier/cffadbf57f28b9d50a576ac27bce44c9e79670524157c1936adeab986acacddb> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0113> .
+
+<https://aa.perseus.org/id/visual/c8ca997c62cc3d5e8336e342e09601efb87d170be5713b75cec197c632c00cc7> a crm:E36_Visual_Item ;
+    rdfs:label "Main panel: Dionysos and attendants"@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy of Harvard University Art Museums" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/048dc9df882565894abb1965caf269479bc98f35b633322c4240daedf6af2d44>,
+        <https://aa.perseus.org/id/identifier/7fae8a8944a5c683e48b5c573c568a1bb91d481a48b7477283459c694659291b> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.01.1951> .
+
+<https://aa.perseus.org/id/visual/cbaf4bb3aef9035448a164c87bea318a4042b6c731085742c1f93328fcc9d915> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle left"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/24b61a70ae51f197307dfb076183caee0284f2aa62f1844970cf0bde3d5e689b>,
+        <https://aa.perseus.org/id/identifier/eb756a424eee3eed670fce2402c1f59292c688d02e65ca00e43818ce77d7e75a> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0162> .
+
+<https://aa.perseus.org/id/visual/cd0d71c88a9dbb7f66d8c3d0a71d029edc74c0817416d01c85b4ef0e50104c2e> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle to right"@en ;
+    dcterms:creator "Photograph by Brooke Hammerle, courtesy of the Museum of Art, RISD, Providence, RI" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/5971c409fa67e0b1bb62b65041067be163e5cac5820cdb29177ded3b3362dbe1>,
+        <https://aa.perseus.org/id/identifier/672c856326283b8176905be385daf336b03d35d67a78993aabb88a9580e6d11b> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.03.0452> .
+
+<https://aa.perseus.org/id/visual/dc1c0db119043e2bf78fb445690bf07bdd59d38aaa69cca81afa89fc8a9a9cfb> a crm:E36_Visual_Item ;
+    rdfs:label "Overview: handle to rear"@en ;
+    dcterms:creator "Photograph by Maria Daniels, courtesy the Yale University Art Gallery" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/7d1cbdeeb1e18c4023c27a6cb8d4d7655c173a7c0c6648e3a0d1f83e160e8da3>,
+        <https://aa.perseus.org/id/identifier/f3c829f821f6755858700496c306074f43e905b754e0a02d2e09b2197723fabb> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.02.0359> .
+
+<https://aa.perseus.org/id/visual/fe1b6666182ef8c479949017a54bc18d72529068825097374f995e74a5e56d05> a crm:E36_Visual_Item ;
+    rdfs:label "Main panel: two heroes quarreling"@en ;
+    dcterms:creator "Photograph courtesy of the Trustees of the British Museum, London" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0cbcad8923da34bfb370bddcac2e9d04cbe0a8df06d4d656783f6f614593ad97>,
+        <https://aa.perseus.org/id/identifier/ccfc85175c842c3ba8d4ec97bbd81ace6dcabd0fe07b60f73815c2482b9ac827> ;
+    la:digitally_shown_by <https://iiif.perseus.tufts.edu/iiif/3/1990.14.0108> .
+
+<https://aa.perseus.org/id/identifier/02d3cee1cb4fd2d93ee96fcba8df5b416a6ed27fb3dd98e4c2bac447d4ce5778> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.24.0326" .
+
+<https://aa.perseus.org/id/identifier/048dc9df882565894abb1965caf269479bc98f35b633322c4240daedf6af2d44> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.01.1951" .
+
+<https://aa.perseus.org/id/identifier/0895c0e74e00df16194438bde3d67f2ff33b53d2ecc046f271c6ec6c24deb1a3> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1992.09.0390" .
+
+<https://aa.perseus.org/id/identifier/09f2e021a2bdbac9577260abf0b2394c89ab7470899a5de33d3dc4ce19714458> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1992.09.0389" .
+
+<https://aa.perseus.org/id/identifier/0a586a6f342d78edf123a992d5903afbc1a60cff87e0b3b0404d324f9bbade13> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.02.0360" .
+
+<https://aa.perseus.org/id/identifier/0bfe98a08b8afcce74aa1c3e33d7dbc3b0f6b28fb022dbf40c139f9447aa9ce5> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1992.09.0507" .
+
+<https://aa.perseus.org/id/identifier/0cbcad8923da34bfb370bddcac2e9d04cbe0a8df06d4d656783f6f614593ad97> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0108" .
+
+<https://aa.perseus.org/id/identifier/0eaaa5c08df703657884ef62163023220ab1c7c39b39bf6d37063d54d02fcb0d> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1992.09.0506" .
+
+<https://aa.perseus.org/id/identifier/0fe5b482630f65e691ad7e70ac111e1d3635e9c0f4b0be512e3c72f90018b07b> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1992.09.0506" .
+
+<https://aa.perseus.org/id/identifier/1cf3fb465da99e03bbe9864d0cf1bc642d80aa118fd3562f9b22cd7c761c6cfc> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0113" .
+
+<https://aa.perseus.org/id/identifier/1df850d8435321352ec85bd61a9f03d77bfa3a1b91a2d20b7d8e2c8104c3d33a> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0249" .
+
+<https://aa.perseus.org/id/identifier/24b61a70ae51f197307dfb076183caee0284f2aa62f1844970cf0bde3d5e689b> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0162" .
+
+<https://aa.perseus.org/id/identifier/2618198121945fe6db643a5ba1c949dab7f80cb3a3391d3626b2c781cc4bf719> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0248" .
+
+<https://aa.perseus.org/id/identifier/38e1db122d4c63e0d20247c6af01760aed8539014a469352add8ba3fa5e66f55> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1992.09.0507" .
+
+<https://aa.perseus.org/id/identifier/3aaed6e0e8c0129682125856c24c8e07a84d5084ef4593c7f64f62281b7427f8> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.02.0358" .
+
+<https://aa.perseus.org/id/identifier/3d0fc72ba7d92c71dce142779d83ac25f16ed9709f0cbdb1875d1d89f2be0c64> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.24.0327" .
+
+<https://aa.perseus.org/id/identifier/3e899bebb4e15ae0ec92b52bf777f7c98d8bc744db29930638a91b37cf1a85d5> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.03.0193" .
+
+<https://aa.perseus.org/id/identifier/44286b53338d3e015fd1bf934eb78186d59a719533daba5eeeb599f0460ad809> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1992.09.0388" .
+
+<https://aa.perseus.org/id/identifier/486c3eed3d77b7c24c4199eec1dccec4808b469698e537de539f27e67800a2be> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0163" .
+
+<https://aa.perseus.org/id/identifier/48e3c7931c17e759f13f5069f1dd7caaf4294a410eb614295f9e83ff7bb24443> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.03.0191" .
+
+<https://aa.perseus.org/id/identifier/497b8063eff2542f40e729c678c2660822fc6993dac8d8763a8117327f39663f> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.24.0326" .
+
+<https://aa.perseus.org/id/identifier/543ac5034383801dc24210e1015a2c47347c4d978cd4ec7ff5c5ac59abf122d9> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1992.09.0508" .
+
+<https://aa.perseus.org/id/identifier/5971c409fa67e0b1bb62b65041067be163e5cac5820cdb29177ded3b3362dbe1> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.03.0452" .
+
+<https://aa.perseus.org/id/identifier/6043ba465befa1f7457c73ae11253f9a2c5fc53eb73dba34bfd52cc785e0eea7> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0250" .
+
+<https://aa.perseus.org/id/identifier/609a0fa8c7940ba25b9a1dbfb37a018d1e3f104a32ed72c9dc0482bda19408fa> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.03.0451" .
+
+<https://aa.perseus.org/id/identifier/672c856326283b8176905be385daf336b03d35d67a78993aabb88a9580e6d11b> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.03.0452" .
+
+<https://aa.perseus.org/id/identifier/6832b63aed3223458370cf1d578fec039a077bb1f3a1d13aa52114af68083ce3> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:2003.06.0028" .
+
+<https://aa.perseus.org/id/identifier/6a44999ff8a47c2fcaea5423cb275ce28c13899df87e9375418245fe6331352c> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0249" .
+
+<https://aa.perseus.org/id/identifier/6eff510fcb4bb86a8719ac6fc42eb924f85e1cfab66f27f3794750ae0d73ba4b> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1992.09.0508" .
+
+<https://aa.perseus.org/id/identifier/726c1164397c3e940d0673bbd9e338bbdf91104602a00903edb75c90c28a7c31> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.03.0451" .
+
+<https://aa.perseus.org/id/identifier/754e3a869866b7b4cde88f79dae3c91970cca800bec31c4239a2633081afcbbe> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.03.0453" .
+
+<https://aa.perseus.org/id/identifier/7d124ab5027dba91e43389dbf5144e6ca4165501401ec1f94a403aaa13f04822> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0116" .
+
+<https://aa.perseus.org/id/identifier/7d1cbdeeb1e18c4023c27a6cb8d4d7655c173a7c0c6648e3a0d1f83e160e8da3> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.02.0359" .
+
+<https://aa.perseus.org/id/identifier/7d713b401c3c1c4ecf4050e187b0e171d05f0699ec73dd9851987a953dd4c9a7> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.03.0192" .
+
+<https://aa.perseus.org/id/identifier/7fae8a8944a5c683e48b5c573c568a1bb91d481a48b7477283459c694659291b> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.01.1951" .
+
+<https://aa.perseus.org/id/identifier/82993372d491e0138779cca96e76c3d9c762ea1494c3707863a69bfe44842c22> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.03.0193" .
+
+<https://aa.perseus.org/id/identifier/843de9b1684616bc72531ecec8cec38a232f92ed6f1347abb78695b52e6387e2> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.01.1950" .
+
+<https://aa.perseus.org/id/identifier/8be67646a2b16f06dac23bf3016b4d3d2fb632a7f117ce538a9f49a1355b47fa> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1992.09.0390" .
+
+<https://aa.perseus.org/id/identifier/8bf1c9b37494c0beaf17a7bd019d1d2af53991849848e668b4c68b945a211eaa> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.03.0192" .
+
+<https://aa.perseus.org/id/identifier/8ee4c38ab1bd379b437028cd183e5cb9217b9da93d7eaf3c4a94569ff019c5c2> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0161" .
+
+<https://aa.perseus.org/id/identifier/9ac856f5ca1ee484e67ee382744084e9285c8a3e8f0a09e83706f929694ecec3> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0161" .
+
+<https://aa.perseus.org/id/identifier/a3c3e5182516fc961b91314eb42166da8f865f8b7b2c070358ba7f3e02f8b578> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.03.0191" .
+
+<https://aa.perseus.org/id/identifier/b815a187c1756a0ec000c7cedfbac586bcdcc3c7a9384bac48a5b0eaa7311a8d> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "2003.06.0028" .
+
+<https://aa.perseus.org/id/identifier/b8451c350c3e2009d56474f5369a53bfe3e877ab887c232b349954c2393e7ca8> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.01.1949" .
+
+<https://aa.perseus.org/id/identifier/bbd9dff35c19e110aee01882a0f2f3242c5ebfa56a3bd056f38804b3d58240f8> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1992.09.0388" .
+
+<https://aa.perseus.org/id/identifier/bcd7f090fc48b238936221471d37e016a8ad2a8931b21e09d58f899a9a43f38f> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1992.09.0389" .
+
+<https://aa.perseus.org/id/identifier/ccfc85175c842c3ba8d4ec97bbd81ace6dcabd0fe07b60f73815c2482b9ac827> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0108" .
+
+<https://aa.perseus.org/id/identifier/cd02ea057441a15afca1ea222e3fd9cd927ccbf0ba96a2294ae016f3807a5c2d> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.01.1950" .
+
+<https://aa.perseus.org/id/identifier/cffadbf57f28b9d50a576ac27bce44c9e79670524157c1936adeab986acacddb> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0113" .
+
+<https://aa.perseus.org/id/identifier/d1546bb4382751dd2da390e354de607abcf2e1a214798155b209ef4d63d13578> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0163" .
+
+<https://aa.perseus.org/id/identifier/d509dd125d52f5844258f4e473aef4d3cfd8e069afb407d2c884bba5e5b5ad5d> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0115" .
+
+<https://aa.perseus.org/id/identifier/d6691ebbb57616ba0f8896acf2abb05068b22b55e33bc1af9239a9ce0a319cf6> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0115" .
+
+<https://aa.perseus.org/id/identifier/dc3c0c42c186e2e56331ecc7b83c6e3abb705acde978e318e9427627442300cf> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.01.1949" .
+
+<https://aa.perseus.org/id/identifier/e20f51799f54b574ee86f588edd5e1edf03bea476ea1ef3c43062c90ad2a15f5> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.02.0358" .
+
+<https://aa.perseus.org/id/identifier/e283b7e619731dd7a02cb342824055945d02a2e2aec4de46a52ff309b29c8ffb> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.24.0327" .
+
+<https://aa.perseus.org/id/identifier/e76c8bf34d1139d371e8a05a90bd8642800e942d263c228ff52344b3a8061089> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.14.0116" .
+
+<https://aa.perseus.org/id/identifier/e99787ef2f1120e74561542677dbcf0ef3e77f74fc07c2113dae7fe1bc7bf6bd> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0248" .
+
+<https://aa.perseus.org/id/identifier/eb756a424eee3eed670fce2402c1f59292c688d02e65ca00e43818ce77d7e75a> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0162" .
+
+<https://aa.perseus.org/id/identifier/f3c829f821f6755858700496c306074f43e905b754e0a02d2e09b2197723fabb> a crm:E42_Identifier ;
+    rdfs:label "Perseus image ID"@en ;
+    crm:P190_has_symbolic_content "1990.02.0359" .
+
+<https://aa.perseus.org/id/identifier/f620d622a5e893ac1dba710297a63d79aea39802246aca612ede06ccd46a6459> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.14.0250" .
+
+<https://aa.perseus.org/id/identifier/f8e858a5d326b8704375b84f4886701a885357e8c3207e7faa7a14163d74d8b0> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.03.0453" .
+
+<https://aa.perseus.org/id/identifier/fa105eb9d47f2b39cd3e89658524d415bad6b64f73569550f2b8875601187ba1> a crm:E42_Identifier ;
+    rdfs:label "Archive number"@en ;
+    crm:P190_has_symbolic_content "Perseus:image:1990.02.0360" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.01.1949> a crm:E38_Image ;
+    rdfs:label "Harvard 1960.347" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.01.1950> a crm:E38_Image ;
+    rdfs:label "Harvard 1960.347" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.01.1951> a crm:E38_Image ;
+    rdfs:label "Harvard 1960.347" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.02.0358> a crm:E38_Image ;
+    rdfs:label "Yale 1913.143" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.02.0359> a crm:E38_Image ;
+    rdfs:label "Yale 1913.143" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.02.0360> a crm:E38_Image ;
+    rdfs:label "Yale 1913.143" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.03.0191> a crm:E38_Image ;
+    rdfs:label "RISD 25.087" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.03.0192> a crm:E38_Image ;
+    rdfs:label "RISD 25.087" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.03.0193> a crm:E38_Image ;
+    rdfs:label "RISD 25.087" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.03.0451> a crm:E38_Image ;
+    rdfs:label "RISD 56.061" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.03.0452> a crm:E38_Image ;
+    rdfs:label "RISD 56.061" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.03.0453> a crm:E38_Image ;
+    rdfs:label "RISD 56.061" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0108> a crm:E38_Image ;
+    rdfs:label "London B 327" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0113> a crm:E38_Image ;
+    rdfs:label "London B 425" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0115> a crm:E38_Image ;
+    rdfs:label "London B 425" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0116> a crm:E38_Image ;
+    rdfs:label "London B 425" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0161> a crm:E38_Image ;
+    rdfs:label "London D 58" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0162> a crm:E38_Image ;
+    rdfs:label "London D 58" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0163> a crm:E38_Image ;
+    rdfs:label "London D 58" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0248> a crm:E38_Image ;
+    rdfs:label "London E 41" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0249> a crm:E38_Image ;
+    rdfs:label "London E 41" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.14.0250> a crm:E38_Image ;
+    rdfs:label "London E 41" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.24.0326> a crm:E38_Image ;
+    rdfs:label "Boston 01.8057" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1990.24.0327> a crm:E38_Image ;
+    rdfs:label "Boston 01.8057" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1992.09.0388> a crm:E38_Image ;
+    rdfs:label "Würzburg L 265" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1992.09.0389> a crm:E38_Image ;
+    rdfs:label "Würzburg L 265" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1992.09.0390> a crm:E38_Image ;
+    rdfs:label "Würzburg L 265" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1992.09.0506> a crm:E38_Image ;
+    rdfs:label "Würzburg L 164" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1992.09.0507> a crm:E38_Image ;
+    rdfs:label "Würzburg L 164" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/1992.09.0508> a crm:E38_Image ;
+    rdfs:label "Würzburg L 164" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+
+<https://iiif.perseus.tufts.edu/iiif/3/2003.06.0028> a crm:E38_Image ;
+    rdfs:label "London B 327" ;
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    dcterms:format "application/ld+json" .
+

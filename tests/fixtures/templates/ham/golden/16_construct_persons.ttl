@@ -1,0 +1,52 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/person/18273> a crm:E21_Person ;
+    rdfs:label "The Geras Painter" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/20051> a crm:E21_Person ;
+    rdfs:label "Circle of Leagros" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/20863> a crm:E21_Person ;
+    rdfs:label "Attributed to The Harrow Painter" .
+
+<https://aa.perseus.org/id/person/21551> a crm:E21_Person ;
+    rdfs:label "Manner of Peleus Painter" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/21577> a crm:E21_Person ;
+    rdfs:label "Group of Polygnotos" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/22378> a crm:E21_Person ;
+    rdfs:label "Ascribed to The Pioneer Group",
+        "The Pioneer Group" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/27645> a crm:E21_Person ;
+    rdfs:label "Attributed to The Berlin Painter",
+        "The Berlin Painter" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/28277> a crm:E21_Person ;
+    rdfs:label "The Affecter" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/29005> a crm:E21_Person ;
+    rdfs:label "Attributed to The Providence Painter" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/34301> a crm:E21_Person ;
+    rdfs:label "The Curti Painter" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/35091> a crm:E21_Person ;
+    rdfs:label "Attributed to Group E",
+        "Possibly attributable to a painter of Group E" ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> a crm:E55_Type ;
+    rdfs:label "Greek" .
+

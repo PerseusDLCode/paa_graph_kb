@@ -1,0 +1,146 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/2d1c09ba5330d8d2134458643fa4b554ca83585c44d39277107eb7d46bcf4d02> a crm:E22_Human-Made_Object ;
+    rdfs:label "Marble statue of Dionysos seated on a panther"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/d010dc726f9d57cbbf27531fa96e117d5319f7f5a434e90caddf1c39286bdbc2> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300047090>,
+        <http://vocab.getty.edu/aat/300047600>,
+        <http://vocab.getty.edu/aat/300220890> .
+
+<https://aa.perseus.org/id/thing/34158c02a6911f108bdc98286fa4d7ac79f5811c41fb8944d51330b3af789ab2> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta hydria (water jar)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/77813224afc87072116bec9be4a0217e8c00891ee14c68d41d6b3b8b562f6d82> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300198903>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/46f6ad14f259f015b3ec5d176fc7c39bb1a2ce9928ed60efa33b6727f31e3b7e> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta oinochoe (jug)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/3ba74e1b8e5cc6206cce7d2cd9b7b4581b8641f29cb171b8b0e579d25a30e465> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300199042>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/4df4d9bd67885b3397ab433c1152e7887b642d37001f364798ecef0dd78076fc> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta kylix (drinking cup)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/003e15bae02f159470b813244c130dbab51faff54c94939c71e4e13010c70778> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300043202>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/64ddc5f5a696bd22c07316bdb02cfb32e37994f6c78b4e46f907c7249ef3850b> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta kylix: lip-cup (drinking cup)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/1785f3e90ceeb6a46b17db1cc8b55787034b54960a1f0d78ac8ca642905d6877> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300043202>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/7639a8f618fa3b34981f8a589ea9a8a9617a721b75f0b6dd81dfeee05d6323cf> a crm:E22_Human-Made_Object ;
+    rdfs:label "Front of a limestone block from the stepped base of a funerary monument"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/7d08eef820450d6a7a02a8a52b62757298a62d4ce3609edb9b05be7929734e79> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300047090>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/8145e9e82469be83dac11391e1d6953f10e73d94f002214c517595ae096c9b01> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta column-krater (mixing bowl)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/1674554edc068c27638bf3d7c55f71f9bed649df7c82d9891609f68c15cefed0> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300198855>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/815966ba60fe021cc501bf40f9a9eda21052ac9acf1d84bd7be1f8e9408ac71e> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta column-krater (vase for mixing wine and water)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/28c75f331c1520aaa60430d335f25ee2ad24379de3cb8e72b752fe7e45107d47> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300198855>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/932b0c82da773fab9ebda59bf8a0889d66bdf89fa25b3e4fccfc09ab870bfc16> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta kylix (drinking cup)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/003e15bae02f159470b813244c130dbab51faff54c94939c71e4e13010c70778> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300198842>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/94fe2977172765d9edb35376ac75465d96aaf992c493a0d76d5c3202d4cd1f3a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Fragment of a terracotta oinochoe (jug)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/f4790ad9b1fdf87de1cd373717528d6c8beb0e841170f80c909100695c4a509e> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300199042>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/cb19f3527e53e85d57edd7722b99172e2f0573b5c5f5de1353d2a439d0cc0a5c> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta kylix (drinking cup)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/003e15bae02f159470b813244c130dbab51faff54c94939c71e4e13010c70778> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300198842>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/e923b00ff1d8549ef101c63683f6106e32275538b588de2bfad3eeda16c5843f> a crm:E22_Human-Made_Object ;
+    rdfs:label "Terracotta kylix (drinking cup)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/003e15bae02f159470b813244c130dbab51faff54c94939c71e4e13010c70778> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300198842>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<http://vocab.getty.edu/aat/300047600> rdfs:label "Statue of Dionysos on a panther"@en,
+        "Stone Sculpture"@en .
+
+<http://vocab.getty.edu/aat/300198903> rdfs:label "Hydria"@en,
+        "Vases"@en .
+
+<http://vocab.getty.edu/aat/300220890> rdfs:label "Roman"@en .
+
+<https://aa.perseus.org/id/name/1674554edc068c27638bf3d7c55f71f9bed649df7c82d9891609f68c15cefed0> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Terracotta column-krater (mixing bowl)"@en .
+
+<https://aa.perseus.org/id/name/1785f3e90ceeb6a46b17db1cc8b55787034b54960a1f0d78ac8ca642905d6877> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Terracotta kylix: lip-cup (drinking cup)"@en .
+
+<https://aa.perseus.org/id/name/28c75f331c1520aaa60430d335f25ee2ad24379de3cb8e72b752fe7e45107d47> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Terracotta column-krater (vase for mixing wine and water)"@en .
+
+<https://aa.perseus.org/id/name/3ba74e1b8e5cc6206cce7d2cd9b7b4581b8641f29cb171b8b0e579d25a30e465> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Terracotta oinochoe (jug)"@en .
+
+<https://aa.perseus.org/id/name/77813224afc87072116bec9be4a0217e8c00891ee14c68d41d6b3b8b562f6d82> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Terracotta hydria (water jar)"@en .
+
+<https://aa.perseus.org/id/name/7d08eef820450d6a7a02a8a52b62757298a62d4ce3609edb9b05be7929734e79> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Front of a limestone block from the stepped base of a funerary monument"@en .
+
+<https://aa.perseus.org/id/name/d010dc726f9d57cbbf27531fa96e117d5319f7f5a434e90caddf1c39286bdbc2> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Marble statue of Dionysos seated on a panther"@en .
+
+<https://aa.perseus.org/id/name/f4790ad9b1fdf87de1cd373717528d6c8beb0e841170f80c909100695c4a509e> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Fragment of a terracotta oinochoe (jug)"@en .
+
+<http://vocab.getty.edu/aat/300043202> rdfs:label "Kylix, eye-cup"@en,
+        "Kylix, lip-cup"@en,
+        "Vases"@en .
+
+<http://vocab.getty.edu/aat/300047090> rdfs:label "Statue of Dionysos on a panther"@en,
+        "Stele, inscribed base"@en,
+        "Stone Sculpture"@en .
+
+<http://vocab.getty.edu/aat/300198855> rdfs:label "Column-krater"@en,
+        "Vases"@en .
+
+<http://vocab.getty.edu/aat/300199042> rdfs:label "Oinochoe"@en,
+        "Oinochoe, fragmentary"@en,
+        "Terracottas"@en,
+        "Vases"@en .
+
+<http://vocab.getty.edu/aat/300198842> rdfs:label "Kylix"@en,
+        "Vases"@en .
+
+<https://aa.perseus.org/id/name/003e15bae02f159470b813244c130dbab51faff54c94939c71e4e13010c70778> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Terracotta kylix (drinking cup)"@en .
+
+<http://vocab.getty.edu/aat/300386130> rdfs:label "East Greek, Milesian, Fikellura"@en,
+        "Greek, Attic"@en,
+        "Greek, Chalcidian"@en,
+        "Greek, Corinthian"@en,
+        "Greek, South Italian, Apulian"@en,
+        "Greek, South Italian, Lucanian"@en .
+

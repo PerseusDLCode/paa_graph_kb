@@ -1,0 +1,122 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/2d1c09ba5330d8d2134458643fa4b554ca83585c44d39277107eb7d46bcf4d02> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/4eb8ff85ff04bbbec810a441e7d5f6127ecb6e7406880fb85337d9b523805186> .
+
+<https://aa.perseus.org/id/thing/34158c02a6911f108bdc98286fa4d7ac79f5811c41fb8944d51330b3af789ab2> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/78357cd715db8f8a8a90fb3e85139391b5750d926154ab7cbf735653353ceb96> .
+
+<https://aa.perseus.org/id/thing/46f6ad14f259f015b3ec5d176fc7c39bb1a2ce9928ed60efa33b6727f31e3b7e> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/be3b6a72dc87570b915ed16059ed00b225f2928ddecbf0910e9add45f957b103> .
+
+<https://aa.perseus.org/id/thing/4df4d9bd67885b3397ab433c1152e7887b642d37001f364798ecef0dd78076fc> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/7f169cc97ec1d2835787419f2bcfdeaeb3d94f401b5c05ea9bd7dbd4d6064082> .
+
+<https://aa.perseus.org/id/thing/64ddc5f5a696bd22c07316bdb02cfb32e37994f6c78b4e46f907c7249ef3850b> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/3c0c88007af26ec3748a6f934a16f908cc5f8d8767e5931bcb8943d8d9e24158> .
+
+<https://aa.perseus.org/id/thing/7639a8f618fa3b34981f8a589ea9a8a9617a721b75f0b6dd81dfeee05d6323cf> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/5326c98db0c86a17cef529d551abd86534cff26ea9e6087bea5c79340366500d> .
+
+<https://aa.perseus.org/id/thing/8145e9e82469be83dac11391e1d6953f10e73d94f002214c517595ae096c9b01> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/1168c8ec46bcac549958ce34126f28df0d531fbac37002b6c498157d447e0212> .
+
+<https://aa.perseus.org/id/thing/815966ba60fe021cc501bf40f9a9eda21052ac9acf1d84bd7be1f8e9408ac71e> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/abb6ac7f9ade85a8f616bb709d897d35a22bdfe1c61b0bfc18094adfefced4af> .
+
+<https://aa.perseus.org/id/thing/932b0c82da773fab9ebda59bf8a0889d66bdf89fa25b3e4fccfc09ab870bfc16> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/f6590e2244ef2cbfdeae28d8bf54fa62d07c28372c5cbf9fbff31c6d8bc0525b> .
+
+<https://aa.perseus.org/id/thing/94fe2977172765d9edb35376ac75465d96aaf992c493a0d76d5c3202d4cd1f3a> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/f6e3df13477afe4012c7314b764061103d4d10c3809f3245214be26caf3deed0> .
+
+<https://aa.perseus.org/id/thing/cb19f3527e53e85d57edd7722b99172e2f0573b5c5f5de1353d2a439d0cc0a5c> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/10c5479a1a036859921a5c3cdda619ceff79f07580a422b3463b3f3f6349524c> .
+
+<https://aa.perseus.org/id/thing/e923b00ff1d8549ef101c63683f6106e32275538b588de2bfad3eeda16c5843f> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/9d54661d04e256763d63b4933aef13a147427ceca67f587ca1a84499637a4113> .
+
+<https://aa.perseus.org/id/dimension/10c5479a1a036859921a5c3cdda619ceff79f07580a422b3463b3f3f6349524c> a crm:E54_Dimension ;
+    rdfs:label "H. with handle  4 15/16 in. (12.6 cm)"@en ;
+    crm:P190_has_symbolic_content "H. with handle  4 15/16 in. (12.6 cm)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/1168c8ec46bcac549958ce34126f28df0d531fbac37002b6c498157d447e0212> a crm:E54_Dimension ;
+    rdfs:label """H. with handles 17 3/16 in. (43.7 cm)\r
+H. witho..."""@en ;
+    crm:P190_has_symbolic_content """H. with handles 17 3/16 in. (43.7 cm)\r
+H. without handles 17 in. (43.2 cm)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/3c0c88007af26ec3748a6f934a16f908cc5f8d8767e5931bcb8943d8d9e24158> a crm:E54_Dimension ;
+    rdfs:label """H. 6 9/16 in. (16.7 cm)\r
+width with handles  12..."""@en ;
+    crm:P190_has_symbolic_content """H. 6 9/16 in. (16.7 cm)\r
+width with handles  12 1/4 in. (31.2 cm)\r
+diameter  9 3/16 in. (23.3 cm)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/4eb8ff85ff04bbbec810a441e7d5f6127ecb6e7406880fb85337d9b523805186> a crm:E54_Dimension ;
+    rdfs:label """Overall: 56 3/8 in. (143.2 cm)\r
+Storage (weight..."""@en ;
+    crm:P190_has_symbolic_content """Overall: 56 3/8 in. (143.2 cm)\r
+Storage (weight on standard pallett): 843lb. (382.4kg)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/5326c98db0c86a17cef529d551abd86534cff26ea9e6087bea5c79340366500d> a crm:E54_Dimension ;
+    rdfs:label "Overall: 12 1/2 x 33 1/2in. (31.8 x 85.1cm)"@en ;
+    crm:P190_has_symbolic_content "Overall: 12 1/2 x 33 1/2in. (31.8 x 85.1cm)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/78357cd715db8f8a8a90fb3e85139391b5750d926154ab7cbf735653353ceb96> a crm:E54_Dimension ;
+    rdfs:label """18 1/16 in. (45.9 cm)\r
+Mouth: 19 cm (7 1/2 in.)..."""@en ;
+    crm:P190_has_symbolic_content """18 1/16 in. (45.9 cm)\r
+Mouth: 19 cm (7 1/2 in.)\r
+Diameter: 13 3/4 in. × 6 7/16 in. (35 × 16.3 cm)\r
+Width (with handles): 16 5/16 in. (41.5 cm)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/7f169cc97ec1d2835787419f2bcfdeaeb3d94f401b5c05ea9bd7dbd4d6064082> a crm:E54_Dimension ;
+    rdfs:label """5 3/8 in. (13.7 cm)\r
+Other: 10 7/8 in. (27.6 cm..."""@en ;
+    crm:P190_has_symbolic_content """5 3/8 in. (13.7 cm)\r
+Other: 10 7/8 in. (27.6 cm)\r
+alien foot removed: 2 1/16 × 4 15/16 in. (5.2 × 12.5 cm)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/9d54661d04e256763d63b4933aef13a147427ceca67f587ca1a84499637a4113> a crm:E54_Dimension ;
+    rdfs:label "H. 3 7/8 in. (9.9 cm); diameter  9 1/4 in. (23...."@en ;
+    crm:P190_has_symbolic_content "H. 3 7/8 in. (9.9 cm); diameter  9 1/4 in. (23.5 cm)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/abb6ac7f9ade85a8f616bb709d897d35a22bdfe1c61b0bfc18094adfefced4af> a crm:E54_Dimension ;
+    rdfs:label """H. 21 3/8 in. (54.3 cm)\r
+diameter of mouth  13 ..."""@en ;
+    crm:P190_has_symbolic_content """H. 21 3/8 in. (54.3 cm)\r
+diameter of mouth  13 1/2 in. (34.3 cm)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/be3b6a72dc87570b915ed16059ed00b225f2928ddecbf0910e9add45f957b103> a crm:E54_Dimension ;
+    rdfs:label """H. with handle 15 11/16 in. (39.9 cm)\r
+H. witho..."""@en ;
+    crm:P190_has_symbolic_content """H. with handle 15 11/16 in. (39.9 cm)\r
+H. without handle  13 11/16 in. (34.8 cm)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/f6590e2244ef2cbfdeae28d8bf54fa62d07c28372c5cbf9fbff31c6d8bc0525b> a crm:E54_Dimension ;
+    rdfs:label """H. 3 7/16 in. (8.8 cm)\r
+diameter  7 11/16 in. (..."""@en ;
+    crm:P190_has_symbolic_content """H. 3 7/16 in. (8.8 cm)\r
+diameter  7 11/16 in. (19.5 cm)""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/f6e3df13477afe4012c7314b764061103d4d10c3809f3245214be26caf3deed0> a crm:E54_Dimension ;
+    rdfs:label "H. of a 5 3/4 in. (14.6 cm); length of b 3 1/2 ..."@en ;
+    crm:P190_has_symbolic_content "H. of a 5 3/4 in. (14.6 cm); length of b 3 1/2 in. (8.9 cm)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<http://vocab.getty.edu/aat/300055642> a crm:E55_Type ;
+    rdfs:label "dimensions"@en .
+

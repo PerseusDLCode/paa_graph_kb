@@ -1,0 +1,153 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix la: <https://linked.art/ns/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/assignment/1dd11c61eefa4894189b4f167eb9e64ec866d0bf93a377717ec2e5e5b31d8481> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/934242f5a14bbedf1c36b5605d9616f1b8eef04bafbb8e871d429db4587b0ac8> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/28277> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/2933b22ce4637fa0184a274195a0177187ff68f82b71be38bb83ebc6f6b1a25c> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/01b62c380edbd294a18b4520dd8800b3f7db2c593133587f19765530ef58fcd2> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/27645> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/2f36cd66f3ce730e8ebdb1c04ec857bf094e9a2d43475af2d5b88f44e9d3c6f4> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/19b91d6e6d9a42efaba687747e04ecb08d5f17791d416a15d6835f86cc67096a> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/18273> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/511b6561b97749fad10ff913b1c957249f61ff2936c2cb637a49b9071d6445f8> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/c4b295663da5b04d6e0f9552dd6527107b2c84d75dca672a7df31e8f6d185a1e> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/21577> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/82ec47d5710cc30256e42b849fd04070697865889af9ccd99611188e9f969d52> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/26dc618c29dcacb13cc2ac96e9602b22e129684ad26193534f2286186abe6f34> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/27645> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/9cfdb7972685938217e0047d652c37b4d41527d7cf41ad17be67053fe8092e4f> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/e54556c8e1a01d1cc5128845195b1f7524a3c0034910060a0128e8e6662ac809> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/21551> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/a46b54bba45191193fada07ca9bf37f40d460e6aff92edb275d973704332348f> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/363d630c34da696cbcaabf92cb3cb35daeebbd598feed43ce2fa9bd8b1ee6af6> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/22378> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/aada376a7c7b87d4743d788c9f0f0f6a70ffd30a80fd51a9860a56c5adf95529> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/1aeb49d4f4da2c89c1c07e38cb439b834318935d3143feb33079d81de8254c3b> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/35091> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/b00a955c69668a92215d0df416179a4b15262d724422dac2673e41f46e4af87c> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/49db4598e0bf26aac33a3501ab3bdd66732db25603e046c19107ee8f725b7246> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/20051> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/b0a53e256abe4473c885fefa428d1ee633150d86d7e097c3037ca13c7e557aff> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/864fe243280ce670c056e59fbf2785be12046fa173a77446a2d77235d6970831> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/29005> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/b51e2e8e107ca7c14726a2e9c9a92e7a1053184fc38d295957deb1c1e406c76d> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/3ffaf515370b752a2c64f612968e34fa53138e16cb184dfaf5d6277007e370ad> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/34301> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<https://aa.perseus.org/id/assignment/cce3a42bbaee5059c27539c32cf6609a04d262b0f8dc81c0293e303f238bb1f1> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/5e936b1b1dd620ae653c512f34a5f62a5649b187148b4485f69aa8c8bc111913> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/20863> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> .
+
+<http://vocab.getty.edu/aat/300025103> a crm:E55_Type ;
+    rdfs:label "artist" .
+
+<https://aa.perseus.org/id/event/01b62c380edbd294a18b4520dd8800b3f7db2c593133587f19765530ef58fcd2> a crm:E12_Production ;
+    rdfs:label "Production of Neck Amphora (storage jar): Nereus (or Triton) with Scepter and Dolphin; Woman Running" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/27645> .
+
+<https://aa.perseus.org/id/event/19b91d6e6d9a42efaba687747e04ecb08d5f17791d416a15d6835f86cc67096a> a crm:E12_Production ;
+    rdfs:label "Production of Pelike (wine container): Striding Herakles" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/eeaf275e860c4f61fead72efa903963e7790a999e806434272a68903254d0eab> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/18273> .
+
+<https://aa.perseus.org/id/event/1aeb49d4f4da2c89c1c07e38cb439b834318935d3143feb33079d81de8254c3b> a crm:E12_Production ;
+    rdfs:label "Production of Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/35091> .
+
+<https://aa.perseus.org/id/event/26dc618c29dcacb13cc2ac96e9602b22e129684ad26193534f2286186abe6f34> a crm:E12_Production ;
+    rdfs:label "Production of Lekythos (oil flask): Dionysos Holding a Kantharos" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/27645> .
+
+<https://aa.perseus.org/id/event/363d630c34da696cbcaabf92cb3cb35daeebbd598feed43ce2fa9bd8b1ee6af6> a crm:E12_Production ;
+    rdfs:label "Production of Hydria (water jar): The Ransom of Hector" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/227c57a7430ab9ca660496e228a940f213f95e0619a27ee85cdf4f351c038936> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/22378> .
+
+<https://aa.perseus.org/id/event/3ffaf515370b752a2c64f612968e34fa53138e16cb184dfaf5d6277007e370ad> a crm:E12_Production ;
+    rdfs:label "Production of Bell Krater (mixing bowl for wine and water): Dionysos with Satyr and Maenad; Death of Orpheus" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/9e72e4f0f8506c7ddbee7347ae1351d800a2394a38e00b9242ffbeb16638ebca> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/34301> .
+
+<https://aa.perseus.org/id/event/49db4598e0bf26aac33a3501ab3bdd66732db25603e046c19107ee8f725b7246> a crm:E12_Production ;
+    rdfs:label "Production of Amphora (storage jar): Chariot Race" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/20051> .
+
+<https://aa.perseus.org/id/event/5e936b1b1dd620ae653c512f34a5f62a5649b187148b4485f69aa8c8bc111913> a crm:E12_Production ;
+    rdfs:label "Production of Column Krater (mixing bowl for wine and water): Theseus and Poseidon; Musician and Audience" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/20863> .
+
+<https://aa.perseus.org/id/event/864fe243280ce670c056e59fbf2785be12046fa173a77446a2d77235d6970831> a crm:E12_Production ;
+    rdfs:label "Production of Nolan Amphora (storage jar): Seated Woman and Man with Staff; Draped Man with Staff" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/29005> .
+
+<https://aa.perseus.org/id/event/934242f5a14bbedf1c36b5605d9616f1b8eef04bafbb8e871d429db4587b0ac8> a crm:E12_Production ;
+    rdfs:label "Production of Amphora (storage jar): Gods and Attendants" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/dc18ae14b1f796082b6b3d6e967d990d0bae595eaf8d74df1cbef0ff9873608a> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/28277> .
+
+<https://aa.perseus.org/id/event/c4b295663da5b04d6e0f9552dd6527107b2c84d75dca672a7df31e8f6d185a1e> a crm:E12_Production ;
+    rdfs:label "Production of Nolan Amphora (storage jar): Demeter and Triptolemos; Pluton" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/21577> .
+
+<https://aa.perseus.org/id/event/e54556c8e1a01d1cc5128845195b1f7524a3c0034910060a0128e8e6662ac809> a crm:E12_Production ;
+    rdfs:label "Production of Bell Krater (bowl for mixing wine and water): Torch Race" ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/21551> .
+
+<https://aa.perseus.org/id/person/18273> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/20051> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/20863> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/21551> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/21577> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/22378> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/28277> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/29005> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/34301> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/35091> a crm:E21_Person .
+
+<https://aa.perseus.org/id/person/27645> a crm:E21_Person .
+
+<https://aa.perseus.org/id/type/role/70b1e8e06785cae451496104850781f33faf6cc8e0777ecd3a9ccaaefb154b2d> a crm:E55_Type ;
+    rdfs:label "Artist" ;
+    la:equivalent <http://vocab.getty.edu/aat/300025103> .
+
