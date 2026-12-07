@@ -58,8 +58,8 @@ No link is emitted for these until a concept is proposed and reviewed.
 | unidentified | (none) |  |  | was 300404126 (subjects (content of works)): wrong concept; no concept proposed (an indicator that a work is unidentified is not a classification of the work) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L44][classifications.csv:44]] |
 
 * 2. Met classifications with no mapping
-Looked up with the current tables and the whole-word lookup (branch =feature/track-a/met-object-types-lookup=): 9,078 of
-33,598 classification occurrences in the Met staging (20 distinct values) have no AAT link. Proposing IDs waits
+Looked up with the current tables and the whole-word lookup (branch =feature/track-a/met-object-types-lookup=): 9,062 of
+33,598 classification occurrences in the Met staging (19 distinct values) have no AAT link. Proposing IDs waits
 for the discussion with Giulia (agenda item =track-a/met-classification-mapping=); any ID proposed goes through
 =aat_check=. The sample is the lowest object ID with that value. To add a mapping, add a row to
 [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv][classifications.csv]].
@@ -76,7 +76,6 @@ for the discussion with Giulia (agenda item =track-a/met-classification-mapping=
 | Miscellaneous-Faience | 132 | 243729 | https://www.metmuseum.org/art/collection/search/243729 |
 | Miscellaneous-Amber | 79 | 246105 | https://www.metmuseum.org/art/collection/search/246105 |
 | Miscellaneous-Iron | 29 | 243866 | https://www.metmuseum.org/art/collection/search/243866 |
-| Miscellaneous-Mosaic | 16 | 245494 | https://www.metmuseum.org/art/collection/search/245494 |
 | Miscellaneous-Stucco | 14 | 244723 | https://www.metmuseum.org/art/collection/search/244723 |
 | Miscellaneous-Clay | 11 | 246521 | https://www.metmuseum.org/art/collection/search/246521 |
 | Miscellaneous-Shell | 5 | 239872 | https://www.metmuseum.org/art/collection/search/239872 |
