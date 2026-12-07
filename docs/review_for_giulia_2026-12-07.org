@@ -2,40 +2,39 @@
 #+DATE: [2026-12-07 Mon]
 
 Prepared by Claude Code for Cliff's report to Giulia; it is not the report. Changes are made in the CSV rows linked in the
-last column: today on the branch =feature/track-a/aat-audit= of =paa_graph_kb=
-(=src/paa_graph_kb/vocabularies/aat/=), and in =PerseusDLCode/paa_vocabularies= once task
-=track-a/aat-tables-to-vocabularies= has moved them (the links then change). A row is =proposed= until a reviewer sets
+last column, in =PerseusDLCode/paa_vocabularies= (=aat/=) by pull request; the links work once the pull request that
+moved the tables there (=track-a/aat-tables-to-vocabularies=) is merged. A row is =proposed= until a reviewer sets
 =status= to =reviewed= (name and date) or =rejected=. Every ID was checked against Getty on 2026-12-07
-(=python -m paa_graph_kb.utils.aat_check --tables=: 0 problems).
+(=python tools/aat_check.py= in =paa_vocabularies=: 0 problems).
 
 * 1. AAT table rows to look at first
 
 ** cultures
 | Term | AAT ID | Getty label | Match | Note | Where to change |
 |-
-| andean | 300017918 | Native Andean | related | was 300016480 (Nkole): wrong concept; proposed 300017918 (AAT has Andean only as a region (300457751); Native Andean is the culture) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L4][cultures.csv:4]] |
-| greek | 300386130 | Hellenic | exact | audit: greek -> "Hellenic": needs an expert | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L15][cultures.csv:15]] |
-| dutch | 300020929 | Netherlandish | exact | audit: dutch -> Netherlandish: needs an expert | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L8][cultures.csv:8]] |
-| english | 300111159 | British (modern) | exact | audit: english -> British (modern): needs an expert (shares its ID with british) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L10][cultures.csv:10]] |
+| andean | 300017918 | Native Andean | related | was 300016480 (Nkole): wrong concept; proposed 300017918 (AAT has Andean only as a region (300457751); Native Andean is the culture) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/cultures.csv#L4][cultures.csv:4]] |
+| greek | 300386130 | Hellenic | exact | audit: greek -> "Hellenic": needs an expert | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/cultures.csv#L15][cultures.csv:15]] |
+| dutch | 300020929 | Netherlandish | exact | audit: dutch -> Netherlandish: needs an expert | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/cultures.csv#L8][cultures.csv:8]] |
+| english | 300111159 | British (modern) | exact | audit: english -> British (modern): needs an expert (shares its ID with british) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/cultures.csv#L10][cultures.csv:10]] |
 
 ** materials
 | Term | AAT ID | Getty label | Match | Note | Where to change |
 |-
-| faience | 300265183 | faience (composite material) | exact | was 300010698 (weather tile): wrong concept; proposed 300265183 (the composite material of ancient faience; 300010668 is tin-glazed earthenware) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/materials.csv#L11][materials.csv:11]] |
-| cotton | 300014067 | cotton (textile) | exact | was 300243429: no such concept; proposed 300014067 (textile sense, as silk and wool; the fibre is 300183670) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/materials.csv#L9][materials.csv:9]] |
+| faience | 300265183 | faience (composite material) | exact | was 300010698 (weather tile): wrong concept; proposed 300265183 (the composite material of ancient faience; 300010668 is tin-glazed earthenware) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/materials.csv#L11][materials.csv:11]] |
+| cotton | 300014067 | cotton (textile) | exact | was 300243429: no such concept; proposed 300014067 (textile sense, as silk and wool; the fibre is 300183670) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/materials.csv#L9][materials.csv:9]] |
 
 ** techniques
 | Term | AAT ID | Getty label | Match | Note | Where to change |
 |-
-| black glaze | 300387491 | black-gloss ware | related | was 300014910 (enamel (fused coating)): wrong concept; proposed 300387491 (black-gloss ware is a ware, not a technique) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L5][techniques.csv:5]] |
-| slip | 300010459 | slip (clay) | related | was 300191948: no such concept; proposed 300010459 (slip (clay) is the material, not the technique) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L41][techniques.csv:41]] |
+| black glaze | 300387491 | black-gloss ware | related | was 300014910 (enamel (fused coating)): wrong concept; proposed 300387491 (black-gloss ware is a ware, not a technique) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/techniques.csv#L5][techniques.csv:5]] |
+| slip | 300010459 | slip (clay) | related | was 300191948: no such concept; proposed 300010459 (slip (clay) is the material, not the technique) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/techniques.csv#L41][techniques.csv:41]] |
 
 ** roles
 | Term | AAT ID | Getty label | Match | Note | Where to change |
 |-
-| donor | 300025234 | collectors | exact | audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/roles.csv#L6][roles.csv:6]] |
-| owner | 300025234 | collectors | exact | audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/roles.csv#L8][roles.csv:8]] |
-| constituent | 300025103 | artists (visual artists) | exact | audit: "constituent" -> artists: needs an expert | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/roles.csv#L5][roles.csv:5]] |
+| donor | 300025234 | collectors | exact | audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/roles.csv#L6][roles.csv:6]] |
+| owner | 300025234 | collectors | exact | audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/roles.csv#L8][roles.csv:8]] |
+| constituent | 300025103 | artists (visual artists) | exact | audit: "constituent" -> artists: needs an expert | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/roles.csv#L5][roles.csv:5]] |
 
 ** Terms with no concept found
 No link is emitted for these until a concept is proposed and reviewed.
@@ -43,26 +42,26 @@ No link is emitted for these until a concept is proposed and reviewed.
 *** techniques (5)
 | Term | AAT ID | Getty label | Match | Note | Where to change |
 |-
-| hand built | (none) |  |  | was 300053143: no such concept; no concept proposed (no concept found (coiling, 300053903, is one kind of hand building)) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L25][techniques.csv:25]] |
-| stamped | (none) |  |  | was 300053864 (plastering): wrong concept; no concept proposed (ambiguous: stamping (forming) 300053138 or stamping (marking) 300239001) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L42][techniques.csv:42]] |
-| tempera painting | (none) |  |  | was 300054379: no such concept; no concept proposed (AAT has only the works, tempera paintings (300389785)) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L46][techniques.csv:46]] |
-| underglazed, painted | (none) |  |  | was 300379231 (acres): wrong concept; no concept proposed (no concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L47][techniques.csv:47]] |
-| unglazed | (none) |  |  | was 300379230 (moon knives): wrong concept; no concept proposed (no concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L48][techniques.csv:48]] |
+| hand built | (none) |  |  | was 300053143: no such concept; no concept proposed (no concept found (coiling, 300053903, is one kind of hand building)) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/techniques.csv#L25][techniques.csv:25]] |
+| stamped | (none) |  |  | was 300053864 (plastering): wrong concept; no concept proposed (ambiguous: stamping (forming) 300053138 or stamping (marking) 300239001) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/techniques.csv#L42][techniques.csv:42]] |
+| tempera painting | (none) |  |  | was 300054379: no such concept; no concept proposed (AAT has only the works, tempera paintings (300389785)) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/techniques.csv#L46][techniques.csv:46]] |
+| underglazed, painted | (none) |  |  | was 300379231 (acres): wrong concept; no concept proposed (no concept found) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/techniques.csv#L47][techniques.csv:47]] |
+| unglazed | (none) |  |  | was 300379230 (moon knives): wrong concept; no concept proposed (no concept found) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/techniques.csv#L48][techniques.csv:48]] |
 
 *** classifications (4)
 | Term | AAT ID | Getty label | Match | Note | Where to change |
 |-
-| arms and armor | (none) |  |  | was 300036754: no such concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L5][classifications.csv:5]] |
-| material specimens | (none) |  |  | was 300028877 (seals (artifacts)): wrong concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L21][classifications.csv:21]] |
-| riding equipment | (none) |  |  | was 300208279 (runarounds): wrong concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L34][classifications.csv:34]] |
-| unidentified | (none) |  |  | was 300404126 (subjects (content of works)): wrong concept; no concept proposed (an indicator that a work is unidentified is not a classification of the work) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L44][classifications.csv:44]] |
+| arms and armor | (none) |  |  | was 300036754: no such concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/classifications.csv#L5][classifications.csv:5]] |
+| material specimens | (none) |  |  | was 300028877 (seals (artifacts)): wrong concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/classifications.csv#L21][classifications.csv:21]] |
+| riding equipment | (none) |  |  | was 300208279 (runarounds): wrong concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/classifications.csv#L34][classifications.csv:34]] |
+| unidentified | (none) |  |  | was 300404126 (subjects (content of works)): wrong concept; no concept proposed (an indicator that a work is unidentified is not a classification of the work) | [[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/classifications.csv#L44][classifications.csv:44]] |
 
 * 2. Met classifications with no mapping
 Looked up with the current tables and the whole-word lookup (branch =feature/track-a/met-object-types-lookup=): 9,062 of
 33,598 classification occurrences in the Met staging (19 distinct values) have no AAT link. Proposing IDs waits
 for the discussion with Giulia (agenda item =track-a/met-classification-mapping=); any ID proposed goes through
 =aat_check=. The sample is the lowest object ID with that value. To add a mapping, add a row to
-[[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv][classifications.csv]].
+[[https://github.com/PerseusDLCode/paa_vocabularies/blob/main/aat/classifications.csv][classifications.csv]].
 
 | Value | Occurrences | Sample object | Met page |
 |-

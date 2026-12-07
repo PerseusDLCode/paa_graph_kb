@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 from rdflib import Graph
 
-from paa_graph_kb.vocabularies.aat_tables import as_graph, tables_dir, tables_version
+from paa_graph_kb.vocabularies.aat_tables import as_graph, tables_dir, tables_provenance
 
 def discover_templates(templates_dir: Path, recursive: bool = True) -> list[Path]:
     if not templates_dir.exists():
@@ -27,7 +27,7 @@ def main() -> None:
     g_in = Graph()
     g_in.parse(args.staging, format="turtle")
     g_in += as_graph(args.vocab)
-    print(f"→ AAT tables: {tables_dir(args.vocab)} (sha256 {tables_version(args.vocab)})")
+    print(f"→ AAT tables: {tables_dir(args.vocab)} ({tables_provenance(args.vocab)})")
 
     g_out = Graph()
     g_out.bind("crm", "http://www.cidoc-crm.org/cidoc-crm/")
