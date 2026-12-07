@@ -69,6 +69,9 @@ CONSTRUCT {
                la:access_point ?iiifURI .
 }
 WHERE {
+  # BIND after its OPTIONAL, not inside it: a BIND inside cannot see variables bound outside the OPTIONAL in
+  # engines that follow SPARQL 1.1 (rdflib), so the node was dropped. IF(BOUND(..), .., ?unbound) leaves it
+  # unbound when the input is missing.
   # Find staging objects with images
   ?s a stg:Object ;
      stg:source ?src ;
@@ -102,37 +105,37 @@ WHERE {
   # Dimensions
   OPTIONAL {
     ?imageNode stg:imageWidth ?width .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/dimension/", SHA256(CONCAT("imgw|", STR(?imageid))))) AS ?widthDim )
   }
+  BIND( IF(BOUND(?width), IRI(CONCAT("https://aa.perseus.org/id/dimension/", SHA256(CONCAT("imgw|", STR(?imageid))))), ?unbound) AS ?widthDim )
 
   OPTIONAL {
     ?imageNode stg:imageHeight ?height .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/dimension/", SHA256(CONCAT("imgh|", STR(?imageid))))) AS ?heightDim )
   }
+  BIND( IF(BOUND(?height), IRI(CONCAT("https://aa.perseus.org/id/dimension/", SHA256(CONCAT("imgh|", STR(?imageid))))), ?unbound) AS ?heightDim )
 
   # Public caption
   OPTIONAL {
     ?imageNode stg:publicCaption ?publiccaption .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("caption|", STR(?imageid))))) AS ?caption )
   }
+  BIND( IF(BOUND(?publiccaption), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("caption|", STR(?imageid))))), ?unbound) AS ?caption )
 
   # Alt text
   OPTIONAL {
     ?imageNode stg:altText ?alttext .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("alt|", STR(?imageid))))) AS ?altTextNote )
   }
+  BIND( IF(BOUND(?alttext), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("alt|", STR(?imageid))))), ?unbound) AS ?altTextNote )
 
   # Image description
   OPTIONAL {
     ?imageNode stg:imageDescription ?imgDesc .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("imgdesc|", STR(?imageid))))) AS ?description )
   }
+  BIND( IF(BOUND(?imgDesc), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("imgdesc|", STR(?imageid))))), ?unbound) AS ?description )
 
   # Copyright
   OPTIONAL {
     ?imageNode stg:copyright ?copyrightText .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/right/", SHA256(CONCAT("copyright|", STR(?imageid))))) AS ?copyright )
   }
+  BIND( IF(BOUND(?copyrightText), IRI(CONCAT("https://aa.perseus.org/id/right/", SHA256(CONCAT("copyright|", STR(?imageid))))), ?unbound) AS ?copyright )
 
   # IIIF endpoint
   OPTIONAL {

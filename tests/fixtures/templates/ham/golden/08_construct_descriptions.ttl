@@ -1,26 +1,263 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/3b2700603f272a4ca6f89b90a85df59e6677543d844304bef7a3ddf5636c89d3> .
 
-<https://aa.perseus.org/id/thing/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/be83cd176218000d6a27cf808e23b00deb5125cb7ca367e178f361ec19986c8f> .
 
-<https://aa.perseus.org/id/thing/227c57a7430ab9ca660496e228a940f213f95e0619a27ee85cdf4f351c038936> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/227c57a7430ab9ca660496e228a940f213f95e0619a27ee85cdf4f351c038936> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/3a619b7b1f60187254d54fcde1c88fbae97afb3acba612a69a1112f91a23fdef>,
+        <https://aa.perseus.org/id/text/60f6371feb4ff516a4c7d5f1af165a0b87818b00e7a345d55285e13c209d3b68>,
+        <https://aa.perseus.org/id/text/d9e944da676581d8a7b9f2d9cde45e02ba0995058b224787c09a7354802ef1d6> .
 
-<https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/831947aadba04c83541b95a6079206f835bf7f0b057c4d96896de5acd21d2b41>,
+        <https://aa.perseus.org/id/text/c2c3e09fb936f25d2636adf4c1bbe8b39ab11db063e889f9d53869f55936d8bd> .
 
-<https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/62965253dd4b6290f61f9ac931635d87c28c11d4c1da66391c5151591e4abc30>,
+        <https://aa.perseus.org/id/text/9815be79593e02942070585d6b41f2f4f29078b9daeee70a633d335e44a3aedd> .
 
-<https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4b2e9f890fb50df5dcb8f4eaf9d3e083ce2acbf874e9032f05f32252fccb92a7> .
 
-<https://aa.perseus.org/id/thing/9e72e4f0f8506c7ddbee7347ae1351d800a2394a38e00b9242ffbeb16638ebca> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/9e72e4f0f8506c7ddbee7347ae1351d800a2394a38e00b9242ffbeb16638ebca> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/17e25917dd491a2cf83b1d42bfaf8c3d6cef1be09486e7d8adb46b0240c0f8bc> .
 
-<https://aa.perseus.org/id/thing/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/5e8d3c058a02c2c58fd65b95be45823bc5880e1ef1e1b13ebb711c4dd6814ac4>,
+        <https://aa.perseus.org/id/text/71cacbe1a08c996022d902746a13726ad597b7985fd552468adfc16bb87ca7b2> .
 
-<https://aa.perseus.org/id/thing/dc18ae14b1f796082b6b3d6e967d990d0bae595eaf8d74df1cbef0ff9873608a> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/dc18ae14b1f796082b6b3d6e967d990d0bae595eaf8d74df1cbef0ff9873608a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/919160a0ea0f32fd4404c923e9ac2d8ce4ee1754ca52285dd2a13e6507cce8f8>,
+        <https://aa.perseus.org/id/text/949d3f51aa60b2a0f3ba731689f53a8bb4321f573aabb371b797a8311cd8a51b> .
 
-<https://aa.perseus.org/id/thing/eeaf275e860c4f61fead72efa903963e7790a999e806434272a68903254d0eab> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/eeaf275e860c4f61fead72efa903963e7790a999e806434272a68903254d0eab> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/7d66fa8345120f2e2c4c81bc941f47e3214c213c0f921de31c65a0f86cf3d2c8> .
 
-<https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/c343a4c4c06a10237e0e9596758706dfb855874ab4e9678e1acec43d09e345b3>,
+        <https://aa.perseus.org/id/text/e177fc8c2181d7e571a99a212b4db9ebfc3e00d3691c4c61fb269a0e22d850de> .
 
-<https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object .
+<https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/0125bc9d5de637d8db3735ebf86b96b607780cb95b4184998ca4b9174ed77949>,
+        <https://aa.perseus.org/id/text/5ff8076bc79a88924fc0f960e8dc3cc3b514f9f300912488205c2c755d7751f3> .
+
+<https://aa.perseus.org/id/text/0125bc9d5de637d8db3735ebf86b96b607780cb95b4184998ca4b9174ed77949> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """On one side: a half-anthropomorphic, half-fish sea-god, Nereus, or perhaps Triton. He faces to the right and carries a scepter in his right hand with his little finger extended, and a dolphin in his left, which he holds by the tail. He has long curly hair tied into a bun and a beard. He wears a wreath in added red on his head, and a cloak (himation) decorated with triple dot motifs over a long-sleeved tunic (chiton). Instead of legs, he has a huge fish tail, which rises out of the bottom of his cloak (which conceals the junction between man and fish) and curves around before it ends in a stylised crescent-shaped tail fin, more like a dolphin’s tail than a fish’s. The tail is slightly tinted with dilute glaze and is decorated with single dots in a grid-like arrangement, with a reserved stripe marked out along its length. There are two pairs of fins coming out of the tail.
+
+On the other side: presumably a Nereid. The Nereids were the sea-nymph daughters of Nereus, the most famous of whom is Thetis, the mother of Achilles. She walks to the left with a wide step, her arms extended in front of her. Her right hand is higher up and seems to point toward the left. She wears a long-sleeved tunic (chiton). This woman is not specifically identified by an inscription or by any iconographical detail, but we can be reasonably sure from the context – alongside the sea god – that she is a Nereid. 
+
+Strips of meander pattern act as ground line for the two figures, and are the only ornamental decoration. A small trident/psi has also been carved into the foot, apparently in modern times; the same mark is found on the foot of 1927.148, another amphora donated by Edward Perry Warren.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/17e25917dd491a2cf83b1d42bfaf8c3d6cef1be09486e7d8adb46b0240c0f8bc> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Attic red-figure bell krater. SIDE A: Dionysus with a satyr and a maenad. The satyr plays a flute, and wears a wreath on his head. The Maenad plays a drum. Movement is indicated by her pose and the flowing skirt of her chiton, suggesting that she might be dancing. Her hair is encircled with a wreath made of two snakes. White paint is added to the tassel on the drum. In the center, Dionysus stands wearing a himation over a chiton. He is bearded, and his long hair is encircled by an ivy wreath. He holds an ivy staff in his right hand and pours wine from a kantharos with his left hand. SIDE B: The death of Orpheus. The three figures are set in an incised rock landscape atop a meander frieze. Left: one of the Thracian maenads wears a chlamys over a chiton, with her hair bound by a sphendone. She stabs Orpheus with a long spear. Center: Orpheus, nude with a folded mantle around his shoulders and left arm. He moves to avoid the woman’s spear, stretching out his right leg and supporting himself with his left hand. He holds his lyre above his head with his right arm. Right: a second Thracian maenad, wearing a peplos, with her hair also bound by a sphendone. Her contorted pose is awkwardly rendered, with her left arm and hand crossing her body holding a Thracian knife, and her right hand grasping the lyre. The strings of the lyre are painted in black paint added over the black background." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/3a619b7b1f60187254d54fcde1c88fbae97afb3acba612a69a1112f91a23fdef> a crm:E33_Linguistic_Object ;
+    rdfs:label "Commentary"@en ;
+    crm:P190_has_symbolic_content """The vase depicts events from the Iliad (XXIV 475-478) in which Priam, the king of Troy, visits Achilles's camp to beg for the body of his son, Hector. In a brutal act, Achilles killed Hector, dragging his body behind a chariot. Though full of emotion, the scene is relatively rare on painted vases. 
+
+The vase itself is an example of early red-figure style, indicated by the combination of profile and frontal figures and limited use of diluted glaze.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056130> .
+
+<https://aa.perseus.org/id/text/3b2700603f272a4ca6f89b90a85df59e6677543d844304bef7a3ddf5636c89d3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Label text"@en ;
+    crm:P190_has_symbolic_content "Chariot racing was the sport of kings, tyrants, and aristocrats. Breeding and training horses required considerable wealth, and victory in a race carried significant prestige. Chariot races are a suitable motif for friezes. The painter of this amphora made effective use of the available space to convey the event’s dynamics: four overlapping four-horse chariots speed around the vessel’s body, a charioteer ducks under a handle, and turning posts fly by. As often on black-figure vases, it is difficult to determine whether the race is mythological or drawn from real life, perhaps depicting the Olympic games, founded in 776 BCE." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300411884> .
+
+<https://aa.perseus.org/id/text/4b2e9f890fb50df5dcb8f4eaf9d3e083ce2acbf874e9032f05f32252fccb92a7> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Red-figure Nolan amphora, minor restorations.
+
+SIDE A: Demeter and Triptolemos. The goddess Demeter, left, wears a peplos, earrings, and a crown with a veil. With her right hand she proffers grain, which is added in red paint, to Triptolemos. She holds a scepter in her left hand. Triptolemos, right, wears a chlamys and a petasos. The hat hangs on the back of his neck by a cord added in red paint.
+
+SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. The presence of Plouton on this vase in connection with Demeter calls to mind Hades’ abduction of Persephone. Demeter’s meeting and encounter with Triptolemos occurred while she was searching for Persephone, which resulted in Triptolemos spreading the goddess’ gift of agriculture throughout the land. Plouton's cornucopia implicates his partial, indirect agency in the spread of agriculture in Greece.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/5e8d3c058a02c2c58fd65b95be45823bc5880e1ef1e1b13ebb711c4dd6814ac4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Commentary"@en ;
+    crm:P190_has_symbolic_content """This vase was found in April 1893 in Ruvo di Puglia, in Apulia in Southern Italy, inside a stone sarcophagus with the bones of a woman, by Mauro Pansini, a mason who was digging foundations for a cellar. The burial contained over thirty other vases, most of which are now held at the Museum of the University of Reading in England, although this is undoubtedly the most impressive. A number of metal objects were also associated with the tomb, at least some of which are now in the Provincial Archaeological Museum of Bari. See further:
+Jatta, G., "Ruvo di Puglia - Di una tomba con supellettile funebre di vasi dipinti, scoperta presso l'abitato" Notizie degli Scavi Antichita, 1893: pp. 242-52
+Montanaro, Andrea C., Ruvo di Puglia e il suo territorio, le necropolis: I corredi funerari tra la documentazione del xix secolo e gli scavi moderni, Bretschneider (Rome, 2007), pp. 212ff.
+
+The mythological scene depicted on this vase is closely paralleled in a roughly contemporary poem by the lyric poet Bacchylides (poem 17, especially lines 96-116). Bacchylides provides the wider context of Theseus’ visit to Poseidon, which comes about after king Minos of Crete – whose labyrinth held the Minotaur that Theseus famously slew – challenges Theseus to prove his divine parentage by diving into the ocean to retrieve a golden ring, and specifically reports that when Theseus came to Poseidon and his wife Amphitrite, she gave him a cloak and a wreath, just like as we see on this vase. It is possible that the round object that Theseus holds is supposed to be a box holding Minos’ ring, although this is apparently the only time that the vase painters ever attempted to represent this detail of the myth. 
+
+Scholars have sometimes seen Bacchylides’ poem as influential on the depiction of this myth on this and similar vases, although it is not clear whether this vase or Bacchylides’ poem is earlier in date. At the very least  these cultural products are reflective of a general interest in this myth in the period. In any case, in light of the exposition of the myth by Bacchylides, we can understand this scene as a depiction of the moment when Theseus proved his divine heritage, enacted in the twin gestures of his handshake with Poseidon and Amphitrite holding the wreath over his head. 
+
+Another reflection of Athenian interest in this myth is a mural by the painter Micon, which no longer exists, but which was described by the 2nd century C.E. travel writer Pausanias (1.17.3). This was located on the wall of the Theseion, a shrine to Theseus in Athens, which was likely renovated after Athens was sacked by the Persians in 479 B.C.E., and probably depicted a scene very similar to this one. Micon’s painting has also been thought of as a potential influence on the depiction of this and similar scenes on vases, although Barron has dismissed the possibility in his study of the murals of the Theseion, because of the different visual approach to the depiction of myth in the medium of wall painting.
+
+This scene has clear political implications, in its depiction of an alliance between Theseus, the patron hero of Athens, and the god Poseidon. This vase also dates to soon after the end of the Persian Wars, a time in which the Athenians were establishing themselves as the leader of the Delian League of Greek cities, an arrangement which would soon develop into a de facto Athenian Empire. This divinising depiction of Theseus can be seen as part of a general Athenian tendency to elevate their most prominent local hero as they asserted their influence over the Greek world. 
+
+The myth and corresponding scene type have some important similarities to Herakles’ introduction to Olympus and recognition as the son of Zeus, and is probably influenced by it. Herakles frequently acted as a model for the Athenians' enhancement of Theseus’ mythology, and compositional similarities between scenes depicting the two heroes in similar mythical contexts are unsurprising. In this case, see, for example, the strikingly similar overall composition used for Herakles meeting Zeus on a stamnos attributed to the Providence Painter (St. Petersburg B1559, BAPD 207407).
+
+Most versions of this myth have simpler compositions with fewer figures, focussing on the central two (Theseus and Amphitrite: New York 53.11.4, BAPD 204406; Theseus and Poseidon: Yale 1913.143, BAPD 205603) or three characters (Copenhagen 2695, BAPD 203810; Paris, Cabinet des Medailles 418 BAPD 202956). It is more typical for Poseidon to be seated, rather than standing. There are also some examples of compositionally similar scenes depicting either Theseus meeting with his other mortal father Aegeus on his arrival at Athens, or farewelling his maternal grandfather Pittheus as he departs from Troizen (Paris G195, BAPD 204072; London E264, BAPD 206694; private collection, BAPD 9028595).""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056130> .
+
+<https://aa.perseus.org/id/text/5ff8076bc79a88924fc0f960e8dc3cc3b514f9f300912488205c2c755d7751f3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Commentary"@en ;
+    crm:P190_has_symbolic_content """It is an open question whether the sea god depicted should be understood as Nereus, the “Old Man of the Sea”, or Triton, Poseidon’s messenger. In Athenian vase-painting, the iconography of these two figures regularly overlaps and it can be difficult to distinguish them. Broadly speaking, Triton is younger, and characterised by a more wild, animalistic nature by comparison with the old man Nereus who is more civilized, and is often even depicted in an entirely human form. 
+
+The most important story involving Nereus was an encounter with Herakles, who was supposed to have wrestled him in order to make him reveal the location of the garden of the Hesperides. This is the account given in literary versions of the myth, but depictions of the struggle in vase-painting often substitute Triton for Nereus. 
+
+A number of early vases (c. 590-570 B.C.E.) depict Heracles struggling with a fish-tailed Nereus, but by 560 B.C.E. painters begin to depict the subject in two distinct ways, with Heracles fighting either an anthropomorphic Nereus, or, much more commonly, a fish-tailed god who must usually be understood as Triton, and is explicitly identified as such by inscriptions on a handful of slightly later vases (London B223, BAPD 320266; Berlin F1906, BAPD 306469; Cambridge G54, BAPD 12709). 
+
+Particularly important is London B223 (BAPD 320266) which includes the figure of Nereus watching the fight between Triton and Herakles, with all the figures identified by inscriptions, confirming that the two sea-gods were conceived of as different deities (Paris F298, BAPD 302299 also includes Nereus as a spectator to the fight, identified by an inscription). Nonetheless, the iconography of both figures overlaps substantially, and it is often impossible to say for sure whether a given fish-tailed god is Nereus or Triton. The question of exactly why Triton supplanted Nereus as Herakles’ opponent is difficult to answer and has been attributed by different scholars to historical and political events, to art historical development, and to literary influence. 
+
+The figure on this vase has often been identified as Triton because of his half-man, half-fish nature, corresponding to the figure that is depicted fighting Herakles in vases of this period. However, comparison with other depictions of Nereus by the same painter suggest that he is probably better thought of as Nereus.
+
+There is a particularly close resemblance to a figure who is undeniably Nereus on another vase by the Berlin Painter, the stamnos Munich 8738 (BAPD 201980). The stamnos also features a Nereid, with an almost identical pose to the Nereid on the Harvard vase, running towards him, supporting the notion that the Harvard vase depicts the same sea-god. One important difference, however, is that the Nereus on Munich vessel is depicted with lighter hair painted in dilute slip, suggestive of his old age, while the Harvard figure has his hair rendered in black and there are no obvious indications of his age.
+
+Another Berlin Painter vase, the hydria London E162 (BAPD 202006), depicts the fight between Herakles and Nereus, and although Nereus is in human form, he, like the figure on the Harvard vase, wears a long cloak and holds both a scepter and a dolphin. 
+
+The way that the figure’s cloak masks the transition from human to animal also resembles the Berlin Painter’s depictions of another ‘civilized’ hybrid creature, the centaur Chiron who, unlike the other wild and savage centaurs, was tutor to a number of heroes (Paris G186, BAPD 201959; Munich 8738, BAPD 201980), another point in favour of its identification with the relatively ‘civilized’ Nereus rather than Triton.
+
+See further: 
+
+Judith M. Barringer, Divine Escorts: Nereids in Archaic and Classical Greek Art, University of Michigan Press (Ann Arbor, 1995), pp. 156-62.
+John Boardman, “Herakles, Peisistratos and Eleusis” Journal of Hellenic Studies 95 (1975): pp. 1-12.
+Philip Brize, Die Geryoneis des Stesichoros und die frühe grieschische Kunst, Konrad Triltsch (Wurzburg, 1980), pp. 66-103.
+F. Brommer “Herakles und Nereus” in Image et céramique grecque: Actes du Colloque de Rouen, 25-26 novembre 1982, ed. F. Lissarague and F. Thelamon, (Rouen, 1983), pp. 103-9. 
+Ruth Glynn, “Herakles, Nereus and Triton: A Study of Iconography in Sixth Century Athens” American Journal of Archaeology 85.2 (1981): pp. 121–132.
+J. M. Padgett, The Centaur's Smile: The Human Animal in Early Greek Art, Yale University Press (New Haven, 2003), pp. 346-348.
+Katherine Shephard, “The Fish-Tailed Monster in Greek and Etruscan Art” (1940), Bryn Mawr College, pp. 36-48.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056130> .
+
+<https://aa.perseus.org/id/text/60f6371feb4ff516a4c7d5f1af165a0b87818b00e7a345d55285e13c209d3b68> a crm:E33_Linguistic_Object ;
+    rdfs:label "Label text"@en ;
+    crm:P190_has_symbolic_content "This vessel calls attention to the importance of proper burial. The heroes of the Iliad are afraid that their bodies will lie unburied in the battlefield, ripped apart by dogs and vultures. Trojan Hector escapes this fate when his father, Priam, ransoms his body from the Greek hero Achilles. In this rendering, the wounds and tied ankles of Hector’s body recall how Achilles dragged it behind his chariot. The prominent corpse identifies the scene for the viewer and is appropriate for a water jar: washing the body was an essential part of Greek funerary ritual. In the narrative of the Iliad, in contrast, Hector’s corpse remains hidden while Priam and Achilles converse. Telling a story in word and image requires different strategies. In this image, every element is significant. Achilles’ dinner knife lends him an air of brutality, and the armor on the right evokes the events preceding the ransom." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300411884> .
+
+<https://aa.perseus.org/id/text/62965253dd4b6290f61f9ac931635d87c28c11d4c1da66391c5151591e4abc30> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """On one side: Herakles fighting Geryon. For one of his labors, Herakles was required to travel to Erytheia, an island in the far west, to take the cattle of Geryon, a triple-bodied monster. 
+
+Herakles stands at the left of the scene, with a red beard, and wearing his characteristic lionskin over a short red tunic (chiton). He wears the head of the lion over his own, with its front legs tied over his chest, pulled in by a belt at his waist. The lionskin is decorated with incised double lines to represent the fur. In his right hand he holds a sword; his left hand is obscured by Geryon’s shields. 
+
+At Herakles’ feet and behind his left leg there is a man crouching down on his hands and knees. This is Eurytion, Geryon’s henchman, who seems to have already been dispatched by Herakles. He wears a red tunic under another garment which is tied with a red belt, and a wool cap of a kind which characterises him as a peasant. 
+
+Opposite Herakles is Geryon, depicted as three overlapping warriors. Each wears greaves, a helmet, and a cuirass, and carries a shield with its outer band in red; two of the helmets overlap with the decorative frieze above, and may have been originally painted in red. The three figures stand in with their left legs forward in unison; the closest and farthest wear red greaves while the middle has black greaves, which helps visually differentiate these three pairs of legs with identical poses. 
+
+The warrior closest to the viewer turns back, facing towards the right, revealing the interior of his shield, and holding a rock in his hand, rather than a true weapon, indicating his monstrous nature. The middle warrior faces Herakles to the left, and seems to hold a spear up pointing at the hero’s face. His shield once had a device of the front half of a horse painted in added white but this is now barely visible. Only the top of the far warrior’s helmet is visible behind the other figures; his shield can be seen behind the middle warrior’s shield, and he perhaps holds the spear of which a small part can be seen between the shields and the figure of Eurytion. 
+
+At the bottom right of the scene, between the monster’s legs, is his two-headed dog Orthros, whose nearest head wears a collar and has its neck painted in added red. Mythologically, this dog is the offspring of Typhon and Echidna, and therefore is the brother of the three-headed dog Cerberus who guarded the underworld.
+
+On the other side: A nude warrior arming himself, watched by four figures. The warrior stands at the center, facing to the right, with red hair. He lifts up his left leg and holds a greave in front of it with both hands, about to put it on. On the ground below his left leg there is a crested helmet, with its added color worn off. 
+
+To his left stand two male figures facing towards him; the leftmost is red-haired and bearded and wears a cloak around his lower half, with his chest exposed. The other figure is also red-haired and wears a cloak draped over his a long tunic. 
+
+To the right of the warrior stands a woman, facing him and gesturing to him with her right hand. She wears a long belted dress (peplos) with incised decoration; the added color is lost. Her features are poorly preserved because her skin would have been painted with added white, which is lost. Behind her stands a bearded, red-haired nude male figure. The figures standing around the warrior may represent members of his family, farewelling him as he leaves for battle.
+
+Each figural scene is in a reserved panel bordered on top by a frieze of lotus and palmettes. There is a band of rays at the base of the body.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/71cacbe1a08c996022d902746a13726ad597b7985fd552468adfc16bb87ca7b2> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """On one side: the Athenian hero Theseus visits his divine father Poseidon. Theseus’s mother was Aethra, and ancient sources sometimes consider him to be the son of her husband, Aegeus, but sometimes also make him the son of Poseidon.
+
+Poseidon stands at the center of the scene facing towards the right, identifiable by the trident he holds in his left hand, which is so tall that it overlaps the frieze above the scene. He wears a fillet on his head and a cloak (himation) over a long dotted tunic with drapery painted in dilute glaze. He is bearded with long hair. With his right hand he grasps Theseus’s right hand in greeting. 
+
+Theseus stands facing towards the left, towards Poseidon. He wears a short tunic (chitoniskos) and a fringed shawl over his arms, and a wreath on his head. His legs are exposed with the musculature painted with dilute glaze. He carries a sword in its scabbard, and in his left hand he holds a small round object. He is clean-shaven with short hair tied into a bun and wears a wreath on his head. 
+
+Behind Theseus is a female figure, at the right of the scene, who can be identified as Amphitrite, the wife of Poseidon. She faces to the left, towards Theseus and Poseidon. She wears a cloak (himation) over a long tunic (chiton), a fillet in her hair, and round dangling earrings. Her right hand is raised and holds up a wreath to crown Theseus, which was painted in added red but is now barely visible.
+
+Behind Poseidon, on the left side of the scene, are two more figures who can be identified as the sea god Nereus and one of his daughters, the Nereids. Between the pair there is a doric column, which indicates that this scene is taking place indoors, presumably in Poseidon’s palace.
+
+The Nereid stands at the far left, facing towards the right. She holds a black wine jug (oinochoe) in her right hand and a libation bowl (phiale) in her left, which is held at an angle to pour a libation. She wears a long, decorated dress (peplos) and cloak (himation), a hat and fillet in her hair, and black, dangling earrings. 
+
+Between the Nereid and Poseidon is Nereus, who stands facing the right, towards Poseidon, but with his head turned back towards the Nereid. He wears a tunic (chiton) and a bordered cloak (himation) and leans on a tall staff with his left hand. His hair and beard are cropped short, and rendered in dilute glaze.
+
+On the other side: a musician plays a kithara (lyre) among a group of other men. At the left of the scene a young, beardless man wearing a cloak (himation) stands facing towards the right, with his right hand raised towards a bearded man. 
+
+This man stands facing the right but looks back at the young man. He also wears a cloak (himation) which obscures his arms, and holds a staff in his right hand.
+
+In front of him stands another beardless youth who is playing the kithara (lyre). He wears a long garment with a black fringe and a fillet in his hair. His costume suggests that he may be playing the kithara in a competitive, festival context. He holds the large instrument, which intrudes on the frieze at the top of the scene, with his left hand, and his right hand is extended, holding a plectrum, which suggests that he has just plucked the strings. His mouth is slightly ajar, suggesting that he may be singing.
+
+In front of the musician, on the right edge of the scene, stands another youth wearing a cloak (himation). He holds a forked staff (rhabdos), which probably indicates he is either a judge or a trainer of the musician.
+
+A similar scene of musicians decorates another column krater by the Harrow Painter in a private collection and last put on the market by Sotheby’s New York in 1982 (BAPD 234).
+
+Both scenes are framed by friezes of ivy-vines on the sides, black tongues at the top, and a simple reserved orange ground-line. The side of the top rim is decorated with horizontal palmettes on the Theseus side of the vase, and ivy vines on the musician side. The top of the rim is decorated with lotus buds, with elaborate single palmettes on each side where the handles are attached. There is a ray pattern on the lower body.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/7d66fa8345120f2e2c4c81bc941f47e3214c213c0f921de31c65a0f86cf3d2c8> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """On one side, Herakles strides along with club in his right hand and carrying a pole with two suspended transport amphorae (storage jars) over left shoulder
+On the other side, a satyr a in long skirt draws water, or maybe even wine, from a well.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/831947aadba04c83541b95a6079206f835bf7f0b057c4d96896de5acd21d2b41> a crm:E33_Linguistic_Object ;
+    rdfs:label "Label text"@en ;
+    crm:P190_has_symbolic_content "Ancient Greek athletic games took place in a religious context. On this mixing bowl for wine and water, competitors in a torch race run toward an altar with a man in priestly robes and the metal water jar (hydria) awarded to the victor. Reflecting actual practice, the youthful runners are shown nude (“gymnastics” comes from Greek gymnos, “naked”). Their bulky bodies and tiny genitalia express physical aptitude and sexual modesty. The olive tree at right suggests that the race honored the goddess Athena and was an Athenian event. The vessel was exported to Gela, a Greek city in Sicily (Italy)." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300411884> .
+
+<https://aa.perseus.org/id/text/919160a0ea0f32fd4404c923e9ac2d8ce4ee1754ca52285dd2a13e6507cce8f8> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Side A: Zeus and Hermes with Poseidon and attendants. Zeus is seated in a throne and holding a javelin. To the right is Hermes carrying a caduceus, and on the left stands Poseidon with his trident. A male figure stands to the far right (Dionysos?) wearing an animal pelt. Behind Poseidon on the left is a youth carrying a round garland in each hand. Great detail is given to Zeus's throne, the feet of which terminate in lion's paws. Underneath the seat is shown a sphinx and hare.
+
+Side B: Zeus and Poseidon with attendants. Zeus and Poseidon stand in the center facing one another. Zeus holds his javelin while Poseidon carries a trident and fish. Both gods are bearded and wear long garments. To the right of Poseidon stands a nude youth, facing right and behind Zeus is a second nude youth, holding a javelin. On the far left is a draped bearded man with a fish. 
+
+The figural panels are bordered on the top by a lotus chain. A pattern of rays decorate the vessel's base. Added red and white occur throughout to highlight details including the individuals' dress, hair, and muscular definition.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/949d3f51aa60b2a0f3ba731689f53a8bb4321f573aabb371b797a8311cd8a51b> a crm:E33_Linguistic_Object ;
+    rdfs:label "Commentary"@en ;
+    crm:P190_has_symbolic_content "The vase is attributed to the Affector who is considered among the best of the black-figure mannerists. Characterized by attention to decorative detail, often in added red and white, the Affector's scenes are often crowded with figures." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056130> .
+
+<https://aa.perseus.org/id/text/9815be79593e02942070585d6b41f2f4f29078b9daeee70a633d335e44a3aedd> a crm:E33_Linguistic_Object ;
+    rdfs:label "Commentary"@en ;
+    crm:P190_has_symbolic_content """The subject of Herakles and Geryon was particularly popular among Group E, a workshop of painters associated with, but earlier than, the famous painter Exekias. There are at least 14 surviving examples of this subject on Group E vases. This vase is unique among their output, and in Attic vase-painting generally, in its depiction of Eurytion on his hands and knees rather than on his back or side (but cf. a similar pose on a Chalkidian neck amphora Paris, Cabinet des Médailles 202, BAPD 909851). On Geryon and Group E, see:
+
+P. Clement, “Geryon and others in Los Angeles” Hesperia 24 (1955): 1-12, pl. 1-5.
+Philip Brize, Die Geryoneis des Stesichoros und die frühe grieschische Kunst, Konrad Triltsch (Wurzburg, 1980), 44-45.
+
+The myth of Herakles and Geryon was famously told by the poet Stesichoros in the Geryoneis, a long lyric poem now only preserved in fragments, dating to the first half of the sixth century B.C. Some scholars have seen that poem as influential upon the depiction of the myth in archaic Greek art. See:
+
+M. Robinson “Geryoneis: Stesichoros and the Vase-Painters” Classical Quarterly 19 (1969): 201-21.
+Philip Brize, Die Geryoneis des Stesichoros und die frühe grieschische Kunst, Konrad Triltsch (Wurzburg, 1980).""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056130> .
+
+<https://aa.perseus.org/id/text/be83cd176218000d6a27cf808e23b00deb5125cb7ca367e178f361ec19986c8f> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "A bearded Dionysos stands facing right, wearing a long chiton, whose fine creases are done in diluted gloss, and mantle. He holds a staff with an ivy sprig in his left hand and a kantharos (two-handled drinking cup) drawn in silhouette in his right. He wears a wreath and stands barefoot." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/c2c3e09fb936f25d2636adf4c1bbe8b39ab11db063e889f9d53869f55936d8bd> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Side A: Torch race: two runners with torches, altar, olive tree, prize hydria (water jar).
+Side B: Three youths, one with strigil, another with staff.
+Under rim: olive wreath; ground line: meander pattern; tongue pattern at handle attachments.
+Recomposed from fragments, with some inpainting.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/c343a4c4c06a10237e0e9596758706dfb855874ab4e9678e1acec43d09e345b3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """This Nolan-type amphora is decorated with the simple composition and limited ornamentation characteristic of this vessel shape (1). On side A, a woman sits in a high backed chair holding a wreath in her arms. At her feet is a kalathos, or wool basket, holding unspun wool. Opposite the woman stands a bearded man in profile. He wears a himation and wreath and leans on his knotty walking staff. With his right arm toward the woman. Between the two figures are two inscription in added red, the second partially obscured by a minor abbrasion: KALE ("beautiful girl") and KA[LOS] ("beautiful boy").
+
+On side B, a bearded man stands in profile to the left. He wears a himation and holds a walking stick.
+
+Decoration and ornament is limited. The figures on both sides stand on a continuous ground line of addorsed, slanted palmettes and a single palmette is located beneath each handle.
+
+1. The Nolan type amphora was favored by the Providence Painter, see Beazley, Attice Red-Figure Vases, (2nd edition), 635-646, 1163.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/d9e944da676581d8a7b9f2d9cde45e02ba0995058b224787c09a7354802ef1d6> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Red-figure hydria (kalpis). The vessel is intact with restorations on one side of the mouth and one side handle. In the figural panel is restricted to the shoulder and depicts the ransom of Hector. A dead Hector lies under a table in the center of the scene, having just been drug behind Achilles's chariot. His ankles are still bound and his body is covered with bleeding wounds. To the right are Achilles's shield  Above the body, Achilles lounges on a dining couch, still holding his food that drips with blood. At the left is Priam who lunges towards Achilles, asking for the release of Hector's body. 
+
+Between Priam and Achilles is the inscription in Greek "Priamos." Several additional inscriptions on the vase are meaningless. 
+
+The figural scene is framed on the top and sides by a knotted-net border and on the bottom by a band of dentils. Below the framed scene runs a wide band of palmettes. Added red is used for the inscriptions as well as several details (Achilles's fillet, blood on Hector's body and dripping from the meat).""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/e177fc8c2181d7e571a99a212b4db9ebfc3e00d3691c4c61fb269a0e22d850de> a crm:E33_Linguistic_Object ;
+    rdfs:label "Commentary"@en ;
+    crm:P190_has_symbolic_content "The vessel represents a scene of courtship or exchange. Courtship scenes appear frequently on red-figure vases of the early fifth century BCE where men are depicted offering gifts to women (e.g. fruits, ribbons, and wreaths). Here, the woman's femininity is emphasized by the wool basket, which was a tool associated with the female task of wool working." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056130> .
 

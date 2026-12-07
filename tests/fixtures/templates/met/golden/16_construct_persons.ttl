@@ -2,13 +2,31 @@
 @prefix la: <https://linked.art/ns/terms/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://aa.perseus.org/id/name/3c0cfdefe8b2ef34274db6fd8f86fdd919e138a6f6f893b0bcd9e26113faf3fb> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Macronian" .
+
+<https://aa.perseus.org/id/name/a8671cb59d77a1e64239d846a777dd039dfe6613a6c67acccd88626cab8f4f8c> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Duquesnoy François" .
+
 <https://aa.perseus.org/id/person/33738> a crm:E21_Person ;
     rdfs:label "François Duquesnoy" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/c11234e30b6309e15d794f3f1abf01e09a27a33ed812995a8d740bea38b0d999> ;
     la:equivalent <http://vocab.getty.edu/ulan/500115495>,
         <http://www.wikidata.org/entity/Q960381> .
 
 <https://aa.perseus.org/id/person/49106> a crm:E21_Person ;
     rdfs:label "Macronian" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/7ab8b77ecdc1b269335c6a4c285da635fffc7ea05247d7737e4e577d9709f9a3> ;
     la:equivalent <http://vocab.getty.edu/ulan/500008500>,
         <http://www.wikidata.org/entity/Q427706> .
+
+<https://aa.perseus.org/id/name/7ab8b77ecdc1b269335c6a4c285da635fffc7ea05247d7737e4e577d9709f9a3> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Macronian" .
+
+<https://aa.perseus.org/id/name/c11234e30b6309e15d794f3f1abf01e09a27a33ed812995a8d740bea38b0d999> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "François Duquesnoy" .
 

@@ -3,49 +3,119 @@
 
 <https://aa.perseus.org/id/person/18273> a crm:E21_Person ;
     rdfs:label "The Geras Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/d47e16234a3dc4525b52a23ea397849296ce12e3be14c39af807e3a65f194788> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/20051> a crm:E21_Person ;
     rdfs:label "Circle of Leagros" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/f41fbcc98e30b6fa88297d7e7ef04f2d83cac8e412a00bc4480f66d2c1c1897f> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/20863> a crm:E21_Person ;
-    rdfs:label "Attributed to The Harrow Painter" .
+    rdfs:label "Attributed to The Harrow Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/a5b59366fccc5d9a1274f38ed253c2593837b84680a3c7978c7eb4213d2ae1e2> .
 
 <https://aa.perseus.org/id/person/21551> a crm:E21_Person ;
     rdfs:label "Manner of Peleus Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/8d1bf8cc67b7406c9db19abd09a284ee9a0c6d31af141000fa7bf6f2a39391b7> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/21577> a crm:E21_Person ;
     rdfs:label "Group of Polygnotos" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/5905c3eab73cff2a17ec1f581298e02802c54085b8c5ae352633365d5411be94> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/22378> a crm:E21_Person ;
     rdfs:label "Ascribed to The Pioneer Group",
         "The Pioneer Group" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/b55f9da5cbe1a8699ef50f1d81c1c74516f72a6d2b51e5be8ed93201eb98f4c9>,
+        <https://aa.perseus.org/id/name/c307430139d1eacff6aa3e1198924c357b57d87e6a1570c235ffce1ccf2eb05e> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/27645> a crm:E21_Person ;
     rdfs:label "Attributed to The Berlin Painter",
         "The Berlin Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/022e774c71fe9a9f1d9df6e2d825b3cc97086d1ba195f22db749b4c5a95a4433>,
+        <https://aa.perseus.org/id/name/90f7918a6bc89f2b9703cd5cec2defbcaeb04491afd9b2c0261fee741f4de73a> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/28277> a crm:E21_Person ;
     rdfs:label "The Affecter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/5468f1f9825ec5da86d15a6ecb578e6cc509178079dd77dd5b6fef57cb8a3690> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/29005> a crm:E21_Person ;
     rdfs:label "Attributed to The Providence Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/3dc55f0ca5e5232051a3f881d43158d473b065fa39e23e5691269767b422c7f5> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/34301> a crm:E21_Person ;
     rdfs:label "The Curti Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/6398d191e313d8c4faa11edd3f4ae2814378efb7f413bed2c9ea87595d3e22f7> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
 <https://aa.perseus.org/id/person/35091> a crm:E21_Person ;
     rdfs:label "Attributed to Group E",
         "Possibly attributable to a painter of Group E" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/7322d39b07d93f9ea79e6878a6defdb998f443145ec9693c2307f341434c82f5>,
+        <https://aa.perseus.org/id/name/f99a911f8aa11cee84806af6fa0ae6309dfb4d7cfcc0a2919d37d217cc6c4f74> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/name/022e774c71fe9a9f1d9df6e2d825b3cc97086d1ba195f22db749b4c5a95a4433> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "The Berlin Painter" .
+
+<https://aa.perseus.org/id/name/3dc55f0ca5e5232051a3f881d43158d473b065fa39e23e5691269767b422c7f5> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to The Providence Painter" .
+
+<https://aa.perseus.org/id/name/5468f1f9825ec5da86d15a6ecb578e6cc509178079dd77dd5b6fef57cb8a3690> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "The Affecter" .
+
+<https://aa.perseus.org/id/name/5905c3eab73cff2a17ec1f581298e02802c54085b8c5ae352633365d5411be94> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Group of Polygnotos" .
+
+<https://aa.perseus.org/id/name/6398d191e313d8c4faa11edd3f4ae2814378efb7f413bed2c9ea87595d3e22f7> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "The Curti Painter" .
+
+<https://aa.perseus.org/id/name/7322d39b07d93f9ea79e6878a6defdb998f443145ec9693c2307f341434c82f5> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Possibly attributable to a painter of Group E" .
+
+<https://aa.perseus.org/id/name/8d1bf8cc67b7406c9db19abd09a284ee9a0c6d31af141000fa7bf6f2a39391b7> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Manner of Peleus Painter" .
+
+<https://aa.perseus.org/id/name/90f7918a6bc89f2b9703cd5cec2defbcaeb04491afd9b2c0261fee741f4de73a> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to The Berlin Painter" .
+
+<https://aa.perseus.org/id/name/a5b59366fccc5d9a1274f38ed253c2593837b84680a3c7978c7eb4213d2ae1e2> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to The Harrow Painter" .
+
+<https://aa.perseus.org/id/name/b55f9da5cbe1a8699ef50f1d81c1c74516f72a6d2b51e5be8ed93201eb98f4c9> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Ascribed to The Pioneer Group" .
+
+<https://aa.perseus.org/id/name/c307430139d1eacff6aa3e1198924c357b57d87e6a1570c235ffce1ccf2eb05e> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "The Pioneer Group" .
+
+<https://aa.perseus.org/id/name/d47e16234a3dc4525b52a23ea397849296ce12e3be14c39af807e3a65f194788> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "The Geras Painter" .
+
+<https://aa.perseus.org/id/name/f41fbcc98e30b6fa88297d7e7ef04f2d83cac8e412a00bc4480f66d2c1c1897f> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Circle of Leagros" .
+
+<https://aa.perseus.org/id/name/f99a911f8aa11cee84806af6fa0ae6309dfb4d7cfcc0a2919d37d217cc6c4f74> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to Group E" .
 
 <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> a crm:E55_Type ;
     rdfs:label "Greek" .

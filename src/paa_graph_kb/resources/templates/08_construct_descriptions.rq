@@ -31,26 +31,28 @@ CONSTRUCT {
                       crm:P2_has_type aat:300435416 . # descriptions (narrative texts)
 }
 WHERE {
+  # BIND after its OPTIONAL: a BIND inside the OPTIONAL cannot see ?obj in engines that follow SPARQL 1.1
+  # (rdflib), so the node was dropped. IF(BOUND(...), ..., ?unbound) leaves it unbound when the input is missing.
   ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid .
   BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid))))) AS ?obj )
 
   OPTIONAL {
     ?s stg:description ?desc .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("desc|", STR(?obj))))) AS ?noteDesc )
   }
+  BIND( IF(BOUND(?desc), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("desc|", STR(?obj))))), ?unbound) AS ?noteDesc )
 
   OPTIONAL {
     ?s stg:commentary ?comm .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("comm|", STR(?obj))))) AS ?noteComm )
   }
+  BIND( IF(BOUND(?comm), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("comm|", STR(?obj))))), ?unbound) AS ?noteComm )
 
   OPTIONAL {
     ?s stg:labeltext ?label .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("label|", STR(?obj))))) AS ?noteLabel )
   }
+  BIND( IF(BOUND(?label), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("label|", STR(?obj))))), ?unbound) AS ?noteLabel )
   
   OPTIONAL { # New section for decoration description
     ?s stg:decoration_description ?decorationDesc .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("decorationDesc|", STR(?obj))))) AS ?noteDecorationDesc )
   }
+  BIND( IF(BOUND(?decorationDesc), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("decorationDesc|", STR(?obj))))), ?unbound) AS ?noteDecorationDesc )
 }
