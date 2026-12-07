@@ -1,0 +1,39 @@
+source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
+alabaster,all,300011101,alabaster (mineral),exact,proposed,,,was 300011130: no such concept; proposed 300011101 (alabaster (mineral) is gypsum; calcite alabaster has no separate concept)
+basalt,all,300011222,basalt (basic igneous rock),exact,proposed,,,was 300011158: no such concept; proposed 300011222
+bone,all,300011798,bone (material),exact,proposed,,,
+bronze,all,300010957,bronze (metal),exact,proposed,,,
+ceramic,all,300235507,ceramic (material),exact,proposed,,,was 300010657 (side-cut brick): wrong concept; proposed 300235507
+clay,all,300010439,clay,exact,proposed,,,
+copper,all,300011020,copper (metal),exact,proposed,,,
+cotton,all,300014067,cotton (textile),exact,proposed,,,"was 300243429: no such concept; proposed 300014067 (textile sense, as silk and wool; the fibre is 300183670)"
+earthenware,all,300140803,earthenware,exact,proposed,,,
+faience,all,300265183,faience (composite material),exact,proposed,,,was 300010698 (weather tile): wrong concept; proposed 300265183 (the composite material of ancient faience; 300010668 is tin-glazed earthenware)
+glass,all,300010797,glass (material),exact,proposed,,,
+gold,all,300011021,gold (metal),exact,proposed,,,
+granite,all,300011183,granite (rock),exact,proposed,,,was 300011224 (pietra di paragone): wrong concept; proposed 300011183
+ink,all,300015012,ink,exact,proposed,,,
+iron,all,300011002,iron (metal),exact,proposed,,,
+ivory,all,300011857,ivory (material),exact,proposed,,,
+lead,all,300011022,lead (metal),exact,proposed,,,was 300011025 (manganese): wrong concept; proposed 300011022
+leather,all,300011845,leather,exact,proposed,,,
+limestone,all,300011286,limestone,exact,proposed,,,
+linen,all,300014069,linen (material),exact,proposed,,,
+marble,all,300011443,marble (rock),exact,proposed,,,
+oil paint,all,300015050,oil paint (paint),exact,proposed,,,
+paper,all,300014109,paper (fiber product),exact,proposed,,,
+parchment,all,300011851,parchment (animal material),exact,proposed,,,
+pigment,all,300013109,pigments,exact,proposed,,,was 300010957 (bronze (metal)): wrong concept; proposed 300013109
+porcelain,all,300010662,porcelain (material),exact,proposed,,,
+sandstone,all,300011376,sandstone,exact,proposed,,,was 300011452: no such concept; proposed 300011376
+shell,all,300011829,shell (animal material),exact,proposed,,,
+silk,all,300243428,silk (textile),exact,proposed,,,
+silver,all,300011029,silver (metal),exact,proposed,,,
+stoneware,all,300010672,stoneware (pottery),exact,proposed,,,was 300140807: no such concept; proposed 300010672
+tempera,all,300015062,tempera,exact,proposed,,,
+terracotta,all,300010669,terracotta (clay material),exact,proposed,,,
+textile,all,300014063,textiles (visual works),exact,proposed,,,
+tin,all,300133748,tin (metal),exact,proposed,,,was 300011018 (cadmium (metal)): wrong concept; proposed 300133748
+watercolor,all,300015045,watercolor (paint),exact,proposed,,,
+wood,all,300011914,wood (plant material),exact,proposed,,,
+wool,all,300243430,wool (textile),exact,proposed,,,

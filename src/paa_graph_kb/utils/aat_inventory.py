@@ -3,12 +3,13 @@ List every AAT ID the project emits or looks up, and where it is used.
 
     python -m paa_graph_kb.utils.aat_inventory [--root .] [--out inventory.tsv]
 
-Scans the Python source, the SPARQL templates and demo queries, the tests and
-the hand-made mapping files in data/reconciliation/ for 9-digit AAT IDs. One
+Scans the Python source, the AAT tables (vocabularies/aat/*.csv, the aat_id
+column only), the SPARQL templates and demo queries, the tests and the
+hand-made mapping files in data/reconciliation/ for 9-digit AAT IDs. One
 row per occurrence: id, kind, term (when the line pairs the ID with one),
 file, line, and the line's own comment. ``kind`` says how the ID is used:
-a table in vocabularies/aat_mappings.py (its dict name), a term table or role
-cascade in a template, a hand-made mapping file, or ``other``.
+a row of an AAT table (``table:<name>``), a term table or role cascade in a
+template, a hand-made mapping file, or ``other``.
 Part of track-a/aat-audit (docs/forum.org, track-a/aat-vocabulary-tables).
 """
 
@@ -24,14 +25,12 @@ from dataclasses import dataclass
 from pathlib import Path
 
 ID = re.compile(r"(?<![0-9])(3[0-9]{8})(?![0-9])")
-DICT_START = re.compile(r"^([A-Z_]+)\s*:\s*Dict")
-PY_ENTRY = re.compile(r'^\s*"([^"]+)"\s*:\s*"(3[0-9]{8})"')
 TEMPLATE_TERM = re.compile(r'\(\s*"([^"]+)"\s+aat:(3[0-9]{8})\s*\)')
 ROLE_TERM = re.compile(r'CONTAINS\(\?\w+,\s*"([^"]+)"\)\s*,\s*aat:(3[0-9]{8})')
 MANUAL_TERM = re.compile(r"^([^#:]+):\s*aat:(3[0-9]{8})")
 
 SCAN = ("src", "tests", "queries", "data/reconciliation")
-SUFFIXES = {".py", ".rq", ".txt", ".sh", ".toml"}
+SUFFIXES = {".py", ".rq", ".txt", ".sh", ".toml", ".csv"}
 SKIP_PARTS = {"contexts", "__pycache__"}
 
 
@@ -46,18 +45,12 @@ class Use:
 
 
 def scan_file(path: Path, rel: str) -> Iterator[Use]:
-    table = ""
     for n, text in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-        m = DICT_START.match(text)
-        if m:
-            table = m.group(1).lower()
         if not ID.search(text):
             continue
         comment = text.split("#", 1)[1].strip() if "#" in text else ""
         term, kind = "", "other"
-        if rel.endswith("vocabularies/aat_mappings.py") and (m := PY_ENTRY.match(text)):
-            term, kind = m.group(1), f"aat_mappings.{table}"
-        elif (m := TEMPLATE_TERM.search(text)):
+        if (m := TEMPLATE_TERM.search(text)):
             term, kind = m.group(1), f"template-table:{path.name}"
         elif (m := ROLE_TERM.search(text)):
             term, kind = m.group(1), f"template-role:{path.name}"
@@ -73,6 +66,14 @@ def scan_file(path: Path, rel: str) -> Iterator[Use]:
             yield Use(aat_id, kind, term, rel, n, comment)
 
 
+def scan_table(path: Path, rel: str) -> Iterator[Use]:
+    """The rows of an AAT table: the aat_id column, with the row's term and note."""
+    with open(path, newline="", encoding="utf-8") as f:
+        for n, row in enumerate(csv.DictReader(f), 2):
+            if row["aat_id"]:
+                yield Use(row["aat_id"], f"table:{path.stem}", row["source_term"], rel, n, row["note"])
+
+
 def inventory(root: Path) -> list[Use]:
     uses: list[Use] = []
     for top in SCAN:
@@ -81,7 +82,8 @@ def inventory(root: Path) -> list[Use]:
             continue
         for path in sorted(base.rglob("*")):
             if path.suffix in SUFFIXES and path.is_file() and not SKIP_PARTS & set(path.parts):
-                uses.extend(scan_file(path, str(path.relative_to(root))))
+                rel = str(path.relative_to(root))
+                uses.extend(scan_table(path, rel) if path.suffix == ".csv" else scan_file(path, rel))
     return uses
 
 

@@ -15,6 +15,8 @@ import rdflib
 from rdflib import Graph
 from rdflib.compare import isomorphic
 
+from paa_graph_kb.vocabularies.aat_tables import as_graph
+
 ROOT = Path(__file__).parent.parent
 FIXTURES = Path(__file__).parent / "fixtures/templates"
 TEMPLATES = sorted((ROOT / "src/paa_graph_kb/resources/templates").glob("*.rq"))
@@ -29,6 +31,7 @@ def staging(request: pytest.FixtureRequest) -> Iterator[tuple[str, Graph]]:
         mp.setattr(rdflib, "NORMALIZE_LITERALS", True)
         g = Graph()
         g.parse(FIXTURES / request.param / "staging.ttl", format="turtle")
+        g += as_graph()  # the AAT tables, as run_constructs --vocab joins them
         yield request.param, g
 
 

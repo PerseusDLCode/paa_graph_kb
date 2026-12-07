@@ -1,0 +1,27 @@
+source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
+african,all,300015647,"African (general, continental cultures)",exact,proposed,,,was 300411894 (Dominican Spanish (language dialect)): wrong concept; proposed 300015647 (the general African cultures concept)
+american,all,300107956,American (North American),exact,proposed,,,
+andean,all,300017918,Native Andean,related,proposed,,,was 300016480 (Nkole): wrong concept; proposed 300017918 (AAT has Andean only as a region (300457751); Native Andean is the culture)
+british,all,300111159,British (modern),exact,proposed,,,
+chinese,all,300018322,Chinese (culture or style),exact,proposed,,,
+cypriot,all,300020627,Cypriote,exact,proposed,,,was 300020207: no such concept; proposed 300020627 (AAT's term is Cypriote)
+dutch,all,300020929,Netherlandish,exact,proposed,,,audit: dutch -> Netherlandish: needs an expert
+egyptian,all,300020251,Egyptian (ancient),exact,proposed,,,
+english,all,300111159,British (modern),exact,proposed,,,
+etruscan,all,300020471,Etruscan (culture or style),exact,proposed,,,was 300389007 (Nyanga (language)): wrong concept; proposed 300020471
+flemish,all,300111184,Flemish (culture or style),exact,proposed,,,was 300111158: no such concept; proposed 300111184
+french,all,300111188,French (culture or style),exact,proposed,,,
+german,all,300111192,"German (culture, style, period)",exact,proposed,,,
+greek,all,300386130,Hellenic,exact,proposed,,,"audit: greek -> ""Hellenic"": needs an expert"
+indian,all,300018863,Indian (South Asian),exact,proposed,,,
+italian,all,300111198,Italian (culture or style),exact,proposed,,,
+japanese,all,300018519,Japanese (culture or style),exact,proposed,,,was 300018295: no such concept; proposed 300018519
+korean,all,300018668,Korean (culture or style),exact,proposed,,,was 300387317 (oasis settlements): wrong concept; proposed 300018668
+mesoamerican,all,300016959,Mesoamerican,exact,proposed,,,was 300017825 (<Native Highland Mexican and Guatemalan styles>): wrong concept; proposed 300016959
+mesopotamian,all,300019828,Mesopotamian (culture or style),exact,proposed,,,was 300019278 (Late Bronze Age): wrong concept; proposed 300019828
+native american,all,300017437,Native American,exact,proposed,,,was 300107957: no such concept; proposed 300017437
+persian,all,300019933,Persian (ancient culture),exact,proposed,,,was 300020305: no such concept; proposed 300019933
+phoenician,all,300020645,Phoenician (culture or style),exact,proposed,,,was 300020174 (Gnathian (pottery style)): wrong concept; proposed 300020645
+roman,all,300020533,Roman (ancient Italian culture or period),exact,proposed,,,was 300220890: no such concept; proposed 300020533
+spanish,all,300111215,Spanish (culture or style),exact,proposed,,,
+tibetan,all,300018849,Tibetan (culture or style),exact,proposed,,,was 300018175: no such concept; proposed 300018849

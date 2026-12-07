@@ -50,7 +50,7 @@
     crm:P108_has_produced <https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> ;
     crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
 
-<http://vocab.getty.edu/aat/300020098> a crm:E55_Type ;
+<http://vocab.getty.edu/aat/300020195> a crm:E55_Type ;
     rdfs:label "Black-figure"@en .
 
 <http://vocab.getty.edu/aat/300020201> a crm:E55_Type ;
@@ -58,7 +58,7 @@
 
 <https://aa.perseus.org/id/type/30563f98a5eec7b2bacd3fc4f27e43378084bc774f835449506d98933ae9115d> a crm:E55_Type ;
     rdfs:label "Black-figure"@en ;
-    la:equivalent <http://vocab.getty.edu/aat/300020098> .
+    la:equivalent <http://vocab.getty.edu/aat/300020195> .
 
 <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> a crm:E55_Type ;
     rdfs:label "Red-figure"@en ;

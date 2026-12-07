@@ -170,8 +170,8 @@ class AATReconciler:
 
         Format:
         # Techniques to Getty AAT URIs
-        struck: aat:300053140
-        red-figure: aat:300020301
+        struck: aat:300206846
+        red-figure: aat:300020201
         """
         with open(output_file, 'w') as f:
             f.write("# Getty AAT Reconciliation Mappings\n")

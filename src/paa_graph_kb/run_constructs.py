@@ -2,16 +2,20 @@
 """Run SPARQL CONSTRUCT templates over a staging graph to produce Linked Art triples.
 
 Usage:
-  python run_constructs.py --staging staging.ttl --out linkedart.ttl [--templates templates] [--no-recursive]
+  python run_constructs.py --staging staging.ttl --out linkedart.ttl [--templates templates] [--no-recursive] [--vocab DIR]
 
 Notes:
   - Discovers all *.rq files in the templates directory (recursively by default), sorted lexically.
+  - --vocab: directory of the AAT tables the templates join on (default: the configured tables, see
+    vocabularies/aat_tables.py); their hash is printed so a graph names the table version it was built from.
   - Uses rdflib's SPARQL engine (fine for development). For production, run queries in GraphDB/Jena.
 """
 
 import argparse
 from pathlib import Path
 from rdflib import Graph
+
+from paa_graph_kb.vocabularies.aat_tables import as_graph, tables_dir, tables_version
 
 def discover_templates(templates_dir: Path, recursive: bool = True) -> list[Path]:
     if not templates_dir.exists():
@@ -22,10 +26,12 @@ def discover_templates(templates_dir: Path, recursive: bool = True) -> list[Path
         raise FileNotFoundError(f"No .rq files found under: {templates_dir}")
     return files
 
-def run(staging_path: Path, templates_dir: Path, out_path: Path, recursive: bool = True) -> None:
+def run(staging_path: Path, templates_dir: Path, out_path: Path, recursive: bool = True, vocab: Path | None = None) -> None:
     print(f"→ Loading staging graph: {staging_path}")
     g_in = Graph()
     g_in.parse(staging_path, format="turtle")
+    g_in += as_graph(vocab)
+    print(f"→ AAT tables: {tables_dir(vocab)} (sha256 {tables_version(vocab)})")
 
     g_out = Graph()
     g_out.bind("crm", "http://www.cidoc-crm.org/cidoc-crm/")
@@ -58,9 +64,10 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True, help="Output Turtle path")
     ap.add_argument("--templates", type=Path, default=Path("templates"), help="Directory with .rq files (default: ./templates)")
     ap.add_argument("--no-recursive", action="store_true", help="Disable recursive discovery of .rq files")
+    ap.add_argument("--vocab", type=Path, help="Directory of the AAT tables (default: the configured tables)")
     args = ap.parse_args()
 
-    run(args.staging, args.templates, args.out, recursive=(not args.no_recursive))
+    run(args.staging, args.templates, args.out, recursive=(not args.no_recursive), vocab=args.vocab)
 
 if __name__ == "__main__":
     main()

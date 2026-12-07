@@ -22,6 +22,8 @@ from pathlib import Path
 from rdflib import Graph, URIRef
 from rdflib.namespace import RDF
 
+from paa_graph_kb.vocabularies.aat_tables import as_graph
+
 ROOT = Path(__file__).resolve().parents[3]
 HERE = Path(__file__).parent
 TEMPLATES = ROOT / "src/paa_graph_kb/resources/templates"
@@ -82,7 +84,7 @@ def main() -> None:
         (out / "golden").mkdir(parents=True, exist_ok=True)
         fixture.serialize(out / "staging.ttl", format="turtle")
         for rq in sorted(TEMPLATES.glob("*.rq")):
-            result = fixture.query(rq.read_text()).graph
+            result = (fixture + as_graph()).query(rq.read_text()).graph  # the staging fixture plus the AAT tables
             result.bind("crm", "http://www.cidoc-crm.org/cidoc-crm/")
             result.bind("la", "https://linked.art/ns/terms/")
             result.bind("rdfs", "http://www.w3.org/2000/01/rdf-schema#")
