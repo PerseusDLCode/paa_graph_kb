@@ -336,6 +336,92 @@ reloaded; Claude Chat Review recorded.
 =docs/aat_audit_2026-12-06.org=). Steps 3-6 follow; no graph is reloaded
 before the table and loader work is in.
 
+** TODO Move the AAT tables into paa_vocabularies
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-tables-to-vocabularies
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-05
+:END:
+Depends on [[#track-a/aat-audit][track-a/aat-audit]]. See
+[[file:docs/forum.org::#track-a/aat-vocabulary-tables][docs/forum.org]].
+
+Cliff has cloned =PerseusDLCode/paa_vocabularies= beside =paa_graph_kb=
+(=~/repos/gh/PerseusDLCode/paa_vocabularies=). On 2026-12-06 it was
+empty, with no commits, so a PR has nothing to target yet.
+
+[2026-12-07] Claude Code: no longer empty. It holds one commit ("first
+commit of hand-made files") with the legacy reconciliation files
+(=*_manual.txt=, =*.ttl=). Step 0 below may need re-scoping (is =main=
+still the place for =LICENSE= and =README.md=, and what happens to those
+files?): Cliff to say.
+
+0. First commit, directly on =main= (Cliff's decision, 2026-12-06):
+   =LICENSE= with the CC0 1.0 text, and a one-paragraph =README.md=
+   saying what the repository is and that it is CC0, with a credit
+   line that the AAT labels come from the Getty Art & Architecture
+   Thesaurus, released by the Getty under ODC-By 1.0. Push =main=.
+   Everything else goes through the PR.
+1. In =paa_vocabularies=, on a branch, propose by PR:
+   - =aat/= with the CSV tables from =track-a/aat-audit=, unchanged
+     (same columns, same rows, same =status= values);
+   - the full README: what the repository is (a shared PAAP data space; see
+     =paa_project= issue #7), the column definitions, the =status=
+     workflow (proposed → reviewed / rejected, by PR), and who reviews
+     what (Cliff, Giulia, the classicists);
+   - the Getty check script from =track-a/aat-audit=, moved here, and a
+     GitHub Actions workflow that runs it on every PR.
+   Leave room for other vocabularies (ULAN, TGN, Iconclass) but create
+   nothing for them.
+2. In =paa_graph_kb=: the loader reads the tables from a configured
+   path to a =paa_vocabularies= checkout, pinned to a commit or tag that
+   is recorded in the build's load log, so every graph names the table
+   version it was built from. Remove the CSVs and the check script from
+   =paa_graph_kb= once the loader reads the new location and the tests
+   pass.
+3. Regenerate one graph (the Met) from the new location and show that
+   the output is identical to the build from the old location.
+
+Review-gated: the =paa_vocabularies= PR is reviewed by Cliff (layout,
+README, CI) before merge; the =paa_graph_kb= branch gets a Claude Chat
+Review.
+
+Completion criterion: PR merged in =paa_vocabularies=; the loader reads
+it at a pinned version; identical Met graph; no AAT tables left in
+=paa_graph_kb=.
+
+** TODO Met classifications with no AAT mapping :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/met-classification-mapping
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+10,482 of 33,598 classification occurrences in Met staging (30 distinct
+values) have no mapping in template 11: glass 2,839, gold and silver
+1,882, bronzes 1,784, terracottas 1,780, stone sculpture 996, and others.
+Generate the full list (value, count, a sample object ID) as a review
+table in paa_vocabularies. Cliff is discussing it with Giulia (2026-12-07):
+she knows the Met's classification practice, and the mapping may belong
+with her Met work or be shared. Propose no AAT IDs until that is settled;
+any ID proposed later goes through utils/aat_check.py.
+
+** TODO Birth and death data missing from staging :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/birth-death-staging
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+No staging file holds stg:personBirthYear (or death years), so the
+birth and death templates (16, and 26 for the Met) produce nothing for
+any source. The data exists upstream: HAM person records carry birth and
+death information, and Met records have artistBeginDate/artistEndDate.
+Task: extend the HAM staging loader (cli/staging_loader.py) and the Met
+harvester/staging (harvesters/met_harvester.py,
+utils/met_staging_from_cache.py) to stage them. Check BCE handling end to
+end, since the templates use xsd:integer years because of GraphDB's
+trouble with negative xsd:gYear. Belongs in phase 3 or after; do not let
+it delay phases 1-2. Plan:
+[[file:docs/forum.org::#track-a/template-restructure][docs/forum.org]].
+
 ** ACTIVE Met harvester
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-client

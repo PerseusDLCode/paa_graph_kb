@@ -1361,6 +1361,13 @@ repository exists, the tables live as CSV in =paa_graph_kb= in the
 format below, ready to move. Task at
 [[file:../agenda.org::#track-a/aat-audit][agenda.org]].
 
+[2026-12-05] Cliff has created =PerseusDLCode/paa_vocabularies=. The
+temporary location in =paa_graph_kb= (=src/paa_graph_kb/vocabularies/aat/=)
+still holds for =track-a/aat-audit=, so that task is not held up; the
+move is a separate task, below. Repository layout, review rules and CI
+are proposed by pull request, so the team can discuss them there. Task at
+[[file:../agenda.org::#track-a/aat-tables-to-vocabularies][agenda.org]].
+
 ** Track A: SPARQL CONSTRUCT template audit, questions for Cliff
 :PROPERTIES:
 :CUSTOM_ID: track-a/template-audit
@@ -1407,3 +1414,67 @@ Each question names the report section it comes from.
     keep the Met templates?
 11. (§8) Drop 16's overlap with 26 on the Met persons, and template 18
     (no current data)?
+
+** Track A: plan after the template audit (Claude Chat)
+:PROPERTIES:
+:CUSTOM_ID: track-a/template-restructure
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-07
+:END:
+Recommended answers to the eleven questions in
+[[#track-a/template-audit][track-a/template-audit]], for Cliff to confirm
+there. Record his answers in that entry before starting any item that
+changes the graph's shape. Items marked [no shape change] may start once the
+plan is confirmed. The reload gate in
+[[file:../agenda.org::#track-a/aat-audit][track-a/aat-audit]] still holds until
+phase 4. New tasks that came out of the audit:
+[[file:../agenda.org::#track-a/met-classification-mapping][met-classification-mapping]],
+[[file:../agenda.org::#track-a/birth-death-staging][birth-death-staging]].
+
+**** Recommended answers
+1. BIND inside OPTIONAL (08, 15, 16, 18): fix now [no shape change]. Move
+   each BIND after its OPTIONAL; an unbound input then leaves the node
+   unbound in every engine. rdflib follows SPARQL 1.1 here (an OPTIONAL
+   group is evaluated on its own, then joined); GraphDB passed outer
+   bindings in. The golden files were made with rdflib and record the
+   loss: regenerate them in the same commit and review the diff, which
+   should be additions only (names, notes, dimensions, captions). This is
+   now a precondition of process/rebuild-ham-graph.
+2. Person IRIs: put the source in the hash now, while the graph is being
+   rebuilt anyway; no collision check at every load. Same change for
+   publication, name-node and birth/death timespan IRIs (16, 18).
+3. Identifier nodes: add the source to the hash in 09, 19, 24. The 6
+   HAM/Met object numbers show this one is real today.
+4. Perseus productions (21): use the 02/04/10/17 IRI scheme and
+   P108_has_produced.
+5. Template 25: drop it; emit the image-to-object link at staging time.
+6. --vocab option for run_constructs.py (a paa_vocabularies checkout,
+   joined in the templates, its commit recorded in the output): agreed,
+   instead of generated VALUES blocks.
+7. Role mapping: one template keyed on the role type, one table row per
+   role string (aat/roles), no default, unmapped roles reported.
+   "Artist and publisher" maps to two roles. The 6 occurrences of
+   "Source", "Alternative attribution" and "Previous attribution" lose
+   their creators link, correctly.
+8. Linked Art shape, in this order: (a) donor and owner out of
+   production, and attribution qualifiers out of the role cascade;
+   (b) roles as parts of the production instead of PC14; (c) iconography
+   as a visual item, as template 29 does, decided with Giulia first.
+9. rdfs:label on Getty IRIs: drop. If display labels are wanted, take
+   one per IRI from the vocabulary tables, in their own graph.
+10. Make 26-29 general over ?src; do it together with 2.
+11. Drop 16's overlap with 26 on Met persons (follows from 10); delete 18.
+
+**** Phases
+1. [no shape change] Fix the BIND-in-OPTIONAL bug (1) and the
+   VALUES/FILTER joins in 04 and 11 (audit section 9); regenerate the
+   golden files and review the diff.
+2. [no shape change] --vocab in run_constructs.py; aat/roles,
+   aat/statement_types, aat/dimension_types, aat/units and aat/types
+   tables in paa_vocabularies (every ID through utils/aat_check.py, a
+   reviewer per row); templates 04, 11, 17, 27 and the statement types
+   read from them. Corrected AAT IDs (track-a/aat-audit) land here.
+3. Shape changes, after Cliff's answers: 2, 3, 4, 10, 11, then 7 and 8
+   (a), (b). Item 8 (c) waits for the conversation with Giulia.
+4. Rebuild every unlocked graph through the loader; unlock linkedart/HAM
+   per process/rebuild-ham-graph.
