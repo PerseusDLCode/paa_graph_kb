@@ -419,3 +419,73 @@ and parent string, for Cliff, Giulia and the classicists to review.
 | # the weapon | 300037216 | slings (projectile weapons) (test fixture: "Bow" (weapon) is not a sling; fixture only) | wrong concept | test_met_templates.py:185 |
 | # x", "http://vocab.getty.edu/aat/300011443"), | 300011443 | marble (rock) | plausible | test_external_iris.py:15, test_external_iris.py:15 |
 
+
+* Steps 3-6 (2026-12-07)
+** Getty's endpoint changed
+On 2026-12-07 the labels check of steps 1-2 stopped working: https://vocab.getty.edu/sparql.json answers HTTP 422, and
+https://vocab.getty.edu/sparql now serves a CIDOC-CRM / Linked Art model (no =gvp:prefLabelGVP=, no =luc:term= full-text
+search) instead of =gvp=/=skos-xl=. =utils/aat_check.py= now POSTs to =/sparql= and reads the preferred term as the name
+node typed aat:300404670. The 192 IDs of the audit give the same labels and the same absent IDs as on 2026-12-06 (0
+differences). Finding candidate IDs by label no longer works through SPARQL (a regular-expression scan times out); the
+candidates below came from the term-match web service (=vocabsservices.getty.edu/AATService.asmx/AATGetTermMatch=) and
+every ID went through =aat_check= before it entered a table. =cli/aat_reconciliation.py= used the old vocabulary model
+(=gvp:=, =skos-xl=, =luc:term=) and had no caller, so it is deleted (it stays in git history). Corrected after review:
+=utils/getty_reconciliation.py= queries the Getty Museum collection endpoint, not the vocabulary one, and still works:
+run on 2026-12-07 against the current Perseus staging it matched 120 of 125 objects and its output is identical to
+=data/reconciliation/perseus_getty_links.ttl= (240 triples, none different). It needs a CA bundle in this Python
+(=SSL_CERT_FILE=, e.g. certifi's), because SPARQLWrapper uses urllib.
+
+** Tables
+Six CSV tables in =src/paa_graph_kb/vocabularies/aat/=, read through =vocabularies/aat_tables.py= (the directory is
+configurable with =PAA_AAT_TABLES= or =--vocab=). Columns as the task states. Every row is =proposed=. A row with an ID
+links; a row without one records a term for which no concept was found, and links nothing. =aat_mappings.py= no longer
+holds data: its lookup functions read the tables. The technique table of template 04 and the classification table of
+template 11 are merged into the =techniques= and =classifications= tables, so one row serves both the Python lookup and the
+SPARQL join.
+| Table | Rows | Kept | Replaced by a verified ID | No concept proposed |
+|-
+| cultures | 26 | 12 | 14 | 0 |
+| materials | 38 | 27 | 11 | 0 |
+| object_types | 35 | 28 | 7 | 0 |
+| classifications | 46 | 38 | 4 | 4 |
+| techniques | 54 | 23 | 26 | 5 |
+| roles | 8 | 6 | 2 | 0 |
+A replacement is proposed only when the Getty label equals the term (or is its plural or AAT's own form); where the
+match is looser the row says =related= or =broader= and the note says why. The notes also carry the old ID, its Getty
+label and the verdict. Rows to look at first: andean (region versus culture), faience (composite material versus
+tin-glazed earthenware), cotton (textile versus fibre), black glaze and slip (ware and material, not technique), and the
+five techniques and four classifications left without a concept.
+
+** Check (step 4)
+=python -m paa_graph_kb.utils.aat_check --tables [DIR]= checks every linking row: the ID exists and the label equals
+Getty's current preferred term; exit status 1 and one line per problem. Run on 2026-12-07: 0 problems. Tests:
+=tests/test_aat_tables.py=. For CI in =paa_vocabularies= (task track-a/aat-tables-to-vocabularies) it needs only the
+tables directory.
+
+** Replacing the lookups (step 5)
+- =aat_mappings.get_aat_uri= / =get_aat_id= read the tables; the staging loader and the Met harvester are unchanged.
+- Templates 04 and 11 join on the tables (=run_constructs.py --vocab=, default the configured tables; the table hash is
+  printed). Template 04 on the HAM staging: 31 type-to-AAT links before, 28 after (14 kept, 17 removed or replaced, 14
+  new); template 11 on HAM: 29 before, 26 after (23 kept, 6 removed or replaced, 3 new); Met: 4 before, 5 after.
+- The role cascade in templates 17 and 27 keeps its structure (it moves in track-a/template-restructure, item 7); only
+  the two wrong IDs change: maker aat:300386167 (/ghee/) to aat:300251917 (/makers/), attributed aat:300404285 (/style
+  of/) to aat:300404269 (/attributed to (attribution qualifier)/). The =roles= table holds the cascade's terms.
+- Staged AAT links (lookup over the terms in the current staging files, old table against new; Perseus staging has no
+  AAT links): HAM culture 17 replaced, type 19 replaced and 1110 new, material 93 replaced, technique 33 replaced and 7579
+  new (the techniques that used to exist only in template 04: Struck 6641, Red-figure 223, ...); Met culture 9550
+  replaced (mostly Roman), type 2298 replaced and 6951 new, material 661 replaced. "New" comes from the merged tables.
+
+** Not done here
+- *Step 6 (regenerate and reload).* No graph is regenerated or reloaded: the gate holds until phase 4 of
+  [[file:forum.org::#track-a/template-restructure][track-a/template-restructure]], when every unlocked graph is rebuilt
+  through the loader. The counts above come from the staging files and the old and new tables.
+- *Other IDs hard-coded in templates* (statement types, dimension types, units: section "Other IDs hard-coded in
+  templates") are still emitted, among them the eight wrong concepts: 08 (commentaries /color/, labels /Old Spanish/),
+  20 (iconography /dimensions description/, description /biographies/, condition report), 22 (vessel forms /clothing/)
+  and the Perseus qualifier. They move into the =statement_types=, =dimension_types= and =units= tables in phase 2
+  of the restructure; dropping them now would change the shape of graphs that are waiting for decisions 8 (b) and (c).
+- *The substring lookup* in =get_aat_uri= (=track-a/met-object-types=) is unchanged, and the merged tables give it more
+  rows to hit: for example HAM /ring/ now matches the key /measuring devices/ (21 objects) and /Element/ matches
+  /architectural elements/. Restricting it to whole words is a small change and would be best done next.
+- Where the =paa_vocabularies= copy of the hand-made files differs from the tables, the tables win; =data/reconciliation/=
+  is untouched.

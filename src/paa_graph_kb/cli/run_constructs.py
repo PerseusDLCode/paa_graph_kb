@@ -3,6 +3,8 @@ import argparse
 from pathlib import Path
 from rdflib import Graph
 
+from paa_graph_kb.vocabularies.aat_tables import as_graph, tables_dir, tables_version
+
 def discover_templates(templates_dir: Path, recursive: bool = True) -> list[Path]:
     if not templates_dir.exists():
         raise FileNotFoundError(f"Templates directory not found: {templates_dir}")
@@ -18,11 +20,14 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True, help="Output Turtle path")
     ap.add_argument("--templates", type=Path, default=Path("templates"), help="Directory with .rq files (default: ./templates)")
     ap.add_argument("--no-recursive", action="store_true", help="Disable recursive discovery of .rq files")
+    ap.add_argument("--vocab", type=Path, help="Directory of the AAT tables (default: the configured tables)")
     args = ap.parse_args()
 
     print(f"→ Loading staging graph: {args.staging}")
     g_in = Graph()
     g_in.parse(args.staging, format="turtle")
+    g_in += as_graph(args.vocab)
+    print(f"→ AAT tables: {tables_dir(args.vocab)} (sha256 {tables_version(args.vocab)})")
 
     g_out = Graph()
     g_out.bind("crm", "http://www.cidoc-crm.org/cidoc-crm/")

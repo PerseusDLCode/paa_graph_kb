@@ -1,0 +1,104 @@
+#+TITLE: Review set for Giulia: raw material (2026-12-07)
+#+DATE: [2026-12-07 Mon]
+
+Prepared by Claude Code for Cliff's report to Giulia; it is not the report. Changes are made in the CSV rows linked in the
+last column: today on the branch =feature/track-a/aat-audit= of =paa_graph_kb=
+(=src/paa_graph_kb/vocabularies/aat/=), and in =PerseusDLCode/paa_vocabularies= once task
+=track-a/aat-tables-to-vocabularies= has moved them (the links then change). A row is =proposed= until a reviewer sets
+=status= to =reviewed= (name and date) or =rejected=. Every ID was checked against Getty on 2026-12-07
+(=python -m paa_graph_kb.utils.aat_check --tables=: 0 problems).
+
+* 1. AAT table rows to look at first
+
+** cultures
+| Term | AAT ID | Getty label | Match | Note | Where to change |
+|-
+| andean | 300017918 | Native Andean | related | was 300016480 (Nkole): wrong concept; proposed 300017918 (AAT has Andean only as a region (300457751); Native Andean is the culture) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L4][cultures.csv:4]] |
+| greek | 300386130 | Hellenic | exact | audit: greek -> "Hellenic": needs an expert | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L15][cultures.csv:15]] |
+| dutch | 300020929 | Netherlandish | exact | audit: dutch -> Netherlandish: needs an expert | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L8][cultures.csv:8]] |
+| english | 300111159 | British (modern) | exact | audit: english -> British (modern): needs an expert (shares its ID with british) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/cultures.csv#L10][cultures.csv:10]] |
+
+** materials
+| Term | AAT ID | Getty label | Match | Note | Where to change |
+|-
+| faience | 300265183 | faience (composite material) | exact | was 300010698 (weather tile): wrong concept; proposed 300265183 (the composite material of ancient faience; 300010668 is tin-glazed earthenware) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/materials.csv#L11][materials.csv:11]] |
+| cotton | 300014067 | cotton (textile) | exact | was 300243429: no such concept; proposed 300014067 (textile sense, as silk and wool; the fibre is 300183670) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/materials.csv#L9][materials.csv:9]] |
+
+** techniques
+| Term | AAT ID | Getty label | Match | Note | Where to change |
+|-
+| black glaze | 300387491 | black-gloss ware | related | was 300014910 (enamel (fused coating)): wrong concept; proposed 300387491 (black-gloss ware is a ware, not a technique) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L5][techniques.csv:5]] |
+| slip | 300010459 | slip (clay) | related | was 300191948: no such concept; proposed 300010459 (slip (clay) is the material, not the technique) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L41][techniques.csv:41]] |
+
+** roles
+| Term | AAT ID | Getty label | Match | Note | Where to change |
+|-
+| donor | 300025234 | collectors | exact | audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/roles.csv#L6][roles.csv:6]] |
+| owner | 300025234 | collectors | exact | audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/roles.csv#L8][roles.csv:8]] |
+| constituent | 300025103 | artists (visual artists) | exact | audit: "constituent" -> artists: needs an expert | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/roles.csv#L5][roles.csv:5]] |
+
+** Terms with no concept found
+No link is emitted for these until a concept is proposed and reviewed.
+
+*** techniques (5)
+| Term | AAT ID | Getty label | Match | Note | Where to change |
+|-
+| hand built | (none) |  |  | was 300053143: no such concept; no concept proposed (no concept found (coiling, 300053903, is one kind of hand building)) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L25][techniques.csv:25]] |
+| stamped | (none) |  |  | was 300053864 (plastering): wrong concept; no concept proposed (ambiguous: stamping (forming) 300053138 or stamping (marking) 300239001) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L42][techniques.csv:42]] |
+| tempera painting | (none) |  |  | was 300054379: no such concept; no concept proposed (AAT has only the works, tempera paintings (300389785)) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L46][techniques.csv:46]] |
+| underglazed, painted | (none) |  |  | was 300379231 (acres): wrong concept; no concept proposed (no concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L47][techniques.csv:47]] |
+| unglazed | (none) |  |  | was 300379230 (moon knives): wrong concept; no concept proposed (no concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/techniques.csv#L48][techniques.csv:48]] |
+
+*** classifications (4)
+| Term | AAT ID | Getty label | Match | Note | Where to change |
+|-
+| arms and armor | (none) |  |  | was 300036754: no such concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L5][classifications.csv:5]] |
+| material specimens | (none) |  |  | was 300028877 (seals (artifacts)): wrong concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L21][classifications.csv:21]] |
+| riding equipment | (none) |  |  | was 300208279 (runarounds): wrong concept; no concept proposed (no matching concept found) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L34][classifications.csv:34]] |
+| unidentified | (none) |  |  | was 300404126 (subjects (content of works)): wrong concept; no concept proposed (an indicator that a work is unidentified is not a classification of the work) | [[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv#L44][classifications.csv:44]] |
+
+* 2. Met classifications with no mapping
+Looked up with the current tables and the whole-word lookup (branch =feature/track-a/met-object-types-lookup=): 9,078 of
+33,598 classification occurrences in the Met staging (20 distinct values) have no AAT link. Proposing IDs waits
+for the discussion with Giulia (agenda item =track-a/met-classification-mapping=); any ID proposed goes through
+=aat_check=. The sample is the lowest object ID with that value. To add a mapping, add a row to
+[[https://github.com/PerseusDLCode/paa_graph_kb/blob/feature/track-a/aat-audit/src/paa_graph_kb/vocabularies/aat/classifications.csv][classifications.csv]].
+
+| Value | Occurrences | Sample object | Met page |
+|-
+| Glass | 2,839 | 239586 | https://www.metmuseum.org/art/collection/search/239586 |
+| Gold and Silver | 1,882 | 239585 | https://www.metmuseum.org/art/collection/search/239585 |
+| Bronzes | 1,784 | 243617 | https://www.metmuseum.org/art/collection/search/243617 |
+| Terracottas | 1,780 | 239950 | https://www.metmuseum.org/art/collection/search/239950 |
+| Miscellaneous-Lead | 208 | 242430 | https://www.metmuseum.org/art/collection/search/242430 |
+| Miscellaneous-Stone | 144 | 243459 | https://www.metmuseum.org/art/collection/search/243459 |
+| Miscellaneous-Bone, Ivory | 144 | 244063 | https://www.metmuseum.org/art/collection/search/244063 |
+| Miscellaneous-Faience | 132 | 243729 | https://www.metmuseum.org/art/collection/search/243729 |
+| Miscellaneous-Amber | 79 | 246105 | https://www.metmuseum.org/art/collection/search/246105 |
+| Miscellaneous-Iron | 29 | 243866 | https://www.metmuseum.org/art/collection/search/243866 |
+| Miscellaneous-Mosaic | 16 | 245494 | https://www.metmuseum.org/art/collection/search/245494 |
+| Miscellaneous-Stucco | 14 | 244723 | https://www.metmuseum.org/art/collection/search/244723 |
+| Miscellaneous-Clay | 11 | 246521 | https://www.metmuseum.org/art/collection/search/246521 |
+| Miscellaneous-Shell | 5 | 239872 | https://www.metmuseum.org/art/collection/search/239872 |
+| Miscellaneous-Plaster | 4 | 253353 | https://www.metmuseum.org/art/collection/search/253353 |
+| Miscellaneous-Papyrus | 2 | 248134 | https://www.metmuseum.org/art/collection/search/248134 |
+| Miscellaneous-Wood | 2 | 253575 | https://www.metmuseum.org/art/collection/search/253575 |
+| Miscellaneous-Bone | 1 | 244079 | https://www.metmuseum.org/art/collection/search/244079 |
+| Miscellaneous-Wax | 1 | 253620 | https://www.metmuseum.org/art/collection/search/253620 |
+| Miscellaneous-Documents | 1 | 255741 | https://www.metmuseum.org/art/collection/search/255741 |
+
+* 3. Iconography in the Perseus records (decision 8 (c) of the template audit)
+Template 20 turns the Perseus decoration description into a typed note on the object, classified as aat:300435430, which
+is /dimensions description/ in the AAT, not iconography. Linked Art's pattern (and template 29 for the Met's subject
+tags) is for the object to show a visual item that /represents/ or is /about/ a type, with the description as a note on the
+visual item at most. Example: Perseus object =aa_4142= (Louvre F 123, Attic black-figure cup, Beazley 301239): its decoration
+description reads "Two ships ... each manned by one oarsman and one navigator (?) ... To the right of each scene is a
+Siren, sitting on a branch near the handle"; as a visual item it would show ships and sirens, with the text as a note.
+Question for Giulia: for the 1,111 Perseus objects with such a description, should the iconography become typed visual
+items (which needs subject terms; see =track-a/perseus-keywords=) or stay a note under a corrected type? Cliff decided to
+settle it with her before it is built (forum, =track-a/template-audit=, question 8).
+
+* 4. Thebes
+Not yet listed: the task =track-a/geonames-ambiguous-places= is open. In =geonames_mappings.py= every "thebes" maps to
+Thebes in Egypt; the Greek entry is commented out (kept for the record). Giulia's view on how to choose between the two is
+wanted once the listing of the objects affected exists.

@@ -3,6 +3,7 @@ PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX la:   <https://linked.art/ns/terms/>
 PREFIX aat:  <http://vocab.getty.edu/aat/>
+PREFIX voc:  <https://aa.perseus.org/vocab#>
 
 CONSTRUCT {
   ?obj a crm:E22_Human-Made_Object ;
@@ -28,47 +29,14 @@ WHERE {
     BIND( IRI(CONCAT("https://aa.perseus.org/id/type/", SHA256(CONCAT("class|", LCASE(STR(?classification)))))) AS ?classNode )
     
     BIND(LCASE(STR(?classification)) AS ?classKey)
-    OPTIONAL {
-        VALUES (?classKey ?classAAT) {
-            ("coins" aat:300037222)
-            ("vessels" aat:300193015)
-            ("sculpture" aat:300047090)
-            ("fragments" aat:300117130)
-            ("jewelry" aat:300209286)
-            ("gems" aat:300011172)
-            ("cameos" aat:300123526)
-            ("amulets" aat:300266585)
-            ("lighting devices" aat:300037592)
-            ("mirrors" aat:300037682)
-            ("tools and equipment" aat:300024841)
-            ("artists' tools" aat:300024841)
-            ("textile arts" aat:300014063)
-            ("furnishings" aat:300037680)
-            ("architectural elements" aat:300000885)
-            ("armor" aat:300036745)
-            ("weapons and ammunition" aat:300036926)
-            ("inscriptions" aat:300028702)
-            ("material specimens" aat:300028877)
-            ("measuring devices" aat:300024841)
-            ("seals" aat:300028877)
-            ("tablets" aat:300028879)
-            ("ostraca" aat:300028879)
-            ("vases" aat:300132254)
-            ("statues" aat:300047600)
-            ("statuettes" aat:300312262)
-            ("reliefs" aat:300047230)
-            ("figurines" aat:300189808)
-            ("medals and medallions" aat:300046025)
-            ("mosaics" aat:300015342)
-            ("paintings" aat:300033618)
-            ("photographs" aat:300046300)
-            ("plaques" aat:300247097)
-            ("prints" aat:300041273)
-            ("riding equipment" aat:300208279)
-            ("ritual implements" aat:300404591)
-            ("unidentified" aat:300404126)
-        }
-    }
+  }
+
+  # AAT link from the reviewed table (vocabularies/aat/classifications.csv), joined by run_constructs --vocab.
+  # Outside the OPTIONAL above so that ?src is visible to the filter; BOUND keeps objects without a
+  # classification from matching every row.
+  OPTIONAL {
+    ?vm voc:table "classifications" ; voc:term ?classKey ; voc:scope ?vscope ; voc:aat ?classAAT .
+    FILTER(BOUND(?classKey) && ?vscope IN ("all", ?src))
   }
 
   OPTIONAL {

@@ -1,0 +1,9 @@
+source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
+artist,all,300025103,artists (visual artists),exact,proposed,,,"audit: ""constituent"" -> artists: needs an expert"
+attributed,all,300404269,attributed to (attribution qualifier),exact,proposed,,,was 300404285 (style of (attribution qualifier)): wrong concept; proposed 300404269; interim: templates 17 and 27 still put it in the production, until phase 3 (a) of track-a/template-restructure takes qualifiers out of the role cascade
+author,all,300025492,authors,exact,proposed,,,
+constituent,all,300025103,artists (visual artists),exact,proposed,,,"audit: ""constituent"" -> artists: needs an expert"
+donor,all,300025234,collectors,exact,proposed,,,audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production, until phase 3 (a) of track-a/template-restructure takes donors and owners out of production
+maker,all,300251917,makers,exact,proposed,,,was 300386167 (ghee): wrong concept; proposed 300251917
+owner,all,300025234,collectors,exact,proposed,,,audit: donor/owner -> collectors: needs an expert; interim: templates 17 and 27 still put it in the production, until phase 3 (a) of track-a/template-restructure takes donors and owners out of production
+workshop,all,300404274,workshop of (attribution qualifier),exact,proposed,,,

@@ -22,9 +22,8 @@ PREFIX la:   <https://linked.art/ns/terms/>
 # - Artist → aat:300025103
 # - Author → aat:300025492
 # - Donor → aat:300025234
-# - Attributed to → aat:300404285
+# - Attributed to → aat:300404269
 # - Workshop of → aat:300404274
-# - After → aat:300404387
 #
 # ============================================================================
 
@@ -92,9 +91,9 @@ WHERE {
   BIND(
     IF(CONTAINS(?roleNorm, "artist"), aat:300025103,
     IF(CONTAINS(?roleNorm, "author"), aat:300025492,
-    IF(CONTAINS(?roleNorm, "maker"), aat:300386167,
+    IF(CONTAINS(?roleNorm, "maker"), aat:300251917,
     IF(CONTAINS(?roleNorm, "constituent"), aat:300025103,
-    IF(CONTAINS(?roleNorm, "attributed"), aat:300404285,
+    IF(CONTAINS(?roleNorm, "attributed"), aat:300404269,
     IF(CONTAINS(?roleNorm, "workshop"), aat:300404274,
     IF(CONTAINS(?roleNorm, "donor"), aat:300025234,
     IF(CONTAINS(?roleNorm, "owner"), aat:300025234,

@@ -1,0 +1,47 @@
+source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
+amulets,all,300266585,amulets,exact,proposed,,,
+architectural elements,all,300000885,architectural elements,exact,proposed,,,
+armor,all,300036745,armor,exact,proposed,,,
+arms and armor,all,,,,proposed,,,was 300036754: no such concept; no concept proposed (no matching concept found)
+artists' tools,all,300024841,tools,broader,proposed,,,audit: broader than the terms
+books,all,300028051,books,exact,proposed,,,
+cameos,all,300047261,cameos (sculptures),exact,proposed,,,was 300123526: no such concept; proposed 300047261
+coins,all,300037222,coins (money),exact,proposed,,,
+decorative arts,all,300054168,decorative arts (discipline),exact,proposed,,,
+drawings,all,300033973,drawings (visual works),exact,proposed,,,
+figurines,all,300189808,figures (representations),exact,proposed,,,"audit: statuette/figurine -> ""figures (representations)"": needs an expert"
+fragments,all,300117130,fragments (object portions),exact,proposed,,,
+furnishings,all,300037680,furniture,exact,proposed,,,
+furniture,all,300037680,furniture,exact,proposed,,,
+gems,all,300011172,gems (worked stones),exact,proposed,,,
+inscriptions,all,300028702,inscriptions,exact,proposed,,,
+jewelry,all,300209286,jewelry,exact,proposed,,,
+lighting devices,all,300037592,lamps (lighting devices),exact,proposed,,,
+manuscripts,all,300028569,manuscripts (documents),exact,proposed,,,
+material specimens,all,,,,proposed,,,was 300028877 (seals (artifacts)): wrong concept; no concept proposed (no matching concept found)
+measuring devices,all,300207870,measuring devices (instruments),exact,proposed,,,was 300024841 (tools (broader than the terms)): wrong concept; proposed 300207870
+medals,all,300046025,medals,exact,proposed,,,
+medals and medallions,all,300046025,medals,exact,proposed,,,
+mirrors,all,300037682,mirrors,exact,proposed,,,
+mosaics,all,300015342,mosaics (visual works),exact,proposed,,,
+musical instruments,all,300041620,musical instruments,exact,proposed,,,
+ostraca,all,300028879,tablets (information artifacts),broader,proposed,,,audit: ostraca -> tablets: broader
+paintings,all,300033618,paintings (visual works),exact,proposed,,,
+photographs,all,300046300,photographs,exact,proposed,,,
+plaques,all,300010262,plaques (flat objects),exact,proposed,,,was 300247097: no such concept; proposed 300010262
+prints,all,300041273,prints (visual works),exact,proposed,,,
+reliefs,all,300047230,reliefs (sculptures),exact,proposed,,,
+riding equipment,all,,,,proposed,,,was 300208279 (runarounds): wrong concept; no concept proposed (no matching concept found)
+ritual implements,all,300312158,ritual objects,related,proposed,,,was 300404591 (utilitarian objects): wrong concept; proposed 300312158 (broader than the term)
+sculpture,all,300047090,sculpture (visual works),exact,proposed,,,
+seals,all,300028877,seals (artifacts),exact,proposed,,,
+statues,all,300047600,statues,exact,proposed,,,
+statuettes,all,300312262,statuettes (free-standing sculpture),exact,proposed,,,
+tablets,all,300028879,tablets (information artifacts),broader,proposed,,,audit: ostraca -> tablets: broader
+textile arts,all,300014063,textiles (visual works),exact,proposed,,,
+textiles,all,300014063,textiles (visual works),exact,proposed,,,
+tools and equipment,all,300024841,tools,broader,proposed,,,audit: broader than the terms
+unidentified,all,,,,proposed,,,was 300404126 (subjects (content of works)): wrong concept; no concept proposed (an indicator that a work is unidentified is not a classification of the work)
+vases,all,300132254,vases,exact,proposed,,,
+vessels,all,300193015,vessels (containers),exact,proposed,,,
+weapons and ammunition,all,300036926,weapons,exact,proposed,,,

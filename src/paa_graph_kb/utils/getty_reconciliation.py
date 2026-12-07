@@ -13,10 +13,10 @@ import argparse
 import logging
 import sys
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Any, Dict, List, cast
 
 from rdflib import Graph, Literal, Namespace, URIRef
-from rdflib.namespace import OWL, RDF, RDFS
+from rdflib.namespace import OWL, RDFS
 from SPARQLWrapper import SPARQLWrapper, JSON
 
 # Setup logging
@@ -36,7 +36,7 @@ def load_perseus_candidates(staging_path: Path) -> Dict[str, URIRef]:
     g = Graph()
     g.parse(staging_path, format="turtle")
     
-    candidates = {}
+    candidates: Dict[str, URIRef] = {}
     
     # Iterate over all objects with institution "J. Paul Getty Museum"
     # Note: We might need to be flexible with the institution string matching
@@ -47,7 +47,7 @@ def load_perseus_candidates(staging_path: Path) -> Dict[str, URIRef]:
             if acc_num:
                 # Clean accession number (strip whitespace)
                 acc = str(acc_num).strip()
-                candidates[acc] = s
+                candidates[acc] = cast(URIRef, s)
                 
     logger.info(f"Found {len(candidates)} Getty candidates in Perseus staging.")
     return candidates
@@ -93,7 +93,7 @@ def batch_query_getty(accession_numbers: List[str], batch_size: int = 50) -> Dic
         sparql.setQuery(query)
         
         try:
-            results = sparql.query().convert()
+            results = cast(Dict[str, Any], sparql.query().convert())
             for row in results["results"]["bindings"]:
                 acc = row["acc"]["value"]
                 uri = row["obj"]["value"]

@@ -3,6 +3,7 @@ PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX la:   <https://linked.art/ns/terms/>
 PREFIX aat:  <http://vocab.getty.edu/aat/>
+PREFIX voc:  <https://aa.perseus.org/vocab#>
 
 CONSTRUCT {
   ?prod a crm:E12_Production ;
@@ -27,38 +28,8 @@ WHERE {
 
   BIND(LCASE(STR(?techniqueLabel)) AS ?lookupKey)
   OPTIONAL {
-    VALUES (?lookupKey ?aatURI) {
-        ("black-figure" aat:300020098)
-        ("red-figure" aat:300020201)
-        ("white ground" aat:300020360)
-        ("white-ground" aat:300020360)
-        ("wheel-made" aat:300053143)
-        ("mold-made" aat:300053137)
-        ("molded" aat:300053137)
-        ("black glaze" aat:300014910)
-        ("unglazed" aat:300379230)
-        ("underglazed, painted" aat:300379231)
-        ("redware" aat:300010797)
-        ("struck" aat:300053851)
-        ("cast" aat:300053104)
-        ("cast, lost-wax process" aat:300053113)
-        ("cast and hammered" aat:300053104)
-        ("hammered" aat:300053854)
-        ("stamped" aat:300053864)
-        ("repoussé" aat:300053676)
-        ("engraving" aat:300053225)
-        ("intaglio" aat:300053225)
-        ("carved" aat:300053149)
-        ("relief" aat:300047230)
-        ("painted" aat:300054216)
-        ("embroidery" aat:300264024)
-        ("core-formed glass" aat:300053932)
-        ("free-blown glass" aat:300053932)
-        ("handmade" aat:300138675)
-        ("mixed technique" aat:300054285)
-        ("stucco" aat:300014922)
-        ("albumen silver print" aat:300127121)
-        ("platinum print" aat:300127104)
-    }
+    # AAT link from the reviewed table (vocabularies/aat/techniques.csv), joined by run_constructs --vocab
+    ?vm voc:table "techniques" ; voc:term ?lookupKey ; voc:scope ?vscope ; voc:aat ?aatURI .
+    FILTER(?vscope IN ("all", ?src))
   }
 }

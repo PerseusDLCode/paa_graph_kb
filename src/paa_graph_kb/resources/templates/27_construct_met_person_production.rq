@@ -66,9 +66,9 @@ WHERE {
   BIND(
     IF(CONTAINS(?roleNorm, "artist"), aat:300025103,
     IF(CONTAINS(?roleNorm, "author"), aat:300025492,
-    IF(CONTAINS(?roleNorm, "maker"), aat:300386167,
+    IF(CONTAINS(?roleNorm, "maker"), aat:300251917,
     IF(CONTAINS(?roleNorm, "constituent"), aat:300025103,
-    IF(CONTAINS(?roleNorm, "attributed"), aat:300404285,
+    IF(CONTAINS(?roleNorm, "attributed"), aat:300404269,
     IF(CONTAINS(?roleNorm, "workshop"), aat:300404274,
     IF(CONTAINS(?roleNorm, "donor"), aat:300025234,
     IF(CONTAINS(?roleNorm, "owner"), aat:300025234,

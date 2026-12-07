@@ -26,6 +26,7 @@ includes = [
   "src/paa_graph_kb/resources/templates/*.rq",
   "src/paa_graph_kb/resources/shapes/*.ttl",
   "src/paa_graph_kb/vocabularies/**/*.ttl",
+  "src/paa_graph_kb/vocabularies/**/*.csv",
   "src/paa_graph_kb/graphdb/**",
 ]
 

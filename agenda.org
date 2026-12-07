@@ -336,6 +336,26 @@ reloaded; Claude Chat Review recorded.
 =docs/aat_audit_2026-12-06.org=). Steps 3-6 follow; no graph is reloaded
 before the table and loader work is in.
 
+[2026-12-07] Claude Code: steps 3-5 done on =feature/track-a/aat-audit=; step 6
+(regenerate and reload) waits for phase 4 of
+[[file:docs/forum.org::#track-a/template-restructure][track-a/template-restructure]],
+as the plan says. Six CSV tables in
+=src/paa_graph_kb/vocabularies/aat/= (all rows =proposed=), loader
+=vocabularies/aat_tables.py=, Getty check =aat_check --tables= (0 problems), and
+=run_constructs --vocab= for templates 04 and 11. Getty changed its endpoint
+data model on 2026-12-07; =aat_check= is updated. Details, per-table counts,
+link changes and what is left (statement types and units, the substring lookup,
+Review): [[file:docs/aat_audit_2026-12-06.org][docs/aat_audit_2026-12-06.org]],
+section "Steps 3-6". Waiting for the Claude Chat Review before merge.
+
+[2026-12-07] Claude Code, after the Claude Chat Review: =getty_reconciliation.py=
+works (report corrected); =cli/aat_reconciliation.py= had no caller and is
+deleted; the three interim role rows are marked in =roles.csv=. Candidate IDs
+were found through =vocabsservices.getty.edu/AATService.asmx/AATGetTermMatch=,
+which may not survive Getty's move to its new platform. Checking IDs
+(=aat_check=, the new =/sparql=) does not depend on it. When it goes, find the
+replacement for label search.
+
 ** TODO Move the AAT tables into paa_vocabularies
 :PROPERTIES:
 :CUSTOM_ID: track-a/aat-tables-to-vocabularies
