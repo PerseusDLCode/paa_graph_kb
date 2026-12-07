@@ -428,8 +428,12 @@ search) instead of =gvp=/=skos-xl=. =utils/aat_check.py= now POSTs to =/sparql= 
 node typed aat:300404670. The 192 IDs of the audit give the same labels and the same absent IDs as on 2026-12-06 (0
 differences). Finding candidate IDs by label no longer works through SPARQL (a regular-expression scan times out); the
 candidates below came from the term-match web service (=vocabsservices.getty.edu/AATService.asmx/AATGetTermMatch=) and
-every ID went through =aat_check= before it entered a table. =cli/aat_reconciliation.py= and
-=utils/getty_reconciliation.py= still use the old model and will not find anything; they are not touched here.
+every ID went through =aat_check= before it entered a table. =cli/aat_reconciliation.py= used the old vocabulary model
+(=gvp:=, =skos-xl=, =luc:term=) and had no caller, so it is deleted (it stays in git history). Corrected after review:
+=utils/getty_reconciliation.py= queries the Getty Museum collection endpoint, not the vocabulary one, and still works:
+run on 2026-12-07 against the current Perseus staging it matched 120 of 125 objects and its output is identical to
+=data/reconciliation/perseus_getty_links.ttl= (240 triples, none different). It needs a CA bundle in this Python
+(=SSL_CERT_FILE=, e.g. certifi's), because SPARQLWrapper uses urllib.
 
 ** Tables
 Six CSV tables in =src/paa_graph_kb/vocabularies/aat/=, read through =vocabularies/aat_tables.py= (the directory is
