@@ -51,6 +51,35 @@ def test_lookup_exact_then_partial_and_only_linking_rows(tmp_path: Path) -> None
     assert get_aat_uri("bone", "materials", source="ham", root=root) is None  # another source's row
 
 
+def test_lookup_matches_whole_words_only(tmp_path: Path) -> None:
+    root = write(
+        tmp_path, "classifications",
+        "measuring devices,all,300207870,measuring devices (instruments),exact,proposed,,,",
+        "limestone,all,300011286,limestone,exact,proposed,,,",
+        "textiles,all,300014063,textiles (visual works),exact,proposed,,,",
+        "fragments,all,300117130,fragments (object portions),exact,proposed,,,",
+    )
+    for term in ("Ring", "Stone", "Tile", "As", "Element"):  # each is inside a key, none is a key
+        assert get_aat_uri(term, "classifications", root=root) is None
+    assert get_aat_uri("Bowl fragment", "classifications", root=root) == AAT + "300117130"  # key in term, plural ignored
+    assert get_aat_uri("Textile", "classifications", root=root) == AAT + "300014063"
+    assert get_aat_uri("Measuring devices, brass", "classifications", root=root) == AAT + "300207870"
+
+
+def test_lookup_prefers_the_longest_key(tmp_path: Path) -> None:
+    root = write(
+        tmp_path, "object_types",
+        "statue,all,300047600,statues,exact,proposed,,,",
+        "statuette,all,300189808,statuettes,exact,proposed,,,",
+        "red-figure kylix,all,300000001,x,exact,proposed,,,",
+        "kylix,all,300198842,kylikes,exact,proposed,,,",
+        "cup,all,300043202,cups,exact,proposed,,,",
+    )
+    assert get_aat_uri("Statuette of a woman", "object_types", root=root) == AAT + "300189808"
+    assert get_aat_uri("Red-figure kylix fragment", "object_types", root=root) == AAT + "300000001"
+    assert get_aat_uri("Kylix, eye-cup", "object_types", root=root) == AAT + "300198842"  # longer key beats cup
+
+
 def test_graph_has_one_node_per_linking_row(tmp_path: Path) -> None:
     root = write(tmp_path, "techniques", "red-figure,all,300020201,Red-figure,exact,proposed,,,",
                  "stamped,all,,,,proposed,,,")

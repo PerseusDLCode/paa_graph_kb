@@ -480,8 +480,22 @@ tables directory.
   20 (iconography /dimensions description/, description /biographies/, condition report), 22 (vessel forms /clothing/)
   and the Perseus qualifier. They move into the =statement_types=, =dimension_types= and =units= tables in phase 2
   of the restructure; dropping them now would change the shape of graphs that are waiting for decisions 8 (b) and (c).
-- *The substring lookup* in =get_aat_uri= (=track-a/met-object-types=) is unchanged, and the merged tables give it more
-  rows to hit: for example HAM /ring/ now matches the key /measuring devices/ (21 objects) and /Element/ matches
-  /architectural elements/. Restricting it to whole words is a small change and would be best done next.
+- *The substring lookup* in =get_aat_uri= (=track-a/met-object-types=) was unchanged by the tables, and the merged tables
+  gave it more rows to hit: HAM /ring/ matched the key /measuring devices/ (21 objects). It is fixed afterwards, see the
+  next section.
+
+* Lookup fix: whole words, longest key (2026-12-07)
+=aat_tables.get_aat_uri= (branch =feature/track-a/met-object-types-lookup=, step "lookup fix" of
+=track-a/met-object-types=) now matches a term to the table key that occurs in it as whole words, plural endings
+ignored, and prefers the longest key (then the longer string, then the earlier category and row). A term no longer
+matches a longer key that merely contains it. Compared with the substring lookup over every term value in the HAM and Met
+staging (occurrences): 212,613 same; 428 lost, all wrong links (Ring and ring to /measuring devices/ 200, Serpentine to
+/tin/ 59, Stone to /limestone/ 54, Urn to /furniture/, Tile to /textiles/, As to /vases/), except 15 /Amphorae
+fragments/, which matched /amphora/ by accident and need the Greek-plural step of met-object-types; 1,732 changed, mostly
+better (/Statuette of a woman/ from statues to statuettes, /Kylix fragment, eye-cup/ from cups to kylikes) and some
+arbitrary (compound media such as /Silver, gold/ and /Portrait bust of a man/ pick the longer key, not the head noun);
+17,998 gained, nearly all the word /fragment(s)/ matching the classification /fragments/ for a term such as /Kylix
+fragment/. The figures try every term value in both type categories, so the real gain is smaller: the harvesters look
+objectName up in object_types only. Left to met-object-types: Greek plurals, part words, compound media, the head noun.
 - Where the =paa_vocabularies= copy of the hand-made files differs from the tables, the tables win; =data/reconciliation/=
   is untouched.
