@@ -1504,3 +1504,11 @@ phase 4. New tasks that came out of the audit:
    (a), (b). Item 8 (c) waits for the conversation with Giulia.
 4. Rebuild every unlocked graph through the loader; unlock linkedart/HAM
    per process/rebuild-ham-graph.
+
+[2026-12-07] Claude Code, for Claude Chat's review of the AAT tables: three
+role rows in =vocabularies/aat/roles.csv= are interim. "attributed" maps to
+/attributed to (attribution qualifier)/ and "donor" and "owner" to
+/collectors/, and templates 17 and 27 still put all three in the production.
+They stay only until phase 3 (a) takes the qualifiers out of the role cascade
+and the donors and owners out of the production; the three rows carry the same
+note.
