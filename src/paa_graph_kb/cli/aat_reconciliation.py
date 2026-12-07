@@ -9,8 +9,7 @@ to find matching concepts for techniques, object types, and other terms.
 import argparse
 import json
 import time
-from typing import List, Dict, Optional
-from urllib.parse import quote
+from typing import List, Dict
 import requests
 
 
@@ -152,7 +151,7 @@ class AATReconciler:
                 if top['scopeNote']:
                     print(f"     {top['scopeNote'][:100]}...")
             else:
-                print(f"  → No matches found")
+                print("  → No matches found")
 
             # Rate limiting - be nice to Getty's server
             time.sleep(0.5)
@@ -179,7 +178,6 @@ class AATReconciler:
             f.write(f"# Generated: {time.strftime('%Y-%m-%d %H:%M:%S')}\n\n")
 
             for term, data in sorted(reconciliation.items()):
-                category = data.get('category', 'unknown')
                 top_match = data.get('top_match')
 
                 if top_match:
@@ -253,7 +251,7 @@ def main():
     total = len(reconciliation)
     matched = sum(1 for data in reconciliation.values() if data.get('top_match'))
     print(f"\n{'='*60}")
-    print(f"Reconciliation Summary:")
+    print("Reconciliation Summary:")
     print(f"  Total terms: {total}")
     print(f"  Matched: {matched} ({matched/total*100:.1f}%)")
     print(f"  Unmatched: {total - matched}")

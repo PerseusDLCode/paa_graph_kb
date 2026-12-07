@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import os
-from typing import Any, Dict, Iterator, Optional
+from typing import Any, Iterator, Optional, cast
 
 from dotenv import load_dotenv
 from SPARQLWrapper import SPARQLWrapper, JSON
@@ -66,7 +66,7 @@ class GettyClient(Client):
             sparql.setReturnFormat(JSON)
             
             try:
-                results = sparql.query().convert()
+                results = cast(dict[str, Any], sparql.query().convert())
                 bindings = results["results"]["bindings"]
             except Exception as e:
                 print(f"SPARQL query failed: {e}")

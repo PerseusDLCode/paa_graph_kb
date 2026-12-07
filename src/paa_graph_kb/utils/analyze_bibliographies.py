@@ -8,8 +8,10 @@ import csv
 import logging
 import re
 from pathlib import Path
+from typing import cast
 
 from rdflib import Graph, Namespace
+from rdflib.query import ResultRow
 
 # Setup logging
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -48,14 +50,15 @@ def analyze_bibliographies(graph_path: Path, report_path: Path):
 
     total = 0
     dirty_count = 0
-    tags_found = {}
+    tags_found: dict[str, int] = {}
 
     # Prepare CSV report
     with open(report_path, "w", newline="", encoding="utf-8") as csvfile:
         writer = csv.writer(csvfile)
         writer.writerow(["Object URI", "Note URI", "Has Markup", "Content Preview"])
 
-        for row in results:
+        for result in results:
+            row = cast(ResultRow, result)
             total += 1
             content = str(row.content)
             has_markup = False
@@ -77,7 +80,7 @@ def analyze_bibliographies(graph_path: Path, report_path: Path):
                 content[:200].replace("\n", " ") + "..." if len(content) > 200 else content
             ])
 
-    logger.info(f"\nAnalysis Complete:")
+    logger.info("\nAnalysis Complete:")
     logger.info(f"  Total Bibliographies: {total}")
     logger.info(f"  Entries with Markup:  {dirty_count} ({dirty_count/total*100:.1f}%)")
     logger.info(f"  Clean Entries:        {total - dirty_count}")

@@ -1,5 +1,5 @@
 import typer
-from typing import Annotated, Optional, Dict, Any, List
+from typing import Annotated, Optional, Dict, Any, cast
 from rich.console import Console
 from SPARQLWrapper import SPARQLWrapper, JSON
 import requests
@@ -37,7 +37,7 @@ def get_sparql_results(query: str):
     sparql.setQuery(query)
     sparql.setReturnFormat(JSON)
     try:
-        results = sparql.query().convert()
+        results = cast(dict[str, Any], sparql.query().convert())
         return results["results"]["bindings"]
     except Exception as e:
         console.log(f"[bold red]ERROR:[/bold red] SPARQL query failed: {e}")
@@ -124,7 +124,7 @@ def generate_manifest(
     # 3. Construct Manifest
     manifest_id = f"https://aa.perseus.org/manifest/{hashlib.sha256(object_uri.encode()).hexdigest()}"
     
-    manifest = {
+    manifest: dict[str, Any] = {
         "@context": "http://iiif.io/api/presentation/3/context.json",
         "id": manifest_id,
         "type": "Manifest",
@@ -154,8 +154,10 @@ def generate_manifest(
             console.log(f"Fetching info for {label}...")
             info = fetch_iiif_info(service_url)
             if info:
-                if width is None: width = info.get("width")
-                if height is None: height = info.get("height")
+                if width is None:
+                    width = info.get("width")
+                if height is None:
+                    height = info.get("height")
                 
                 # Detect Version
                 context = info.get("@context", "")
@@ -165,8 +167,10 @@ def generate_manifest(
                     service_type = "ImageService3"
         
         # Fallback defaults if still missing (required for valid canvas)
-        if width is None: width = 1000
-        if height is None: height = 1000
+        if width is None:
+            width = 1000
+        if height is None:
+            height = 1000
         
         canvas_id = f"{manifest_id}/canvas/{i+1}"
         
