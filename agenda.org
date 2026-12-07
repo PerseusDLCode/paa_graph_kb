@@ -417,6 +417,24 @@ Completion criterion: PR merged in =paa_vocabularies=; the loader reads
 it at a pinned version; identical Met graph; no AAT tables left in
 =paa_graph_kb=.
 
+[2026-12-07] Claude Code (=track-a/aat-tables-to-vocabularies=, item 3 of
+Claude Chat's review): =paa_vocabularies= PR 1 (branch =aat-tables=: tables,
+=tools/aat_check.py=, tests, CI, README) is open for Cliff's review; =main=
+there has LICENSE and README (pushed). =paa_graph_kb= branch
+=feature/track-a/aat-tables-to-vocabularies= (416df28, pushed) reads the tables
+from =PAA_AAT_TABLES= / =--vocab=, prints the checkout's commit, keeps only a
+22-row test fixture. The Met graph built from the old and the new location is
+byte-identical. Done when: PR 1 merged, then this branch after the Claude Chat
+Review. Pinning options are a forum note under =track-a/aat-vocabulary-tables=
+for Cliff to decide. Left in =paa_vocabularies=: the =*.ttl=, unmatched and
+bibliography files (not AAT tables).
+
+[2026-12-07] Claude Code: PR 1 merged by Cliff (=main= at ac36d0e; its tree is
+identical to e63cb3c, table hash bbc0d7d7...), so the byte-identical Met graph
+stands; the =paa_graph_kb= tests also pass (251) against the merged =main=.
+Remaining: Claude Chat Review of
+=feature/track-a/aat-tables-to-vocabularies=, Cliff's pinning decision, merge.
+
 ** TODO Met classifications with no AAT mapping :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-classification-mapping
