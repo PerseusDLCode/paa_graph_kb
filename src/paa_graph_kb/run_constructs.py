@@ -6,8 +6,9 @@ Usage:
 
 Notes:
   - Discovers all *.rq files in the templates directory (recursively by default), sorted lexically.
-  - --vocab: directory of the AAT tables the templates join on (default: the configured tables, see
-    vocabularies/aat_tables.py); their hash is printed so a graph names the table version it was built from.
+  - --vocab: the aat/ directory of a paa_vocabularies checkout holding the AAT tables the templates join on (default:
+    PAA_AAT_TABLES). Their hash and the checkout's git commit are printed, so a graph names the table version it
+    was built from.
   - Uses rdflib's SPARQL engine (fine for development). For production, run queries in GraphDB/Jena.
 """
 
@@ -15,7 +16,7 @@ import argparse
 from pathlib import Path
 from rdflib import Graph
 
-from paa_graph_kb.vocabularies.aat_tables import as_graph, tables_dir, tables_version
+from paa_graph_kb.vocabularies.aat_tables import as_graph, tables_dir, tables_provenance
 
 def discover_templates(templates_dir: Path, recursive: bool = True) -> list[Path]:
     if not templates_dir.exists():
@@ -31,7 +32,7 @@ def run(staging_path: Path, templates_dir: Path, out_path: Path, recursive: bool
     g_in = Graph()
     g_in.parse(staging_path, format="turtle")
     g_in += as_graph(vocab)
-    print(f"→ AAT tables: {tables_dir(vocab)} (sha256 {tables_version(vocab)})")
+    print(f"→ AAT tables: {tables_dir(vocab)} ({tables_provenance(vocab)})")
 
     g_out = Graph()
     g_out.bind("crm", "http://www.cidoc-crm.org/cidoc-crm/")

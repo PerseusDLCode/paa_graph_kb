@@ -503,3 +503,15 @@ fragment/. The figures try every term value in both type categories, so the real
 objectName up in object_types only. Left to met-object-types: Greek plurals, part words, compound media, the head noun.
 - Where the =paa_vocabularies= copy of the hand-made files differs from the tables, the tables win; =data/reconciliation/=
   is untouched.
+
+* Move to paa_vocabularies (2026-12-07)
+The tables, =aat_check= and its CI now live in =PerseusDLCode/paa_vocabularies= (pull request 1, branch =aat-tables=;
+=tools/aat_check.py= is standalone and also checks the shape). =paa_graph_kb= keeps no copy of the tables: set
+=PAA_AAT_TABLES= (or pass =--vocab=) to the =aat/= directory of a checkout; =run_constructs= prints the table hash and the
+checkout's git commit (=+dirty= if edited). Tests read a 22-row fixture, =tests/fixtures/aat/=: the rows whose IDs appear
+in the golden files, which pass unchanged. =cli/aat_check= is gone from here, so the commands above that name
+=paa_graph_kb.utils.aat_check= are now =python tools/aat_check.py [DIR]= in =paa_vocabularies=. Completion check: the Met
+staging built from the old location (packaged tables) and from the checkout at commit e63cb3c give byte-identical Turtle
+(1,203,711 triples, sha256 1e4a99b6...). The hand-made =classifications_aat_manual.txt= and =techniques_aat_manual.txt=
+in =paa_vocabularies= are removed in that pull request: every term was in the tables; 7 classification and 17 technique
+IDs differ, because the audit found the old ones wrong.

@@ -1,5 +1,6 @@
 """
-The reviewed AAT mapping tables (track-a/aat-audit): one CSV per category in aat/.
+The reviewed AAT mapping tables (track-a/aat-audit): one CSV per category in the aat/ directory of
+the paa_vocabularies repository (track-a/aat-tables-to-vocabularies).
 
 Columns: source_term (normalized), scope (``all`` or a source), aat_id, aat_label (as
 fetched from Getty), match (exact / broader / related), status (proposed / reviewed /
@@ -7,10 +8,11 @@ rejected), reviewer, date, note.
 
 A row links only when it has an ``aat_id`` and is not ``rejected``: a row without an ID
 records a term for which no concept has been found. Every ID is checked against Getty by
-``utils/aat_check.py`` (``--tables``).
+``tools/aat_check.py`` of paa_vocabularies, which runs on every pull request there.
 
-Everything reads the tables through this module, so the directory can later point at a
-checkout of the paa_vocabularies repository: set PAA_AAT_TABLES, or pass ``root``.
+Everything reads the tables through this module. They are not part of this repository: set
+PAA_AAT_TABLES to the ``aat`` directory of a paa_vocabularies checkout, or pass ``root`` (the
+tests use the small fixture in tests/fixtures/aat).
 """
 
 from __future__ import annotations
@@ -19,6 +21,7 @@ import csv
 import hashlib
 import os
 import re
+import subprocess
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -52,7 +55,11 @@ class Row:
 
 
 def tables_dir(root: Path | None = None) -> Path:
-    return Path(root or os.getenv("PAA_AAT_TABLES") or Path(__file__).parent / "aat")
+    path = root or os.getenv("PAA_AAT_TABLES")
+    if not path:
+        raise RuntimeError("AAT tables not configured: set PAA_AAT_TABLES to the aat/ directory of a "
+                           "paa_vocabularies checkout, or pass --vocab")
+    return Path(path)
 
 
 @lru_cache(maxsize=None)
@@ -109,6 +116,22 @@ def tables_version(root: Path | None = None) -> str:
     for name in TABLES:
         h.update((tables_dir(root) / f"{name}.csv").read_bytes())
     return h.hexdigest()
+
+
+def tables_provenance(root: Path | None = None) -> str:
+    """The table hash and, when the tables are in a git checkout, its commit ("+dirty" if edited)."""
+    version = f"sha256 {tables_version(root)}"
+    directory = str(tables_dir(root))
+
+    def git(*args: str) -> str | None:
+        done = subprocess.run(["git", "-C", directory, *args], capture_output=True, text=True)
+        return done.stdout.strip() if done.returncode == 0 else None
+
+    commit = git("rev-parse", "HEAD")
+    if commit:
+        dirty = git("status", "--porcelain", "--", ".")
+        version += f"; paa_vocabularies commit {commit}" + ("+dirty" if dirty else "")
+    return version
 
 
 def as_graph(root: Path | None = None) -> Graph:
