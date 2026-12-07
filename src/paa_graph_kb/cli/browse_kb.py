@@ -1,6 +1,5 @@
-from operator import countOf
 import typer
-from typing import Annotated
+from typing import Annotated, Any, cast
 from rich.console import Console
 from rich.table import Table
 from rich.text import Text
@@ -56,7 +55,7 @@ def get_sparql_results(query: str):
     sparql.setQuery(query)
     sparql.setReturnFormat(JSON)
     try:
-        results = sparql.query().convert()
+        results = cast(dict[str, Any], sparql.query().convert())
         return results["results"]["bindings"]
     except Exception as e:
         console.log(f"[bold red]ERROR:[/bold red] Failed to execute SPARQL query: {e}")

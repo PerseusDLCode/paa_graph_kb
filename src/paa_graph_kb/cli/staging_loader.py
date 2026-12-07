@@ -3,14 +3,13 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 from typing import Optional
-from urllib.parse import urlparse
 
 from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import RDF, XSD
 
 from paa_graph_kb.clients.ham_client import HAMClient
-from paa_graph_kb.models.ham.models import HAMObject, HAMPerson, HAMPublication
-from paa_graph_kb.vocabularies import aat_mappings, geonames_mappings
+from paa_graph_kb.models.ham.models import HAMObject, HAMPublication
+from paa_graph_kb.vocabularies import aat_mappings
 from paa_graph_kb.vocabularies.external_iris import canonical_iri
 
 STG = Namespace("https://aa.perseus.org/staging#")
@@ -285,10 +284,10 @@ def enrich_persons_with_authorities(g: Graph, client: HAMClient, limit: Optional
     # Collect all person IDs from the graph
     person_ids = set()
     for s, p, o in g.triples((None, STG.personid, None)):
-        person_ids.add(int(o))
+        person_ids.add(int(str(o)))
 
     if not person_ids:
-        print(f"No person nodes found in graph to enrich")
+        print("No person nodes found in graph to enrich")
         return 0
 
     enriched = 0

@@ -19,7 +19,7 @@ PLACES: Dict[str, Tuple[Optional[str], Optional[str]]] = {
     "corinth": ("258463", "7010958"),  # Corinth, Greece
     "delphi": ("257707", "7010752"),  # Delphi, Greece
     "olympia": ("253184", "7011093"),  # Olympia, Greece
-    "thebes": ("253122", "7012065"),  # Thebes, Greece (Thiva)
+    # "thebes": ("253122", "7012065"),  # Thebes, Greece (Thiva): shadowed by the Egypt entry below (a dict keeps the last duplicate key); kept for the record
     "mycenae": (None, "7011160"),  # Mycenae (ancient site, no modern Geonames)
     "crete": ("261380", "7002939"),  # Crete (island)
     "rhodes": ("250832", "7011175"),  # Rhodes

@@ -7,9 +7,11 @@ tests/fixtures/templates/generate.py and review the diff.
 """
 from __future__ import annotations
 
+from collections.abc import Iterator
 from pathlib import Path
 
 import pytest
+import rdflib
 from rdflib import Graph
 from rdflib.compare import isomorphic
 
@@ -20,10 +22,14 @@ SOURCES = ["ham", "met", "perseus"]
 
 
 @pytest.fixture(scope="module", params=SOURCES)
-def staging(request: pytest.FixtureRequest) -> tuple[str, Graph]:
-    g = Graph()
-    g.parse(FIXTURES / request.param / "staging.ttl", format="turtle")
-    return request.param, g
+def staging(request: pytest.FixtureRequest) -> Iterator[tuple[str, Graph]]:
+    # Importing paa_graph_kb.utils.rdf_parse (the loader tests do) sets rdflib.NORMALIZE_LITERALS = False
+    # for the whole process; the golden files are made, and compared, with rdflib's default.
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setattr(rdflib, "NORMALIZE_LITERALS", True)
+        g = Graph()
+        g.parse(FIXTURES / request.param / "staging.ttl", format="turtle")
+        yield request.param, g
 
 
 @pytest.mark.parametrize("template", TEMPLATES, ids=lambda p: p.stem)

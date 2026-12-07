@@ -1,9 +1,9 @@
 from __future__ import annotations
-from typing import List, Optional, Dict, Any
+from typing import Annotated, List, Optional, Any
 import re
 import datetime as dt
 
-from pydantic import BaseModel, Field, HttpUrl, AnyUrl, ConfigDict, field_validator, confloat
+from pydantic import BaseModel, Field, HttpUrl, AnyUrl, ConfigDict, field_validator
 
 # ======================================================
 # Common page envelope
@@ -25,7 +25,7 @@ class Color(BaseModel):
     color: str
     spectrum: Optional[str] = None
     hue: Optional[str] = None
-    percent: Optional[confloat(ge=0.0, le=1.0)] = None
+    percent: Optional[Annotated[float, Field(ge=0.0, le=1.0)]] = None
     css3: Optional[str] = None
 
     model_config = ConfigDict(extra='ignore')

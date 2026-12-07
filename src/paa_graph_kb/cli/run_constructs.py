@@ -37,6 +37,7 @@ def main() -> None:
         try:
             qtxt = rq.read_text(encoding="utf-8")
             res = g_in.query(qtxt)  # rdflib returns a Graph for CONSTRUCT
+            assert res.graph is not None
             added = len(res.graph)
             g_out += res.graph
             total_added += added
