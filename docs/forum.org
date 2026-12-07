@@ -1388,32 +1388,58 @@ Each question names the report section it comes from.
    persons have a name node; 4578 descriptions; 20796 dimensions). A
    rebuild through =make linkedart-local= would lose them. Fix by moving the
    =BIND= out of the =OPTIONAL=, before any rebuild?
+   - Cliff: yes.
 2. (§1) Person IRIs: HAM =personid= and Met =constituentID= share no value
    today (0 of 414 and 649), but the ranges overlap. Put the source into the
    person IRI now (changes every person IRI), or keep the bare integer and
    check for collisions at each load?
+   - Cliff: Better to change all the person IRIs now.
 3. (§1) Identifier nodes omit the source, so 6 object numbers shared by a
    HAM and a Met object give one node for two objects. Add the source to the
    hash in 09 and 19, 24?
+   - Cliff: yes
 4. (§1) Perseus productions (21) use another IRI scheme and
    =P108i_was_produced_by=. Make them match 02, 04, 10, 17?
+   - Cliff: yes
 5. (§7, §9) Template 25 matches nothing in the Makefile builds, and took more
    than 20 minutes when forced. Drop it and link images at staging time?
+   - Cliff: yes
 6. (§3) One mechanism for the vocabulary tables: =run_constructs.py= takes
    =--vocab= (a =paa_vocabularies= checkout) and the templates join on it.
    Agreed, instead of generated =VALUES= blocks?
+   - Cliff: yes
 7. (§4) Role mapping out of 17 and 27 into one template keyed on the role
    type, with no default and a report of unmapped roles (today 6 staging
    occurrences would lose their /creators/ link). Agreed?
+   - Cliff: yes
 8. (§5) Linked Art shape: roles as parts of the production instead of
    =PC14=, qualifiers (=attributed to=, =workshop of=) out of the role
    cascade, donors and owners out of production, iconography as a visual
    item as in 29 instead of a typed note (20). Which to do, and in what order?
 9. (§5) =rdfs:label= on Getty IRIs: keep or drop?
+   - Cliff: Show me examples of those labels so I can decide.
 10. (§6) Make 26 to 29 general over =?src= and let 16/17 take the Met, or
     keep the Met templates?
+    - Cliff: let's discuss. Giulia may well continue to refine the Met workflow;
+      What are the pros and cons?
 11. (§8) Drop 16's overlap with 26 on the Met persons, and template 18
     (no current data)?
+    - Cliff: yes
+
+**** Decision
+[2026-12-07] Cliff: adopt the recommended answers in
+[[#track-a/template-restructure][track-a/template-restructure]], with the
+remarks above. Settled in discussion: (8) order agreed: (a) donor and owner
+out of production and qualifiers out of the role cascade, (b) roles as
+parts of the production, (c) iconography as a visual item, after talking
+with Giulia; (9) drop =rdfs:label= on Getty IRIs; if display labels are
+wanted, take them from the vocabulary tables in their own graph; (10) split:
+26-29 that are general in substance take =?src= (28, 29 first), persons get
+one staging convention that every source emits, and what is truly
+Met-specific (ULAN handling, Met classification practice) stays in Met
+templates, with per-source golden tests guarding cross-source changes. The
+=track-a/aat-audit= reload gate still holds until phase 4. Phases 1 and 2 may
+start.
 
 ** Track A: plan after the template audit (Claude Chat)
 :PROPERTIES:
