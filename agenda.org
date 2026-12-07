@@ -446,6 +446,10 @@ New =tests/test_template_bind_order.py= covers birth/death and missing inputs.
 Noticed, not touched: =tests/test_graphdb_loader.py= sets
 =rdflib.NORMALIZE_LITERALS= globally and never restores it, so
 =test_template_golden[perseus-23]= fails in a full-suite run (passes alone).
+[2026-12-07] Claude Code, correction: the cause was not that test but
+=utils/rdf_parse.py=, which sets =rdflib.NORMALIZE_LITERALS = False= at import
+for the whole process. Fixed in =tests/test_template_golden.py= (the fixture pins
+and restores the flag); the full suite is green (240 passed).
 
 ** ACTIVE Met harvester
 :PROPERTIES:
