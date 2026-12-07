@@ -8,7 +8,7 @@ coin,all,300037222,coins (money),exact,proposed,,,
 column,all,300001571,columns (architectural elements),exact,proposed,,,
 cup,all,300043202,cups (drinking vessels),exact,proposed,,,
 drawing,all,300033973,drawings (visual works),exact,proposed,,,
-figurine,all,300189808,figures (representations),exact,proposed,,,
+figurine,all,300189808,figures (representations),exact,proposed,,,"audit: statuette/figurine -> ""figures (representations)"": needs an expert"
 frieze,all,300123582,friezes (ornamental areas),exact,proposed,,,was 300009426: no such concept; proposed 300123582 (friezes (ornamental areas); architectural friezes are 300001816)
 furniture,all,300037680,furniture,exact,proposed,,,
 hydria,all,300198844,hydriae,exact,proposed,,,was 300198903 (mastoi): wrong concept; proposed 300198844 (AAT's term is hydriae)
@@ -29,7 +29,7 @@ relief,all,300047230,reliefs (sculptures),exact,proposed,,,
 sarcophagus,all,300005947,sarcophagi (coffins),exact,proposed,,,
 sculpture,all,300047090,sculpture (visual works),exact,proposed,,,
 statue,all,300047600,statues,exact,proposed,,,
-statuette,all,300189808,figures (representations),exact,proposed,,,
+statuette,all,300189808,figures (representations),exact,proposed,,,"audit: statuette/figurine -> ""figures (representations)"": needs an expert"
 still life,all,300015638,still lifes,exact,proposed,,,
 textile,all,300014063,textiles (visual works),exact,proposed,,,
 vase,all,300132254,vases,exact,proposed,,,

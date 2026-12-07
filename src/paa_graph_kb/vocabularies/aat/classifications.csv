@@ -9,7 +9,7 @@ cameos,all,300047261,cameos (sculptures),exact,proposed,,,was 300123526: no such
 coins,all,300037222,coins (money),exact,proposed,,,
 decorative arts,all,300054168,decorative arts (discipline),exact,proposed,,,
 drawings,all,300033973,drawings (visual works),exact,proposed,,,
-figurines,all,300189808,figures (representations),exact,proposed,,,
+figurines,all,300189808,figures (representations),exact,proposed,,,"audit: statuette/figurine -> ""figures (representations)"": needs an expert"
 fragments,all,300117130,fragments (object portions),exact,proposed,,,
 furnishings,all,300037680,furniture,exact,proposed,,,
 furniture,all,300037680,furniture,exact,proposed,,,

@@ -2,12 +2,12 @@ source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
 african,all,300015647,"African (general, continental cultures)",exact,proposed,,,was 300411894 (Dominican Spanish (language dialect)): wrong concept; proposed 300015647 (the general African cultures concept)
 american,all,300107956,American (North American),exact,proposed,,,
 andean,all,300017918,Native Andean,related,proposed,,,was 300016480 (Nkole): wrong concept; proposed 300017918 (AAT has Andean only as a region (300457751); Native Andean is the culture)
-british,all,300111159,British (modern),exact,proposed,,,
+british,all,300111159,British (modern),exact,proposed,,,audit: english -> British (modern): needs an expert
 chinese,all,300018322,Chinese (culture or style),exact,proposed,,,
 cypriot,all,300020627,Cypriote,exact,proposed,,,was 300020207: no such concept; proposed 300020627 (AAT's term is Cypriote)
 dutch,all,300020929,Netherlandish,exact,proposed,,,audit: dutch -> Netherlandish: needs an expert
 egyptian,all,300020251,Egyptian (ancient),exact,proposed,,,
-english,all,300111159,British (modern),exact,proposed,,,
+english,all,300111159,British (modern),exact,proposed,,,audit: english -> British (modern): needs an expert (shares its ID with british)
 etruscan,all,300020471,Etruscan (culture or style),exact,proposed,,,was 300389007 (Nyanga (language)): wrong concept; proposed 300020471
 flemish,all,300111184,Flemish (culture or style),exact,proposed,,,was 300111158: no such concept; proposed 300111184
 french,all,300111188,French (culture or style),exact,proposed,,,
