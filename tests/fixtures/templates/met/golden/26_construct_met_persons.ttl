@@ -1,0 +1,354 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix la: <https://linked.art/ns/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/person/003a354d7ca9b653dea672fa94b8c94ad9c14137641e068ad7dab20646e7a1ff> a crm:E21_Person ;
+    rdfs:label "Euphronios" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/222bf8e0126df4f4de4e4b277a9c0b95eb13683c3beaefbd42f30903844b5a20>,
+        <https://aa.perseus.org/id/name/5cc7104a81452e60bf345cace4998d0432870e8493fe0fed643b52a0ceb9256f> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500116286>,
+        <http://www.wikidata.org/entity/Q358508> .
+
+<https://aa.perseus.org/id/person/07ae04272abe67bcf2620a91bb916984dbb61f6a310bf6ff62ef001fbd33834b> a crm:E21_Person ;
+    rdfs:label "Altenburg Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/2b72f78d6188f835b479b9b7690ee3d42ca9e64f92285a181a047d8efe05f0c3>,
+        <https://aa.perseus.org/id/name/92bf6509726f9926957a1d7a56119fca3edf3fa433690fa9eaef5237a79f259a> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500046500>,
+        <http://www.wikidata.org/entity/Q436826> .
+
+<https://aa.perseus.org/id/person/0fa887487e18ee58fe93ddd85c72ff3013c70c4aa322122d40ec13ea0e68644e> a crm:E21_Person ;
+    rdfs:label "Makron" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/3823a8be5fe20549c9508c1a258b31d6f92aabee12f47a8adf3d17f8a089a9b7>,
+        <https://aa.perseus.org/id/name/5713587c5de94af31f14ab20e798b9ffe4b8c4654e9affa13bc279df13cd57f2> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500008500>,
+        <http://www.wikidata.org/entity/Q427706> .
+
+<https://aa.perseus.org/id/person/33738> a crm:E21_Person ;
+    rdfs:label "François Duquesnoy" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/6a80d6756f7381eb91e6c3d0783076236730b58729a2a9e0e89fadd121434953>,
+        <https://aa.perseus.org/id/name/752101bbff4a345e9e59d21c30a975449f2e303460317fd6e8b41b3ec586dd5f> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500115495>,
+        <http://www.wikidata.org/entity/Q960381> .
+
+<https://aa.perseus.org/id/person/48973> a crm:E21_Person ;
+    rdfs:label "Signed by Phaidimos" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/9fbb009093b62bc2960825bbbc7405818b9df532a43502b29ee0e0ec276729ed> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500066896>,
+        <http://www.wikidata.org/entity/Q11923359> .
+
+<https://aa.perseus.org/id/person/49106> a crm:E21_Person ;
+    rdfs:label "Attributed as Follower of Makron",
+        "Attributed as School of Makron",
+        "Attributed to Makron",
+        "Attributed to a follower of Makron",
+        "Attributed to the /Attributed as School of Makron",
+        "Attributed to the Followers of Makron",
+        "Attributed to the School of Makron",
+        "Macronian" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/327fa4f114b22f8250b70ffd70722ed6087553dd2cbd6834e7a597608e2d9fd8>,
+        <https://aa.perseus.org/id/name/5b7c56507befc14073a2cebc52815696ac91f906579316de4cd3debe9b10797d>,
+        <https://aa.perseus.org/id/name/6cf0e06d723f91beeec5ad28c4adae7a971ab4965046b6bb16a76657e0f27b28>,
+        <https://aa.perseus.org/id/name/98409a868aa0490e7d0d4388bd6d2476b690215c7762922591ae3f098a11ef15>,
+        <https://aa.perseus.org/id/name/af632ec780b57b997ba451571a2bf238a5835a042a15281a6cf8cdf33fda3c00>,
+        <https://aa.perseus.org/id/name/be9657b020e688622da9983ee908bec7ba7153dd43456a40b41781502e1a0d61>,
+        <https://aa.perseus.org/id/name/c47bb3fcb5907e22e355699c654e23b9e804ba5aeb737111aa608645a01cc42c>,
+        <https://aa.perseus.org/id/name/c494b46151d67348d3164b7d1cd1e3a86527faee9c04ec5a6038e09ed500ed6c>,
+        <https://aa.perseus.org/id/name/ea0324cf8a31f60be9af43225f51447f38d3860e83ea10736a0493d6464a1f06> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500008500>,
+        <http://www.wikidata.org/entity/Q427706> .
+
+<https://aa.perseus.org/id/person/49162> a crm:E21_Person ;
+    rdfs:label "Attributed to Euphronios",
+        "Signed by Euphronios" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/001ff6add2aaedd1bb9bb67c3c8e3450473902bd9a86eb37158b31779de3aad5>,
+        <https://aa.perseus.org/id/name/a02bf90c1039013cc89292cbdca57fab1d41c53d088e48d7dcc20b5fceda4333> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500116286>,
+        <http://www.wikidata.org/entity/Q358508> .
+
+<https://aa.perseus.org/id/person/49169> a crm:E21_Person ;
+    rdfs:label "Attributed to Onesimos",
+        "Attributed to/as Onesimos",
+        "Onesimos" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/30012f0db2e63b56cf5a17d96deb11ab55d401debc1e16ce22f215322ed4d8d4>,
+        <https://aa.perseus.org/id/name/319b9cfe1818c81fb00fe608392e46900406f4b4db2f5e87740df485c5d24de6>,
+        <https://aa.perseus.org/id/name/46080a606110d66057777ccfb6775cf07a94f86b694f4fdabf97b94bc73b3b42> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500115465>,
+        <http://www.wikidata.org/entity/Q475054> .
+
+<https://aa.perseus.org/id/person/49202> a crm:E21_Person ;
+    rdfs:label "Attributed to the Tleson Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/36d1e95441b7b1d449c86d66e420987515bd2bc73ff75a19e1d9db13826181d1> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500023750>,
+        <http://www.wikidata.org/entity/Q2437484> .
+
+<https://aa.perseus.org/id/person/49282> a crm:E21_Person ;
+    rdfs:label "Attributed to the Amykos Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/c6c7dc06c98ca7203d28dcd96ec9390c7a6ee1d98be13f8da434758afceaee95> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500017075>,
+        <http://www.wikidata.org/entity/Q16145891> .
+
+<https://aa.perseus.org/id/person/49383> a crm:E21_Person ;
+    rdfs:label "Attributed to the Phineus Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/362bbde968396bf78ea8959370f08d020359485764990e8a3a08f7119e0f86ef> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500000339>,
+        <http://www.wikidata.org/entity/Q18710601> .
+
+<https://aa.perseus.org/id/person/49394> a crm:E21_Person ;
+    rdfs:label "Attributed to Tleson",
+        "Signed by Tleson" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/7c4c938d6d0aaab1801c37126719f977bfb76bac8072483cc7966c55123e4dfd>,
+        <https://aa.perseus.org/id/name/c6be90bf8e7eee63f45203b2db239ba63924ebaf73ca1e411e7458e9067c58b0> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500116420>,
+        <http://www.wikidata.org/entity/Q2437495> .
+
+<https://aa.perseus.org/id/person/49467> a crm:E21_Person ;
+    rdfs:label "Attributed to the Painter of the Bari Orestes" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/3492dbd6315d27640e1228652eb57356f0734242c6fd822997f6c4d6d6925c75> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500100148> .
+
+<https://aa.perseus.org/id/person/49475> a crm:E21_Person ;
+    rdfs:label "Attributed to the Painter of Munich 237" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/07c759ca1d5dba1a4d11a7199463f94476aafdbbd1a419b73ec0478e321cec39> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500046891> .
+
+<https://aa.perseus.org/id/person/49479> a crm:E21_Person ;
+    rdfs:label "Attributed to the Boreas Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/2bfb139696e46d690e8438c204a653b2624846fdb501fc771231235581d8d082> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500097712> .
+
+<https://aa.perseus.org/id/person/52760> a crm:E21_Person ;
+    rdfs:label "Attributed to the Altenburg Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/0790fd0c8f8e2b6bcf0016c3ef52d1ef18e63a8381cc682c7cd17f3dc951a63b> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500046500>,
+        <http://www.wikidata.org/entity/Q436826> .
+
+<https://aa.perseus.org/id/person/609a054c8b4166211cb4e64f3063b2faad6681b5e2435d0667f95a42b44d6342> a crm:E21_Person ;
+    rdfs:label "Painter of Munich 237" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/46d7c641afca947981e50b777e9d8390d634066b9c6e3633004f0e178c7affe6>,
+        <https://aa.perseus.org/id/name/afc1b44cadade5997360b8ff9f5ecacc26d2fcfd248e6b4c446d4e0356f8a63a> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500046891> .
+
+<https://aa.perseus.org/id/person/6a829618ec3db0a2a54f24e643ec52b0f3aa381280c1f835ba8bee5f010f85ea> a crm:E21_Person ;
+    rdfs:label "Phaidimos" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/556ad1dcab5ed94d230342c5cbbad2dfa0e40670f139e4df0743a82b988a354b>,
+        <https://aa.perseus.org/id/name/a274a026000327414db01fc1e156470734cc7ae01138b80a92c7c4613400f057> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500066896>,
+        <http://www.wikidata.org/entity/Q11923359> .
+
+<https://aa.perseus.org/id/person/9158bd3a83f524979f15a74df871c4774b2288ab162a2d7db11520c6945dc09f> a crm:E21_Person ;
+    rdfs:label "Boreas Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/c7666cd0741a823de08e57c5cb5e9b8a6f196d138f181d2c0cd88ee98789dc42>,
+        <https://aa.perseus.org/id/name/cc67800d2104a94f9a4880b444893460a1274372b064d57a80fa9e522a5abfd0> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500097712> .
+
+<https://aa.perseus.org/id/person/b17426f1cdd94d692490320f403b0d3fc675db2ded7f4bd36ed9db76f809c9dd> a crm:E21_Person ;
+    rdfs:label "Tleson" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/81a6d2970a77bc726130213a79aa8e16f26ef663c483caa2497d30ae43858a87>,
+        <https://aa.perseus.org/id/name/ef2fe9b1e1ef494463e2bfd906926ba2d107976762f5dc2bbd6c7f4c4895eadd> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500116420>,
+        <http://www.wikidata.org/entity/Q2437495> .
+
+<https://aa.perseus.org/id/person/b43198ead2901ec9eacee3ce5ba09e5de03323c99337bb7c7f1233dcaed76e61> a crm:E21_Person ;
+    rdfs:label "Phineus Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/13c3f376c2187b5ddab58267954c016dc0769629bea79a3b9c5b7e5fd8298152>,
+        <https://aa.perseus.org/id/name/2a2870049aa333d4dc3cbf66ea2b8d5e1dbc7bc65ef71dd113efefc62a8588bd> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500000339>,
+        <http://www.wikidata.org/entity/Q18710601> .
+
+<https://aa.perseus.org/id/person/dc0bf8b4df57ce70e49ceb99fb12367dbc05f6a2aa9745b1fcf08cc0e6c99cc8> a crm:E21_Person ;
+    rdfs:label "Amykos Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/aea38c91b04191576d06320360e71a40b8d8b487a006f6c374e2efb607cd33b6>,
+        <https://aa.perseus.org/id/name/c8f9de80ec2efd3dfcdc5632de7c3394138b75dc01463919a9d3f4b55cf1bea4> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500017075>,
+        <http://www.wikidata.org/entity/Q16145891> .
+
+<https://aa.perseus.org/id/person/f31c9a27c3f1c2f10249f1099d4a58ac38dce13f28ae6fab52ccf0c2a8ef3652> a crm:E21_Person ;
+    rdfs:label "Painter of the Bari Orestes" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/2b0ef0f7d0c217804d5a18c4fba102420106307e1e480604da8623cb7945a90d>,
+        <https://aa.perseus.org/id/name/3d44ae0b7af540e2efe5b5678fa0665feeaf2494d3da419e39ba6f2ea09c1b46> ;
+    la:equivalent <http://vocab.getty.edu/ulan/500100148> .
+
+<https://aa.perseus.org/id/name/001ff6add2aaedd1bb9bb67c3c8e3450473902bd9a86eb37158b31779de3aad5> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Signed by Euphronios" .
+
+<https://aa.perseus.org/id/name/0790fd0c8f8e2b6bcf0016c3ef52d1ef18e63a8381cc682c7cd17f3dc951a63b> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Altenburg Painter" .
+
+<https://aa.perseus.org/id/name/07c759ca1d5dba1a4d11a7199463f94476aafdbbd1a419b73ec0478e321cec39> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Painter of Munich 237" .
+
+<https://aa.perseus.org/id/name/13c3f376c2187b5ddab58267954c016dc0769629bea79a3b9c5b7e5fd8298152> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Phineus Painter" .
+
+<https://aa.perseus.org/id/name/222bf8e0126df4f4de4e4b277a9c0b95eb13683c3beaefbd42f30903844b5a20> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Euphronios" .
+
+<https://aa.perseus.org/id/name/2a2870049aa333d4dc3cbf66ea2b8d5e1dbc7bc65ef71dd113efefc62a8588bd> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Phineus Painter" .
+
+<https://aa.perseus.org/id/name/2b0ef0f7d0c217804d5a18c4fba102420106307e1e480604da8623cb7945a90d> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Painter of the Bari Orestes" .
+
+<https://aa.perseus.org/id/name/2b72f78d6188f835b479b9b7690ee3d42ca9e64f92285a181a047d8efe05f0c3> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Altenburg Painter" .
+
+<https://aa.perseus.org/id/name/2bfb139696e46d690e8438c204a653b2624846fdb501fc771231235581d8d082> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Boreas Painter" .
+
+<https://aa.perseus.org/id/name/30012f0db2e63b56cf5a17d96deb11ab55d401debc1e16ce22f215322ed4d8d4> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Onesimos" .
+
+<https://aa.perseus.org/id/name/319b9cfe1818c81fb00fe608392e46900406f4b4db2f5e87740df485c5d24de6> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to Onesimos" .
+
+<https://aa.perseus.org/id/name/327fa4f114b22f8250b70ffd70722ed6087553dd2cbd6834e7a597608e2d9fd8> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Macronian" .
+
+<https://aa.perseus.org/id/name/3492dbd6315d27640e1228652eb57356f0734242c6fd822997f6c4d6d6925c75> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Painter of the Bari Orestes" .
+
+<https://aa.perseus.org/id/name/362bbde968396bf78ea8959370f08d020359485764990e8a3a08f7119e0f86ef> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Phineus Painter" .
+
+<https://aa.perseus.org/id/name/36d1e95441b7b1d449c86d66e420987515bd2bc73ff75a19e1d9db13826181d1> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Tleson Painter" .
+
+<https://aa.perseus.org/id/name/3823a8be5fe20549c9508c1a258b31d6f92aabee12f47a8adf3d17f8a089a9b7> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Makron" .
+
+<https://aa.perseus.org/id/name/3d44ae0b7af540e2efe5b5678fa0665feeaf2494d3da419e39ba6f2ea09c1b46> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Painter of the Bari Orestes" .
+
+<https://aa.perseus.org/id/name/46080a606110d66057777ccfb6775cf07a94f86b694f4fdabf97b94bc73b3b42> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to/as Onesimos" .
+
+<https://aa.perseus.org/id/name/46d7c641afca947981e50b777e9d8390d634066b9c6e3633004f0e178c7affe6> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Painter of Munich 237" .
+
+<https://aa.perseus.org/id/name/556ad1dcab5ed94d230342c5cbbad2dfa0e40670f139e4df0743a82b988a354b> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Phaidimos" .
+
+<https://aa.perseus.org/id/name/5713587c5de94af31f14ab20e798b9ffe4b8c4654e9affa13bc279df13cd57f2> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Makron" .
+
+<https://aa.perseus.org/id/name/5b7c56507befc14073a2cebc52815696ac91f906579316de4cd3debe9b10797d> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Followers of Makron" .
+
+<https://aa.perseus.org/id/name/5cc7104a81452e60bf345cace4998d0432870e8493fe0fed643b52a0ceb9256f> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Euphronios" .
+
+<https://aa.perseus.org/id/name/6a80d6756f7381eb91e6c3d0783076236730b58729a2a9e0e89fadd121434953> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Duquesnoy François" .
+
+<https://aa.perseus.org/id/name/6cf0e06d723f91beeec5ad28c4adae7a971ab4965046b6bb16a76657e0f27b28> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the /Attributed as School of Makron" .
+
+<https://aa.perseus.org/id/name/752101bbff4a345e9e59d21c30a975449f2e303460317fd6e8b41b3ec586dd5f> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "François Duquesnoy" .
+
+<https://aa.perseus.org/id/name/7c4c938d6d0aaab1801c37126719f977bfb76bac8072483cc7966c55123e4dfd> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to Tleson" .
+
+<https://aa.perseus.org/id/name/81a6d2970a77bc726130213a79aa8e16f26ef663c483caa2497d30ae43858a87> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Tleson" .
+
+<https://aa.perseus.org/id/name/92bf6509726f9926957a1d7a56119fca3edf3fa433690fa9eaef5237a79f259a> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Altenburg Painter" .
+
+<https://aa.perseus.org/id/name/98409a868aa0490e7d0d4388bd6d2476b690215c7762922591ae3f098a11ef15> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to a follower of Makron" .
+
+<https://aa.perseus.org/id/name/9fbb009093b62bc2960825bbbc7405818b9df532a43502b29ee0e0ec276729ed> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Signed by Phaidimos" .
+
+<https://aa.perseus.org/id/name/a02bf90c1039013cc89292cbdca57fab1d41c53d088e48d7dcc20b5fceda4333> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to Euphronios" .
+
+<https://aa.perseus.org/id/name/a274a026000327414db01fc1e156470734cc7ae01138b80a92c7c4613400f057> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Phaidimos" .
+
+<https://aa.perseus.org/id/name/aea38c91b04191576d06320360e71a40b8d8b487a006f6c374e2efb607cd33b6> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Amykos Painter" .
+
+<https://aa.perseus.org/id/name/af632ec780b57b997ba451571a2bf238a5835a042a15281a6cf8cdf33fda3c00> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the School of Makron" .
+
+<https://aa.perseus.org/id/name/afc1b44cadade5997360b8ff9f5ecacc26d2fcfd248e6b4c446d4e0356f8a63a> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Painter of Munich 237" .
+
+<https://aa.perseus.org/id/name/be9657b020e688622da9983ee908bec7ba7153dd43456a40b41781502e1a0d61> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed as School of Makron" .
+
+<https://aa.perseus.org/id/name/c47bb3fcb5907e22e355699c654e23b9e804ba5aeb737111aa608645a01cc42c> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Macronian" .
+
+<https://aa.perseus.org/id/name/c494b46151d67348d3164b7d1cd1e3a86527faee9c04ec5a6038e09ed500ed6c> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed as Follower of Makron" .
+
+<https://aa.perseus.org/id/name/c6be90bf8e7eee63f45203b2db239ba63924ebaf73ca1e411e7458e9067c58b0> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Signed by Tleson" .
+
+<https://aa.perseus.org/id/name/c6c7dc06c98ca7203d28dcd96ec9390c7a6ee1d98be13f8da434758afceaee95> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Amykos Painter" .
+
+<https://aa.perseus.org/id/name/c7666cd0741a823de08e57c5cb5e9b8a6f196d138f181d2c0cd88ee98789dc42> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Boreas Painter" .
+
+<https://aa.perseus.org/id/name/c8f9de80ec2efd3dfcdc5632de7c3394138b75dc01463919a9d3f4b55cf1bea4> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Amykos Painter" .
+
+<https://aa.perseus.org/id/name/cc67800d2104a94f9a4880b444893460a1274372b064d57a80fa9e522a5abfd0> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Boreas Painter" .
+
+<https://aa.perseus.org/id/name/ea0324cf8a31f60be9af43225f51447f38d3860e83ea10736a0493d6464a1f06> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Attributed to Makron" .
+
+<https://aa.perseus.org/id/name/ef2fe9b1e1ef494463e2bfd906926ba2d107976762f5dc2bbd6c7f4c4895eadd> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Sort name"@en ;
+    crm:P190_has_symbolic_content "Tleson" .
+

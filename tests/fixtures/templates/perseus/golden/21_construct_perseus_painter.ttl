@@ -1,0 +1,150 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/0a728b4f03ef2433a0cd575b7e0c24cdb2f855488a8021eb47f39931795f00bf> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/8e236ab76280bf439f8d79ffe266ccf7f0974a6dbc131745d17be99773f7d1b2> .
+
+<https://aa.perseus.org/id/thing/0cbf76a7e87fd48a79aca2eef75f581340c39ab063e589c74ddd5d4d8fdf4047> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/01f9c9bf17c13196bc3df4680ab20d5e0621bd4d5bf3afe1f40534a45b1e71a9> .
+
+<https://aa.perseus.org/id/thing/2443cb55fa95ff43f7b4b68dba85dd3636dfe406b79e94ecca12b1dcd4a88350> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/d6eafc5a0df16dd64744d50b46c49feef13f18a4e023b9ffb94d6415159b56aa> .
+
+<https://aa.perseus.org/id/thing/32a72e3107c857e147ce745ef6f7f6bee4b5f919f5d359967b002b52dc233520> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/2d12a464935a133326df74954d4be3a2a462755bf52c87ebfacbcb0cd6696ff7> .
+
+<https://aa.perseus.org/id/thing/4aa2b25dc09c5d2f87675bce635b648936cd074e6f282d60dca3cdc35c4a8cef> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/c73e23aa477fee68df9d6c18abe37a6c839cee12a41f2d2121058e2a8a4c8697> .
+
+<https://aa.perseus.org/id/thing/51cdae2bc64614d627e2f1ee16d5c5502a58b91c82d5ef72f6c372233d1e5c3a> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/6d4869b3fe79641821d06fc4ca2d8205508c3e33aa61235e991ccec3c060291d> .
+
+<https://aa.perseus.org/id/thing/5fd3e735ada1f1e5772a14b559c5d2c8f0c9627d718be950e6af0ff06335548a> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/2c787db4fb0159ade6ff7becf2be8daa3f8902afb49f7f765bf84f720048e07e> .
+
+<https://aa.perseus.org/id/thing/688d1a672e394fafe8fe5ad436b04392c581f116a376d778dc485d26369055d5> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/aae2a370f716c4dc95ce1d36e091e3fb1fe619706668f440aa418190d2dc59e6> .
+
+<https://aa.perseus.org/id/thing/6957db8138cefbe00bd40cfc5c310fad3bd709d15c62163ccdb11dfae331c1d6> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/d52be80a2db9031901418780759134d2e12cdd8d0bff3f8c2fd09bf3a2f25f09> .
+
+<https://aa.perseus.org/id/thing/b67c3d17170eae758d38972288e04e77d7e38f9ec337762d8ab8dcd7afda4020> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/9bc0ca753c5cb469f4ce5630099e7eee9603e9710d8fef45fe0d5cb4df2c0d49> .
+
+<https://aa.perseus.org/id/thing/dc8b23f04ea010d4c2eb2b5ee20abfddaccdfdd6336434018449d548efc16f17> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/627ff738684f60948a6da4c0ffd4cf66cd8bcca23e30297fb8203bd53fa89da8> .
+
+<https://aa.perseus.org/id/thing/e7428f89866d780d8707406d7577e3c31d18f1220cf95b995cc3c8a11151757b> a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by <https://aa.perseus.org/id/event/4bcc1ade8703d03445f1d92a7e0bc252238b19493a729b2bb81ecef8bf1848af> .
+
+<https://aa.perseus.org/id/event/01f9c9bf17c13196bc3df4680ab20d5e0621bd4d5bf3afe1f40534a45b1e71a9> a crm:E12_Production ;
+    rdfs:label "Production of Triptolemos Painter" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/e5cdfc25c95e5ac71710b4963854385ad5d17ff5d7fa8f529e2a5956d34e9425> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/2c787db4fb0159ade6ff7becf2be8daa3f8902afb49f7f765bf84f720048e07e> a crm:E12_Production ;
+    rdfs:label "Production of Amasis Painter" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/49dd9bb48ef991cd69ace92e2415718a1095974abb9f76c8d3520f4684f7cd4c> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/2d12a464935a133326df74954d4be3a2a462755bf52c87ebfacbcb0cd6696ff7> a crm:E12_Production ;
+    rdfs:label "Production of Berlin Painter" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/2ac7c9dd38f53d11a1ab88da3e2a47df61e5396be5fc8de484a133d45700a722> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/4bcc1ade8703d03445f1d92a7e0bc252238b19493a729b2bb81ecef8bf1848af> a crm:E12_Production ;
+    rdfs:label "Production of Pan Painter" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/1f8f8f4b21909732846dc7e224c67d89c5249e1e29e290ccdf73a58bdc9be266> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/627ff738684f60948a6da4c0ffd4cf66cd8bcca23e30297fb8203bd53fa89da8> a crm:E12_Production ;
+    rdfs:label "Production of Painter of the Yale Oinochoe" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/929895ba729b5d2c5943ca3ba5f2bc04d1ca43b4d3756e8f06afee68d8f6b5de> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/6515b7e4b907db39f07d8689333d38532799e0022fee898b5b7ebdbdc63fb38a> .
+
+<https://aa.perseus.org/id/event/6d4869b3fe79641821d06fc4ca2d8205508c3e33aa61235e991ccec3c060291d> a crm:E12_Production ;
+    rdfs:label "Production of Class of Brussels A 3099" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/65f91fa553766f939b545b77915d4da755210b7530df9b54b977ad25318a6a88> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/8e236ab76280bf439f8d79ffe266ccf7f0974a6dbc131745d17be99773f7d1b2> a crm:E12_Production ;
+    rdfs:label "Production of Group of Walters 48.42" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/1739ba1651fb068db3f988ebd1538f0d6ed5493e3d1440528275fd3fbb8c7921> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/9bc0ca753c5cb469f4ce5630099e7eee9603e9710d8fef45fe0d5cb4df2c0d49> a crm:E12_Production ;
+    rdfs:label "Production of Oltos" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/3aeec0cad5ebd2b95ba8280c3373c44951719ad927a6e8ce84c6d760929f8afa> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1a57cc715d9d7997cf920180a9fc9c9f91dddad82ad59c5178019cffee70aee7> .
+
+<https://aa.perseus.org/id/event/aae2a370f716c4dc95ce1d36e091e3fb1fe619706668f440aa418190d2dc59e6> a crm:E12_Production ;
+    rdfs:label "Production of Leagros Group (Painter A)" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/0ee04594092daefa4a4d7944928b95c0667ae8c993f13012e5354f0ede30c889> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/c73e23aa477fee68df9d6c18abe37a6c839cee12a41f2d2121058e2a8a4c8697> a crm:E12_Production ;
+    rdfs:label "Production of Phineus Painter" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/cb7e18697a57aced0f790f6c5c8e7193d6861c2d4f9bdd9cad4f53938cfbcbdf> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/6515b7e4b907db39f07d8689333d38532799e0022fee898b5b7ebdbdc63fb38a> .
+
+<https://aa.perseus.org/id/event/d52be80a2db9031901418780759134d2e12cdd8d0bff3f8c2fd09bf3a2f25f09> a crm:E12_Production ;
+    rdfs:label "Production of Thanatos Painter" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/5d08b42295d8d06c503ef9ed37969d11ec901beec579d415e8853d2203c8ebdc> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/event/d6eafc5a0df16dd64744d50b46c49feef13f18a4e023b9ffb94d6415159b56aa> a crm:E12_Production ;
+    rdfs:label "Production of Xenokles Painter" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/842d6db091721e1797659bc024bb8692657624b5b57ad9342b7005ac5646d9ba> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> .
+
+<https://aa.perseus.org/id/person/0ee04594092daefa4a4d7944928b95c0667ae8c993f13012e5354f0ede30c889> a crm:E21_Person ;
+    rdfs:label "Leagros Group (Painter A)" .
+
+<https://aa.perseus.org/id/person/1739ba1651fb068db3f988ebd1538f0d6ed5493e3d1440528275fd3fbb8c7921> a crm:E21_Person ;
+    rdfs:label "Group of Walters 48.42" .
+
+<https://aa.perseus.org/id/person/1f8f8f4b21909732846dc7e224c67d89c5249e1e29e290ccdf73a58bdc9be266> a crm:E21_Person ;
+    rdfs:label "Pan Painter" .
+
+<https://aa.perseus.org/id/person/2ac7c9dd38f53d11a1ab88da3e2a47df61e5396be5fc8de484a133d45700a722> a crm:E21_Person ;
+    rdfs:label "Berlin Painter" .
+
+<https://aa.perseus.org/id/person/3aeec0cad5ebd2b95ba8280c3373c44951719ad927a6e8ce84c6d760929f8afa> a crm:E21_Person ;
+    rdfs:label "Oltos" .
+
+<https://aa.perseus.org/id/person/49dd9bb48ef991cd69ace92e2415718a1095974abb9f76c8d3520f4684f7cd4c> a crm:E21_Person ;
+    rdfs:label "Amasis Painter" .
+
+<https://aa.perseus.org/id/person/5d08b42295d8d06c503ef9ed37969d11ec901beec579d415e8853d2203c8ebdc> a crm:E21_Person ;
+    rdfs:label "Thanatos Painter" .
+
+<https://aa.perseus.org/id/person/65f91fa553766f939b545b77915d4da755210b7530df9b54b977ad25318a6a88> a crm:E21_Person ;
+    rdfs:label "Class of Brussels A 3099" .
+
+<https://aa.perseus.org/id/person/842d6db091721e1797659bc024bb8692657624b5b57ad9342b7005ac5646d9ba> a crm:E21_Person ;
+    rdfs:label "Xenokles Painter" .
+
+<https://aa.perseus.org/id/person/929895ba729b5d2c5943ca3ba5f2bc04d1ca43b4d3756e8f06afee68d8f6b5de> a crm:E21_Person ;
+    rdfs:label "Painter of the Yale Oinochoe" .
+
+<https://aa.perseus.org/id/person/cb7e18697a57aced0f790f6c5c8e7193d6861c2d4f9bdd9cad4f53938cfbcbdf> a crm:E21_Person ;
+    rdfs:label "Phineus Painter" .
+
+<https://aa.perseus.org/id/person/e5cdfc25c95e5ac71710b4963854385ad5d17ff5d7fa8f529e2a5956d34e9425> a crm:E21_Person ;
+    rdfs:label "Triptolemos Painter" .
+
+<https://aa.perseus.org/id/text/1a57cc715d9d7997cf920180a9fc9c9f91dddad82ad59c5178019cffee70aee7> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution qualifier"@en ;
+    crm:P190_has_symbolic_content "Attributed to" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056109> .
+
+<https://aa.perseus.org/id/text/6515b7e4b907db39f07d8689333d38532799e0022fee898b5b7ebdbdc63fb38a> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution qualifier"@en ;
+    crm:P190_has_symbolic_content "Name vase of the" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056109> .
+
+<https://aa.perseus.org/id/text/af6bc343971c6ad1daf5781acb1fa4fd1e1b8eab862fa077eb1742549e454e42> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution qualifier"@en ;
+    crm:P190_has_symbolic_content "Attributed to the" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300056109> .
+

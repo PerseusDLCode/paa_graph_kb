@@ -1,0 +1,133 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/21b19ad66208f7cc761cc94d95234872c63d02ddb83509bccf9c343128821fa8>,
+        <https://aa.perseus.org/id/text/e309b4c0a29f398fe673fd5d7c436da530e53eb31b16f066cb209a401145f471> .
+
+<https://aa.perseus.org/id/thing/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d>,
+        <https://aa.perseus.org/id/text/cc6882d03971aedcfc3538b92f5fa0e9d8969a104daed37259d0345f9e5432ec> .
+
+<https://aa.perseus.org/id/thing/227c57a7430ab9ca660496e228a940f213f95e0619a27ee85cdf4f351c038936> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/149b01ef41e0b939953dd10507dfdfdaaa6622b7c8b1f354717e69d7cde01649>,
+        <https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d> .
+
+<https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/7a81cca8eab35f840fc2b306a25baffc4de8007b0b11600464288c35fa7ac515>,
+        <https://aa.perseus.org/id/text/b61f721900e098c456833bac3b3160c8a8d4900e379886a816088f439dfaee48> .
+
+<https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d>,
+        <https://aa.perseus.org/id/text/8cd93b0b2a4b83dc209f57d3dafc87a6aa1a57a831d5447a901e07b254fb8d7c> .
+
+<https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/736b32b760b9ef5450111a64ede8ab4e074fc4940c1bf22047b0846176ff3b79>,
+        <https://aa.perseus.org/id/text/820cee9df68148176930242880402788f59cb78b0e3c1a8d90631e851cff6ba7> .
+
+<https://aa.perseus.org/id/thing/9e72e4f0f8506c7ddbee7347ae1351d800a2394a38e00b9242ffbeb16638ebca> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/b61f721900e098c456833bac3b3160c8a8d4900e379886a816088f439dfaee48>,
+        <https://aa.perseus.org/id/text/cca6e3eb0ce57a4f1e745e564e660252687eda1ba1d54c1e9b6779ba9d49a736> .
+
+<https://aa.perseus.org/id/thing/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/b61f721900e098c456833bac3b3160c8a8d4900e379886a816088f439dfaee48>,
+        <https://aa.perseus.org/id/text/b99c092301b17cf905b54d2162efbe9a3c9adc5fa1a2165cadafb1411c752d94> .
+
+<https://aa.perseus.org/id/thing/dc18ae14b1f796082b6b3d6e967d990d0bae595eaf8d74df1cbef0ff9873608a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/221114685843417ae84a7949f45cb24759ff8cafb7564f3841ada4fdd24b55ec>,
+        <https://aa.perseus.org/id/text/ea979e1435e5e61a4d17ccdf24cc63f938eb3f356190b14ef44c31133c125d86> .
+
+<https://aa.perseus.org/id/thing/eeaf275e860c4f61fead72efa903963e7790a999e806434272a68903254d0eab> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/2040abb6db306db1e85cb7cd46a76b22904411f81b76759dbc509b03e53611e6>,
+        <https://aa.perseus.org/id/text/843b27efa78e50589a8a9eaa529ab6c8f6a7a93757356fcc2dacf566fa38c314> .
+
+<https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d>,
+        <https://aa.perseus.org/id/text/c30aa146e59af4c0f0ed1cdf3a555652e288e424aaf22af5d1d4d25ec700bf25> .
+
+<https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/33c0e89aa1d7a358a914a7f34c9ca9bd669be34d58af3e5d48beca700947315f>,
+        <https://aa.perseus.org/id/text/3bce42c41f21a11a58e322d4f5124c303ff927305f0c0118017c7866a7cfc874> .
+
+<https://aa.perseus.org/id/text/149b01ef41e0b939953dd10507dfdfdaaa6622b7c8b1f354717e69d7cde01649> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "[Munzen und Medaillen AG, Basel, May 6, 1967, Auction 34, lot 149], sold; to Frederick M. Watkins, New Haven, CT, (1967-1972), bequest; to Fogg Art Museum, 1972." .
+
+<https://aa.perseus.org/id/text/2040abb6db306db1e85cb7cd46a76b22904411f81b76759dbc509b03e53611e6> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Joseph C. Hoppin" .
+
+<https://aa.perseus.org/id/text/21b19ad66208f7cc761cc94d95234872c63d02ddb83509bccf9c343128821fa8> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Charles Elliot Norton, Cambridge MA, (by 1908), by descent; to his children (1908-1933), sold; to the Fogg Art Museum." .
+
+<https://aa.perseus.org/id/text/221114685843417ae84a7949f45cb24759ff8cafb7564f3841ada4fdd24b55ec> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Transfer from the Department of the Classics, Harvard University, Bequest of Henry W. Haynes, 1912" .
+
+<https://aa.perseus.org/id/text/33c0e89aa1d7a358a914a7f34c9ca9bd669be34d58af3e5d48beca700947315f> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Gift of Edward P. Warren, Esq." .
+
+<https://aa.perseus.org/id/text/3bce42c41f21a11a58e322d4f5124c303ff927305f0c0118017c7866a7cfc874> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Edward Perry Warren, Esq., London, (by 1927-1928), gift; to Fogg Art Museum, 1927." .
+
+<https://aa.perseus.org/id/text/736b32b760b9ef5450111a64ede8ab4e074fc4940c1bf22047b0846176ff3b79> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Gift of Frederick M. Watkins" .
+
+<https://aa.perseus.org/id/text/7a81cca8eab35f840fc2b306a25baffc4de8007b0b11600464288c35fa7ac515> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Jacob Hirsch, Geneva and Lucerne, (by 1937), sold; to David M. Robinson, Baltimore, MD, (by 1937-1958), bequest; to Fogg Art Museum, 1960." .
+
+<https://aa.perseus.org/id/text/820cee9df68148176930242880402788f59cb78b0e3c1a8d90631e851cff6ba7> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "V. Simkhovitch; Charles L. Morley to Frederick M. Watkins; Gift to the Fogg Art Museum, Harvard University, 1959." .
+
+<https://aa.perseus.org/id/text/843b27efa78e50589a8a9eaa529ab6c8f6a7a93757356fcc2dacf566fa38c314> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Joseph Hoppin collection; purchased in Rome, 1898." .
+
+<https://aa.perseus.org/id/text/8cd93b0b2a4b83dc209f57d3dafc87a6aa1a57a831d5447a901e07b254fb8d7c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content """Jacob Hirsch; Sale, Paris, Hotel Drouot, June 30-July 2, 1921; Frederick M. Watkins; Bequest to the Fogg Art Museum, Harvard University, 1972.
+
+Additionally, a handwritten note in the 1973 catalogue written by David Mitten quotes a March 5, 1973 letter from Dietrich von Bothmer: "brought back by Hirsch at the Hotel Drouot Sale of 1921 and later sold to Watkins."
+
+[Andreya Mihaloew 4/28/2008]""" .
+
+<https://aa.perseus.org/id/text/b99c092301b17cf905b54d2162efbe9a3c9adc5fa1a2165cadafb1411c752d94> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Found at Ruvo di Puglia (April 1893). Princess di Tricase collection. Garrett Chatfield Pier collection (by 1936), sold; through American Art Association, Anderson Galleries, New York, March 6-7, 1936; to David M. Robinson, Baltimore, MD (1936-1960), bequest; to Fogg Art Museum, 1960." .
+
+<https://aa.perseus.org/id/text/c30aa146e59af4c0f0ed1cdf3a555652e288e424aaf22af5d1d4d25ec700bf25> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content """Jacob Hirsch to Frederick M. Watkins, 1950; bequest to the Fogg Art Museum, Harvard University, 1972.
+
+A handwritten note in the 1973 catalogue written by David Mitten quotes a March 5, 1973 letter from Dietrich von Bothmer: "Sold in New York in April 1949, at the Coleman Galleries, at auction. Bought by Ephron (together with ABV 384.19, and a third one). Sold by Ephron to Kontsalakis who resold it the same day to Hirsch.\"""" .
+
+<https://aa.perseus.org/id/text/cc6882d03971aedcfc3538b92f5fa0e9d8969a104daed37259d0345f9e5432ec> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Philipp Lederer, Lugano, Switzerland. [Charles Lucien Morley, St. Moritz, Switzerland and New York (by 1942)], sold; to Frederick M. Watkins, New Haven, CT, (1942-1972), bequest; to the Fogg Art Museum, Harvard University, 1972." .
+
+<https://aa.perseus.org/id/text/cca6e3eb0ce57a4f1e745e564e660252687eda1ba1d54c1e9b6779ba9d49a736> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Hamburger Collection Frankfurt. [Rudolph Lepke's Kunst-Auctions-Haus, Berlin, Katalog, 2035,\"Werke Antiker Kunst, Sammlungen A. Loebbecke-Braunschweig und Dr. Witte-Rostock,\" p. 14, pl. III, no. 458. by 1930]. David M. Robinson, Oxford, Mississippi, (by 1937-1959) bequest; to the Fogg Museum, 1960." .
+
+<https://aa.perseus.org/id/text/e309b4c0a29f398fe673fd5d7c436da530e53eb31b16f066cb209a401145f471> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, William M. Prichard Fund" .
+
+<https://aa.perseus.org/id/text/ea979e1435e5e61a4d17ccdf24cc63f938eb3f356190b14ef44c31133c125d86> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Henry W. Haynes, Boston, MA, (by 1878-1912), bequest; to the Department of the Classics, (1912-1977), transfer; to Fogg Art Museum, 1977." .
+
+<https://aa.perseus.org/id/text/b61f721900e098c456833bac3b3160c8a8d4900e379886a816088f439dfaee48> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of David M. Robinson" .
+
+<https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Frederick M. Watkins" .
+

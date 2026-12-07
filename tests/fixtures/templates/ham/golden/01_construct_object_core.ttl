@@ -1,0 +1,128 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
+    rdfs:label "Amphora (storage jar): Chariot Race"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/24631ee8590bdd862a7da55ff11e30751ce51b562f76cad9ca516a55f28312c4> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> a crm:E22_Human-Made_Object ;
+    rdfs:label "Lekythos (oil flask): Dionysos Holding a Kantharos"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/702dd1d9f30e0563b6778be696408bfa40ae677e6175cd820442710fe2e55c13> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/227c57a7430ab9ca660496e228a940f213f95e0619a27ee85cdf4f351c038936> a crm:E22_Human-Made_Object ;
+    rdfs:label "Hydria (water jar): The Ransom of Hector"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/50aeb526237de7724d9eefe86b92253c6349d4ed17cb8b26487ee6b932a9060d> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> a crm:E22_Human-Made_Object ;
+    rdfs:label "Bell Krater (bowl for mixing wine and water): Torch Race"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/dedaaba98ec3feccc982e5b2710ae7e725884115056cd6842bcc39092468a8bf> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/e14b07bec2503aa0bff3d41f112504869fbe97c86ff354c7422de420b1e1596a> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> a crm:E22_Human-Made_Object ;
+    rdfs:label "Nolan Amphora (storage jar): Demeter and Triptolemos; Pluton"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/46ec304dd22c6967781c556c6a54d3076ddf5835292a5f58c398a67748129f8b> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/9e72e4f0f8506c7ddbee7347ae1351d800a2394a38e00b9242ffbeb16638ebca> a crm:E22_Human-Made_Object ;
+    rdfs:label "Bell Krater (mixing bowl for wine and water): Dionysos with Satyr and Maenad; Death of Orpheus"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/49d037cc74ecef72697ffee5101c7a944651d713d128438e81c3e29e2fd11386> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> a crm:E22_Human-Made_Object ;
+    rdfs:label "Column Krater (mixing bowl for wine and water): Theseus and Poseidon; Musician and Audience"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/65d5e20dd816a76ad0cd20692c56dd6ca3b4f62fa42c8d0111705dea5f353259> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/dc18ae14b1f796082b6b3d6e967d990d0bae595eaf8d74df1cbef0ff9873608a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Amphora (storage jar): Gods and Attendants"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/080ed787d9338abfe91ae2a541293f3d17931616d832a8f95dbb416e4e5c93ee> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/eeaf275e860c4f61fead72efa903963e7790a999e806434272a68903254d0eab> a crm:E22_Human-Made_Object ;
+    rdfs:label "Pelike (wine container): Striding Herakles"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/faa0a7b356fe69d41dd81e7f11a9d504618512e76f973a360fcb94536435f465> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> a crm:E22_Human-Made_Object ;
+    rdfs:label "Nolan Amphora (storage jar): Seated Woman and Man with Staff; Draped Man with Staff"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/872d4c66be9bcdaf4789d88d4eefe3a16cb94390e4c07eede6da702277a6da61> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
+    rdfs:label "Neck Amphora (storage jar): Nereus (or Triton) with Scepter and Dolphin; Woman Running"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/121fcc372d77ec57c7710a0b5308480100eb8e8e17eace6a38f885e8e70e5460> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/name/080ed787d9338abfe91ae2a541293f3d17931616d832a8f95dbb416e4e5c93ee> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Amphora (storage jar): Gods and Attendants"@en .
+
+<https://aa.perseus.org/id/name/121fcc372d77ec57c7710a0b5308480100eb8e8e17eace6a38f885e8e70e5460> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Neck Amphora (storage jar): Nereus (or Triton) with Scepter and Dolphin; Woman Running"@en .
+
+<https://aa.perseus.org/id/name/24631ee8590bdd862a7da55ff11e30751ce51b562f76cad9ca516a55f28312c4> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Amphora (storage jar): Chariot Race"@en .
+
+<https://aa.perseus.org/id/name/46ec304dd22c6967781c556c6a54d3076ddf5835292a5f58c398a67748129f8b> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Nolan Amphora (storage jar): Demeter and Triptolemos; Pluton"@en .
+
+<https://aa.perseus.org/id/name/49d037cc74ecef72697ffee5101c7a944651d713d128438e81c3e29e2fd11386> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Bell Krater (mixing bowl for wine and water): Dionysos with Satyr and Maenad; Death of Orpheus"@en .
+
+<https://aa.perseus.org/id/name/50aeb526237de7724d9eefe86b92253c6349d4ed17cb8b26487ee6b932a9060d> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Hydria (water jar): The Ransom of Hector"@en .
+
+<https://aa.perseus.org/id/name/65d5e20dd816a76ad0cd20692c56dd6ca3b4f62fa42c8d0111705dea5f353259> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Column Krater (mixing bowl for wine and water): Theseus and Poseidon; Musician and Audience"@en .
+
+<https://aa.perseus.org/id/name/702dd1d9f30e0563b6778be696408bfa40ae677e6175cd820442710fe2e55c13> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Lekythos (oil flask): Dionysos Holding a Kantharos"@en .
+
+<https://aa.perseus.org/id/name/872d4c66be9bcdaf4789d88d4eefe3a16cb94390e4c07eede6da702277a6da61> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Nolan Amphora (storage jar): Seated Woman and Man with Staff; Draped Man with Staff"@en .
+
+<https://aa.perseus.org/id/name/dedaaba98ec3feccc982e5b2710ae7e725884115056cd6842bcc39092468a8bf> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Bell Krater (bowl for mixing wine and water): Torch Race"@en .
+
+<https://aa.perseus.org/id/name/e14b07bec2503aa0bff3d41f112504869fbe97c86ff354c7422de420b1e1596a> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior"@en .
+
+<https://aa.perseus.org/id/name/faa0a7b356fe69d41dd81e7f11a9d504618512e76f973a360fcb94536435f465> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Pelike (wine container): Striding Herakles"@en .
+
+<http://vocab.getty.edu/aat/300193015> rdfs:label "Vessels"@en,
+        "vessel"@en .
+
+<http://vocab.getty.edu/aat/300386130> rdfs:label "Greek"@en .
+

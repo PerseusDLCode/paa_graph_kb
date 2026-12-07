@@ -1,0 +1,107 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/0a728b4f03ef2433a0cd575b7e0c24cdb2f855488a8021eb47f39931795f00bf> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/4a2b3f0de606201931c3d9e8b013b6c14ed4f1b720e05da53126140397e74878>,
+        <https://aa.perseus.org/id/type/c725af4077ae4117224f382ecc12e1e724c7952c42cd50076c4b9a70f2022848> .
+
+<https://aa.perseus.org/id/thing/0cbf76a7e87fd48a79aca2eef75f581340c39ab063e589c74ddd5d4d8fdf4047> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/030fbff909781f8a9f5166f373178ef8668ff07357fe2888930235c4a9d4d44a>,
+        <https://aa.perseus.org/id/type/955b101855adc302a20ca14250e7c6f5b4708ca13ffba4cb41772e81d760c3be> .
+
+<https://aa.perseus.org/id/thing/2443cb55fa95ff43f7b4b68dba85dd3636dfe406b79e94ecca12b1dcd4a88350> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/a281fa1090a23f55330d87c6693667a18943a1e177ee3c57f193d57b4c731082>,
+        <https://aa.perseus.org/id/type/c725af4077ae4117224f382ecc12e1e724c7952c42cd50076c4b9a70f2022848> .
+
+<https://aa.perseus.org/id/thing/32a72e3107c857e147ce745ef6f7f6bee4b5f919f5d359967b002b52dc233520> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/12268e8d49cf11ea1248f289e327c918ffc90e981aef5c31b64ec51d56e390f0>,
+        <https://aa.perseus.org/id/type/955b101855adc302a20ca14250e7c6f5b4708ca13ffba4cb41772e81d760c3be> .
+
+<https://aa.perseus.org/id/thing/4aa2b25dc09c5d2f87675bce635b648936cd074e6f282d60dca3cdc35c4a8cef> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/000a5b1360d13aa1e5b96cfa998af140dca1688cf0cf3e971095d396ad9aa107>,
+        <https://aa.perseus.org/id/type/fafee63207ba9ba307e517eee8d73869e81dff8e61e858db3052b6728cb47190> .
+
+<https://aa.perseus.org/id/thing/51cdae2bc64614d627e2f1ee16d5c5502a58b91c82d5ef72f6c372233d1e5c3a> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0603e319682511dc7622cec3fe7f4c9f281aa53c5b8609b841670461ce0cee55>,
+        <https://aa.perseus.org/id/type/955b101855adc302a20ca14250e7c6f5b4708ca13ffba4cb41772e81d760c3be> .
+
+<https://aa.perseus.org/id/thing/5fd3e735ada1f1e5772a14b559c5d2c8f0c9627d718be950e6af0ff06335548a> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/c725af4077ae4117224f382ecc12e1e724c7952c42cd50076c4b9a70f2022848>,
+        <https://aa.perseus.org/id/type/f21d43b245a496d871e18d47f72bcb149f071ccfbbe31df81775eeafc90f6016> .
+
+<https://aa.perseus.org/id/thing/688d1a672e394fafe8fe5ad436b04392c581f116a376d778dc485d26369055d5> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/c725af4077ae4117224f382ecc12e1e724c7952c42cd50076c4b9a70f2022848>,
+        <https://aa.perseus.org/id/type/f8b29082f992fc090fcc35ce1e441dfdc1934cf605ea2dc18e20e8c8859c9c25> .
+
+<https://aa.perseus.org/id/thing/6957db8138cefbe00bd40cfc5c310fad3bd709d15c62163ccdb11dfae331c1d6> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/67a6f10ae4f85a521a77cb652324f2d4b74233171ba4fad3277c3fb0c65e0e5c>,
+        <https://aa.perseus.org/id/type/fb10b6dc3447b4be4fcc60fec941818d18c59bedd42334cd9cf204bb1f4a4098> .
+
+<https://aa.perseus.org/id/thing/b67c3d17170eae758d38972288e04e77d7e38f9ec337762d8ab8dcd7afda4020> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/4a2b3f0de606201931c3d9e8b013b6c14ed4f1b720e05da53126140397e74878>,
+        <https://aa.perseus.org/id/type/955b101855adc302a20ca14250e7c6f5b4708ca13ffba4cb41772e81d760c3be> .
+
+<https://aa.perseus.org/id/thing/dc8b23f04ea010d4c2eb2b5ee20abfddaccdfdd6336434018449d548efc16f17> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/74d9fc6bae7b7292011635d16d8aca2ef6eab761d6352d236e84368c694e812e>,
+        <https://aa.perseus.org/id/type/955b101855adc302a20ca14250e7c6f5b4708ca13ffba4cb41772e81d760c3be> .
+
+<https://aa.perseus.org/id/thing/e7428f89866d780d8707406d7577e3c31d18f1220cf95b995cc3c8a11151757b> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/955b101855adc302a20ca14250e7c6f5b4708ca13ffba4cb41772e81d760c3be>,
+        <https://aa.perseus.org/id/type/fb10b6dc3447b4be4fcc60fec941818d18c59bedd42334cd9cf204bb1f4a4098> .
+
+<https://aa.perseus.org/id/type/000a5b1360d13aa1e5b96cfa998af140dca1688cf0cf3e971095d396ad9aa107> a crm:E55_Type ;
+    rdfs:label "Chalcidian Black Figure"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300010662> .
+
+<https://aa.perseus.org/id/type/030fbff909781f8a9f5166f373178ef8668ff07357fe2888930235c4a9d4d44a> a crm:E55_Type ;
+    rdfs:label "Alabastron"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/0603e319682511dc7622cec3fe7f4c9f281aa53c5b8609b841670461ce0cee55> a crm:E55_Type ;
+    rdfs:label "Hydria-kalpis"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/12268e8d49cf11ea1248f289e327c918ffc90e981aef5c31b64ec51d56e390f0> a crm:E55_Type ;
+    rdfs:label "Panathenaic amphora"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/67a6f10ae4f85a521a77cb652324f2d4b74233171ba4fad3277c3fb0c65e0e5c> a crm:E55_Type ;
+    rdfs:label "Attic Red Figure, White Ground"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300010662> .
+
+<https://aa.perseus.org/id/type/74d9fc6bae7b7292011635d16d8aca2ef6eab761d6352d236e84368c694e812e> a crm:E55_Type ;
+    rdfs:label "Oinochoe"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/a281fa1090a23f55330d87c6693667a18943a1e177ee3c57f193d57b4c731082> a crm:E55_Type ;
+    rdfs:label "Lip cup"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/f21d43b245a496d871e18d47f72bcb149f071ccfbbe31df81775eeafc90f6016> a crm:E55_Type ;
+    rdfs:label "Amphora"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/f8b29082f992fc090fcc35ce1e441dfdc1934cf605ea2dc18e20e8c8859c9c25> a crm:E55_Type ;
+    rdfs:label "Hydria"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/fafee63207ba9ba307e517eee8d73869e81dff8e61e858db3052b6728cb47190> a crm:E55_Type ;
+    rdfs:label "Eye cup"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/4a2b3f0de606201931c3d9e8b013b6c14ed4f1b720e05da53126140397e74878> a crm:E55_Type ;
+    rdfs:label "Kylix"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/fb10b6dc3447b4be4fcc60fec941818d18c59bedd42334cd9cf204bb1f4a4098> a crm:E55_Type ;
+    rdfs:label "Lekythos"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300266639> .
+
+<https://aa.perseus.org/id/type/c725af4077ae4117224f382ecc12e1e724c7952c42cd50076c4b9a70f2022848> a crm:E55_Type ;
+    rdfs:label "Attic Black Figure"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300010662> .
+
+<https://aa.perseus.org/id/type/955b101855adc302a20ca14250e7c6f5b4708ca13ffba4cb41772e81d760c3be> a crm:E55_Type ;
+    rdfs:label "Attic Red Figure"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300010662> .
+

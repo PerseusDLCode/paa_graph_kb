@@ -1,0 +1,2269 @@
+@prefix stg: <https://aa.perseus.org/staging#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://aa.perseus.org/staging/o/ham:287350> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1972 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/287350> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#646464",
+        "#7d4b32",
+        "#7d7d7d",
+        "#96644b",
+        "#969696",
+        "#af6432",
+        "#afafaf",
+        "#c87d4b" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Frederick M. Watkins" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -485 ;
+    stg:dated "c. 480 BCE" ;
+    stg:dateend -475 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description "A bearded Dionysos stands facing right, wearing a long chiton, whose fine creases are done in diluted gloss, and mantle. He holds a staff with an ivy sprig in his left hand and a kantharos (two-handled drinking cup) drawn in silhouette in his right. He wears a wreath and stands barefoot." ;
+    stg:dimensions "Overall: 34 x 11.4 cm (13 3/8 x 4 1/2 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/287350/#191919>,
+        <https://aa.perseus.org/staging/color/287350/#323232>,
+        <https://aa.perseus.org/staging/color/287350/#646464>,
+        <https://aa.perseus.org/staging/color/287350/#7d4b32>,
+        <https://aa.perseus.org/staging/color/287350/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/287350/#96644b>,
+        <https://aa.perseus.org/staging/color/287350/#969696>,
+        <https://aa.perseus.org/staging/color/287350/#af6432>,
+        <https://aa.perseus.org/staging/color/287350/#afafaf>,
+        <https://aa.perseus.org/staging/color/287350/#c87d4b> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/287350/24907>,
+        <https://aa.perseus.org/staging/image/287350/455469>,
+        <https://aa.perseus.org/staging/image/287350/455470>,
+        <https://aa.perseus.org/staging/image/287350/455471>,
+        <https://aa.perseus.org/staging/image/287350/455472>,
+        <https://aa.perseus.org/staging/image/287350/6276> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/27645> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/287350> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 287350 ;
+    stg:objectnumber "1972.44" ;
+    stg:periodId 906 ;
+    stg:periodLabel "Classical period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:758746> ;
+    stg:provenance "Philipp Lederer, Lugano, Switzerland. [Charles Lucien Morley, St. Moritz, Switzerland and New York (by 1942)], sold; to Frederick M. Watkins, New Haven, CT, (1942-1972), bequest; to the Fogg Art Museum, Harvard University, 1972." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #202016" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Lekythos (oil flask): Dionysos Holding a Kantharos"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:287365> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1972 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/287365> ;
+    stg:century "6th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#000000",
+        "#191919",
+        "#323232",
+        "#4b3219",
+        "#4b4b4b",
+        "#646464",
+        "#7d4b32",
+        "#7d7d7d",
+        "#af6432",
+        "#c87d4b" ;
+    stg:commentary """The subject of Herakles and Geryon was particularly popular among Group E, a workshop of painters associated with, but earlier than, the famous painter Exekias. There are at least 14 surviving examples of this subject on Group E vases. This vase is unique among their output, and in Attic vase-painting generally, in its depiction of Eurytion on his hands and knees rather than on his back or side (but cf. a similar pose on a Chalkidian neck amphora Paris, Cabinet des Médailles 202, BAPD 909851). On Geryon and Group E, see:
+
+P. Clement, “Geryon and others in Los Angeles” Hesperia 24 (1955): 1-12, pl. 1-5.
+Philip Brize, Die Geryoneis des Stesichoros und die frühe grieschische Kunst, Konrad Triltsch (Wurzburg, 1980), 44-45.
+
+The myth of Herakles and Geryon was famously told by the poet Stesichoros in the Geryoneis, a long lyric poem now only preserved in fragments, dating to the first half of the sixth century B.C. Some scholars have seen that poem as influential upon the depiction of the myth in archaic Greek art. See:
+
+M. Robinson “Geryoneis: Stesichoros and the Vase-Painters” Classical Quarterly 19 (1969): 201-21.
+Philip Brize, Die Geryoneis des Stesichoros und die frühe grieschische Kunst, Konrad Triltsch (Wurzburg, 1980).""" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Frederick M. Watkins" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -540 ;
+    stg:dated "540 BCE-530 BCE" ;
+    stg:dateend -530 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """On one side: Herakles fighting Geryon. For one of his labors, Herakles was required to travel to Erytheia, an island in the far west, to take the cattle of Geryon, a triple-bodied monster. 
+
+Herakles stands at the left of the scene, with a red beard, and wearing his characteristic lionskin over a short red tunic (chiton). He wears the head of the lion over his own, with its front legs tied over his chest, pulled in by a belt at his waist. The lionskin is decorated with incised double lines to represent the fur. In his right hand he holds a sword; his left hand is obscured by Geryon’s shields. 
+
+At Herakles’ feet and behind his left leg there is a man crouching down on his hands and knees. This is Eurytion, Geryon’s henchman, who seems to have already been dispatched by Herakles. He wears a red tunic under another garment which is tied with a red belt, and a wool cap of a kind which characterises him as a peasant. 
+
+Opposite Herakles is Geryon, depicted as three overlapping warriors. Each wears greaves, a helmet, and a cuirass, and carries a shield with its outer band in red; two of the helmets overlap with the decorative frieze above, and may have been originally painted in red. The three figures stand in with their left legs forward in unison; the closest and farthest wear red greaves while the middle has black greaves, which helps visually differentiate these three pairs of legs with identical poses. 
+
+The warrior closest to the viewer turns back, facing towards the right, revealing the interior of his shield, and holding a rock in his hand, rather than a true weapon, indicating his monstrous nature. The middle warrior faces Herakles to the left, and seems to hold a spear up pointing at the hero’s face. His shield once had a device of the front half of a horse painted in added white but this is now barely visible. Only the top of the far warrior’s helmet is visible behind the other figures; his shield can be seen behind the middle warrior’s shield, and he perhaps holds the spear of which a small part can be seen between the shields and the figure of Eurytion. 
+
+At the bottom right of the scene, between the monster’s legs, is his two-headed dog Orthros, whose nearest head wears a collar and has its neck painted in added red. Mythologically, this dog is the offspring of Typhon and Echidna, and therefore is the brother of the three-headed dog Cerberus who guarded the underworld.
+
+On the other side: A nude warrior arming himself, watched by four figures. The warrior stands at the center, facing to the right, with red hair. He lifts up his left leg and holds a greave in front of it with both hands, about to put it on. On the ground below his left leg there is a crested helmet, with its added color worn off. 
+
+To his left stand two male figures facing towards him; the leftmost is red-haired and bearded and wears a cloak around his lower half, with his chest exposed. The other figure is also red-haired and wears a cloak draped over his a long tunic. 
+
+To the right of the warrior stands a woman, facing him and gesturing to him with her right hand. She wears a long belted dress (peplos) with incised decoration; the added color is lost. Her features are poorly preserved because her skin would have been painted with added white, which is lost. Behind her stands a bearded, red-haired nude male figure. The figures standing around the warrior may represent members of his family, farewelling him as he leaves for battle.
+
+Each figural scene is in a reserved panel bordered on top by a frieze of lotus and palmettes. There is a band of rays at the base of the body.""" ;
+    stg:dimensions "43.2 cm h x 28.2 cm diam (17 x 11 1/8 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/287365/#000000>,
+        <https://aa.perseus.org/staging/color/287365/#191919>,
+        <https://aa.perseus.org/staging/color/287365/#323232>,
+        <https://aa.perseus.org/staging/color/287365/#4b3219>,
+        <https://aa.perseus.org/staging/color/287365/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/287365/#646464>,
+        <https://aa.perseus.org/staging/color/287365/#7d4b32>,
+        <https://aa.perseus.org/staging/color/287365/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/287365/#af6432>,
+        <https://aa.perseus.org/staging/color/287365/#c87d4b> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/287365/455811>,
+        <https://aa.perseus.org/staging/image/287365/455812>,
+        <https://aa.perseus.org/staging/image/287365/455813>,
+        <https://aa.perseus.org/staging/image/287365/455814> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/35091> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/287365> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 287365 ;
+    stg:objectnumber "1972.42" ;
+    stg:periodId 928 ;
+    stg:periodLabel "Archaic period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:758759> ;
+    stg:provenance """Jacob Hirsch; Sale, Paris, Hotel Drouot, June 30-July 2, 1921; Frederick M. Watkins; Bequest to the Fogg Art Museum, Harvard University, 1972.
+
+Additionally, a handwritten note in the 1973 catalogue written by David Mitten quotes a March 5, 1973 letter from Dietrich von Bothmer: "brought back by Hirsch at the Hotel Drouot Sale of 1921 and later sold to Watkins."
+
+[Andreya Mihaloew 4/28/2008]""" ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #301042" ;
+    stg:style "Black-figure" ;
+    stg:technique "Black-figure"@en ;
+    stg:title "Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:287377> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1972 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/287377> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#000000",
+        "#190000",
+        "#191919",
+        "#4b3219",
+        "#646464",
+        "#7d4b32",
+        "#7d7d7d",
+        "#af6432",
+        "#c87d4b" ;
+    stg:commentary "The vessel represents a scene of courtship or exchange. Courtship scenes appear frequently on red-figure vases of the early fifth century BCE where men are depicted offering gifts to women (e.g. fruits, ribbons, and wreaths). Here, the woman's femininity is emphasized by the wool basket, which was a tool associated with the female task of wool working." ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Frederick M. Watkins" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -480 ;
+    stg:dated "c. 480-470 BCE" ;
+    stg:dateend -470 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """This Nolan-type amphora is decorated with the simple composition and limited ornamentation characteristic of this vessel shape (1). On side A, a woman sits in a high backed chair holding a wreath in her arms. At her feet is a kalathos, or wool basket, holding unspun wool. Opposite the woman stands a bearded man in profile. He wears a himation and wreath and leans on his knotty walking staff. With his right arm toward the woman. Between the two figures are two inscription in added red, the second partially obscured by a minor abbrasion: KALE ("beautiful girl") and KA[LOS] ("beautiful boy").
+
+On side B, a bearded man stands in profile to the left. He wears a himation and holds a walking stick.
+
+Decoration and ornament is limited. The figures on both sides stand on a continuous ground line of addorsed, slanted palmettes and a single palmette is located beneath each handle.
+
+1. The Nolan type amphora was favored by the Providence Painter, see Beazley, Attice Red-Figure Vases, (2nd edition), 635-646, 1163.""" ;
+    stg:dimensions "31.8 x 17.9 cm (12 1/2 x 7 1/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/287377/#000000>,
+        <https://aa.perseus.org/staging/color/287377/#190000>,
+        <https://aa.perseus.org/staging/color/287377/#191919>,
+        <https://aa.perseus.org/staging/color/287377/#4b3219>,
+        <https://aa.perseus.org/staging/color/287377/#646464>,
+        <https://aa.perseus.org/staging/color/287377/#7d4b32>,
+        <https://aa.perseus.org/staging/color/287377/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/287377/#af6432>,
+        <https://aa.perseus.org/staging/color/287377/#c87d4b> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/287377/24908>,
+        <https://aa.perseus.org/staging/image/287377/24909>,
+        <https://aa.perseus.org/staging/image/287377/41536>,
+        <https://aa.perseus.org/staging/image/287377/455815>,
+        <https://aa.perseus.org/staging/image/287377/455816>,
+        <https://aa.perseus.org/staging/image/287377/455817>,
+        <https://aa.perseus.org/staging/image/287377/455818>,
+        <https://aa.perseus.org/staging/image/287377/457444>,
+        <https://aa.perseus.org/staging/image/287377/457445>,
+        <https://aa.perseus.org/staging/image/287377/6277>,
+        <https://aa.perseus.org/staging/image/287377/6657> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/29005> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/287377> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 287377 ;
+    stg:objectnumber "1972.45" ;
+    stg:periodId 906 ;
+    stg:periodLabel "Classical period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:758763> ;
+    stg:provenance """Jacob Hirsch to Frederick M. Watkins, 1950; bequest to the Fogg Art Museum, Harvard University, 1972.
+
+A handwritten note in the 1973 catalogue written by David Mitten quotes a March 5, 1973 letter from Dietrich von Bothmer: "Sold in New York in April 1949, at the Coleman Galleries, at auction. Bought by Ephron (together with ABV 384.19, and a third one). Sold by Ephron to Kontsalakis who resold it the same day to Hirsch.\"""" ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #207394" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Nolan Amphora (storage jar): Seated Woman and Man with Staff; Draped Man with Staff"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:288090> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1960 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288090> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#644b32",
+        "#96644b",
+        "#969696",
+        "#afafaf",
+        "#c87d4b",
+        "#c8c8c8",
+        "#e19664" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of David M. Robinson" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -430 ;
+    stg:dated "c. 430-420 BCE" ;
+    stg:dateend -420 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Side A: Torch race: two runners with torches, altar, olive tree, prize hydria (water jar).
+Side B: Three youths, one with strigil, another with staff.
+Under rim: olive wreath; ground line: meander pattern; tongue pattern at handle attachments.
+Recomposed from fragments, with some inpainting.""" ;
+    stg:dimensions "36.1 cm h x 39.6 cm diam. (14 3/16 x 15 9/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/288090/#191919>,
+        <https://aa.perseus.org/staging/color/288090/#323232>,
+        <https://aa.perseus.org/staging/color/288090/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/288090/#644b32>,
+        <https://aa.perseus.org/staging/color/288090/#96644b>,
+        <https://aa.perseus.org/staging/color/288090/#969696>,
+        <https://aa.perseus.org/staging/color/288090/#afafaf>,
+        <https://aa.perseus.org/staging/color/288090/#c87d4b>,
+        <https://aa.perseus.org/staging/color/288090/#c8c8c8>,
+        <https://aa.perseus.org/staging/color/288090/#e19664> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/288090/133912>,
+        <https://aa.perseus.org/staging/image/288090/22050>,
+        <https://aa.perseus.org/staging/image/288090/22429>,
+        <https://aa.perseus.org/staging/image/288090/428909>,
+        <https://aa.perseus.org/staging/image/288090/428910> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/21551> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288090> ;
+    stg:labeltext "Ancient Greek athletic games took place in a religious context. On this mixing bowl for wine and water, competitors in a torch race run toward an altar with a man in priestly robes and the metal water jar (hydria) awarded to the victor. Reflecting actual practice, the youthful runners are shown nude (“gymnastics” comes from Greek gymnos, “naked”). Their bulky bodies and tiny genitalia express physical aptitude and sexual modesty. The olive tree at right suggests that the race honored the goddess Athena and was an Athenian event. The vessel was exported to Gela, a Greek city in Sicily (Italy)." ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 288090 ;
+    stg:objectnumber "1960.344" ;
+    stg:periodId 416 ;
+    stg:periodLabel "Classical period, High"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:DDC251778_dynmc> ;
+    stg:provenance "Jacob Hirsch, Geneva and Lucerne, (by 1937), sold; to David M. Robinson, Baltimore, MD, (by 1937-1958), bequest; to Fogg Art Museum, 1960." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #213533" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Bell Krater (bowl for mixing wine and water): Torch Race"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:288110> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Purchase" ;
+    stg:accessionyear 1933 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288110> ;
+    stg:century "6th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#646464",
+        "#7d4b32",
+        "#7d7d7d",
+        "#96644b",
+        "#969696",
+        "#afafaf",
+        "#c8c8c8" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, William M. Prichard Fund" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -510 ;
+    stg:dated "510-500 BCE" ;
+    stg:dateend -500 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:dimensions "actual: 38 x 25 cm (14 15/16 x 9 13/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/288110/#191919>,
+        <https://aa.perseus.org/staging/color/288110/#323232>,
+        <https://aa.perseus.org/staging/color/288110/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/288110/#646464>,
+        <https://aa.perseus.org/staging/color/288110/#7d4b32>,
+        <https://aa.perseus.org/staging/color/288110/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/288110/#96644b>,
+        <https://aa.perseus.org/staging/color/288110/#969696>,
+        <https://aa.perseus.org/staging/color/288110/#afafaf>,
+        <https://aa.perseus.org/staging/color/288110/#c8c8c8> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/288110/131587>,
+        <https://aa.perseus.org/staging/image/288110/17450>,
+        <https://aa.perseus.org/staging/image/288110/18987>,
+        <https://aa.perseus.org/staging/image/288110/428949>,
+        <https://aa.perseus.org/staging/image/288110/428950>,
+        <https://aa.perseus.org/staging/image/288110/428951>,
+        <https://aa.perseus.org/staging/image/288110/428952>,
+        <https://aa.perseus.org/staging/image/288110/428953>,
+        <https://aa.perseus.org/staging/image/288110/53164>,
+        <https://aa.perseus.org/staging/image/288110/53167> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/20051> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288110> ;
+    stg:labeltext "Chariot racing was the sport of kings, tyrants, and aristocrats. Breeding and training horses required considerable wealth, and victory in a race carried significant prestige. Chariot races are a suitable motif for friezes. The painter of this amphora made effective use of the available space to convey the event’s dynamics: four overlapping four-horse chariots speed around the vessel’s body, a charioteer ducks under a handle, and turning posts fly by. As often on black-figure vases, it is difficult to determine whether the race is mythological or drawn from real life, perhaps depicting the Olympic games, founded in 776 BCE." ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 288110 ;
+    stg:objectnumber "1933.54" ;
+    stg:periodId 928 ;
+    stg:periodLabel "Archaic period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:DDC251820_dynmc> ;
+    stg:provenance "Charles Elliot Norton, Cambridge MA, (by 1908), by descent; to his children (1908-1933), sold; to the Fogg Art Museum." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #302177" ;
+    stg:style "Black-figure" ;
+    stg:technique "Black-figure"@en ;
+    stg:title "Amphora (storage jar): Chariot Race"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:288118> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Gift" ;
+    stg:accessionyear 1927 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288118> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#646464",
+        "#7d7d7d",
+        "#964b32",
+        "#96644b",
+        "#969696",
+        "#afafaf",
+        "#c8c8c8" ;
+    stg:commentary """It is an open question whether the sea god depicted should be understood as Nereus, the “Old Man of the Sea”, or Triton, Poseidon’s messenger. In Athenian vase-painting, the iconography of these two figures regularly overlaps and it can be difficult to distinguish them. Broadly speaking, Triton is younger, and characterised by a more wild, animalistic nature by comparison with the old man Nereus who is more civilized, and is often even depicted in an entirely human form. 
+
+The most important story involving Nereus was an encounter with Herakles, who was supposed to have wrestled him in order to make him reveal the location of the garden of the Hesperides. This is the account given in literary versions of the myth, but depictions of the struggle in vase-painting often substitute Triton for Nereus. 
+
+A number of early vases (c. 590-570 B.C.E.) depict Heracles struggling with a fish-tailed Nereus, but by 560 B.C.E. painters begin to depict the subject in two distinct ways, with Heracles fighting either an anthropomorphic Nereus, or, much more commonly, a fish-tailed god who must usually be understood as Triton, and is explicitly identified as such by inscriptions on a handful of slightly later vases (London B223, BAPD 320266; Berlin F1906, BAPD 306469; Cambridge G54, BAPD 12709). 
+
+Particularly important is London B223 (BAPD 320266) which includes the figure of Nereus watching the fight between Triton and Herakles, with all the figures identified by inscriptions, confirming that the two sea-gods were conceived of as different deities (Paris F298, BAPD 302299 also includes Nereus as a spectator to the fight, identified by an inscription). Nonetheless, the iconography of both figures overlaps substantially, and it is often impossible to say for sure whether a given fish-tailed god is Nereus or Triton. The question of exactly why Triton supplanted Nereus as Herakles’ opponent is difficult to answer and has been attributed by different scholars to historical and political events, to art historical development, and to literary influence. 
+
+The figure on this vase has often been identified as Triton because of his half-man, half-fish nature, corresponding to the figure that is depicted fighting Herakles in vases of this period. However, comparison with other depictions of Nereus by the same painter suggest that he is probably better thought of as Nereus.
+
+There is a particularly close resemblance to a figure who is undeniably Nereus on another vase by the Berlin Painter, the stamnos Munich 8738 (BAPD 201980). The stamnos also features a Nereid, with an almost identical pose to the Nereid on the Harvard vase, running towards him, supporting the notion that the Harvard vase depicts the same sea-god. One important difference, however, is that the Nereus on Munich vessel is depicted with lighter hair painted in dilute slip, suggestive of his old age, while the Harvard figure has his hair rendered in black and there are no obvious indications of his age.
+
+Another Berlin Painter vase, the hydria London E162 (BAPD 202006), depicts the fight between Herakles and Nereus, and although Nereus is in human form, he, like the figure on the Harvard vase, wears a long cloak and holds both a scepter and a dolphin. 
+
+The way that the figure’s cloak masks the transition from human to animal also resembles the Berlin Painter’s depictions of another ‘civilized’ hybrid creature, the centaur Chiron who, unlike the other wild and savage centaurs, was tutor to a number of heroes (Paris G186, BAPD 201959; Munich 8738, BAPD 201980), another point in favour of its identification with the relatively ‘civilized’ Nereus rather than Triton.
+
+See further: 
+
+Judith M. Barringer, Divine Escorts: Nereids in Archaic and Classical Greek Art, University of Michigan Press (Ann Arbor, 1995), pp. 156-62.
+John Boardman, “Herakles, Peisistratos and Eleusis” Journal of Hellenic Studies 95 (1975): pp. 1-12.
+Philip Brize, Die Geryoneis des Stesichoros und die frühe grieschische Kunst, Konrad Triltsch (Wurzburg, 1980), pp. 66-103.
+F. Brommer “Herakles und Nereus” in Image et céramique grecque: Actes du Colloque de Rouen, 25-26 novembre 1982, ed. F. Lissarague and F. Thelamon, (Rouen, 1983), pp. 103-9. 
+Ruth Glynn, “Herakles, Nereus and Triton: A Study of Iconography in Sixth Century Athens” American Journal of Archaeology 85.2 (1981): pp. 121–132.
+J. M. Padgett, The Centaur's Smile: The Human Animal in Early Greek Art, Yale University Press (New Haven, 2003), pp. 346-348.
+Katherine Shephard, “The Fish-Tailed Monster in Greek and Etruscan Art” (1940), Bryn Mawr College, pp. 36-48.""" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Gift of Edward P. Warren, Esq." ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -495 ;
+    stg:dated "c. 490 BCE" ;
+    stg:dateend -485 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """On one side: a half-anthropomorphic, half-fish sea-god, Nereus, or perhaps Triton. He faces to the right and carries a scepter in his right hand with his little finger extended, and a dolphin in his left, which he holds by the tail. He has long curly hair tied into a bun and a beard. He wears a wreath in added red on his head, and a cloak (himation) decorated with triple dot motifs over a long-sleeved tunic (chiton). Instead of legs, he has a huge fish tail, which rises out of the bottom of his cloak (which conceals the junction between man and fish) and curves around before it ends in a stylised crescent-shaped tail fin, more like a dolphin’s tail than a fish’s. The tail is slightly tinted with dilute glaze and is decorated with single dots in a grid-like arrangement, with a reserved stripe marked out along its length. There are two pairs of fins coming out of the tail.
+
+On the other side: presumably a Nereid. The Nereids were the sea-nymph daughters of Nereus, the most famous of whom is Thetis, the mother of Achilles. She walks to the left with a wide step, her arms extended in front of her. Her right hand is higher up and seems to point toward the left. She wears a long-sleeved tunic (chiton). This woman is not specifically identified by an inscription or by any iconographical detail, but we can be reasonably sure from the context – alongside the sea god – that she is a Nereid. 
+
+Strips of meander pattern act as ground line for the two figures, and are the only ornamental decoration. A small trident/psi has also been carved into the foot, apparently in modern times; the same mark is found on the foot of 1927.148, another amphora donated by Edward Perry Warren.""" ;
+    stg:dimensions "30.8 cm h x 18 cm diam. (12 1/8 x 7 1/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/288118/#191919>,
+        <https://aa.perseus.org/staging/color/288118/#323232>,
+        <https://aa.perseus.org/staging/color/288118/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/288118/#646464>,
+        <https://aa.perseus.org/staging/color/288118/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/288118/#964b32>,
+        <https://aa.perseus.org/staging/color/288118/#96644b>,
+        <https://aa.perseus.org/staging/color/288118/#969696>,
+        <https://aa.perseus.org/staging/color/288118/#afafaf>,
+        <https://aa.perseus.org/staging/color/288118/#c8c8c8> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/288118/20660>,
+        <https://aa.perseus.org/staging/image/288118/20661>,
+        <https://aa.perseus.org/staging/image/288118/29724>,
+        <https://aa.perseus.org/staging/image/288118/29725>,
+        <https://aa.perseus.org/staging/image/288118/428823>,
+        <https://aa.perseus.org/staging/image/288118/428824> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/27645> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288118> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 288118 ;
+    stg:objectnumber "1927.150" ;
+    stg:periodId 928 ;
+    stg:periodLabel "Archaic period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:DDC251369_dynmc> ;
+    stg:provenance "Edward Perry Warren, Esq., London, (by 1927-1928), gift; to Fogg Art Museum, 1927." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #201859" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Neck Amphora (storage jar): Nereus (or Triton) with Scepter and Dolphin; Woman Running"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:288394> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1960 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288394> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#646464",
+        "#7d4b32",
+        "#96644b",
+        "#967d7d",
+        "#969696",
+        "#afafaf",
+        "#c87d4b",
+        "#e19664" ;
+    stg:commentary """This vase was found in April 1893 in Ruvo di Puglia, in Apulia in Southern Italy, inside a stone sarcophagus with the bones of a woman, by Mauro Pansini, a mason who was digging foundations for a cellar. The burial contained over thirty other vases, most of which are now held at the Museum of the University of Reading in England, although this is undoubtedly the most impressive. A number of metal objects were also associated with the tomb, at least some of which are now in the Provincial Archaeological Museum of Bari. See further:
+Jatta, G., "Ruvo di Puglia - Di una tomba con supellettile funebre di vasi dipinti, scoperta presso l'abitato" Notizie degli Scavi Antichita, 1893: pp. 242-52
+Montanaro, Andrea C., Ruvo di Puglia e il suo territorio, le necropolis: I corredi funerari tra la documentazione del xix secolo e gli scavi moderni, Bretschneider (Rome, 2007), pp. 212ff.
+
+The mythological scene depicted on this vase is closely paralleled in a roughly contemporary poem by the lyric poet Bacchylides (poem 17, especially lines 96-116). Bacchylides provides the wider context of Theseus’ visit to Poseidon, which comes about after king Minos of Crete – whose labyrinth held the Minotaur that Theseus famously slew – challenges Theseus to prove his divine parentage by diving into the ocean to retrieve a golden ring, and specifically reports that when Theseus came to Poseidon and his wife Amphitrite, she gave him a cloak and a wreath, just like as we see on this vase. It is possible that the round object that Theseus holds is supposed to be a box holding Minos’ ring, although this is apparently the only time that the vase painters ever attempted to represent this detail of the myth. 
+
+Scholars have sometimes seen Bacchylides’ poem as influential on the depiction of this myth on this and similar vases, although it is not clear whether this vase or Bacchylides’ poem is earlier in date. At the very least  these cultural products are reflective of a general interest in this myth in the period. In any case, in light of the exposition of the myth by Bacchylides, we can understand this scene as a depiction of the moment when Theseus proved his divine heritage, enacted in the twin gestures of his handshake with Poseidon and Amphitrite holding the wreath over his head. 
+
+Another reflection of Athenian interest in this myth is a mural by the painter Micon, which no longer exists, but which was described by the 2nd century C.E. travel writer Pausanias (1.17.3). This was located on the wall of the Theseion, a shrine to Theseus in Athens, which was likely renovated after Athens was sacked by the Persians in 479 B.C.E., and probably depicted a scene very similar to this one. Micon’s painting has also been thought of as a potential influence on the depiction of this and similar scenes on vases, although Barron has dismissed the possibility in his study of the murals of the Theseion, because of the different visual approach to the depiction of myth in the medium of wall painting.
+
+This scene has clear political implications, in its depiction of an alliance between Theseus, the patron hero of Athens, and the god Poseidon. This vase also dates to soon after the end of the Persian Wars, a time in which the Athenians were establishing themselves as the leader of the Delian League of Greek cities, an arrangement which would soon develop into a de facto Athenian Empire. This divinising depiction of Theseus can be seen as part of a general Athenian tendency to elevate their most prominent local hero as they asserted their influence over the Greek world. 
+
+The myth and corresponding scene type have some important similarities to Herakles’ introduction to Olympus and recognition as the son of Zeus, and is probably influenced by it. Herakles frequently acted as a model for the Athenians' enhancement of Theseus’ mythology, and compositional similarities between scenes depicting the two heroes in similar mythical contexts are unsurprising. In this case, see, for example, the strikingly similar overall composition used for Herakles meeting Zeus on a stamnos attributed to the Providence Painter (St. Petersburg B1559, BAPD 207407).
+
+Most versions of this myth have simpler compositions with fewer figures, focussing on the central two (Theseus and Amphitrite: New York 53.11.4, BAPD 204406; Theseus and Poseidon: Yale 1913.143, BAPD 205603) or three characters (Copenhagen 2695, BAPD 203810; Paris, Cabinet des Medailles 418 BAPD 202956). It is more typical for Poseidon to be seated, rather than standing. There are also some examples of compositionally similar scenes depicting either Theseus meeting with his other mortal father Aegeus on his arrival at Athens, or farewelling his maternal grandfather Pittheus as he departs from Troizen (Paris G195, BAPD 204072; London E264, BAPD 206694; private collection, BAPD 9028595).""" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of David M. Robinson" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -480 ;
+    stg:dated "480-470 BCE" ;
+    stg:dateend -470 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """On one side: the Athenian hero Theseus visits his divine father Poseidon. Theseus’s mother was Aethra, and ancient sources sometimes consider him to be the son of her husband, Aegeus, but sometimes also make him the son of Poseidon.
+
+Poseidon stands at the center of the scene facing towards the right, identifiable by the trident he holds in his left hand, which is so tall that it overlaps the frieze above the scene. He wears a fillet on his head and a cloak (himation) over a long dotted tunic with drapery painted in dilute glaze. He is bearded with long hair. With his right hand he grasps Theseus’s right hand in greeting. 
+
+Theseus stands facing towards the left, towards Poseidon. He wears a short tunic (chitoniskos) and a fringed shawl over his arms, and a wreath on his head. His legs are exposed with the musculature painted with dilute glaze. He carries a sword in its scabbard, and in his left hand he holds a small round object. He is clean-shaven with short hair tied into a bun and wears a wreath on his head. 
+
+Behind Theseus is a female figure, at the right of the scene, who can be identified as Amphitrite, the wife of Poseidon. She faces to the left, towards Theseus and Poseidon. She wears a cloak (himation) over a long tunic (chiton), a fillet in her hair, and round dangling earrings. Her right hand is raised and holds up a wreath to crown Theseus, which was painted in added red but is now barely visible.
+
+Behind Poseidon, on the left side of the scene, are two more figures who can be identified as the sea god Nereus and one of his daughters, the Nereids. Between the pair there is a doric column, which indicates that this scene is taking place indoors, presumably in Poseidon’s palace.
+
+The Nereid stands at the far left, facing towards the right. She holds a black wine jug (oinochoe) in her right hand and a libation bowl (phiale) in her left, which is held at an angle to pour a libation. She wears a long, decorated dress (peplos) and cloak (himation), a hat and fillet in her hair, and black, dangling earrings. 
+
+Between the Nereid and Poseidon is Nereus, who stands facing the right, towards Poseidon, but with his head turned back towards the Nereid. He wears a tunic (chiton) and a bordered cloak (himation) and leans on a tall staff with his left hand. His hair and beard are cropped short, and rendered in dilute glaze.
+
+On the other side: a musician plays a kithara (lyre) among a group of other men. At the left of the scene a young, beardless man wearing a cloak (himation) stands facing towards the right, with his right hand raised towards a bearded man. 
+
+This man stands facing the right but looks back at the young man. He also wears a cloak (himation) which obscures his arms, and holds a staff in his right hand.
+
+In front of him stands another beardless youth who is playing the kithara (lyre). He wears a long garment with a black fringe and a fillet in his hair. His costume suggests that he may be playing the kithara in a competitive, festival context. He holds the large instrument, which intrudes on the frieze at the top of the scene, with his left hand, and his right hand is extended, holding a plectrum, which suggests that he has just plucked the strings. His mouth is slightly ajar, suggesting that he may be singing.
+
+In front of the musician, on the right edge of the scene, stands another youth wearing a cloak (himation). He holds a forked staff (rhabdos), which probably indicates he is either a judge or a trainer of the musician.
+
+A similar scene of musicians decorates another column krater by the Harrow Painter in a private collection and last put on the market by Sotheby’s New York in 1982 (BAPD 234).
+
+Both scenes are framed by friezes of ivy-vines on the sides, black tongues at the top, and a simple reserved orange ground-line. The side of the top rim is decorated with horizontal palmettes on the Theseus side of the vase, and ivy vines on the musician side. The top of the rim is decorated with lotus buds, with elaborate single palmettes on each side where the handles are attached. There is a ray pattern on the lower body.""" ;
+    stg:dimensions "Height with handles: 49 × Diam with handles:48.5 × Depth: 43 cm (19 5/16 × 19 1/8 × 16 15/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/288394/#191919>,
+        <https://aa.perseus.org/staging/color/288394/#323232>,
+        <https://aa.perseus.org/staging/color/288394/#646464>,
+        <https://aa.perseus.org/staging/color/288394/#7d4b32>,
+        <https://aa.perseus.org/staging/color/288394/#96644b>,
+        <https://aa.perseus.org/staging/color/288394/#967d7d>,
+        <https://aa.perseus.org/staging/color/288394/#969696>,
+        <https://aa.perseus.org/staging/color/288394/#afafaf>,
+        <https://aa.perseus.org/staging/color/288394/#c87d4b>,
+        <https://aa.perseus.org/staging/color/288394/#e19664> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/288394/39918>,
+        <https://aa.perseus.org/staging/image/288394/39920>,
+        <https://aa.perseus.org/staging/image/288394/428932>,
+        <https://aa.perseus.org/staging/image/288394/428933>,
+        <https://aa.perseus.org/staging/image/288394/551173>,
+        <https://aa.perseus.org/staging/image/288394/551174>,
+        <https://aa.perseus.org/staging/image/288394/551175>,
+        <https://aa.perseus.org/staging/image/288394/551176>,
+        <https://aa.perseus.org/staging/image/288394/551177>,
+        <https://aa.perseus.org/staging/image/288394/551178>,
+        <https://aa.perseus.org/staging/image/288394/551179>,
+        <https://aa.perseus.org/staging/image/288394/551180> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/20863> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288394> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 288394 ;
+    stg:objectnumber "1960.339" ;
+    stg:periodId 906 ;
+    stg:periodLabel "Classical period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:DDC251768_dynmc> ;
+    stg:provenance "Found at Ruvo di Puglia (April 1893). Princess di Tricase collection. Garrett Chatfield Pier collection (by 1936), sold; through American Art Association, Anderson Galleries, New York, March 6-7, 1936; to David M. Robinson, Baltimore, MD (1936-1960), bequest; to Fogg Art Museum, 1960." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #202875" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Column Krater (mixing bowl for wine and water): Theseus and Poseidon; Musician and Audience"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:289230> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Gift" ;
+    stg:accessionyear 1959 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/289230> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#000000",
+        "#000019",
+        "#191919",
+        "#4b3219",
+        "#7d4b32",
+        "#7d7d7d",
+        "#969696",
+        "#af6432",
+        "#c87d4b",
+        "#e19664" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Gift of Frederick M. Watkins" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -450 ;
+    stg:dated "c. 450 BCE-440 BCE" ;
+    stg:dateend -440 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Red-figure Nolan amphora, minor restorations.
+
+SIDE A: Demeter and Triptolemos. The goddess Demeter, left, wears a peplos, earrings, and a crown with a veil. With her right hand she proffers grain, which is added in red paint, to Triptolemos. She holds a scepter in her left hand. Triptolemos, right, wears a chlamys and a petasos. The hat hangs on the back of his neck by a cord added in red paint.
+
+SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. The presence of Plouton on this vase in connection with Demeter calls to mind Hades’ abduction of Persephone. Demeter’s meeting and encounter with Triptolemos occurred while she was searching for Persephone, which resulted in Triptolemos spreading the goddess’ gift of agriculture throughout the land. Plouton's cornucopia implicates his partial, indirect agency in the spread of agriculture in Greece.""" ;
+    stg:dimensions "actual: 36.5 x 16.7 cm (14 3/8 x 6 9/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/289230/#000000>,
+        <https://aa.perseus.org/staging/color/289230/#000019>,
+        <https://aa.perseus.org/staging/color/289230/#191919>,
+        <https://aa.perseus.org/staging/color/289230/#4b3219>,
+        <https://aa.perseus.org/staging/color/289230/#7d4b32>,
+        <https://aa.perseus.org/staging/color/289230/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/289230/#969696>,
+        <https://aa.perseus.org/staging/color/289230/#af6432>,
+        <https://aa.perseus.org/staging/color/289230/#c87d4b>,
+        <https://aa.perseus.org/staging/color/289230/#e19664> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/289230/16368>,
+        <https://aa.perseus.org/staging/image/289230/471221>,
+        <https://aa.perseus.org/staging/image/289230/471222>,
+        <https://aa.perseus.org/staging/image/289230/471223>,
+        <https://aa.perseus.org/staging/image/289230/471224> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/21577> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/289230> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 289230 ;
+    stg:objectnumber "1959.187" ;
+    stg:periodId 416 ;
+    stg:periodLabel "Classical period, High"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:763461> ;
+    stg:provenance "V. Simkhovitch; Charles L. Morley to Frederick M. Watkins; Gift to the Fogg Art Museum, Harvard University, 1959." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #213756" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Nolan Amphora (storage jar): Demeter and Triptolemos; Pluton"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:289257> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Transfer" ;
+    stg:accessionyear 1977 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/289257> ;
+    stg:century "6th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#646464",
+        "#7d4b32",
+        "#7d7d7d",
+        "#966432",
+        "#969696",
+        "#afafaf",
+        "#c87d4b" ;
+    stg:commentary "The vase is attributed to the Affector who is considered among the best of the black-figure mannerists. Characterized by attention to decorative detail, often in added red and white, the Affector's scenes are often crowded with figures." ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Transfer from the Department of the Classics, Harvard University, Bequest of Henry W. Haynes, 1912" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -540 ;
+    stg:dated "540-530 BCE" ;
+    stg:dateend -530 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Side A: Zeus and Hermes with Poseidon and attendants. Zeus is seated in a throne and holding a javelin. To the right is Hermes carrying a caduceus, and on the left stands Poseidon with his trident. A male figure stands to the far right (Dionysos?) wearing an animal pelt. Behind Poseidon on the left is a youth carrying a round garland in each hand. Great detail is given to Zeus's throne, the feet of which terminate in lion's paws. Underneath the seat is shown a sphinx and hare.
+
+Side B: Zeus and Poseidon with attendants. Zeus and Poseidon stand in the center facing one another. Zeus holds his javelin while Poseidon carries a trident and fish. Both gods are bearded and wear long garments. To the right of Poseidon stands a nude youth, facing right and behind Zeus is a second nude youth, holding a javelin. On the far left is a draped bearded man with a fish. 
+
+The figural panels are bordered on the top by a lotus chain. A pattern of rays decorate the vessel's base. Added red and white occur throughout to highlight details including the individuals' dress, hair, and muscular definition.""" ;
+    stg:dimensions "H. 38.5 x W. with handles 27.5 x Dia. 25.5 cm (15 3/16 x 10 13/16 x 10 1/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/289257/#191919>,
+        <https://aa.perseus.org/staging/color/289257/#323232>,
+        <https://aa.perseus.org/staging/color/289257/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/289257/#646464>,
+        <https://aa.perseus.org/staging/color/289257/#7d4b32>,
+        <https://aa.perseus.org/staging/color/289257/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/289257/#966432>,
+        <https://aa.perseus.org/staging/color/289257/#969696>,
+        <https://aa.perseus.org/staging/color/289257/#afafaf>,
+        <https://aa.perseus.org/staging/color/289257/#c87d4b> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/289257/125973>,
+        <https://aa.perseus.org/staging/image/289257/125974>,
+        <https://aa.perseus.org/staging/image/289257/428947>,
+        <https://aa.perseus.org/staging/image/289257/428948> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/28277> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/289257> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 289257 ;
+    stg:objectnumber "1977.216.2244" ;
+    stg:periodId 928 ;
+    stg:periodLabel "Archaic period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:DDC251823_dynmc> ;
+    stg:provenance "Henry W. Haynes, Boston, MA, (by 1878-1912), bequest; to the Department of the Classics, (1912-1977), transfer; to Fogg Art Museum, 1977." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #301357" ;
+    stg:style "Black-figure" ;
+    stg:technique "Black-figure"@en ;
+    stg:title "Amphora (storage jar): Gods and Attendants"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:290813> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1960 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/290813> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#000000",
+        "#191919",
+        "#323232",
+        "#4b3219",
+        "#646464",
+        "#7d4b32",
+        "#7d7d7d",
+        "#969696",
+        "#af6432",
+        "#c87d4b" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of David M. Robinson" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -440 ;
+    stg:dated "c. 440 BCE-430 BCE" ;
+    stg:dateend -430 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description "Attic red-figure bell krater. SIDE A: Dionysus with a satyr and a maenad. The satyr plays a flute, and wears a wreath on his head. The Maenad plays a drum. Movement is indicated by her pose and the flowing skirt of her chiton, suggesting that she might be dancing. Her hair is encircled with a wreath made of two snakes. White paint is added to the tassel on the drum. In the center, Dionysus stands wearing a himation over a chiton. He is bearded, and his long hair is encircled by an ivy wreath. He holds an ivy staff in his right hand and pours wine from a kantharos with his left hand. SIDE B: The death of Orpheus. The three figures are set in an incised rock landscape atop a meander frieze. Left: one of the Thracian maenads wears a chlamys over a chiton, with her hair bound by a sphendone. She stabs Orpheus with a long spear. Center: Orpheus, nude with a folded mantle around his shoulders and left arm. He moves to avoid the woman’s spear, stretching out his right leg and supporting himself with his left hand. He holds his lyre above his head with his right arm. Right: a second Thracian maenad, wearing a peplos, with her hair also bound by a sphendone. Her contorted pose is awkwardly rendered, with her left arm and hand crossing her body holding a Thracian knife, and her right hand grasping the lyre. The strings of the lyre are painted in black paint added over the black background." ;
+    stg:dimensions "30 cm h x 25.2 cm diam. (11 13/16 x 9 15/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/290813/#000000>,
+        <https://aa.perseus.org/staging/color/290813/#191919>,
+        <https://aa.perseus.org/staging/color/290813/#323232>,
+        <https://aa.perseus.org/staging/color/290813/#4b3219>,
+        <https://aa.perseus.org/staging/color/290813/#646464>,
+        <https://aa.perseus.org/staging/color/290813/#7d4b32>,
+        <https://aa.perseus.org/staging/color/290813/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/290813/#969696>,
+        <https://aa.perseus.org/staging/color/290813/#af6432>,
+        <https://aa.perseus.org/staging/color/290813/#c87d4b> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/290813/21200>,
+        <https://aa.perseus.org/staging/image/290813/21201>,
+        <https://aa.perseus.org/staging/image/290813/455799>,
+        <https://aa.perseus.org/staging/image/290813/455800>,
+        <https://aa.perseus.org/staging/image/290813/455801>,
+        <https://aa.perseus.org/staging/image/290813/455802> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/34301> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/290813> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 290813 ;
+    stg:objectnumber "1960.343" ;
+    stg:periodId 416 ;
+    stg:periodLabel "Classical period, High"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:758756> ;
+    stg:provenance "Hamburger Collection Frankfurt. [Rudolph Lepke's Kunst-Auctions-Haus, Berlin, Katalog, 2035,\"Werke Antiker Kunst, Sammlungen A. Loebbecke-Braunschweig und Dr. Witte-Rostock,\" p. 14, pl. III, no. 458. by 1930]. David M. Robinson, Oxford, Mississippi, (by 1937-1959) bequest; to the Fogg Museum, 1960." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #213539" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Bell Krater (mixing bowl for wine and water): Dionysos with Satyr and Maenad; Death of Orpheus"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:291593> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1925 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/291593> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#646464",
+        "#7d4b32",
+        "#7d7d7d",
+        "#966432",
+        "#969696",
+        "#af7d4b",
+        "#afafaf" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Joseph C. Hoppin" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -495 ;
+    stg:dated "c. 490-480 BCE" ;
+    stg:dateend -485 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """On one side, Herakles strides along with club in his right hand and carrying a pole with two suspended transport amphorae (storage jars) over left shoulder
+On the other side, a satyr a in long skirt draws water, or maybe even wine, from a well.""" ;
+    stg:dimensions "h. 21.2 x diam. 15.8 cm (8 3/8 x 6 1/4 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/291593/#191919>,
+        <https://aa.perseus.org/staging/color/291593/#323232>,
+        <https://aa.perseus.org/staging/color/291593/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/291593/#646464>,
+        <https://aa.perseus.org/staging/color/291593/#7d4b32>,
+        <https://aa.perseus.org/staging/color/291593/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/291593/#966432>,
+        <https://aa.perseus.org/staging/color/291593/#969696>,
+        <https://aa.perseus.org/staging/color/291593/#af7d4b>,
+        <https://aa.perseus.org/staging/color/291593/#afafaf> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/291593/486054>,
+        <https://aa.perseus.org/staging/image/291593/486055>,
+        <https://aa.perseus.org/staging/image/291593/486056>,
+        <https://aa.perseus.org/staging/image/291593/486057>,
+        <https://aa.perseus.org/staging/image/291593/486058>,
+        <https://aa.perseus.org/staging/image/291593/486059>,
+        <https://aa.perseus.org/staging/image/291593/9371>,
+        <https://aa.perseus.org/staging/image/291593/9373> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/18273> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/291593> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 291593 ;
+    stg:objectnumber "1925.30.34" ;
+    stg:periodId 928 ;
+    stg:periodLabel "Archaic period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:LEG267571> ;
+    stg:provenance "Joseph Hoppin collection; purchased in Rome, 1898." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #202582" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Pelike (wine container): Striding Herakles"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:303416> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1972 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/303416> ;
+    stg:century "6th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#644b32",
+        "#646464",
+        "#7d7d7d",
+        "#966432",
+        "#969696",
+        "#af7d4b",
+        "#afafaf" ;
+    stg:commentary """The vase depicts events from the Iliad (XXIV 475-478) in which Priam, the king of Troy, visits Achilles's camp to beg for the body of his son, Hector. In a brutal act, Achilles killed Hector, dragging his body behind a chariot. Though full of emotion, the scene is relatively rare on painted vases. 
+
+The vase itself is an example of early red-figure style, indicated by the combination of profile and frontal figures and limited use of diluted glaze.""" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Frederick M. Watkins" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -510 ;
+    stg:dated "510-500 BCE" ;
+    stg:dateend -500 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Red-figure hydria (kalpis). The vessel is intact with restorations on one side of the mouth and one side handle. In the figural panel is restricted to the shoulder and depicts the ransom of Hector. A dead Hector lies under a table in the center of the scene, having just been drug behind Achilles's chariot. His ankles are still bound and his body is covered with bleeding wounds. To the right are Achilles's shield  Above the body, Achilles lounges on a dining couch, still holding his food that drips with blood. At the left is Priam who lunges towards Achilles, asking for the release of Hector's body. 
+
+Between Priam and Achilles is the inscription in Greek "Priamos." Several additional inscriptions on the vase are meaningless. 
+
+The figural scene is framed on the top and sides by a knotted-net border and on the bottom by a band of dentils. Below the framed scene runs a wide band of palmettes. Added red is used for the inscriptions as well as several details (Achilles's fillet, blood on Hector's body and dripping from the meat).""" ;
+    stg:dimensions "38.1 cm h x 38 cm diam at handles (15 x 14 15/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/303416/#191919>,
+        <https://aa.perseus.org/staging/color/303416/#323232>,
+        <https://aa.perseus.org/staging/color/303416/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/303416/#644b32>,
+        <https://aa.perseus.org/staging/color/303416/#646464>,
+        <https://aa.perseus.org/staging/color/303416/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/303416/#966432>,
+        <https://aa.perseus.org/staging/color/303416/#969696>,
+        <https://aa.perseus.org/staging/color/303416/#af7d4b>,
+        <https://aa.perseus.org/staging/color/303416/#afafaf> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/303416/126335>,
+        <https://aa.perseus.org/staging/image/303416/126336>,
+        <https://aa.perseus.org/staging/image/303416/162843>,
+        <https://aa.perseus.org/staging/image/303416/24905>,
+        <https://aa.perseus.org/staging/image/303416/24906>,
+        <https://aa.perseus.org/staging/image/303416/41534>,
+        <https://aa.perseus.org/staging/image/303416/428804>,
+        <https://aa.perseus.org/staging/image/303416/428805>,
+        <https://aa.perseus.org/staging/image/303416/428806>,
+        <https://aa.perseus.org/staging/image/303416/428807>,
+        <https://aa.perseus.org/staging/image/303416/428808>,
+        <https://aa.perseus.org/staging/image/303416/6655>,
+        <https://aa.perseus.org/staging/image/303416/6656> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/22378> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/303416> ;
+    stg:labeltext "This vessel calls attention to the importance of proper burial. The heroes of the Iliad are afraid that their bodies will lie unburied in the battlefield, ripped apart by dogs and vultures. Trojan Hector escapes this fate when his father, Priam, ransoms his body from the Greek hero Achilles. In this rendering, the wounds and tied ankles of Hector’s body recall how Achilles dragged it behind his chariot. The prominent corpse identifies the scene for the viewer and is appropriate for a water jar: washing the body was an essential part of Greek funerary ritual. In the narrative of the Iliad, in contrast, Hector’s corpse remains hidden while Priam and Achilles converse. Telling a story in word and image requires different strategies. In this image, every element is significant. Achilles’ dinner knife lends him an air of brutality, and the armor on the right evokes the events preceding the ransom." ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 303416 ;
+    stg:objectnumber "1972.40" ;
+    stg:periodId 928 ;
+    stg:periodLabel "Archaic period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:DDC251577_dynmc> ;
+    stg:provenance "[Munzen und Medaillen AG, Basel, May 6, 1967, Auction 34, lot 149], sold; to Frederick M. Watkins, New Haven, CT, (1967-1972), bequest; to Fogg Art Museum, 1972." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #352403" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:title "Hydria (water jar): The Ransom of Hector"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/color/287350/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/287350/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/287350/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/287350/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/287350/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/287350/#96644b> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/287350/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/287350/#af6432> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/287350/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/287350/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/287365/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/287365/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/287365/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/287365/#4b3219> stg:hexValue "#4ab851" .
+
+<https://aa.perseus.org/staging/color/287365/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/287365/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/287365/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/287365/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/287365/#af6432> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/287365/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/287377/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/287377/#190000> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/287377/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/287377/#4b3219> stg:hexValue "#4ab851" .
+
+<https://aa.perseus.org/staging/color/287377/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/287377/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/287377/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/287377/#af6432> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/287377/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/288090/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/288090/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/288090/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/288090/#644b32> stg:hexValue "#59ba4a" .
+
+<https://aa.perseus.org/staging/color/288090/#96644b> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/288090/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/288090/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/288090/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/288090/#c8c8c8> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/288090/#e19664> stg:hexValue "#ef7a55" .
+
+<https://aa.perseus.org/staging/color/288110/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/288110/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/288110/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/288110/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/288110/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/288110/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/288110/#96644b> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/288110/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/288110/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/288110/#c8c8c8> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/288118/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/288118/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/288118/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/288118/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/288118/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/288118/#964b32> stg:hexValue "#d0577c" .
+
+<https://aa.perseus.org/staging/color/288118/#96644b> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/288118/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/288118/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/288118/#c8c8c8> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/288394/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/288394/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/288394/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/288394/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/288394/#96644b> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/288394/#967d7d> stg:hexValue "#955ba5" .
+
+<https://aa.perseus.org/staging/color/288394/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/288394/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/288394/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/288394/#e19664> stg:hexValue "#ef7a55" .
+
+<https://aa.perseus.org/staging/color/289230/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/289230/#000019> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/289230/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/289230/#4b3219> stg:hexValue "#4ab851" .
+
+<https://aa.perseus.org/staging/color/289230/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/289230/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/289230/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/289230/#af6432> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/289230/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/289230/#e19664> stg:hexValue "#ef7a55" .
+
+<https://aa.perseus.org/staging/color/289257/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/289257/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/289257/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/289257/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/289257/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/289257/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/289257/#966432> stg:hexValue "#e46867" .
+
+<https://aa.perseus.org/staging/color/289257/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/289257/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/289257/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/290813/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/290813/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/290813/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/290813/#4b3219> stg:hexValue "#4ab851" .
+
+<https://aa.perseus.org/staging/color/290813/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/290813/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/290813/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/290813/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/290813/#af6432> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/290813/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/291593/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/291593/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/291593/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/291593/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/291593/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/291593/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/291593/#966432> stg:hexValue "#e46867" .
+
+<https://aa.perseus.org/staging/color/291593/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/291593/#af7d4b> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/291593/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/303416/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/303416/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/303416/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/303416/#644b32> stg:hexValue "#59ba4a" .
+
+<https://aa.perseus.org/staging/color/303416/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/303416/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/303416/#966432> stg:hexValue "#e46867" .
+
+<https://aa.perseus.org/staging/color/303416/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/303416/#af7d4b> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/303416/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/image/287350/24907> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19378_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181838> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 530 ;
+    stg:imageid 24907 ;
+    stg:renditionNumber "SCAN19378" .
+
+<https://aa.perseus.org/staging/image/287350/455469> stg:altText "On a vessel a man holds a large cup and a staff with vines coming from the top. " ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758746> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804403> ;
+    stg:imageDate "2015-08-24"^^xsd:date ;
+    stg:imageDescription "A vessel with a flat base and narrow body which connects to a tall fluted stem. It is painted in red and black.  A man in long draping robes stands slightly turned to the right.  He holds a cup with two large handles in his left hand while his right hand holds a tall staff which seems to be made from a long stick, with 3 vines coming from the top of the staff.  He wears a crown of similar vines on his head.  He stands on a platform indicated by a geometric heart and dot pattern. " ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1914 ;
+    stg:imageid 455469 ;
+    stg:renditionNumber "758746" .
+
+<https://aa.perseus.org/staging/image/287350/455470> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758747> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804415> ;
+    stg:imageDate "2015-08-24"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1913 ;
+    stg:imageid 455470 ;
+    stg:renditionNumber "758747" .
+
+<https://aa.perseus.org/staging/image/287350/455471> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758748> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804407> ;
+    stg:imageDate "2015-08-24"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1910 ;
+    stg:imageid 455471 ;
+    stg:renditionNumber "758748" .
+
+<https://aa.perseus.org/staging/image/287350/455472> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758749> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804419> ;
+    stg:imageDate "2015-08-24"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1913 ;
+    stg:imageid 455472 ;
+    stg:renditionNumber "758749" .
+
+<https://aa.perseus.org/staging/image/287350/6276> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19379_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181839> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 513 ;
+    stg:imageid 6276 ;
+    stg:renditionNumber "SCAN19379" .
+
+<https://aa.perseus.org/staging/image/287365/455811> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758758> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650305> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1913 ;
+    stg:imageid 455811 ;
+    stg:renditionNumber "758758" .
+
+<https://aa.perseus.org/staging/image/287365/455812> stg:altText "A man faces off against several warriors while another man kneels below." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758759> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650297> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageDescription "The vessel has a shallow-necked rim and two handles.  In red and black a shirtless man faces off against three men in helmets with shields, two men face the other figure while the other faces the other way.  There are two dogs behind the group.  On the floor under the shields another man crouches on all fours with his head bowed under the knees of the partially clothed man.  There is a geometric vine/leaf pattern in a border above both images, a geometric spike design around the base of the vessel." ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1912 ;
+    stg:imageid 455812 ;
+    stg:renditionNumber "758759" .
+
+<https://aa.perseus.org/staging/image/287365/455813> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758760> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650290> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1914 ;
+    stg:imageid 455813 ;
+    stg:renditionNumber "758760" .
+
+<https://aa.perseus.org/staging/image/287365/455814> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758761> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650313> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1873 ;
+    stg:imageid 455814 ;
+    stg:renditionNumber "758761" .
+
+<https://aa.perseus.org/staging/image/287377/24908> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19380_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 7 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181840> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 809 ;
+    stg:imageid 24908 ;
+    stg:publicCaption "side A" ;
+    stg:renditionNumber "SCAN19380" .
+
+<https://aa.perseus.org/staging/image/287377/24909> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19382_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 10 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673165> ;
+    stg:imageDate "2007-11-21"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 820 ;
+    stg:imageid 24909 ;
+    stg:publicCaption "detail, side A" ;
+    stg:renditionNumber "VRS19382" .
+
+<https://aa.perseus.org/staging/image/287377/41536> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:49105_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 9 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43183185> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 730 ;
+    stg:imageid 41536 ;
+    stg:renditionNumber "SCAN49105" .
+
+<https://aa.perseus.org/staging/image/287377/455815> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758762> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650309> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1911 ;
+    stg:imageid 455815 ;
+    stg:renditionNumber "758762" .
+
+<https://aa.perseus.org/staging/image/287377/455816> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758763> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650293> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1918 ;
+    stg:imageid 455816 ;
+    stg:renditionNumber "758763" .
+
+<https://aa.perseus.org/staging/image/287377/455817> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758764> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650317> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1913 ;
+    stg:imageid 455817 ;
+    stg:renditionNumber "758764" .
+
+<https://aa.perseus.org/staging/image/287377/455818> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758765> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650301> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1914 ;
+    stg:imageid 455818 ;
+    stg:renditionNumber "758765" .
+
+<https://aa.perseus.org/staging/image/287377/457444> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:759073> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/418395903> ;
+    stg:imageDate "2015-10-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1942 ;
+    stg:imageTechnique "Make:Canon;Model:Canon EOS 5D Mark II;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2550 ;
+    stg:imageid 457444 ;
+    stg:publicCaption "Detail of side B" ;
+    stg:renditionNumber "759073" .
+
+<https://aa.perseus.org/staging/image/287377/457445> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:759074> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/418395907> ;
+    stg:imageDate "2015-10-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1538 ;
+    stg:imageTechnique "Make:Canon;Model:Canon EOS 5D Mark II;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2550 ;
+    stg:imageid 457445 ;
+    stg:publicCaption "detail of side A" ;
+    stg:renditionNumber "759074" .
+
+<https://aa.perseus.org/staging/image/287377/6277> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19381_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 8 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181841> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 663 ;
+    stg:imageid 6277 ;
+    stg:publicCaption "side b" ;
+    stg:renditionNumber "SCAN19381" .
+
+<https://aa.perseus.org/staging/image/287377/6657> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19383_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 11 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673166> ;
+    stg:imageDate "2007-11-21"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 820 ;
+    stg:imageid 6657 ;
+    stg:publicCaption "detail, side b" ;
+    stg:renditionNumber "VRS19383" .
+
+<https://aa.perseus.org/staging/image/288090/133912> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:74125_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17817653> ;
+    stg:imageDate "2003-09-29"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 915 ;
+    stg:imageid 133912 ;
+    stg:renditionNumber "74125" .
+
+<https://aa.perseus.org/staging/image/288090/22050> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:62567_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17805028> ;
+    stg:imageDate "2003-06-04"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1020 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 22050 ;
+    stg:publicCaption "side a" ;
+    stg:renditionNumber "62567" .
+
+<https://aa.perseus.org/staging/image/288090/22429> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:74124_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17817652> ;
+    stg:imageDate "2003-09-29"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 902 ;
+    stg:imageid 22429 ;
+    stg:renditionNumber "74124" .
+
+<https://aa.perseus.org/staging/image/288090/428909> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251754_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47018726> ;
+    stg:imageDate "2013-09-03"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 894 ;
+    stg:imageid 428909 ;
+    stg:renditionNumber "DDC251754" .
+
+<https://aa.perseus.org/staging/image/288090/428910> stg:altText "Two nude men run with swords toward a third man." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251778_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47018728> ;
+    stg:imageDate "2013-09-03"^^xsd:date ;
+    stg:imageDescription "The vessel is a tall bowl with handles on either side.  It is painted black, and in red there are three figures.  The two figures at left and center are nude, hold swords, and appear to be running.  The third figure on the right is partially obscured behind a rectangular waist-high piece of furniture.  He is clothed and gestures to the other two men and to wheat behind him.  There are geometric motifs along the upper rim of the vessel and bordering the scene." ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 2206 ;
+    stg:imageid 428910 ;
+    stg:renditionNumber "DDC251778" .
+
+<https://aa.perseus.org/staging/image/288110/131587> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53704_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 9 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388770> ;
+    stg:imageDate "2003-05-01"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 1011 ;
+    stg:imageid 131587 ;
+    stg:publicCaption "detail of charioteer ducking under handle" ;
+    stg:renditionNumber "53704" .
+
+<https://aa.perseus.org/staging/image/288110/17450> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53702_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 7 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388768> ;
+    stg:imageDate "2003-05-01"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 774 ;
+    stg:imageid 17450 ;
+    stg:publicCaption "side B" ;
+    stg:renditionNumber "53702" .
+
+<https://aa.perseus.org/staging/image/288110/18987> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS48822_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 10 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20682304> ;
+    stg:imageDate "2007-06-12"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 804 ;
+    stg:imageid 18987 ;
+    stg:publicCaption "detail of bottom" ;
+    stg:renditionNumber "VRS48822" .
+
+<https://aa.perseus.org/staging/image/288110/428949> stg:altText "Men race horse-drawn chariots. " ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251820_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022916> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageDescription "The vessel has a wide shallow rim and large handles which connect the neck and the body of the vessel.  The rim and handles are black and there are geometric repeating floral motifs on the neck.  In black on a red ground there is a depiction of two double-horse chariots which run from left to right, chasing and overlapping each other as they race.  The driver of one of the chariots is barely visible. The base is decorated with geometric designs in black. " ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 1921 ;
+    stg:imageid 428949 ;
+    stg:renditionNumber "DDC251820" .
+
+<https://aa.perseus.org/staging/image/288110/428950> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251831_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022920> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 767 ;
+    stg:imageid 428950 ;
+    stg:renditionNumber "DDC251831" .
+
+<https://aa.perseus.org/staging/image/288110/428951> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251832_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022921> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 767 ;
+    stg:imageid 428951 ;
+    stg:renditionNumber "DDC251832" .
+
+<https://aa.perseus.org/staging/image/288110/428952> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251833_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022922> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 764 ;
+    stg:imageid 428952 ;
+    stg:renditionNumber "DDC251833" .
+
+<https://aa.perseus.org/staging/image/288110/428953> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251834_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022923> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1002 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 428953 ;
+    stg:publicCaption "underside" ;
+    stg:renditionNumber "DDC251834" .
+
+<https://aa.perseus.org/staging/image/288110/53164> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53688_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388755> ;
+    stg:imageDate "2003-05-01"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 771 ;
+    stg:imageid 53164 ;
+    stg:publicCaption "side A (charioteer)" ;
+    stg:renditionNumber "53688" .
+
+<https://aa.perseus.org/staging/image/288110/53167> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53703_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 8 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388769> ;
+    stg:imageDate "2003-05-01"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 859 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 53167 ;
+    stg:publicCaption "detail of horses with gold post" ;
+    stg:renditionNumber "53703" .
+
+<https://aa.perseus.org/staging/image/288118/20660> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53598_dynmc> ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388697> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 705 ;
+    stg:imageid 20660 ;
+    stg:renditionNumber "53598" .
+
+<https://aa.perseus.org/staging/image/288118/20661> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53599_dynmc> ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388698> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 708 ;
+    stg:imageid 20661 ;
+    stg:renditionNumber "53599" .
+
+<https://aa.perseus.org/staging/image/288118/29724> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS38668_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20678300> ;
+    stg:imageDate "2007-12-19"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 814 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 29724 ;
+    stg:renditionNumber "VRS38668" .
+
+<https://aa.perseus.org/staging/image/288118/29725> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS38669_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20678301> ;
+    stg:imageDate "2007-12-19"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 809 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 29725 ;
+    stg:renditionNumber "VRS38669" .
+
+<https://aa.perseus.org/staging/image/288118/428823> stg:altText "A man with the body of a serpent holds a staff and a fish." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251369_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594017> ;
+    stg:imageDate "2013-07-24"^^xsd:date ;
+    stg:imageDescription "The vessel is black with a tall wide spout and two handles that connect the body of the vessel to the neck.  In red, there is a figure with the upper body of a man, the lower half of his body appears to be a serpent.  His tail ends in a U shaped prong, and there appear to be spikes along the spine.  He wears pleated robes and holds a long staff and a fish, which looks like it may be a weapon made to look like a fish.  He also wears a crown of laurels." ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 2022 ;
+    stg:imageid 428823 ;
+    stg:renditionNumber "DDC251369" .
+
+<https://aa.perseus.org/staging/image/288118/428824> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251594_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594081> ;
+    stg:imageDate "2013-07-24"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 775 ;
+    stg:imageid 428824 ;
+    stg:renditionNumber "DDC251594" .
+
+<https://aa.perseus.org/staging/image/288394/39918> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:86418_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 11 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43184039> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 956 ;
+    stg:imageid 39918 ;
+    stg:renditionNumber "SCAN86418" .
+
+<https://aa.perseus.org/staging/image/288394/39920> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:86420_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 12 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43184040> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 945 ;
+    stg:imageid 39920 ;
+    stg:renditionNumber "SCAN86420" .
+
+<https://aa.perseus.org/staging/image/288394/428932> stg:altText "Five figures interact with each other." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251768_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47262116> ;
+    stg:imageDate "2013-09-05"^^xsd:date ;
+    stg:imageDescription "The vessel is black with a wide spout and two handles that connect the body of the vessel to the rim.  In red, five figures in draping clothing face each other.  The farthest left figure holds dishes, a figure next to them who seems bald holds a staff, and the other two of the central figures shake hands, one holds a trident and the other appears to have a weapon sheathed at their hip.  There are floral motifs along the upper rim of the vessel and geometric patterns border the scene." ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 2114 ;
+    stg:imageid 428932 ;
+    stg:renditionNumber "DDC251768" .
+
+<https://aa.perseus.org/staging/image/288394/428933> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251804_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 10 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47262127> ;
+    stg:imageDate "2013-09-05"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 871 ;
+    stg:imageid 428933 ;
+    stg:renditionNumber "DDC251804" .
+
+<https://aa.perseus.org/staging/image/288394/551173> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790105> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499165179> ;
+    stg:imageDate "2024-02-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 6146 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 6170 ;
+    stg:imageid 551173 ;
+    stg:publicCaption "detail" ;
+    stg:renditionNumber "790105" .
+
+<https://aa.perseus.org/staging/image/288394/551174> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790106> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499165183> ;
+    stg:imageDate "2024-02-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 7209 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 5795 ;
+    stg:imageid 551174 ;
+    stg:publicCaption "detail" ;
+    stg:renditionNumber "790106" .
+
+<https://aa.perseus.org/staging/image/288394/551175> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790107> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180018> ;
+    stg:imageDate "2024-02-23"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 8846 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 6336 ;
+    stg:imageid 551175 ;
+    stg:renditionNumber "790107" .
+
+<https://aa.perseus.org/staging/image/288394/551176> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790108> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180022> ;
+    stg:imageDate "2024-02-23"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 8799 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 6336 ;
+    stg:imageid 551176 ;
+    stg:renditionNumber "790108" .
+
+<https://aa.perseus.org/staging/image/288394/551177> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790109> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180030> ;
+    stg:imageDate "2024-02-23"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 8628 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 6198 ;
+    stg:imageid 551177 ;
+    stg:renditionNumber "790109" .
+
+<https://aa.perseus.org/staging/image/288394/551178> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790110> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 7 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180034> ;
+    stg:imageDate "2024-02-23"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 8786 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 6336 ;
+    stg:imageid 551178 ;
+    stg:renditionNumber "790110" .
+
+<https://aa.perseus.org/staging/image/288394/551179> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790111> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 8 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180014> ;
+    stg:imageDate "2024-02-23"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 8822 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 6336 ;
+    stg:imageid 551179 ;
+    stg:renditionNumber "790111" .
+
+<https://aa.perseus.org/staging/image/288394/551180> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790112> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 9 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180026> ;
+    stg:imageDate "2024-02-23"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 6157 ;
+    stg:imageTechnique "Make:SONY;Model:ILCE-7RM4;Orientation:1;Software:Adobe Photoshop 25.4 (Macintosh);" ;
+    stg:imageWidth 7749 ;
+    stg:imageid 551180 ;
+    stg:renditionNumber "790112" .
+
+<https://aa.perseus.org/staging/image/289230/16368> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS43820_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20680392> ;
+    stg:imageDate "2008-03-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 819 ;
+    stg:imageid 16368 ;
+    stg:publicCaption "side A, 3/4 from right" ;
+    stg:renditionNumber "VRS43820" .
+
+<https://aa.perseus.org/staging/image/289230/471221> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763459> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976200> ;
+    stg:imageDate "2017-01-13"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 86H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1765 ;
+    stg:imageid 471221 ;
+    stg:renditionNumber "763459" .
+
+<https://aa.perseus.org/staging/image/289230/471222> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763460> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976212> ;
+    stg:imageDate "2017-01-13"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 86H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1765 ;
+    stg:imageid 471222 ;
+    stg:renditionNumber "763460" .
+
+<https://aa.perseus.org/staging/image/289230/471223> stg:altText "A man and woman holding staffs face each other and the woman presents some wheat." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763461> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976204> ;
+    stg:imageDate "2017-01-13"^^xsd:date ;
+    stg:imageDescription "The vessel is black with a tall wide spout and two handles that connect the body of the vessel to the neck.  In red, there are two figures facing each other.  They both hold staffs.  The figure on the left appears to be a woman, she wears a crown and draping clothing, and a cloth draped over the back of her head.  The figure on the right appears to be a man.  He also wears draping robes and has a round object strapped to his back.  The woman is handing some wheat to the man. " ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 86H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1765 ;
+    stg:imageid 471223 ;
+    stg:renditionNumber "763461" .
+
+<https://aa.perseus.org/staging/image/289230/471224> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763462> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976208> ;
+    stg:imageDate "2017-01-13"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 86H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 1765 ;
+    stg:imageid 471224 ;
+    stg:renditionNumber "763462" .
+
+<https://aa.perseus.org/staging/image/289257/125973> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS17848_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20672296> ;
+    stg:imageDate "2008-03-04"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 818 ;
+    stg:imageid 125973 ;
+    stg:publicCaption "side A" ;
+    stg:renditionNumber "VRS17848" .
+
+<https://aa.perseus.org/staging/image/289257/125974> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS17849_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20672297> ;
+    stg:imageDate "2008-03-04"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 822 ;
+    stg:imageid 125974 ;
+    stg:publicCaption "side B" ;
+    stg:renditionNumber "VRS17849" .
+
+<https://aa.perseus.org/staging/image/289257/428947> stg:altText "A seated man is met with figures holding various objects. " ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251823_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022917> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageDescription "The vessel has a shallow-necked rim and two handles.  In red and black. a seated man is surrounded by three figures who hold what may be dead animals, all of these figures wear robes with wide red hems and other designs dotted on them.  Another smaller figure, perhaps a child, holds rings.  There are animals sitting under the central man’s chair.  There is a geometric vine/leaf pattern in a border above the scene and a geometric spike design around the base of the vessel.  " ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 1909 ;
+    stg:imageid 428947 ;
+    stg:publicCaption "side a after treatment" ;
+    stg:renditionNumber "DDC251823" .
+
+<https://aa.perseus.org/staging/image/289257/428948> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251827_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022919> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 767 ;
+    stg:imageid 428948 ;
+    stg:publicCaption "after treatment side b" ;
+    stg:renditionNumber "DDC251827" .
+
+<https://aa.perseus.org/staging/image/290813/21200> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS60219_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20683169> ;
+    stg:imageDate "2008-01-25"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 1909 ;
+    stg:imageid 21200 ;
+    stg:publicCaption "side a" ;
+    stg:renditionNumber "VRS60219" .
+
+<https://aa.perseus.org/staging/image/290813/21201> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS60220_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20683170> ;
+    stg:imageDate "2008-01-25"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 1934 ;
+    stg:imageid 21201 ;
+    stg:publicCaption "side B" ;
+    stg:renditionNumber "VRS60220" .
+
+<https://aa.perseus.org/staging/image/290813/455799> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758754> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650273> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2370 ;
+    stg:imageid 455799 ;
+    stg:renditionNumber "758754" .
+
+<https://aa.perseus.org/staging/image/290813/455800> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758755> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650258> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2370 ;
+    stg:imageid 455800 ;
+    stg:renditionNumber "758755" .
+
+<https://aa.perseus.org/staging/image/290813/455801> stg:altText "A figure plays music while another watches a woman dance." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758756> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650265> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageDescription "The vessel is a tall bowl with handles on either side.  It is painted black, and in red there are three figures.  The figure on the left is nude with laurels in his hair, and is seated playing a flute.  The central figure has long hair, wears laurels and robes, and is holding a branch.  The figure on the right is a woman and has a snake on her head.  She holds a large disc and her head is bowed and legs bent, possibly dancing.  There are geometric motifs along the upper rim of the vessel and bordering the scene." ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2410 ;
+    stg:imageid 455801 ;
+    stg:renditionNumber "758756" .
+
+<https://aa.perseus.org/staging/image/290813/455802> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758757> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650281> ;
+    stg:imageDate "2015-08-26"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageTechnique "Make:Sinar Photography AG;Model:Sinar CMV/ Sinarback eVolution 75H;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2364 ;
+    stg:imageid 455802 ;
+    stg:renditionNumber "758757" .
+
+<https://aa.perseus.org/staging/image/291593/486054> stg:altText "A figure walks along, carrying a balanced stick bundle and a club." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267571> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223457> ;
+    stg:imageDate "2018-04-20"^^xsd:date ;
+    stg:imageDescription "The vessel is round, narrowing slightly at the top and base with two high handles. It is painted black and in red there is a figure carrying a stick over their shoulder, balanced by two jugs or satchels on either side. He holds the stick with one hand while the other holds leans a club his other shoulder.  He wears a lion, with his face showing through the lions mouth.  He wears simple clothing with arcs tracing his torso.  There is a spotted border indicating the ground that he walks on, and a looped border above him. " ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1700 ;
+    stg:imageWidth 2550 ;
+    stg:imageid 486054 ;
+    stg:publicCaption "After treatment" ;
+    stg:renditionNumber "LEG267571" .
+
+<https://aa.perseus.org/staging/image/291593/486055> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267572> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223461> ;
+    stg:imageDate "2018-04-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1700 ;
+    stg:imageWidth 2550 ;
+    stg:imageid 486055 ;
+    stg:publicCaption "After treatment" ;
+    stg:renditionNumber "LEG267572" .
+
+<https://aa.perseus.org/staging/image/291593/486056> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267573> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223465> ;
+    stg:imageDate "2018-04-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1700 ;
+    stg:imageWidth 2550 ;
+    stg:imageid 486056 ;
+    stg:publicCaption "After treatment" ;
+    stg:renditionNumber "LEG267573" .
+
+<https://aa.perseus.org/staging/image/291593/486057> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267574> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223469> ;
+    stg:imageDate "2018-04-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1700 ;
+    stg:imageWidth 2550 ;
+    stg:imageid 486057 ;
+    stg:publicCaption "After treatment" ;
+    stg:renditionNumber "LEG267574" .
+
+<https://aa.perseus.org/staging/image/291593/486058> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267575> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223473> ;
+    stg:imageDate "2018-04-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1700 ;
+    stg:imageWidth 2550 ;
+    stg:imageid 486058 ;
+    stg:publicCaption "After treatment" ;
+    stg:renditionNumber "LEG267575" .
+
+<https://aa.perseus.org/staging/image/291593/486059> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267576> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223477> ;
+    stg:imageDate "2018-04-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1700 ;
+    stg:imageWidth 2550 ;
+    stg:imageid 486059 ;
+    stg:publicCaption "After treatment" ;
+    stg:renditionNumber "LEG267576" .
+
+<https://aa.perseus.org/staging/image/291593/9371> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS34442_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 7 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20675342> ;
+    stg:imageDate "2008-01-15"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 818 ;
+    stg:imageid 9371 ;
+    stg:publicCaption "side A" ;
+    stg:renditionNumber "VRS34442" .
+
+<https://aa.perseus.org/staging/image/291593/9373> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS34444_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 8 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20675343> ;
+    stg:imageDate "2008-01-15"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 815 ;
+    stg:imageid 9373 ;
+    stg:publicCaption "side B" ;
+    stg:renditionNumber "VRS34444" .
+
+<https://aa.perseus.org/staging/image/303416/126335> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19369_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 9 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673156> ;
+    stg:imageDate "2007-11-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 811 ;
+    stg:imageid 126335 ;
+    stg:renditionNumber "VRS19369" .
+
+<https://aa.perseus.org/staging/image/303416/126336> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19372_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 12 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673159> ;
+    stg:imageDate "2007-11-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 813 ;
+    stg:imageid 126336 ;
+    stg:renditionNumber "VRS19372" .
+
+<https://aa.perseus.org/staging/image/303416/162843> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG929_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43162460> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 929 ;
+    stg:imageid 162843 ;
+    stg:renditionNumber "LEG929" .
+
+<https://aa.perseus.org/staging/image/303416/24905> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19368_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 8 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673155> ;
+    stg:imageDate "2007-11-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 817 ;
+    stg:imageid 24905 ;
+    stg:renditionNumber "VRS19368" .
+
+<https://aa.perseus.org/staging/image/303416/24906> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19371_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 11 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673158> ;
+    stg:imageDate "2007-11-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 813 ;
+    stg:imageid 24906 ;
+    stg:renditionNumber "VRS19371" .
+
+<https://aa.perseus.org/staging/image/303416/41534> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:49101_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 7 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43183184> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 831 ;
+    stg:imageid 41534 ;
+    stg:renditionNumber "SCAN49101" .
+
+<https://aa.perseus.org/staging/image/303416/428804> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251393_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47459184> ;
+    stg:imageDate "2013-07-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 683 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 428804 ;
+    stg:renditionNumber "DDC251393" .
+
+<https://aa.perseus.org/staging/image/303416/428805> stg:altText "A man lays on the ground while two others sit near him." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251577_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594071> ;
+    stg:imageDate "2013-07-22"^^xsd:date ;
+    stg:imageDescription "The vessel is black with a tall neck, wide spout and two handles on the body of the vessel.  In red, a figure lays on the ground while two other figures kneel and sit near him.  There is a shield with a helmet sitting on it near the head of the man laying on the floor.  There are geometric motifs along the upper rim of the vessel and bordering the scene." ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 2039 ;
+    stg:imageid 428805 ;
+    stg:renditionNumber "DDC251577" .
+
+<https://aa.perseus.org/staging/image/303416/428806> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251578_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594072> ;
+    stg:imageDate "2013-07-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 833 ;
+    stg:imageid 428806 ;
+    stg:publicCaption "side profile" ;
+    stg:renditionNumber "DDC251578" .
+
+<https://aa.perseus.org/staging/image/303416/428807> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251579_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594073> ;
+    stg:imageDate "2013-07-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 839 ;
+    stg:imageid 428807 ;
+    stg:renditionNumber "DDC251579" .
+
+<https://aa.perseus.org/staging/image/303416/428808> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251580_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594074> ;
+    stg:imageDate "2013-07-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 785 ;
+    stg:imageid 428808 ;
+    stg:publicCaption "side profile" ;
+    stg:renditionNumber "DDC251580" .
+
+<https://aa.perseus.org/staging/image/303416/6655> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19370_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 10 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673157> ;
+    stg:imageDate "2007-11-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 813 ;
+    stg:imageid 6655 ;
+    stg:renditionNumber "VRS19370" .
+
+<https://aa.perseus.org/staging/image/303416/6656> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19373_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 13 ;
+    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673160> ;
+    stg:imageDate "2007-11-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 813 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 6656 ;
+    stg:publicCaption "detail of top" ;
+    stg:renditionNumber "VRS19373" .
+
+<https://aa.perseus.org/staging/person/18273> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDeathPlace "`" ;
+    stg:personDisplayDate "active 480 BCE" ;
+    stg:personDisplayName "The Geras Painter" ;
+    stg:personName "The Geras Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 18273 .
+
+<https://aa.perseus.org/staging/person/20051> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "active 530  - 510 BCE" ;
+    stg:personDisplayName "Circle of Leagros" ;
+    stg:personName "Leagros" ;
+    stg:personRole "Artist" ;
+    stg:personid 20051 .
+
+<https://aa.perseus.org/staging/person/20863> a stg:Person ;
+    stg:personDisplayName "Attributed to The Harrow Painter" ;
+    stg:personName "The Harrow Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 20863 .
+
+<https://aa.perseus.org/staging/person/21551> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayName "Manner of Peleus Painter" ;
+    stg:personName "Peleus Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 21551 .
+
+<https://aa.perseus.org/staging/person/21577> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "450-430 BCE" ;
+    stg:personDisplayName "Group of Polygnotos" ;
+    stg:personName "Polygnotos" ;
+    stg:personRole "Artist" ;
+    stg:personid 21577 .
+
+<https://aa.perseus.org/staging/person/22378> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "active early 6th century BCE " ;
+    stg:personDisplayName "Ascribed to The Pioneer Group",
+        "The Pioneer Group" ;
+    stg:personName "The Pioneer Group" ;
+    stg:personRole "Artist" ;
+    stg:personid 22378 .
+
+<https://aa.perseus.org/staging/person/28277> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "active 540 BCE - 530 B" ;
+    stg:personDisplayName "The Affecter" ;
+    stg:personName "The Affecter" ;
+    stg:personRole "Artist" ;
+    stg:personid 28277 .
+
+<https://aa.perseus.org/staging/person/29005> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "active c. 485 -475 BCE" ;
+    stg:personDisplayName "Attributed to The Providence Painter" ;
+    stg:personName "The Providence Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 29005 .
+
+<https://aa.perseus.org/staging/person/34301> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "440 - 430 BCE" ;
+    stg:personDisplayName "The Curti Painter" ;
+    stg:personName "The Curti Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 34301 .
+
+<https://aa.perseus.org/staging/person/35091> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayName "Attributed to Group E",
+        "Possibly attributable to a painter of Group E" ;
+    stg:personName "Group E" ;
+    stg:personRole "Artist" ;
+    stg:personid 35091 .
+
+<https://aa.perseus.org/staging/person/27645> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "500 BCE - 470 BCE" ;
+    stg:personDisplayName "Attributed to The Berlin Painter",
+        "The Berlin Painter" ;
+    stg:personName "The Berlin Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 27645 .
+

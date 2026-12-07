@@ -1,0 +1,53 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix la: <https://linked.art/ns/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/2d1c09ba5330d8d2134458643fa4b554ca83585c44d39277107eb7d46bcf4d02> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/aa073c891c4247371d0859221f8e1008fb16aa49e1c594d1af9cd7e1b194d70e> .
+
+<https://aa.perseus.org/id/thing/34158c02a6911f108bdc98286fa4d7ac79f5811c41fb8944d51330b3af789ab2> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/46f6ad14f259f015b3ec5d176fc7c39bb1a2ce9928ed60efa33b6727f31e3b7e> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/4df4d9bd67885b3397ab433c1152e7887b642d37001f364798ecef0dd78076fc> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/64ddc5f5a696bd22c07316bdb02cfb32e37994f6c78b4e46f907c7249ef3850b> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/7639a8f618fa3b34981f8a589ea9a8a9617a721b75f0b6dd81dfeee05d6323cf> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/aa073c891c4247371d0859221f8e1008fb16aa49e1c594d1af9cd7e1b194d70e> .
+
+<https://aa.perseus.org/id/thing/8145e9e82469be83dac11391e1d6953f10e73d94f002214c517595ae096c9b01> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/815966ba60fe021cc501bf40f9a9eda21052ac9acf1d84bd7be1f8e9408ac71e> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/932b0c82da773fab9ebda59bf8a0889d66bdf89fa25b3e4fccfc09ab870bfc16> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/94fe2977172765d9edb35376ac75465d96aaf992c493a0d76d5c3202d4cd1f3a> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0a3cee7d0a95e03c5db9cd06579fa9d92f230308da96ae653780d4dd93b5de6b> .
+
+<https://aa.perseus.org/id/thing/cb19f3527e53e85d57edd7722b99172e2f0573b5c5f5de1353d2a439d0cc0a5c> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<https://aa.perseus.org/id/thing/e923b00ff1d8549ef101c63683f6106e32275538b588de2bfad3eeda16c5843f> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> .
+
+<http://vocab.getty.edu/aat/300132254> a crm:E55_Type ;
+    rdfs:label "Vases" .
+
+<https://aa.perseus.org/id/type/0a3cee7d0a95e03c5db9cd06579fa9d92f230308da96ae653780d4dd93b5de6b> a crm:E55_Type ;
+    rdfs:label "Terracottas" .
+
+<https://aa.perseus.org/id/type/aa073c891c4247371d0859221f8e1008fb16aa49e1c594d1af9cd7e1b194d70e> a crm:E55_Type ;
+    rdfs:label "Stone Sculpture" .
+
+<https://aa.perseus.org/id/type/0d7f200893ca1bec63ec87e3489f7069cb61bf67b7372f43f1269239ef526bf7> a crm:E55_Type ;
+    rdfs:label "Vases" ;
+    la:equivalent <http://vocab.getty.edu/aat/300132254> .
+

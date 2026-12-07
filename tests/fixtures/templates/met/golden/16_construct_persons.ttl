@@ -1,0 +1,14 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix la: <https://linked.art/ns/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/person/33738> a crm:E21_Person ;
+    rdfs:label "François Duquesnoy" ;
+    la:equivalent <http://vocab.getty.edu/ulan/500115495>,
+        <http://www.wikidata.org/entity/Q960381> .
+
+<https://aa.perseus.org/id/person/49106> a crm:E21_Person ;
+    rdfs:label "Macronian" ;
+    la:equivalent <http://vocab.getty.edu/ulan/500008500>,
+        <http://www.wikidata.org/entity/Q427706> .
+
