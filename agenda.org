@@ -422,6 +422,31 @@ trouble with negative xsd:gYear. Belongs in phase 3 or after; do not let
 it delay phases 1-2. Plan:
 [[file:docs/forum.org::#track-a/template-restructure][docs/forum.org]].
 
+** DONE Fix BIND-in-OPTIONAL and the VALUES/FILTER joins (phase 1)
+CLOSED: [2026-12-07 Mon]
+:PROPERTIES:
+:CUSTOM_ID: track-a/template-bind-fix
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+Phase 1 of [[file:docs/forum.org::#track-a/template-restructure][track-a/template-restructure]];
+Cliff's Decision 2026-12-07 on [[file:docs/forum.org::#track-a/template-audit][track-a/template-audit]] (question 1).
+Precondition of [[#process/rebuild-ham-graph][process/rebuild-ham-graph]].
+
+Completion criterion: templates 08, 15, 16, 18 build their nodes in rdflib and
+GraphDB alike; 04 and 11 join on the vocabulary key without the cross product;
+golden files regenerated and the diff reviewed (additions only).
+
+[2026-12-07] Claude Code: done on =feature/track-a/template-bind-fix=. Each
+BIND now follows its OPTIONAL as =IF(BOUND(input), IRI(...), ?unbound)=; IRIs
+are unchanged. Reviewed golden diff: 0 triples removed; added 100 (HAM 08),
+1707 (HAM 15), 56 (HAM 16), 14 (Met 16). 04 and 11 on full HAM staging:
+identical output (23124 and 18395 triples), 7.9 s to 3.6 s and 10.0 s to 4.0 s.
+New =tests/test_template_bind_order.py= covers birth/death and missing inputs.
+Noticed, not touched: =tests/test_graphdb_loader.py= sets
+=rdflib.NORMALIZE_LITERALS= globally and never restores it, so
+=test_template_golden[perseus-23]= fails in a full-suite run (passes alone).
+
 ** ACTIVE Met harvester
 :PROPERTIES:
 :CUSTOM_ID: track-a/met-client

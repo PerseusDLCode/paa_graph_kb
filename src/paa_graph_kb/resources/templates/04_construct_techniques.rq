@@ -27,7 +27,7 @@ WHERE {
 
   BIND(LCASE(STR(?techniqueLabel)) AS ?lookupKey)
   OPTIONAL {
-    VALUES (?val ?aatURI) {
+    VALUES (?lookupKey ?aatURI) {
         ("black-figure" aat:300020098)
         ("red-figure" aat:300020201)
         ("white ground" aat:300020360)
@@ -60,6 +60,5 @@ WHERE {
         ("albumen silver print" aat:300127121)
         ("platinum print" aat:300127104)
     }
-    FILTER(?lookupKey = ?val)
   }
 }

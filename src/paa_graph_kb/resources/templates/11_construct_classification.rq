@@ -29,7 +29,7 @@ WHERE {
     
     BIND(LCASE(STR(?classification)) AS ?classKey)
     OPTIONAL {
-        VALUES (?cVal ?classAAT) {
+        VALUES (?classKey ?classAAT) {
             ("coins" aat:300037222)
             ("vessels" aat:300193015)
             ("sculpture" aat:300047090)
@@ -68,7 +68,6 @@ WHERE {
             ("ritual implements" aat:300404591)
             ("unidentified" aat:300404126)
         }
-        FILTER(?classKey = ?cVal)
     }
   }
 
