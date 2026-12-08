@@ -513,6 +513,36 @@ she knows the Met's classification practice, and the mapping may belong
 with her Met work or be shared. Propose no AAT IDs until that is settled;
 any ID proposed later goes through utils/aat_check.py.
 
+** TODO Python AAT lookup ignores scope :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-lookup-source-scope
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+No decision needed. =aat_tables.get_aat_uri= is called without =source= by
+=cli/staging_loader.py= and =harvesters/met_harvester.py=; with
+=source=None= the scope test accepts every row, so a museum-scoped row
+applies to all sources. Pass the record's source, and add a test with a
+Met-only row that must not match a HAM term.
+
+Completion criterion: both callers pass the source; the test exists and
+passes; lint and typecheck clean.
+
+** TODO Unused staging property stg:techniqueAAT :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/unused-technique-aat
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-07
+:END:
+=stg:techniqueAAT= is staged (=cli/staging_loader.py=) but no template reads
+it: template 04 uses the table join. Remove it or note why it stays, as
+part of phase 2 of
+[[file:docs/forum.org::#track-a/template-restructure][track-a/template-restructure]].
+See [[file:docs/forum.org::#track-a/vocabulary-crosswalk][track-a/vocabulary-crosswalk]].
+
+Completion criterion: the property is no longer staged, or a comment at the
+staging line says why it stays.
+
 ** TODO Birth and death data missing from staging :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/birth-death-staging

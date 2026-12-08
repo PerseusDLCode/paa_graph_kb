@@ -1621,3 +1621,45 @@ role rows in =vocabularies/aat/roles.csv= are interim. "attributed" maps to
 They stay only until phase 3 (a) takes the qualifiers out of the role cascade
 and the donors and owners out of the production; the three rows carry the same
 note.
+
+[2026-12-08] Claude Code, from [[#track-a/vocabulary-crosswalk][track-a/vocabulary-crosswalk]]:
+two questions there belong to these phases. Phase 2: whether every kind of
+term goes through the SPARQL join (=--vocab=) rather than the Python lookup
+(question 2). Phase 3: whether every kind of term ends as a PAAP type node
+=la:equivalent= to AAT, which keeps the museum's term (question 2), and
+whether only /exact/ rows become =la:equivalent=, with /broader/ and /related/
+written as SKOS mapping links (question 3). Phase 2 also decides
+=stg:techniqueAAT=:
+[[file:../agenda.org::#track-a/unused-technique-aat][unused-technique-aat]].
+
+** Track A: how PAAP crosswalks museum vocabularies (Claude Chat)
+:PROPERTIES:
+:CUSTOM_ID: track-a/vocabulary-crosswalk
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-07
+:END:
+Written after Giulia suggested a cross-walk table among vocabularies. The
+document describes the crosswalk PAAP already has (a hub through AAT, the
+staging graph, the two routes the tables take into the graph, queries that
+read the museum-to-museum view back out, and extensions). It is in
+=PerseusDLCode/paa_project=, =doc/vocabulary_crosswalk.org=, branch
+=docs/vocabulary-crosswalk=. Questions 2 and 3 belong with phases 2 and 3 of
+[[#track-a/template-restructure][track-a/template-restructure]]. Two tasks
+came out of it:
+[[file:../agenda.org::#track-a/aat-lookup-source-scope][aat-lookup-source-scope]],
+[[file:../agenda.org::#track-a/unused-technique-aat][unused-technique-aat]].
+
+**** Open questions
+1. *Is this the crosswalk Giulia had in mind?* A hub through AAT, with
+   museum-to-museum views derived by query, or direct pairings between
+   museums' own terms where AAT has nothing to say?
+2. *One route and one shape.* Should every kind of term go through the SPARQL
+   join and end as a PAAP type node =la:equivalent= to AAT? That shape keeps
+   the museum's term, which the crosswalk needs. To be settled in phases 2 and
+   3 of the template restructure.
+3. *Match strength.* Should only /exact/ rows become =la:equivalent=, with
+   /broader/ and /related/ rows written as SKOS mapping links?
+4. *PAAP concepts.* Where AAT has no concept, should PAAP mint its own? If so,
+   who reviews them, and under what IRI pattern?
+5. *Publishing.* Should each build save the crosswalk as a CSV in
+   =paa_vocabularies=, for use outside PAAP?
