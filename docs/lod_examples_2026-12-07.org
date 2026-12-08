@@ -1,0 +1,302 @@
+#+TITLE: Real examples of what the graph links
+#+DATE: [2026-12-08 Tue]
+#+AUTHOR: Claude Code, for Cliff and Claude Chat
+
+Handoff =process/lod-examples= (Claude Chat, 2026-12-07), for the project deck and
+the browser mock-up. Read-only: GraphDB (=demo=, queried 2026-12-08), the
+=data/= files, the =canonical_pdlrefwk= and =canonical-pdlrefwk= checkouts. No
+graph, template or table was changed.
+
+Every link carries a kind:
+- *(a)* in the loaded graph today;
+- *(b)* derivable from data we hold, not in the graph;
+- *(c)* string-match candidate only.
+
+* Findings that change what can be claimed
+
+1. *Perseus objects share no AAT concept with anyone.* Perseus Linked Art
+   (=graph/linkedart/Perseus=) types its objects with PAAP-minted type nodes
+   ("Vase", "Kylix", "Attic Red Figure"); none has =la:equivalent=, and the graph
+   holds no link to any Getty vocabulary except on statement types. So the
+   shared-concept hop exists between HAM and Met only. A Perseus-to-museum
+   concept hop is (b): the =techniques/object_types= tables could supply it.
+2. *Perseus productions are not attached to Perseus objects.* All 1,420
+   Perseus =E12_Production= nodes name a painter (=P14_carried_out_by=); none has
+   =P108_has_produced= (template 21; =track-a/template-restructure= item 4). So
+   "Perseus object by painter X" is (b), from =stg:painter= in staging (1,420
+   objects) or =painter= in =data/perseus/objects.json=.
+3. *Four of the concept IDs that look shared do not exist in AAT* (300220890,
+   300020207, 300199042, 300047625; checked with =aat_check.fetch_labels=). They
+   are leftovers of the old lookup; the graph carries museum strings as their
+   =rdfs:label= ("Roman,Cypriot", "Euboean or Cypriot"). They go away at
+   phase 4 reload of =track-a/aat-audit=. They are excluded below.
+4. *ULAN joins nothing yet.* ULAN IRIs exist on 541 of the 1,266 Met person
+   nodes and on none of the HAM, Getty or Perseus persons. So there is no maker
+   shared "by ULAN where both sides have it": that set is empty.
+5. *The equivalences are =owl:sameAs=, and the repository has =disableSameAs=true=.*
+   The links are asserted, not inferred: a query across the two objects needs
+   =owl:sameAs= followed explicitly.
+
+* 1. Shared concepts
+
+*Method.* The second query of =doc/vocabulary_crosswalk.org= (PAAP-type-node shape,
+=la:equivalent=) returns *3* concepts used by two graphs:
+
+| AAT concept                  | HAM objects | Met objects |
+|------------------------------+-------------+-------------|
+| 300037222 coins (money)      |       6,653 |         193 |
+| 300011172 gems (worked stones) |        15 |       1,595 |
+| 300046300 photographs        |           5 |           1 |
+
+The HAM graph's Perseus duplicates do not distort this query: the 5,859
+Perseus objects in =linkedart/HAM= (of 14,689 objects there) have no
+=la:equivalent= types. To count the other shape too (the object typed with the
+AAT concept directly: cultures, object types, materials), I ran the same count
+over both shapes, on =E22_Human-Made_Object= only, and dropped from the HAM
+graph every object whose IRI is also in =linkedart/Perseus=. That leaves 8,830
+HAM objects, equal to the HAM harvest. Result: *19 AAT concepts used by at
+least two of HAM, Met and Perseus; none involves Perseus; 15 once the four
+nonexistent IDs are removed.* Counting the Getty Museum graph as a fourth source
+gives 20 (vessels, 122 Getty objects; sculpture, 1).
+
+| AAT concept                       |   HAM |    Met | Getty |
+|-----------------------------------+-------+--------+-------|
+| 300386130 Hellenic                | 8,810 | 20,983 |     0 |
+| 300037222 coins (money)           | 6,653 |    193 |     0 |
+| 300011172 gems (worked stones)    |    15 |  1,595 |     0 |
+| 300047600 statues                 |     3 |  1,495 |     0 |
+| 300047090 sculpture (visual works)|   412 |    997 |     1 |
+| 300193015 vessels (containers)    |   721 |     18 |   122 |
+| 300189808 figures (representations)|  196 |     40 |     0 |
+| 300047230 reliefs (sculptures)    |     1 |    225 |     0 |
+| 300209286 jewelry                 |   106 |      3 |     0 |
+| 300033618 paintings (visual works)|     7 |     81 |     0 |
+| 300014063 textiles (visual works) |    21 |      6 |     0 |
+| 300111198 Italian (culture or style) | 1 |     24 |     0 |
+| 300046025 medals                  |     3 |     19 |     0 |
+| 300037680 furniture               |     1 |     17 |     0 |
+| 300046300 photographs             |     5 |      1 |     0 |
+
+All (a). The four nonexistent IDs carry 5,231, 2,859, 526 and 76 Met objects
+and 1, 14, 1 and 4 HAM objects: do not show them. "Hellenic" is a culture
+reached through the Python lookup; the 8,810 HAM and 20,983 Met objects are real
+graph links, but it is a culture, not a thing. Total distinct concepts in the
+object layer: 63.
+
+* 2. The same object in two catalogues
+
+The graph =graph/equivalences= holds 480 =owl:sameAs= triples (each pair appears
+in both directions, and Perseus objects appear under both the Perseus and the
+HAM graph). Deduplicated: *300 Perseus objects, each linked to exactly one
+object elsewhere: 118 HAM, 62 Met, 120 Getty.* No Perseus object is linked to
+two other catalogues. All are (a). Basis in every case: the accession number
+matched (the =rdfs:comment= says so); nothing was matched on title. Full list
+with both IRIs and every identifier:
+[[file:lod_examples_2026-12-07_links.csv][lod_examples_2026-12-07_links.csv]].
+
+Examples (Perseus id; title; other catalogue; accession):
+
+| Perseus | Perseus title                                             | Other  | Accession    | Other title                       |
+|---------+-----------------------------------------------------------+--------+--------------+-----------------------------------|
+| aa_4361 | Dionysos, satyrs, maenads; interior: satyr and maenad     | HAM    | 1925.30.129  | Kylix (drinking cup)              |
+| aa_4345 | Ransom of Hektor                                          | HAM    | 1972.40      | Hydria                            |
+| aa_4993 | Perhaps the abduction of Helen                            | Met    | 07.286.51    | Fragment of a skyphos             |
+| aa_5790 | Peitho, Pompe and Aphrodite attend Chrysippos             | Met    | 11.213.2     | Squat lekythos                    |
+| aa_4095 | Tondo: a satyr crawling toward a sleeping maenad          | Getty  | 86.AE.607    | Attic Red-Figure Kylix (86.AE.607)              |
+| aa_4096 | Boy wrestling with Pan; plastic female heads on the handle| Getty  | 86.AE.447    | Gnathia Red-Figure Epichysis      |
+
+Met note: =data/reconciliation/perseus_met_unmatched.txt= lists the 5
+Perseus records the Met matcher could not place (09.221.40, 11.185,
+1983.101.2-3, 29.97.14, Omphalos Apollo).
+
+* 3. Shared makers
+
+*By ULAN (a): none.* See finding 4.
+
+*By name (c).* After normalising ("Attributed to the", "The", "Manner of",
+"School of" and diacritics removed), the person nodes share names as follows
+(HAM nodes that are Perseus duplicates excluded): Perseus and Met 247 names,
+Perseus and HAM 73, HAM and Met 77, all three 62. Many are Beazley names
+("Painter of ..." and so on), which are scholarly conventions rather than
+persons, so a name match is a good candidate, not an identity.
+
+Selected makers. "Perseus objects" counts =painter= in the JSON (b); the Met and
+HAM columns are the largest count among a name's variant nodes (they are
+separate person nodes in the graph per attribution qualifier, so no sum is
+reliable). The Met nodes carry ULAN; the others do not.
+
+| Maker (normalised)    | Perseus objects (b) | HAM  | Met  | Getty node |
+|-----------------------+---------------------+------+------+------------|
+| Makron                |                  26 |   15 |  210 | yes        |
+| Douris                |                  50 |    8 |   49 | yes        |
+| Brygos Painter        |                  29 |    5 |   48 | yes        |
+| Onesimos              |                  20 |    9 |   35 | yes        |
+| Euaion Painter        |                  11 |    8 |   32 | yes        |
+| Penthesilea Painter   |                  15 |    5 |   27 | no         |
+| Antiphon Painter      |                  10 |    2 |   43 | no         |
+| Achilles Painter      |                  24 |    3 |   18 | no         |
+
+Caveats: (i) Perseus attributions differ in degree from the museums': aa_4993 is
+"attributed to a follower of Douris" in Perseus and "Douris" at the Met. The
+node normalisation drops these qualifiers. (ii) The Getty person nodes carry a
+name but, in this graph, no production link I could follow, so I give only
+presence. (iii) 258 Perseus painter names have a name match with a Met or HAM
+node.
+
+* 4. Scholarship
+
+*Citations in the 300 linked Perseus objects* (=<bibl>= in =primary_citation=,
+=sources_used=, =other_bibliography=, =comparanda=): 262 of the 300 have at
+least one. Counted by form, among those the classifiable ones: standard
+abbreviations (LIMC 11, ARV² 4, Add² 3, Para 2, UKV 2 occurrences, plus
+those inside longer strings that my pattern did not split) and author-year
+citations (83; most frequent: Buitron 1972 4, Shapiro 1993 4, Richter & Hall
+1936 3, Richter 1946 3). I did not parse the remaining ~1,200 strings
+(page ranges, catalogue numbers, "ARV2, 436, 112" forms); treat the counts
+as a floor. CVA is cited by name only ("CVA, Hoppin-Gallatin").
+
+*Which cited works are encoded.* I checked author and year against the
+=canonical_pdlrefwk= catalogue of A&A works (=docs/track_b_scope_research.org=
+section 2) and the bibliography =data/bibliography/aabiblio.csv=:
+
+- *Matched with year, (b):* *Buitron 1972* =Attic Vase Painting in New England
+  Collections= (=viaf17286815/002=; =aabiblio.csv= dates it 1972): 20 citations in 15 linked objects, all HAM.
+- *Author matches, year or work not confirmed (do not present as a match):*
+  Neils 1992 (11), Moon 1995 (2), Matheson 1993 and 1994 (2), Padgett 1988 (1),
+  Stewart 1990 (1). The encoded works are Moon's =Greek Vase-Painting in Midwestern Collections=
+  and Stewart's =One Hundred Greek Sculptors=; I did not check these years
+  against them, so the citations may well be other works by the same authors.
+- *Not encoded:* ARV², ABV, Para, Add², LIMC, CVA, FR, UKV and the rest.
+  Beazley's numbers resolve outside the repository (=beazley_number= holds Beazley
+  Archive vase numbers, e.g. 205158).
+
+*Passage level (b), 14 objects.* 15 of the 118 HAM-linked Perseus vases cite
+"Buitron 1972"; 14 of them also carry the catalogue entry as =essay_text=
+(=essay_number= "Buitron No. N"; aa_4350, no. 59, cites it without the essay).
+The TEI work has a =<div n="N" type="entry">= per entry whose head is
+=<rs key="Perseus:object:Harvard 1925.30.129">= and the like. I confirmed this
+in the TEI for n=53 (the Hoppin kylix), and that n=37 and n=62 exist; I did not
+check the other heads one by one, and I did not diff the Perseus essay
+against the TEI text for these 14 (an earlier survey found 80 of 80 sampled
+essays verbatim). The 14:
+
+| Perseus | HAM accession | Buitron no. |
+|---------+---------------+-------------|
+| aa_4362 | 1925.30.125   |           8 |
+| aa_5295 | 1972.42       |          10 |
+| aa_4847 | 1960.312      |          11 |
+| aa_5304 | 1963.69       |          12 |
+| aa_4344 | 1977.216.2244 |          13 |
+| aa_5323 | 1960.308      |          15 |
+| aa_4345 | 1972.40       |          37 |
+| aa_4361 | 1925.30.129   |          53 |
+| aa_5326 | 1959.193      |          58 |
+| aa_4355 | 1959.188      |          61 |
+| aa_5351 | 1925.30.130   |          62 |
+| aa_5291 | 1972.46       |          66 |
+| aa_5299 | 1970.108      |          71 |
+| aa_4348 | 1960.347      |          80 |
+
+* 5. "Maenads holding wine vessels"
+
+I could not run this in GraphDB: free-text scans over the object graphs did not
+finish in several minutes, and I stopped them. The counts are from the
+harvest files, so they are (b) for all three collections (the same text is in
+the graph through the Met tags, HAM descriptions and Perseus notes, but I did not
+count it there). Rule: maenad word (maenad, mainad, bacchante) in the text, and a
+vessel word (kantharos, oinochoe, krater, amphora, skyphos, kylix, wineskin) in
+the title, object name, tags, or the same fields.
+
+| Source  | Objects | Mention maenads | Maenads and a wine vessel |
+|---------+---------+-----------------+---------------------------|
+| Met     |  33,629 | 83 (81 by tag, 14 by title) | 42 |
+| HAM     |   8,830 | 30              | 14                        |
+| Perseus |   5,859 | 185             | 130                       |
+
+Fields: Met =tags=, =title=, =objectName= (no Met tag names a vessel: the vessel
+word always comes from the title); HAM =title=, =description=, =labeltext=,
+=commentary=, =provenance=, =classification=, =medium=; Perseus =summary=,
+=decoration_description=, =subject_description= (and =type=, =shape= for the
+vessel). Perseus's 130 includes sculpture and gems only if the shape word
+appears; 167 of the 185 are vases. The Perseus image captions (645 mention a
+maenad, per the Track B survey) were not included.
+
+Examples (ids):
+- Met: 253031 (29.131.4, skyphos, Brygos Painter), 247570 (06.1152, kylix, Makron),
+  251486 (24.97.25a, b, volute-krater), 254360 (41.162.189, neck-amphora,
+  Kleophrades Painter), 251447 (23.184, marble calyx-krater with dancing maenads).
+- HAM: 292377 (1925.30.129, kylix, Douris), 291220 (1959.189, trefoil oinochoe,
+  "Maenads and Pantheress"), 287349 (1972.41, kylix, satyrs and maenads),
+  292316 (1925.30.42.A-B, stamnos), 292305 (1925.30.128, kylix, "Running Maenad").
+- Perseus: aa_4361 (Harvard 1925.30.129), aa_4291 (Munich 2645, Brygos Painter
+  kylix), aa_4095 (Malibu 86.AE.607), aa_4295 (Munich 2344, Kleophrades Painter
+  amphora), aa_4126 (Louvre G 448, Penthesilea Painter cup).
+
+* 6. Recommended walks
+
+Rights first. *Met:* every object below has =isPublicDomain=true=: Open Access,
+CC0 (the Met's own stated policy; =rightsAndReproduction= is empty). *HAM:* the
+data record the image as "© President and Fellows of Harvard College",
+=imagepermissionlevel= 0, no licence field. I could not confirm HAM's or
+Perseus's terms from the data, so I do not propose their images. *Perseus:*
+the image records give a credit only ("Drawing by K. Reichhold, in FR";
+"From Furtwängler-Reichhold ... 1902"), no licence. *Getty:* not checked.
+
+** Walk A: Douris, kylix at Harvard (the richest chain)
+Object: HAM 1925.30.129 / Perseus aa_4361, "Kylix: Satyr and Maenad; Dionysos,
+Satyrs, and Maenads", c. 490-480 BCE.
+
+| Hop | Link                                                                 | Kind |
+|-----+----------------------------------------------------------------------+------|
+| 1   | Perseus aa_4361 =sameAs= HAM 1925.30.129 (accession)                  | (a)  |
+| 2   | Perseus record: attributed to Douris, ARV² 436.112, Add² 238, Beazley Archive #205158 | (b)  |
+| 3   | Perseus record cites Buitron 1972; the Perseus essay is the catalogue entry | (b)  |
+| 4   | Entry 53 of Buitron 1972 in =canonical_pdlrefwk/pdlrefwk/viaf17286815/002=, head =<rs key="Perseus:object:Harvard 1925.30.129">= | (b)  |
+| 5   | Same maker at the Met: Douris, 49 objects, ULAN 500116285               | (c)  |
+| 6   | Maenads and wine vessels at the Met: 42 objects                         | (c)  |
+
+Image: none we may show (HAM). Use the Met Douris below.
+
+** Walk B: Douris at the Met and in Perseus
+Object: Met 247931 (07.286.51), fragment of a skyphos, Douris, c. 490 BCE; Perseus
+aa_4993 "Perhaps the abduction of Helen".
+- Met =sameAs= Perseus aa_4993 (accession 07.286.51): (a).
+- Perseus: ARV² 806.1; LIMC 7.243 (Peitho no. 3); LIMC 2 (Aphrodite no. 1447);
+  Shapiro 1993; Beazley Archive #209975: (b); none of the cited works is encoded.
+- Perseus calls it "a follower of Douris": the attribution differs from the
+  Met's, which makes the maker hop to Walk A (c) and worth saying so.
+- Image: https://images.metmuseum.org/CRDImages/gr/original/DP-41930-001.jpg
+  (CC0). Page: https://www.metmuseum.org/art/collection/search/247931.
+
+** Walk C: Makron and maenads at the Met
+Object: Met 247570 (06.1152), kylix, Makron, ULAN 500008500, tags Maenads and
+Satyrs. Same maker: Perseus 26 objects (b), HAM 15 (c, name only, and the HAM
+nodes are per-attribution variants). Maenad-and-vessel hop to Walk A (c).
+Image: https://images.metmuseum.org/CRDImages/gr/original/DT11645.jpg (CC0).
+Weakness: the Perseus side is (b), not in the graph, until the production link
+is built.
+
+** Walk D: Getty, Perseus and a maker
+Object: Perseus aa_4095 = Getty 86.AE.607, tondo with a satyr and a sleeping
+maenad, attributed to Onesimos. Getty =sameAs= Perseus (a); Onesimos at the
+Met (35 objects, ULAN) and HAM (9): (c). The Perseus record has no citation
+fields filled, so no scholarship hop. Getty rights not checked: leave it as a
+fallback.
+
+** Walk E (shortest, all (a)): Peitho, Pompe and Aphrodite
+Object: Met 248636 / Perseus aa_5790 (Meidias Painter, squat lekythos). (a)
+sameAs; (b) ARV² 1324.47, LIMC 7.435 (Pompe), LIMC 3.289 (Chrysippos); the
+Met names the Meidias Painter too (ULAN not checked). It cites Richter & Hall 1936 and Hibbs
+1961, not encoded. Image: Met, CC0.
+
+*Recommendation.* Walk A for the structure (it is the only chain that reaches
+an encoded passage), Walk B for an image we can show, Walk C for the maker
+hop. Say plainly on the slide that hops 5 and 6 of Walk A are name and text
+matches. If a deck needs an all-(a) path, it is only Walk E's first hop.
+
+* What I did not do
+- No count of maenad text inside the graphs (scans did not finish).
+- No diff of Perseus essay text against the TEI for the 14 Buitron entries.
+- No check of the Getty graph's maker links or of any image licence beyond the Met's.
+- Whether Beazley Archive numbers are present as identifiers in the graph (the
+  Perseus record has them in =beazley_number=): not looked at.
