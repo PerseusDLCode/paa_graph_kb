@@ -294,6 +294,8 @@ regenerate =perseus-aa/json=, =perseus-aa/rdf= (235 files with U+1DD7 for ç)
 and the site's CSV metadata from the new converter, then archive those
 repositories; see [[file:docs/forum.org::#process/perseus-aa-migration][forum entry]].
 
+[2026-12-09] paa_xml PR #1 merged: the top-level copy is gone from =paa_xml=.
+
 Completion criterion: =xml= transferred (done); every other repository
 moved, archived or explicitly left, with the outcome noted here.
 
