@@ -1669,6 +1669,7 @@ came out of it:
 :CUSTOM_ID: track-a/perseus-as-description
 :SOURCE: chat/2026-12-09
 :STATUS: proposed
+:DISCUSSION: https://github.com/PerseusDLCode/paa_project/discussions/13
 :END:
 *Problem.* The graph models each Perseus record as an object (E22) and links
 it to the holding institution's object with =owl:sameAs= (300 links: 118 HAM,
@@ -1768,3 +1769,8 @@ only). So: 300 for "Perseus objects linked", 480 for "=owl:sameAs= triples",
 960 for "triples in the graph". The Getty links come from
 =src/paa_graph_kb/utils/getty_reconciliation.py=, by exact accession number
 (see =docs/GRAPHDB_INFERENCING.md=, "Parity check").
+
+[2026-12-09] The team discussion is at
+https://github.com/PerseusDLCode/paa_project/discussions/13 ("Proposal: link
+commentary in the original XML records directly to the museum objects where
+possible"). Decisions will be recorded back here.
