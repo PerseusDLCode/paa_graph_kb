@@ -350,6 +350,18 @@ inbox carries work in progress, never the record.
 
 The inbox should therefore list only what still awaits action.
 
+** Where documents live
+
+Added 2026-12-09 (Cliff's decision, via Claude Chat).
+
+- *Implementation docs* (how the code works; audits of templates,
+  loader, repositories; parity checks) stay with the code, in
+  =paa_graph_kb/docs=.
+- *Team-facing findings and decisions* (inventories, surveys,
+  proposals, the vocabulary crosswalk) go in =paa_project/doc=. Team
+  discussion happens in =paa_project= Discussions.
+- *Move, never copy.* The old location keeps a one-line pointer.
+
 * What This Protocol Does Not Cover
 
 - *Automatic syncing*: no tooling pushes changes between

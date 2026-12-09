@@ -20,6 +20,9 @@ differ, the full protocol wins; change both together.
   check =inbox/= and apply each handoff file as the protocol says.
   Tasks are =inbox_*=, reports are =report_*=; durable results go into
   git, not only a report (protocol: Inbox lifecycle).
+- *Where documents live.* Implementation docs stay in =docs/= here;
+  team-facing findings and decisions go in =paa_project/doc=. Move,
+  never copy: the old location keeps a one-line pointer.
 - *Git.* Implementation on =feature/CUSTOM_ID-short-description=, never
   on =main=/=dev=; check =git branch -a= first. Coordination-file edits
   go to =dev=, except that a task's DONE-marking and Analysis go on the
