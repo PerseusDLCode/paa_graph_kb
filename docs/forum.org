@@ -1663,3 +1663,98 @@ came out of it:
    who reviews them, and under what IRI pattern?
 5. *Publishing.* Should each build save the crosswalk as a CSV in
    =paa_vocabularies=, for use outside PAAP?
+
+** PROPOSAL Perseus records describe objects; holding institutions define them
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-as-description
+:SOURCE: chat/2026-12-09
+:STATUS: proposed
+:END:
+*Problem.* The graph models each Perseus record as an object (E22) and links
+it to the holding institution's object with =owl:sameAs= (300 links: 118 HAM,
+62 Met, 120 Getty). But Perseus holds none of these objects: its records are
+a scholarly catalogue about objects held elsewhere. Modelling them as objects
+forces identity claims, duplicate nodes (the HAM duplicates behind
+=process/rebuild-ham-graph=), and the sameAs reasoning question
+(=track-a/graphdb-sameas=).
+
+*Proposal.* There is one object node per object, defined by its holding
+institution. Perseus contributes statements about it:
+- Perseus's descriptive text and catalogue entry as a document about the
+  object (Linked Art =subject_of=, a LinguisticObject);
+- Perseus's attributions, dates, ware and shape classifications as attribute
+  assignments (E13, Linked Art =attributed_by= on the object) carried out by Perseus, so that
+  disagreements are kept and credited: Perseus "follower of Douris" and the
+  Met "Douris" are two assignments on one object;
+- the match between a Perseus record and an institutional object as a PAAP
+  assertion with its basis (accession number) and review status, reviewable
+  like the vocabulary mappings.
+
+*Objects with no harvested holder* (most of the catalogue: institutions with
+no API, private collections, moved or deaccessioned objects, accession
+numbers that no longer resolve). PAAP mints a provisional object node, typed
+or flagged as provisional. When the holder's record arrives and the match is
+approved, the Perseus statements move to the institutional object and the
+provisional node is retired, with the change recorded. This rule must be
+written down before any remodel.
+
+*Consequences.*
+- The =owl:sameAs= object links become references; the sameAs reasoning
+  question mostly disappears.
+- The HAM duplicates disappear as a category.
+- Queries that start from a Perseus IRI must be rewritten; the Perseus
+  object IRIs (=aa_NNNN=) need a stable home, at least as identifiers of the
+  Perseus documents.
+- The remodel happens in =paa_dev= (=process/graphdb-repositories=); the HAM
+  rebuild is folded into it.
+
+*Open questions for the team.*
+- Does this fit Giulia's mapping and cross-collection discovery work, and
+  should the match-review model be shared with it?
+- How should provisional nodes be identified and published?
+- Which Perseus statements are worth modelling as E13 assignments, and which
+  can stay as text in the document?
+
+**** Analysis (Claude Code, 2026-12-09)
+*Linked Art check.* One pattern in the proposal was wrong and is corrected
+above: an attribute assignment on an object hangs from the object as
+=attributed_by= (crm:P140i), not =assigned_by=. =assigned_by= (crm:P141i)
+goes on the /value/ being assigned (an Identifier, a Name). Source: the
+Linked Art 1.1.0 JSON-LD context the repo ships
+(=src/paa_graph_kb/graphdb/contexts/linked-art-v1.1.0.json=) and
+linked.art/model/assertion. =subject_of= (crm:P129i) for a document about the
+object is a valid term in that context; the model pages I could read
+(assertion, base, object, aboutness, document) do not show it, and show a
+description as =referred_to_by= with a LinguisticObject classified AAT 300435416
+(Description). Which of the two the catalogue entry should use is a question
+for the proposal, not settled here. =assigned_property= is the
+AttributeAssignment's property name (P177); a catalogue-entry part of a
+published work is modelled with =part_of= on the LinguisticObject. The
+assertion page says an AttributeAssignment's =timespan= is when the assignment
+was made, not the period it holds true.
+
+*Current code the proposal would touch* (nothing changed):
+- =src/paa_graph_kb/resources/templates/19_construct_perseus_core.rq=: mints
+  the Perseus E22 (=/id/thing/<hash>=); this is the node that would become a
+  document or provisional node.
+- =20_construct_perseus_iconography.rq=, =23_construct_perseus_sources.rq=:
+  descriptions and sources attached to the Perseus object (=P67i=).
+- =21_construct_perseus_painter.rq=: painter as production on the Perseus
+  object (=P108i=); would become an =attributed_by= assignment.
+- =22_construct_perseus_shape_ware.rq=: shape and ware as =P2_has_type= on the
+  Perseus object; likewise.
+- =24_construct_perseus_images.rq=, =25_link_perseus_images.rq=: images hang
+  from the Perseus object (=la:digitally_shown_by=).
+- =src/paa_graph_kb/cli/entity_resolution.py= (Perseus-HAM, line 123) and
+  =src/paa_graph_kb/utils/met_entity_resolution.py= (Perseus-Met, lines
+  69-70): where the =owl:sameAs= links are written. I did not look for the
+  source of the Getty links.
+- The loaded =graph/equivalences= (480 triples) and the HAM graph's Perseus
+  duplicates.
+Template numbers and the staging model are in
+[[file:../docs/lod_examples_2026-12-07.org][lod_examples_2026-12-07.org]]
+findings 1 and 2: Perseus productions already lack =P108_has_produced=.
+
+The entries =track-a/graphdb-sameas= and =process/graphdb-repositories= named
+in the proposal were not in =docs/forum.org= or =agenda.org= when this was
+added.
