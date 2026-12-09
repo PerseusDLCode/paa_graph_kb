@@ -1,0 +1,445 @@
+#+TITLE: Inventory of Perseus record fields by stratum, and the encoded catalogues
+#+DATE: [2026-12-09 Wed]
+#+AUTHOR: Claude Code, for Cliff and Claude Chat
+
+Task =track-a/perseus-field-inventory=: evidence for the Perseus remodel (=track-a/perseus-as-description=). Analysis only: no code, template or data was changed and nothing was written to a PerseusDL repository. Counts were made on 2026-12-09 with throwaway scripts (not kept); the methods are stated so they can be repeated. Companion file: =docs/perseus_field_inventory_2026-12-09_works.csv= (one row per XML file in the two reference-works repositories).
+
+* Part A. Encoded catalogue entries in the reference-works repositories
+
+** A.0 What was surveyed
+
+Both local checkouts under =/Users/wulfmanc/repos/gh/PerseusDL=: =canonical_pdlrefwk= (underscore; master, last commit 2026-06-18; trees =data/= and =pdlrefwk/=) and =canonical-pdlrefwk= (hyphen; master, last commit 2025-01-22; tree =data/=). 172 =*.xml= files other than =__cts__.xml=: 44 in =canonical_pdlrefwk/data=, 122 in =canonical_pdlrefwk/pdlrefwk=, 6 in =canonical-pdlrefwk/data=. Each was parsed (ElementTree); header title and author, =refsDecl=, the division structure of =<body>=, =<rs>= and =<bibl>= counts and the nearest =__cts__.xml= were recorded. *154 parse; 18 do not*: 15 in =pdlrefwk/= (undefined entity =&responsibility;= in 12, an XML declaration that is not at the start in 3) and 3 in =canonical-pdlrefwk= (undefined =&lpar;=, an undefined entity, a syntax error at line 1). All 154 that parse are in the TEI namespace.
+
+** A.1 Works: repository, CTS status, how entries are divided
+
+*CTS-ready* here means: in a directory with a =__cts__.xml= and a =refsDecl= with =cRefPattern=. In =canonical_pdlrefwk/data= that is all 44 files (11 work directories: sec00009, viaf00000, viaf107078652, viaf127577, viaf2208436, viaf2314154, viaf2490055, viaf2603144, viaf7457202, viaf76387703, viaf81013). In =pdlrefwk/= 2 files (the Perseus Encyclopedia, =sec00007=, and Smyth's Greek Grammar, =viaf20462595=) sit under a =__cts__.xml=; the other 120 are unconverted (a plain =refsDecl= with =refState=, or none). In =canonical-pdlrefwk= the Smith dictionary directory has a =__cts__.xml= and only the biography volume parses with =cRefPattern=. The full list is in the CSV (title, author, VIAF directory, tree, CTS and =refsDecl= status, division kinds and counts, word count, =rs=, figure and =bibl= counts).
+
+The A&A-relevant works, with the citation scheme a link would use:
+
+| Work (author) | VIAF dir | Where | CTS | Entries and numbering |
+|-
+| Greek Vase-Painting in Midwestern Collections (Moon) | viaf127577.viaf001 | canonical_pdlrefwk/data | ready | 127 =div type=textpart n=1..127= under =div type=commentary=; cRefPattern =entry=; URN =urn:cts:greekLit:viaf127577.viaf001.perseus-eng1= |
+| Attic Vase Paintings in the MFA, Boston (Caskey, Beazley) | viaf54232695.viaf001 | canonical_pdlrefwk/pdlrefwk | unconverted | 176 =div type=entry= with =n= (175 numeric, one "79 bis"); 295 empty-=n= =textpart/card= divs are page-level, 3 volumes; =refState unit=entry= |
+| Attic Vase Painting in New England Collections (Buitron-Oliver) | viaf17286815.viaf002 | pdlrefwk | unconverted | 80 =div type=entry n=1..80=; =refState unit=entry= |
+| Greek Vases from Southern Collections (Shapiro; header title "Art, Myth, and Culture") | viaf61665480.viaf001 | pdlrefwk | unconverted | 67 =div type=entry n=1..67= |
+| The Archaeological Collection of the Johns Hopkins University (Williams) | viaf110696082.viaf001 | pdlrefwk | unconverted | 23 =div type=entry= with non-contiguous =n= (e.g. 98); 38 =textpart/page= divs are separate |
+| Douris (Buitron-Oliver) | viaf17286815.viaf001 | pdlrefwk | unconverted | essay: 7 numbered sections plus 16 =textpart/Card= catalogue cards (=n= empty), 4 pages |
+| The Achilles Painter (Oakley) | viaf114145308.viaf001 | pdlrefwk | unconverted | 13 sections, 5 cards, 2 pages |
+| Phintias and Euthymides (Neils) | viaf56646848.viaf001 | pdlrefwk | unconverted | 6 sections, 3 cards |
+| The Harrow Painter; The Kleophrades Painter (Padgett) | viaf58944394.viaf001/.002 | pdlrefwk | unconverted | 18 sections + 12 cards; 24 sections + 19 cards |
+| Polygnotos and His Group (Matheson) | viaf73991910.viaf001 | pdlrefwk | unconverted | 14 sections, 9 cards |
+| Attic Document Reliefs (Lawton) | viaf22290782.viaf001 | pdlrefwk | unconverted | 80 =div type=entry n=1..80= (=xml:id cat1=...), 2 catalogue divs |
+| One Hundred Greek Sculptors (Stewart) | viaf308434599.viaf001 | pdlrefwk | unconverted | 127 =textpart/Card= and 24 sections; entries are sculptors, not objects |
+| Princeton Encyclopedia of Classical Sites (Stillwell) | viaf110579934.viaf001 | pdlrefwk | unconverted | ~7,900 divs; =div type=entry= with =xml:id= (=aachen=); refState alphabetic letter, entry |
+| Topographical Dictionary of Ancient Rome (Platner, Ashby) | viaf27195339.viaf001 | pdlrefwk | unconverted | 1,947 =div type=entry= with =xml:id=; refState =id= |
+| Perseus Encyclopedia | sec00007.sec001 | pdlrefwk | ready (=__cts__.xml=, cRefPattern) | 6,946 entries =n= is the headword (=abacus=), 8,911 subentries |
+| Smith, Dictionary of Greek and Roman Biography and Mythology | viaf88890045.003 | canonical-pdlrefwk/data | ready | 19,893 entries; cRefPattern =(\w+)= and =(\w+).(\w+)= |
+
+Titles, authors and VIAF IDs follow the directory names and the =teiHeader=; the README tables in both repositories were not used as a source for counts. The Boegehold, Reisner (3 stub entries, 41 words), Martin and Harper works are in the CSV but are not A&A object catalogues.
+
+** A.2 Which are catalogues of objects, and how an entry names its object
+
+Catalogues of objects (an entry is one object): Moon, Caskey and Beazley, Buitron-Oliver (New England), Shapiro, Williams (all five duplicated in =essay_text=), and Lawton. Their entries name the object by a =<rs key=...>= in the entry's head: collection and accession number, as a Perseus object name. Moon, Buitron, Shapiro and Williams use =key="Perseus:object:Detroit 65.82"= (type =vase=); Caskey and Beazley write the bare name (=key="Boston 01.8025"=); Lawton uses =Perseus:object:= keys (141 =<rs>= elements, 119 distinct). No work names objects by Beazley number or by a museum URL. The painter monographs (Douris, Oakley, Neils, Padgett, Matheson) are essays with catalogue cards; they name objects with the same =<rs>= keys (41, 24, 23, 81 and 118 distinct keys in Douris, Oakley, Neils, Harrow and Kleophrades) and also by Beazley citation in =<bibl>= (=ARV2, 447, 274=; =ARV²=, =ABV=, =Para=, =Add²=, =LIMC=, =CVA= are cited but not encoded). Stewart's entries are sculptors; 184 =<rs type="sculpture">= point to objects by collection and number. The dictionaries (PECS, Platner and Ashby, the Perseus Encyclopedia, Smith) are entries about places, monuments or persons, named by headword or =xml:id=; they contain no =<rs>= keys to A&A records.
+
+** A.3 Matches to Perseus records
+
+Method: for the five catalogues, the Perseus side is the =essay_number= of each vase record ("Moon No. 24"); the catalogue side is the entries' =n= and =<rs key>=. Entries are matched to records by number, and checked against the record name (=<name>=). Results:
+
+| Catalogue | Entries | Perseus records with =essay_number= | with =essay_text= | Entry numbers with no record | Records with no entry | =n= and key agree |
+|-
+| Moon | 127 | 127 | 127 | 0 | 0 | 127 of 127 |
+| Buitron (New England) | 80 | 80 | 80 | 0 | 0 | 80 of 80 |
+| Shapiro | 67 | 67 | 67 | 0 | 0 | 67 of 67 |
+| Caskey and Beazley | 176 | 176 | 176 | 0 | 0 | 172 exact, 4 with a (Robinson N) suffix |
+| Williams (RW) | 23 | 27 | 23 | 0 | 4 (Nos. 22 to 25) | 23 of 23 |
+
+- *Every entry of the five catalogues has a Perseus record*; 473 entries correspond to 471 =essay_text= values because two entries are shared between Buitron and Caskey and Beazley (=essay_number= "Buitron No. N; C & B No. N", twice). No entry is without a record. There are *four Perseus records with =essay_number= "RW No. 22" to "25" and no essay and no entry in the TEI*, and one record (=Yale 1913.138=) with =essay_number= "Comp.", counted among the 476 that have a number, which belongs to none of the five catalogues.
+- Caskey and Beazley: all 176 entries match a Perseus record by number (entry =79 bis= matches the record "C & B No. 79-bis", Boston 10.205). The head key equals the Perseus record name exactly in 172; in four it adds a Robinson number (e.g. =Boston 76.46 (Robinson 424)= against =Boston 76.46=).
+- The *other* object works are not one-to-one and only partly matched by name: Douris 9 of 12 keyed entries (26 of 41 distinct keys anywhere in the text) match a Perseus record name; Oakley 5 of 5 (12 of 24); Neils 3 of 3 (16 of 23); Harrow 2 of 8 (11 of 81); Kleophrades 7 of 18 (29 of 118); Matheson 6 of 8 (22 of 56); Lawton 33 of 72 keyed entries (42 of 119); Stewart 59 of 169 sculpture keys. The unmatched are objects in collections that Perseus has no record for, or names in a different form ("Athens, Acr. 311" against "Athens, Acropolis 311").
+- The five catalogues therefore account for *all 471 vase essays* and nothing else: no sculpture, coin, building or site record has an =essay_number=.
+
+** A.4 What the repositories say about copyright (recorded, not assessed)
+
+- =canonical_pdlrefwk/README.md=: "WARNING: These sources are possibly under copyright, check on a case-by-case basis before transferring to PerseusDL/canonical." It lists the works with a release label and responsibility initials; the funder column gives NEH, A-CPB (the A&A catalogues carry "1996 P2 ... A-CPB") or Tufts. Its =manifest.txt= is two blank lines. =notes_on_viaf76387703.viaf001.readme.md= says only "Raw file includes entities, incomplete headers, beta code, etc."; the per-directory =readme.md= files in =pdlrefwk/= give identifier notes (e.g. "viaf is unassigned as editor is otherwise unpublished"). None states rights. The Hook Test only looks in =data/=.
+- =canonical-pdlrefwk/README.md=: "Tufts University holds the overall copyright to the Perseus Digital Library ... Materials within the Perseus DL have varying copyright status: please contact the project for more information about a specific component or object." It then says that, unless otherwise indicated, the contents are CC BY-SA 4.0 with attribution, and lists seven files (Zoega, Allen and Greenough, Liddell and Scott twice, one marked removed, and three Smith dictionaries). =license.md= is the CC BY-SA 4.0 text; =repo.xml= (the eXist package descriptor) says =<license>GNU-LGPL</license>= and =<copyright>true</copyright>=, which does not agree with the README.
+- Neither repository states why there are two. Compare =docs/track_b_scope_research.org=, which infers it. Which works are in which: the hyphenated repository holds only the works named above; everything else surveyed, including all the A&A catalogues, is in =canonical_pdlrefwk=.
+
+** A.5 Where =docs/track_b_scope_research.org= (2026-12-02) was wrong or needs correcting
+
+- *Source repository.* It says =perseus-aa/xml=; the source is =PerseusDLCode/paa_xml= (see =docs/paa_xml_toplevel_2026-12-09.org=). Its counts for the XML (5,859 records; 63,119 image records, 62,232 with captions; 22,489 keyword assignments; 471 essays; 1,299 =primary_citation=; 1,122 =beazley_number=) were reproduced.
+- "*All files are in the TEI P5 namespace*": 18 of the 172 files do not parse at all (A.0); every one that parses is TEI-namespaced.
+- "*Most Caskey and Beazley cards have an empty =n=*": the 295 empty-=n= =card= divs are page-level markers; the 176 entries (=div type=entry=) carry =n= (175 numeric, plus =79 bis=), and are the unit to link to. "*Williams interleaves entry and page numbers*" is not an obstacle: the 23 entries carry their own =n= and all 23 agree with the Perseus names.
+- Counts of essays by catalogue (C&B 173, Moon 127, Buitron 78, Shapiro 67, RW 23) are essays with =essay_text= counted by prefix; the numbers of entries are C&B 176, Moon 127, Buitron 80, Shapiro 67, Williams 23, and 471 records with text, because two entries are shared (above). Four more records carry an =essay_number= (RW 22 to 25) with no text.
+- Not rechecked (still the earlier author's figures): the 80-essay verbatim sample against the TEI, and the =<bibl n=>= counts per work (Pausanias, Apollodorus, Herodotus, PECS).
+- It names =data/= as holding "11 works converted": 11 work directories, 44 files; and two files in =pdlrefwk/= (the Perseus Encyclopedia and Smyth's Greek Grammar) also sit under a =__cts__.xml=.
+
+* Part B. The Perseus record fields
+
+** B.0 Method and sources
+
+Source: the six =*Artifact.xml= files in =original/= of =PerseusDLCode/paa_xml= (the local clone is =.../PerseusDLCode/paa_xml=; the task named =paa-xml=), parsed with named entities resolved through =utils/perseus_entities.py= and the XML built-ins left alone. 5,859 records: Vase 1,909, Sculpture 2,003, Coin 1,305, Building 424, Gem 140, Site 78. Every record of a type carries the same elements; "Records" below counts records where the element is *non-empty* (0 means the element exists in the schema of that type but is empty in every record). 97 distinct element names occur; none has attributes or child elements: every value is text, and the long ones hold entity-escaped Perseus P4 markup (=<P>=, =<bibl>=, =<rs>=, =<foreign>=, and in essays =<PBibRef>=, =<OBibRef>=, =<VaseRef>=, =<Note>=). =data/perseus/objects.json= was used only for the staging column: the staging loader is =cli/perseus_staging_loader.py= and the templates are =resources/templates/19= to =25= (the Perseus ones; templates 19 core, 20 iconography, 21 painter, 22 shape/ware, 23 sources, 25 image link). Staging reproduces the XML counts exactly for every object field it keeps (compared with the predicate counts in =data/staging/perseus_objects.ttl=; for example summary 4,166, sources_used 3,772, dimensions 3,975, painter 1,420, decoration_description 1,111).
+
+Strata are Cliff's working view: 1 transcription of museum data, 2 scaffolding of the old A&A browser, 3 commentary (including the apparatus of citations that goes with it). "?" marks a doubtful assignment; "1/3 mixed" a field that holds both. Reasons are one line and are my reading of the values, not a finding of fact.
+
+** B.1 Tables by record type
+
+*** Vase (1,909 records)
+
+| Field | Records | Examples | Staging | Templates | Stratum | Reason |
+|-
+| name | 1,909 | Malibu 86.AE.34 ; Malibu 86.AE.155 | stg:perseusName, stg:institution, stg:accessionNumber | 19, 25 | 1 | holder and accession number, as copied from the museum label (also the join key to HAM/Met/Getty) |
+| type | 1,909 | Vase | stg:objectType | 19 | 2 | record type, restates the file it is in |
+| location | 1,909 | Perseus | stg:location | none | 2 | always "Perseus" (where the record lives) |
+| summary | 1,714 | Floral patterns, dark on light. ; Side A: battle scene<lb>Rim: lotus bud fes | stg:summary | 19, 20 | 1/3 ? | one-line description ("Floral patterns, dark on light"): whose words is unknown |
+| perseus_version | 1,909 | -1 ; 4.9 | stg:perseusVersion | none | 2 | editorial version number of the record |
+| entered_by | 1,340 | Pamela J. Russell ; Amy C. Smith | stg:enteredBy | none | 2 ? | data-entry credit, 90 distinct values; evidence of authorship (see findings) |
+| sources_used | 1,021 | <bibl>Pottier 1922, 262</bibl> ; <bibl>CVA, Louvre 8, III.Id, pl. 42.5, 7,  | stg:sourcesUsed, stg:sourcesUsedClean | 23 | 3 | apparatus: bibliography for the record |
+| other_bibliography | 688 | <bibl>Boardman 1989, fig. 317</bibl>; <bib ; <P><bibl>CVA, 3, pp. 34-5, pl. xxvi, 1a &  | not staged | none | 3 | apparatus: further reading |
+| documentary_references | 0 | always empty | not staged | none | 3 | apparatus: ancient testimonia ("Paus. 5.10.3") |
+| accession_number | 131 | S 1456 ; S 1451bis | not staged | none | 1 | museum accession number; filled for only 478 records, the rest carry it in name |
+| dimensions | 1,190 | H. 0.179 m ; H. 0.09 m; Diam. 0.25 m | stg:dimensions | none | 1 | measurements; in buildings, free-text with markup (mixed) |
+| region | 634 | Germany ; Asia Minor or Phoenicia | stg:region | none | 1 ? | geographic region; Perseus's own gazetteer terms |
+| start_date | 1,066 | -1300 ; 100 | stg:datebegin | none | 1 | date as the catalogue gives it (negative = B.C.) |
+| start_mod | 1,058 | ca. ; exactly | stg:startModifier | none | 2 | qualifier for start_date ("ca.", "exact"): affix to another field |
+| end_date | 1,067 | -1230 ; 200 | stg:dateend | none | 1 | date as the catalogue gives it |
+| end_mod | 1,001 | ca. ; exactly | stg:endModifier | none | 2 | qualifier for end_date: affix to another field |
+| unitary_date | 650 | -1250 ; -570 | stg:unitaryDate | none | 1 | single date as the catalogue gives it |
+| unitary_mod | 632 | ca. ; +/- 10 | stg:unitaryModifier | none | 2 | qualifier for unitary_date: affix to another field |
+| date_for_sort | 1,893 | -1250 ; -570 | stg:dateForSort | none | 2 | derived sort key |
+| period | 1,700 | Archaic ; Roman Imperial | stg:periodLabel | none | 2 ? | Perseus's own period scheme ("Late Clas./Hell."), not a museum field |
+| period_for_sort | 1,514 | 25. Archaic ; 40. Classical | not staged | none | 2 | numbered period label for sorting ("25. Archaic") |
+| culture | 0 | always empty | not staged | none | 1 | culture label (gems) |
+| context | 817 | Cologne ; Athens (from the pyre of a grave near the  | stg:context | none | 1 | find or setting context (site, sanctuary) |
+| context_mod | 699 | Said to be from ; From | not staged | none | 2 | prefix to context ("From", "Probably from") |
+| findspot | 0 | always empty | not staged | none | 1 | find spot |
+| findspot_mod | 0 | always empty | not staged | none | 2 | prefix to findspot ("Found at") |
+| collection | 1,906 | Malibu, The J. Paul Getty Museum ; Museum of Fine Arts, Boston | stg:collection | none | 1 | holding institution as the museum names it |
+| date_description | 65 | The "Clinic Painter" is a follower of Makr ; <P>Early in the middle period of the Amasi | not staged | none | 3 | prose on the date, with reasoning and citations |
+| collection_history | 817 | Loaned by Dubroff Family Trust. Ex Sotheby ; Ex Coll. Campana; said to have been acquir | not staged | none | 1/3 mixed | provenance and sale history: museum data plus catalogue notes |
+| donor | 0 | always empty | not staged | none | 1 | credit line / donor, from the museum record |
+| condit | 553 | Missing one handle ; Spout broken. | stg:condition | 20 | 1 | state of preservation, one phrase |
+| condition_description | 0 | always empty | not staged | none | 1/3 ? | prose on breaks and restorations: museum condition report or Perseus observation |
+| comparanda | 266 | <rs type="vase">Berlin F 3155</rs> ; Beazley (in <bibl>ABV</bibl>) compares the | not staged | none | 3 | parallels cited by collection and number |
+| material | 0 | always empty | not staged | none | 1 | material |
+| material_description | 80 | H. Payne and others thought that this piec ; <P>Pinkish buff clay.</P> | not staged | none | 1 | qualifier on material ("Murky", "Clear") |
+| other_notes | 0 | always empty | not staged | none | 3 | free-text notes |
+| graffiti | 110 | Shapiro (37) suggests that Pylios' name ha ; There is an inscribed graffito, <Foreign l | not staged | none | 3 | graffiti and dipinti with discussion |
+| primary_citation | 1,293 | <bibl>ARV2, 604.48</bibl>; <bibl>Beazley A ; <bibl>ARV2, 600.17</bibl>; <bibl>Beazley A | not staged | none | 3 | apparatus: principal publications of the piece |
+| ceramic_phase | 109 | Late Helladic III ; Late Minoan II | not staged | none | 1 | ceramic phase ("Late Helladic III") |
+| decoration_description | 1,111 | Beazley notes that this vase is decorated  ; The scenes on both sides are almost exact: | stg:decorationDescription | 20 | 3 | Perseus description of decoration and scenes, with citations |
+| essay_number | 476 | RW No. 24 ; RW No. 25 | not staged | none | 2/3 mixed | pointer into the catalogue the essay comes from ("Buitron No. 2") |
+| essay_text | 471 |  | not staged | none | 3 | entry excerpted from a published catalogue (five works, Part A) |
+| inscriptions | 332 | The characters are labelled in black dipin ; <P>Herakles is labelled on side A (in red  | not staged | none | 3 | reading and discussion of inscriptions, mixed with transcription |
+| painter | 1,420 | Heidelberg Painter ; Painter 20 | stg:painter | 21 | 1 | painter attribution, name only |
+| painter_mod | 1,368 | Attributed to the ; Near the | stg:painterModifier | 21 | 2 | prefix to painter ("Attributed to the"): affix to another field |
+| attributed_by | 304 | J.D. Beazley ; C.H.E. Haspels | not staged | none | 3 ? | scholar who made the attribution: scholarly attribution, not museum data |
+| potter | 117 | Euphronius ; Apollodorus | not staged | none | 1 | potter attribution, name only |
+| potter_mod | 116 | Signed by ; Pamphaios | not staged | none | 2 | prefix to potter: affix to another field |
+| beazley_number | 1,122 | 350187 ; 6004 | stg:beazleyNumber | 19 | 1 | Beazley Archive vase number: external identifier |
+| relief | 3 | <P>The hairs over the brows of the satyrs  ; <P>The lines inside the figures have relie | not staged | none | 3 | note on relief technique (3 records) |
+| shape | 1,874 | Miniature stirrup jar ; Siana cup | stg:shape | 22 | 1 ? | vase shape in Perseus's vocabulary; museums use their own |
+| shape_description | 553 | Volute krater ; Bell krater with lugs | not staged | none | 1/3 mixed | mostly a shape name again, sometimes prose |
+| ware | 1,866 | Mycenaean ; Attic Black Figure | stg:ware | 22 | 1 ? | ware, in Perseus's vocabulary |
+
+*** Sculpture (2,003 records)
+
+| Field | Records | Examples | Staging | Templates | Stratum | Reason |
+|-
+| name | 2,003 | Boston 84.67a-b ; London 1037 | stg:perseusName, stg:institution, stg:accessionNumber | 19, 25 | 1 | holder and accession number, as copied from the museum label (also the join key to HAM/Met/Getty) |
+| type | 2,003 | Sculpture | stg:objectType | 19 | 2 | record type, restates the file it is in |
+| location | 2,003 | Perseus | stg:location | none | 2 | always "Perseus" (where the record lives) |
+| summary | 1,844 | Herakles and the centaurs ; A hunched charioteer, windblown, moving to | stg:summary | 19, 20 | 1/3 ? | one-line description ("Floral patterns, dark on light"): whose words is unknown |
+| perseus_version | 2,003 | 3 ; 1 | stg:perseusVersion | none | 2 | editorial version number of the record |
+| entered_by | 1,883 | Amy C. Smith ; Leslie Becker | stg:enteredBy | none | 2 ? | data-entry credit, 90 distinct values; evidence of authorship (see findings) |
+| sources_used | 1,741 | <bibl>Comstock & Vermeule 1976, no. 19</bi ; <bibl>Boardman 1995, fig. 22</bibl>; <bibl | stg:sourcesUsed, stg:sourcesUsedClean | 23 | 3 | apparatus: bibliography for the record |
+| other_bibliography | 578 | See main entry (<rs type="sculpture">Ionic ; <P>See main entry (<rs type="sculpture">Io | not staged | none | 3 | apparatus: further reading |
+| documentary_references | 64 | <bibl n="Pliny, HN 34.55-56">Pliny, HN 34. ; <P>Lucian, Anacharsis 7</P> | not staged | none | 3 | apparatus: ancient testimonia ("Paus. 5.10.3") |
+| accession_number | 347 | 84.67a-b ; 84.68a-b | not staged | none | 1 | museum accession number; filled for only 478 records, the rest carry it in name |
+| dimensions | 1,614 | H. 0.826 m; W (b, top) 1.067 m; W (a, top) ; <P>H 0.40 m</P> | stg:dimensions | none | 1 | measurements; in buildings, free-text with markup (mixed) |
+| region | 1,594 | Troad ; Caria | stg:region | none | 1 ? | geographic region; Perseus's own gazetteer terms |
+| start_date | 1,280 | -540 ; -365 | stg:datebegin | none | 1 | date as the catalogue gives it (negative = B.C.) |
+| start_mod | 1,193 | ca. ; +- 10 | stg:startModifier | none | 2 | qualifier for start_date ("ca.", "exact"): affix to another field |
+| end_date | 1,280 | -530 ; -345 | stg:dateend | none | 1 | date as the catalogue gives it |
+| end_mod | 1,194 | ca. ; exact | stg:endModifier | none | 2 | qualifier for end_date: affix to another field |
+| unitary_date | 425 | -432 ; 1971 | stg:unitaryDate | none | 1 | single date as the catalogue gives it |
+| unitary_mod | 528 | exact ; ca. | stg:unitaryModifier | none | 2 | qualifier for unitary_date: affix to another field |
+| date_for_sort | 1,992 | 0 ; -485 | stg:dateForSort | none | 2 | derived sort key |
+| period | 1,840 | High Archaic ; Late Classical | stg:periodLabel | none | 2 ? | Perseus's own period scheme ("Late Clas./Hell."), not a museum field |
+| period_for_sort | 1,839 | 45. Late Classical ; 27. High Archaic | not staged | none | 2 | numbered period label for sorting ("25. Archaic") |
+| culture | 0 | always empty | not staged | none | 1 | culture label (gems) |
+| context | 1,357 | Assos ; Halikarnassos | stg:context | none | 1 | find or setting context (site, sanctuary) |
+| context_mod | 1,351 | From ; Excavated at | not staged | none | 2 | prefix to context ("From", "Probably from") |
+| findspot | 1,424 | Assos, in the foundations of the rampart a ; Halikarnassos | not staged | none | 1 | find spot |
+| findspot_mod | 1,413 | Excavated at ; Found at | not staged | none | 2 | prefix to findspot ("Found at") |
+| collection | 1,885 | Museum of Fine Arts, Boston ; London, British Museum | stg:collection | none | 1 | holding institution as the museum names it |
+| date_description | 144 | <P>The statue is usually dated ca. 420, la ; Caskey (<bibl>Caskey 1925, 14</bibl>) beli | not staged | none | 3 | prose on the date, with reasoning and citations |
+| collection_history | 440 | <P>Found in 1840 either north of the Parth ; <P>Found south of the Parthenon.</P> | not staged | none | 1/3 mixed | provenance and sale history: museum data plus catalogue notes |
+| donor | 0 | always empty | not staged | none | 1 | credit line / donor, from the museum record |
+| condit | 1,744 | Fragmentary ; Lost | stg:condition | 20 | 1 | state of preservation, one phrase |
+| condition_description | 1,431 | Two joining fragments ("a" at the right) c ; <P>Comprised of two large rejoined fragmen | not staged | none | 1/3 ? | prose on breaks and restorations: museum condition report or Perseus observation |
+| comparanda | 90 | <P>This figure has been likeneed to a port ; <rs type="sculpture">London 1037</rs> | not staged | none | 3 | parallels cited by collection and number |
+| material | 1,858 | Trachite ; Marble | not staged | none | 1 | material |
+| material_description | 951 | <P>Parian Marble</P> ; Parian Marble | not staged | none | 1 | qualifier on material ("Murky", "Clear") |
+| other_notes | 111 | <P>The relief of this scene is somewhat hi ; Raubitschek has connected the statue with  | not staged | none | 3 | free-text notes |
+| category | 1,812 | Perhaps from statuary group ; Separated fragments | not staged | none | 2 ? | browser category ("Original/copies", "Separated fragments") |
+| object_function | 1,049 | Cult? ; Funerary | not staged | none | 1 ? | function ("Funerary", "Cult?") |
+| graffiti | 1 | Greek: ends in THEODOTOU (includes non-let | not staged | none | 3 | graffiti and dipinti with discussion |
+| inscription | 269 | <Foreign lang=Greek>*K*H*F*I*S*O*F*W*N *P* ; <foreign lang=Greek>[*R]*O*N*B*O*S *A*N*E* | not staged | none | 3 | inscription text with translation and discussion |
+| inscription_bibliography | 95 | <hi rend="ital">IG</hi> I.3 127 ; <hi rend="ital">IG</hi> II.2 10593; <bibl> | not staged | none | 3 | apparatus for the inscription |
+| original | 179 | Athena Parthenos ; Hermes Propylaios | not staged | none | 1 ? | the original a copy reproduces |
+| original_or_copy | 1,690 | Original ; Original (lost) | not staged | none | 1 | status as original or copy |
+| placement | 403 | Frieze ; East pediment 2 | not staged | none | 1 | position in the monument ("East pediment") |
+| primary_citation | 6 | <bibl>Investigations at Assos, pl. 145</bi ; S. Morcelli, Indicazione Antiquaria per la | not staged | none | 3 | apparatus: principal publications of the piece |
+| scale | 1,760 | Under life-size ; Life-size | not staged | none | 1 | scale ("Life-size") |
+| scale_for_sort | 0 | always empty | not staged | none | 2 | sort key; always empty |
+| sculptor | 301 | Bryaxis, Leochares, Skopas, and Timotheos ; Polykleitos | not staged | none | 1 | sculptor attribution, name only |
+| sculptor_mod | 297 | Literary attestation to ; Suggested attribution to | not staged | none | 2 | prefix to sculptor ("Attributed to the workshop of") |
+| style | 1,671 | High Archaic ; Late Classical | not staged | none | 1 ? | style label ("Archaic", "Free Style") |
+| form_style_description | 748 | <P>This statue probably dated late among P ; <P>Lucian does not mention the sculptor of | not staged | none | 3 | discussion of form and style, with citations |
+| subject_description | 1,212 | <P>A charioteer, wearing a long, short (?) ; <P>Probably in the center of the frieze ar | not staged | none | 3 | Perseus description of the subject and scene, with citations |
+| technique | 1,623 | Low relief ; High relief | not staged | none | 1 | technique ("Low relief", "Hollow cast") |
+| technique_description | 189 | Carved from two separate blocks, joined at ; Interesting example as a classical work us | not staged | none | 3 | prose on how the piece was made, with citations |
+| title | 1,979 | Ionic Frieze from Temple of Athena at Asso ; Charioteer from Maussolleion | not staged | none | 1 | title or descriptive name of the sculpture |
+| sculpture_type | 1,892 | Architectural ; Free-standing statue | not staged | none | 1 ? | type of piece ("Scarab", "Cylinder seal", "Statue") |
+| in_group | 245 | Aegina East Pediment 2 ; Sculptures from the Temple of Aphaia at Ae | not staged | none | 2 ? | link to the group of pieces it belongs to: A&A browser navigation |
+| in_whole | 173 | Ionic Frieze from Assos ; London (1008) | not staged | none | 2 ? | link to the whole it is part of: A&A browser navigation |
+| assoc_building | 464 | Assos, Temple of Athena ; Halikarnassos, Maussolleion | not staged | none | 2 ? | link to an associated building record: browser navigation |
+
+*** Coin (1,305 records)
+
+| Field | Records | Examples | Staging | Templates | Stratum | Reason |
+|-
+| name | 1,305 | Dewing 1007 ; Dewing 1009 | stg:perseusName, stg:institution, stg:accessionNumber | 19, 25 | 1 | holder and accession number, as copied from the museum label (also the join key to HAM/Met/Getty) |
+| type | 1,305 | Coin | stg:objectType | 19 | 2 | record type, restates the file it is in |
+| location | 1,305 | Perseus | stg:location | none | 2 | always "Perseus" (where the record lives) |
+| summary | 0 | always empty | stg:summary | 19, 20 | 1/3 ? | one-line description ("Floral patterns, dark on light"): whose words is unknown |
+| perseus_version | 1,305 | 1 ; -7 | stg:perseusVersion | none | 2 | editorial version number of the record |
+| entered_by | 1,230 | Fred S. Kleiner ; Patricia Erhart Mottahedeh | stg:enteredBy | none | 2 ? | data-entry credit, 90 distinct values; evidence of authorship (see findings) |
+| sources_used | 756 | Bodenstedt, 196, Em.13,18 (this coin) ; Bodenstadt, 264, Em.83,28 (this coin). | stg:sourcesUsed, stg:sourcesUsedClean | 23 | 3 | apparatus: bibliography for the record |
+| other_bibliography | 0 | always empty | not staged | none | 3 | apparatus: further reading |
+| documentary_references | 0 | always empty | not staged | none | 3 | apparatus: ancient testimonia ("Paus. 5.10.3") |
+| accession_number | 0 | always empty | not staged | none | 1 | museum accession number; filled for only 478 records, the rest carry it in name |
+| dimensions | 774 | 46 mm. ; 41.5 mm. | stg:dimensions | none | 1 | measurements; in buildings, free-text with markup (mixed) |
+| region | 1,242 | Macedonia ; Campania | stg:region | none | 1 ? | geographic region; Perseus's own gazetteer terms |
+| start_date | 966 | -500 ; -400 | stg:datebegin | none | 1 | date as the catalogue gives it (negative = B.C.) |
+| start_mod | 960 | ca. ; exact | stg:startModifier | none | 2 | qualifier for start_date ("ca.", "exact"): affix to another field |
+| end_date | 964 | -490 ; -358 | stg:dateend | none | 1 | date as the catalogue gives it |
+| end_mod | 958 | ca. ; exact | stg:endModifier | none | 2 | qualifier for end_date: affix to another field |
+| unitary_date | 330 | -480 ; -475 | stg:unitaryDate | none | 1 | single date as the catalogue gives it |
+| unitary_mod | 330 | ca. ; exact | stg:unitaryModifier | none | 2 | qualifier for unitary_date: affix to another field |
+| date_for_sort | 1,297 | -495 ; -379 | stg:dateForSort | none | 2 | derived sort key |
+| period | 1,302 | Archaic ; Late Classical | stg:periodLabel | none | 2 ? | Perseus's own period scheme ("Late Clas./Hell."), not a museum field |
+| period_for_sort | 1,302 | 25. Archaic ; 45. Late Classical | not staged | none | 2 | numbered period label for sorting ("25. Archaic") |
+| culture | 0 | always empty | not staged | none | 1 | culture label (gems) |
+| context | 1,265 | Aigai, Macedonia ; Amphipolis | stg:context | none | 1 | find or setting context (site, sanctuary) |
+| context_mod | 0 | always empty | not staged | none | 2 | prefix to context ("From", "Probably from") |
+| findspot | 0 | always empty | not staged | none | 1 | find spot |
+| findspot_mod | 0 | always empty | not staged | none | 2 | prefix to findspot ("Found at") |
+| collection | 1,305 | Arthur S. Dewing Collection ; Bowdoin College Museum of Art | stg:collection | none | 1 | holding institution as the museum names it |
+| date_description | 139 | <P>Early fourth century BC.</P> ; <P>Fifth century BC.</P> | not staged | none | 3 | prose on the date, with reasoning and citations |
+| collection_history | 323 | <P>G. Hirsch, 26 June 1956, 111.</P> ; <P>Locker Lampson Collection, 142. Egger,  | not staged | none | 1/3 mixed | provenance and sale history: museum data plus catalogue notes |
+| donor | 707 | Theodora Wilbour Fund in Memory of Zoë Wil ; Everett Fund | not staged | none | 1 | credit line / donor, from the museum record |
+| condit | 0 | always empty | stg:condition | 20 | 1 | state of preservation, one phrase |
+| condition_description | 0 | always empty | not staged | none | 1/3 ? | prose on breaks and restorations: museum condition report or Perseus observation |
+| comparanda | 69 | Ravel 230 ; Ravel 69a. | not staged | none | 3 | parallels cited by collection and number |
+| material | 1,303 | Silver ; Gold | not staged | none | 1 | material |
+| material_description | 0 | always empty | not staged | none | 1 | qualifier on material ("Murky", "Clear") |
+| other_notes | 0 | always empty | not staged | none | 3 | free-text notes |
+| actual_weight | 1,305 | 0.85 ; 14.25 | not staged | none | 1 | weight of the coin |
+| commentary | 1,030 | <bibl>Regling 1906, no. 26 (this coin)</bi ; "Lete" is the traditional, but unsupported | not staged | none | 3 | coin commentary, mostly bibliographic references |
+| denomination | 1,270 | Triehemiobol ; Tetradrachm | not staged | none | 1 | coin denomination |
+| die_axis | 932 | 0 degrees ; 45 degrees | not staged | none | 1 | die axis |
+| issuing_authority | 827 | Alexander I ; Perdiccas II | not staged | none | 1 | issuing authority |
+| obverse_legend | 861 | <foreign lang = "Greek">*M*I*N*D*A*I*O*N</ ; <foreign lang = "Greek">*O*R*R*H*S*K*I*O*N | not staged | none | 1 | legend, transcribed |
+| obverse_type | 1,303 | Goat kneeling to the right, with head reve ; Head of Apollo, laureate, in 3/4 view to t | not staged | none | 1/3 mixed | description of the obverse type |
+| reverse_legend | 1,055 | <foreign lang = "Greek">*A*M*F*I*P*O*L*I*T ; <foreign lang = "Greek">*N*E*A*P*O*L*I*T*W | not staged | none | 1 | legend, transcribed |
+| reverse_type | 1,303 | Quadripartite incuse square ; Legend on raised frame within which race t | not staged | none | 1/3 mixed | description of the reverse type |
+
+*** Building (424 records)
+
+| Field | Records | Examples | Staging | Templates | Stratum | Reason |
+|-
+| name | 424 | Aegina, Altar of Aphaia ; Aegina, Amphipoleion | stg:perseusName, stg:institution, stg:accessionNumber | 19, 25 | 1 | holder and accession number, as copied from the museum label (also the join key to HAM/Met/Getty) |
+| type | 424 | Building | stg:objectType | 19 | 2 | record type, restates the file it is in |
+| location | 424 | Perseus | stg:location | none | 2 | always "Perseus" (where the record lives) |
+| summary | 390 | Altar; in the Sanctuary of Aphaia, to the  ; House (Priests' Quarters); located to the  | stg:summary | 19, 20 | 1/3 ? | one-line description ("Floral patterns, dark on light"): whose words is unknown |
+| perseus_version | 424 | 1 ; 2 | stg:perseusVersion | none | 2 | editorial version number of the record |
+| entered_by | 88 | Carol A. Stein ; Lisa M. Cerrato | stg:enteredBy | none | 2 ? | data-entry credit, 90 distinct values; evidence of authorship (see findings) |
+| sources_used | 36 | <P><bibl>PECS</bibl>, 23-6 ; <P><bibl>PECS, 104</bibl></P> | stg:sourcesUsed, stg:sourcesUsedClean | 23 | 3 | apparatus: bibliography for the record |
+| other_bibliography | 362 | <bibl>Rossiter 1981, 222</bibl>; <bibl>Ohl ; <P><bibl>Rossiter 1981, 222</bibl>; <bibl> | not staged | none | 3 | apparatus: further reading |
+| documentary_references | 13 | <bibl n="Hdt. 6.43-44">Hdt. 6.43-44</bibl> ; <P><bibl n="Strab. 6.1.1">Strab. 6.1.1</bi | not staged | none | 3 | apparatus: ancient testimonia ("Paus. 5.10.3") |
+| accession_number | 0 | always empty | not staged | none | 1 | museum accession number; filled for only 478 records, the rest carry it in name |
+| dimensions | 257 | <P>Width of the stylobate 28.8 x 13.8 m (4 ; <P>Whole fortification: ca. 540 m x 180 m; | stg:dimensions | none | 1 | measurements; in buildings, free-text with markup (mixed) |
+| region | 365 | Saronic Gulf ; Megarid | stg:region | none | 1 ? | geographic region; Perseus's own gazetteer terms |
+| start_date | 232 | -500 ; -450 | stg:datebegin | none | 1 | date as the catalogue gives it (negative = B.C.) |
+| start_mod | 203 | ca. | stg:startModifier | none | 2 | qualifier for start_date ("ca.", "exact"): affix to another field |
+| end_date | 232 | -480 ; -275 | stg:dateend | none | 1 | date as the catalogue gives it |
+| end_mod | 104 | ca. | stg:endModifier | none | 2 | qualifier for end_date: affix to another field |
+| unitary_date | 129 | -500 ; -430 | stg:unitaryDate | none | 1 | single date as the catalogue gives it |
+| unitary_mod | 129 | ca. ; perhaps | stg:unitaryModifier | none | 2 | qualifier for unitary_date: affix to another field |
+| date_for_sort | 359 | -500 ; -490 | stg:dateForSort | none | 2 | derived sort key |
+| period | 372 | Archaic ; Late Clas./Hell. | stg:periodLabel | none | 2 ? | Perseus's own period scheme ("Late Clas./Hell."), not a museum field |
+| period_for_sort | 370 | 25. Archaic ; 48. Late Clas/Hell. | not staged | none | 2 | numbered period label for sorting ("25. Archaic") |
+| culture | 0 | always empty | not staged | none | 1 | culture label (gems) |
+| context | 424 | Aegina, Sanctuary of Aphaia ; Aigosthena | stg:context | none | 1 | find or setting context (site, sanctuary) |
+| context_mod | 0 | always empty | not staged | none | 2 | prefix to context ("From", "Probably from") |
+| findspot | 0 | always empty | not staged | none | 1 | find spot |
+| findspot_mod | 0 | always empty | not staged | none | 2 | prefix to findspot ("Found at") |
+| collection | 0 | always empty | stg:collection | none | 1 | holding institution as the museum names it |
+| date_description | 67 | <P>Angle contraction and other refinements ; <P>Unsuccessful attempt at angle contracti | not staged | none | 3 | prose on the date, with reasoning and citations |
+| collection_history | 0 | always empty | not staged | none | 1/3 mixed | provenance and sale history: museum data plus catalogue notes |
+| donor | 0 | always empty | not staged | none | 1 | credit line / donor, from the museum record |
+| condit | 0 | always empty | stg:condition | 20 | 1 | state of preservation, one phrase |
+| condition_description | 0 | always empty | not staged | none | 1/3 ? | prose on breaks and restorations: museum condition report or Perseus observation |
+| comparanda | 0 | always empty | not staged | none | 3 | parallels cited by collection and number |
+| material | 0 | always empty | not staged | none | 1 | material |
+| material_description | 0 | always empty | not staged | none | 1 | qualifier on material ("Murky", "Clear") |
+| other_notes | 65 | <P>Double contraction on all four sides; s ; <P>In 1924, eight columns on the south sid | not staged | none | 3 | free-text notes |
+| architectural_order | 47 | <P>Doric</P> ; <P>Doric; one of the only Doric temples in | not staged | none | 1 | order ("Doric"), sometimes with a sentence |
+| architect | 5 | Paionios of Ephesos and Daphnis of Miletus ; Pytheos and Satyros | not staged | none | 1 | architect attribution |
+| architect_evidence | 5 | <P>attributed to, by <bibl n="Vitr. 7. pra ; <P>attributed to, by <bibl n="Vitr. 7 prae | not staged | none | 3 | evidence for the attribution, with citations |
+| building_type | 404 | Altar ; House | not staged | none | 1 | building type ("Altar") |
+| history | 311 | <P>Wall had 4 phases: ca. 700 B.C., ca. 60 ; <P>Probably built by Demetrios Poliorcetes | not staged | none | 3 | building history |
+| plan | 381 | <P>Narrow rectangular shape. Ramp and a pa ; <P>A unit with the peribolos wall. Two par | not staged | none | 3 | description of the plan |
+| see_also | 101 | <rs type="building">Aegina, Temple of Apha ; <rs type="building">Aegina, Altar of Aphai | not staged | none | 2 | cross-references to other records (rs markup) |
+
+*** Gem (140 records)
+
+| Field | Records | Examples | Staging | Templates | Stratum | Reason |
+|-
+| name | 140 | Boston 01.7545 ; Boston 21.1193 | stg:perseusName, stg:institution, stg:accessionNumber | 19, 25 | 1 | holder and accession number, as copied from the museum label (also the join key to HAM/Met/Getty) |
+| type | 140 | Gem | stg:objectType | 19 | 2 | record type, restates the file it is in |
+| location | 140 | Perseus | stg:location | none | 2 | always "Perseus" (where the record lives) |
+| summary | 140 | Galloping bull ; Persian king in two-horse chariot, with di | stg:summary | 19, 20 | 1/3 ? | one-line description ("Floral patterns, dark on light"): whose words is unknown |
+| perseus_version | 140 | 4.6 | stg:perseusVersion | none | 2 | editorial version number of the record |
+| entered_by | 140 | Alan E. Kaiser/Josh Kallen | stg:enteredBy | none | 2 ? | data-entry credit, 90 distinct values; evidence of authorship (see findings) |
+| sources_used | 140 | <bibl>Lewes 1920</bibl>, no. 35 ; <bibl>Lewes 1920</bibl>, no. 8 | stg:sourcesUsed, stg:sourcesUsedClean | 23 | 3 | apparatus: bibliography for the record |
+| other_bibliography | 0 | always empty | not staged | none | 3 | apparatus: further reading |
+| documentary_references | 0 | always empty | not staged | none | 3 | apparatus: ancient testimonia ("Paus. 5.10.3") |
+| accession_number | 0 | always empty | not staged | none | 1 | museum accession number; filled for only 478 records, the rest carry it in name |
+| dimensions | 140 | L. 0.019 m., W. 0.015 m., Th. 0.01 m. ; L. 0.025 m., W. 0.013 m. | stg:dimensions | none | 1 | measurements; in buildings, free-text with markup (mixed) |
+| region | 0 | always empty | stg:region | none | 1 ? | geographic region; Perseus's own gazetteer terms |
+| start_date | 92 | -500 ; -550 | stg:datebegin | none | 1 | date as the catalogue gives it (negative = B.C.) |
+| start_mod | 50 | ca. | stg:startModifier | none | 2 | qualifier for start_date ("ca.", "exact"): affix to another field |
+| end_date | 92 | -465 ; -480 | stg:dateend | none | 1 | date as the catalogue gives it |
+| end_mod | 50 | ca. | stg:endModifier | none | 2 | qualifier for end_date: affix to another field |
+| unitary_date | 9 | -500 ; -480 | stg:unitaryDate | none | 1 | single date as the catalogue gives it |
+| unitary_mod | 9 | ca. ; After ca. | stg:unitaryModifier | none | 2 | qualifier for unitary_date: affix to another field |
+| date_for_sort | 0 | always empty | stg:dateForSort | none | 2 | derived sort key |
+| period | 10 | Early Imperial ; Hellenistic | stg:periodLabel | none | 2 ? | Perseus's own period scheme ("Late Clas./Hell."), not a museum field |
+| period_for_sort | 0 | always empty | not staged | none | 2 | numbered period label for sorting ("25. Archaic") |
+| culture | 134 | Greek ; Persian | not staged | none | 1 | culture label (gems) |
+| context | 0 | always empty | stg:context | none | 1 | find or setting context (site, sanctuary) |
+| context_mod | 0 | always empty | not staged | none | 2 | prefix to context ("From", "Probably from") |
+| findspot | 0 | always empty | not staged | none | 1 | find spot |
+| findspot_mod | 0 | always empty | not staged | none | 2 | prefix to findspot ("Found at") |
+| collection | 140 | Museum of Fine Arts, Boston | stg:collection | none | 1 | holding institution as the museum names it |
+| date_description | 0 | always empty | not staged | none | 3 | prose on the date, with reasoning and citations |
+| collection_history | 0 | always empty | not staged | none | 1/3 mixed | provenance and sale history: museum data plus catalogue notes |
+| donor | 140 | Gift by Contribution ; Francis Bartlett Donation | not staged | none | 1 | credit line / donor, from the museum record |
+| condit | 0 | always empty | stg:condition | 20 | 1 | state of preservation, one phrase |
+| condition_description | 0 | always empty | not staged | none | 1/3 ? | prose on breaks and restorations: museum condition report or Perseus observation |
+| comparanda | 0 | always empty | not staged | none | 3 | parallels cited by collection and number |
+| material | 140 | Rock crystal ; Sapphirine chalcedony | not staged | none | 1 | material |
+| material_description | 76 | Clear ; Murky | not staged | none | 1 | qualifier on material ("Murky", "Clear") |
+| other_notes | 0 | always empty | not staged | none | 3 | free-text notes |
+| category | 0 | always empty | not staged | none | 2 ? | browser category ("Original/copies", "Separated fragments") |
+| object_function | 0 | always empty | not staged | none | 1 ? | function ("Funerary", "Cult?") |
+| graffiti | 0 | always empty | not staged | none | 3 | graffiti and dipinti with discussion |
+| inscription | 0 | always empty | not staged | none | 3 | inscription text with translation and discussion |
+| inscription_bibliography | 0 | always empty | not staged | none | 3 | apparatus for the inscription |
+| original | 0 | always empty | not staged | none | 1 ? | the original a copy reproduces |
+| original_or_copy | 0 | always empty | not staged | none | 1 | status as original or copy |
+| placement | 0 | always empty | not staged | none | 1 | position in the monument ("East pediment") |
+| primary_citation | 0 | always empty | not staged | none | 3 | apparatus: principal publications of the piece |
+| scale | 0 | always empty | not staged | none | 1 | scale ("Life-size") |
+| scale_for_sort | 0 | always empty | not staged | none | 2 | sort key; always empty |
+| sculptor | 0 | always empty | not staged | none | 1 | sculptor attribution, name only |
+| sculptor_mod | 0 | always empty | not staged | none | 2 | prefix to sculptor ("Attributed to the workshop of") |
+| style | 100 | Archaic ; Free Style | not staged | none | 1 ? | style label ("Archaic", "Free Style") |
+| form_style_description | 0 | always empty | not staged | none | 3 | discussion of form and style, with citations |
+| subject_description | 0 | always empty | not staged | none | 3 | Perseus description of the subject and scene, with citations |
+| technique | 0 | always empty | not staged | none | 1 | technique ("Low relief", "Hollow cast") |
+| technique_description | 0 | always empty | not staged | none | 3 | prose on how the piece was made, with citations |
+| title | 0 | always empty | not staged | none | 1 | title or descriptive name of the sculpture |
+| sculpture_type | 140 | Scaraboid ; Cylinder Seal | not staged | none | 1 ? | type of piece ("Scarab", "Cylinder seal", "Statue") |
+| in_group | 0 | always empty | not staged | none | 2 ? | link to the group of pieces it belongs to: A&A browser navigation |
+| in_whole | 0 | always empty | not staged | none | 2 ? | link to the whole it is part of: A&A browser navigation |
+
+*** Site (78 records)
+
+| Field | Records | Examples | Staging | Templates | Stratum | Reason |
+|-
+| name | 78 | Abdera ; Acharnai | stg:perseusName, stg:institution, stg:accessionNumber | 19, 25 | 1 | holder and accession number, as copied from the museum label (also the join key to HAM/Met/Getty) |
+| type | 78 | Site | stg:objectType | 19 | 2 | record type, restates the file it is in |
+| location | 78 | Perseus | stg:location | none | 2 | always "Perseus" (where the record lives) |
+| summary | 78 | A coastal city on Cape Bulustra, E of Kava ; Attic deme site. | stg:summary | 19, 20 | 1/3 ? | one-line description ("Floral patterns, dark on light"): whose words is unknown |
+| perseus_version | 78 | 1 ; 2 | stg:perseusVersion | none | 2 | editorial version number of the record |
+| entered_by | 76 | Donald R. Keller ; Nick Cahill | stg:enteredBy | none | 2 ? | data-entry credit, 90 distinct values; evidence of authorship (see findings) |
+| sources_used | 78 | <bibl>PECS, 3-4</bibl>; <bibl>Barber 1988, ; <P><bibl>PECS, 6</bibl>,<bibl>Leekley and  | stg:sourcesUsed, stg:sourcesUsedClean | 23 | 3 | apparatus: bibliography for the record |
+| other_bibliography | 76 | <bibl>W. Regel, "Abdera," AM 12 (1887) 161 ; <P><bibl>E. Dodwell, A Classical and Topog | not staged | none | 3 | apparatus: further reading |
+| documentary_references | 1 | <P></P> | not staged | none | 3 | apparatus: ancient testimonia ("Paus. 5.10.3") |
+| region | 78 | Thrace ; Attica | stg:region | none | 1 ? | geographic region; Perseus's own gazetteer terms |
+| extent | 0 | always empty | not staged | none | 2 | always empty |
+| human_name | 0 | always empty | not staged | none | 2 | always empty |
+| site_type | 78 | Fortified city ; Settlement | not staged | none | 1 | site type ("Fortified city") |
+| description | 78 | <P>In 431 B.C. the Spartans under King Arc ; <P>Although surface finds suggest occupati | not staged | none | 3 | site description, long prose |
+| exploration | 75 | <P>Excavations began 1950 by D. Lazarides  ; <P>Little exploration has been done.</P> | not staged | none | 3 | history of excavation and exploration |
+| periods | 78 | <P>Archaic</P><P>Classical</P><P>Roman</P> ; <P>Classical</P> | not staged | none | 1 ? | periods of occupation, as a list of <P> |
+| physical | 78 | <P>The site is located on a forested hill  ; <P>Aigosthena is at a sheltered bay at the | not staged | none | 3 | physical setting of the site, long prose |
+
+** B.2 The other XML files
+
+Not A&A object records, but the files in =original/= that describe images and keywords. Counts are non-empty values.
+
+| File | Records | Element: count (examples) |
+|-
+| ArtifactImg*.xml | 63,119 | archive_number: 63,119 (Perseus:image:1987.01.0003); caption: 62,232 (Delphi: Siphnian Treasury East); credits: 63,116 (Photograph courtesy of the Gre); series: 63,118 (1987.01); seq: 39,004 (-1); status: 63,119 (3); canonical: 3,999 (T); date: 54,901 (1989); entered_by: 317 (MD); lon: 301 (6.37833333333333); lat: 301 (45.9533333333333); format: 770 (QuickTime); qt_controller: 484 (true); qt_autoplay: 484 (false); playback_width: 484 (320); playback_height: 484 (240); qt_name: 178 (Panorama); qt_movieName: 178 (Panorama); vr_bcolor: 159 (#666699) |
+| Images*.xml | 188,740 | archive_number: 188,740 (Perseus:image:1998.04.0001); caption: 188,739 (William Shakespeare, First Fol); credits: 188,740 (Pioneering the Upper Midwest. ); status: 188,740 (1); source_id: 101,141 (Perseus:text:1999.03.0018) |
+| ImageNames.xml | 84,469 | archive_number: 84,469 (Perseus:image:1987.01.0003); name: 83,029 (Delphi, Siphnian Treasury East); secondary_name: 16,444 (Akrotiri, Thera); tertiary_name: 1,173 (Antikythera youth) |
+| AAKeywords.xml | 22,489 | artifactName: 22,489 (BCMA 1914.6.7); artifactType: 22,489 (Coin); keyclass: 22,489 (Actions); keyword: 22,489 (crowning) |
+
+The staging loader keeps archive_number, caption, credits and the image names; =series= (63,118), =seq= (39,004), =date= (54,901), =canonical= (3,999), =entered_by= (317), =lon=/=lat= (301) and the QuickTime/VR playback fields are not staged. =AAKeywords.xml= (22,489 assignments) is read by nothing in the repository.
+
+* Findings
+
+** 1. The three strata, in numbers
+
+Of the 97 element names: 42 are proposed as transcription (1), 23 as scaffolding (2), 24 as commentary or its apparatus (3), and the rest are doubtful or mixed (marked in the tables). The scaffolding is mostly mechanical: eight =*_mod= prefix/suffix elements, three sort keys (=date_for_sort=, =period_for_sort=, =scale_for_sort=), =location= (the same word, "Perseus", in all 5,859), =type= (restates the file), =perseus_version=, and the browser links =in_group=, =in_whole=, =assoc_building=, =see_also=. Two elements are always empty in every type that has them (=extent=, =human_name=) and =scale_for_sort= too.
+
+** 2. Commentary (stratum 3)
+
+Counted over 19 prose elements (essay_text, decoration_description, subject_description, form_style_description, technique_description, other_notes, date_description, commentary, history, plan, architect_evidence, description, physical, exploration, comparanda, inscriptions, inscription, graffiti, relief), markup stripped. The apparatus elements (sources_used, other_bibliography, primary_citation, documentary_references, inscription_bibliography) are counted separately below.
+
+| Type | Records | With any commentary | Words | Median per record | Max | Records with a citation |
+|-
+| Vase | 1,909 | 1,505 | 752,207 | 304 | 5,034 | 730 |
+| Sculpture | 2,003 | 1,492 | 177,502 | 77 | 1,693 | 179 |
+| Coin | 1,305 | 1,129 | 6,197 | 2 | 123 | 76 |
+| Building | 424 | 390 | 56,821 | 67.5 | 1,973 | 30 |
+| Gem | 140 | 0 | 0 | 0 | 0 | 0 |
+| Site | 78 | 78 | 34,873 | 380 | 2,515 | 20 |
+| *All* | 5,859 | 4,594 | 1,027,600 | 78 | 5,034 | 1,035 |
+
+- *4,594 of 5,859 records* (78%) have some prose, but the amount is very uneven: Vase holds 73% of the words (752,207), Sculpture 17%, Building and Site together 8%. Gems have none. Coin "commentary" is mostly a bibliographic reference (median two words) and should not be read as scholarship.
+- *Two kinds, as Cliff supposed.* (a) =essay_text=, 471 vases, 383,800 words, is excerpted from five published catalogues and exists in TEI form in the reference-works repositories (Part A); (b) the descriptions of physical features and depicted scenes (=decoration_description= 1,111 vases, 340,910 words; =subject_description= 1,212 sculptures, 122,966 words; =form_style_description= 748; =technique_description= 189; building =history= and =plan=; site =description=, =physical=, =exploration=) are not from those catalogues. Whether they are Perseus's own, or excerpts from catalogues not encoded anywhere we can see, is *not decided by this survey*: 195 of 1,111 decoration descriptions and 89 of 1,212 subject descriptions contain a citation marker, which fits either.
+- *Citations, rough count* (a =<bibl>=/=<PBibRef>=/=<OBibRef>=/=<VaseRef>= element, or a Name Year pattern): present in 455 of 471 essays, 228 of 425 comparanda, 195 of 1,111 decoration descriptions, 89 of 1,212 subject descriptions, and 1,035 records in all. The apparatus elements hold 106,796 words more: sources_used 3,772 records, other_bibliography 1,701, primary_citation 1,299 (mostly Beazley: see =docs/track_b_scope_research.org=), documentary_references 77 (ancient testimonia, e.g. =Paus. 5.10.3=), inscription_bibliography 95.
+
+- *Evidence of authorship or date.* =entered_by= is filled in 4,757 records with 90 distinct values (the largest: Amy C. Smith 1,567; Alan E. Kaiser 775; Pamela J. Russell 336; Leslie Becker 202; Kathleen Krattenmaker 151; 1,102 records blank). It records who entered the *record*, not who wrote the commentary: =W. G. Moon= (42 records) and =Michael Padgett= (92) are the authors of catalogues in Part A, so for at least those records the credit and the author coincide. =perseus_version= (25 distinct values, e.g. 1, 1.5, 3.1, 4.6; -1 on 110 records and 0 on 156) is an editorial version number, not a date. No byline, initials or date was found inside the prose in this survey (not searched exhaustively). The image records have a =date= (54,901 values, a year such as 1989) and =entered_by= (317, initials such as MD).
+
+** 3. What reaches the graph
+
+Of the 1,027,600 prose words, *only decoration_description (340,910 words, 33%) is staged*; =essay_text=, =subject_description=, =form_style_description=, =other_notes=, =comparanda=, the building and site prose, =inscriptions= and the coin commentary never leave the XML or objects.json. Of the apparatus, only =sources_used= is staged (template 23). Staged but used by *no* Perseus template (19 to 25): dimensions, region, context, all the dates and modifiers, period, collection, entered_by, perseus_version, location. So the Perseus Linked Art (templates 19-23) carries name, type, summary, accession and institution (derived from the name), Beazley number, condition, decoration description, painter, shape, ware and sources.
+
+** 4. Stratum 1: what a provisional object needs
+
+A Perseus record describes an object until its holder is harvested. The fields that would still be needed to describe it provisionally, from the tables: =name= (holder and accession: 5,859, the only identifier in nearly every record; =accession_number= is filled in 478), =type=, =collection= (5,236), =title= or =summary=, the dates (=start_date=/=end_date=/=unitary_date= with their modifiers, 3,636 and 1,543 records), =material=, =dimensions=, =condit=, =findspot= and =context=, and for vases =shape=, =ware=, =painter= and =potter= with their modifiers and =beazley_number= (1,122); for sculpture =sculptor=, =technique=, =sculpture_type=, =original_or_copy=; for coins =denomination=, =actual_weight=, =issuing_authority=, =obverse_type=, =reverse_type= and the legends. Images join through the object name.
+
+Records with no harvested holder. The equivalences graph links 300 Perseus objects (118 HAM, 62 Met, 120 Getty), so *5,559 of 5,859 records have no harvested holder* today. By the =collection= field, 313 records name one of the three harvested holders (Getty 124, Harvard 123, Met 66); 300 of them are linked, leaving 13 named holders without a link (Getty 4, HAM 5, Met 4). 623 records have no =collection= at all (Building 424, Sculpture 118, Site 78, Vase 3); the 452 coins whose collection is =Arthur S. Dewing Collection= may belong to a harvested holder: not checked. The largest holders not yet harvested: Museum of Fine Arts, Boston 1,588; Athens National Archaeological Museum 569; London British Museum 279; Athens Acropolis Museum 188; Paris Louvre 182; Berlin Antikenmuseen 130.
+
+** 5. Things this survey did not do
+
+- It did not diff Perseus essay text against the TEI (the earlier sample of 80, in =docs/track_b_scope_research.org=, was not repeated).
+- It did not decide authorship of the stratum-3 descriptions that are not essays, and did not read the P4 markup beyond counting tags.
+- Strata are proposals for Cliff and the team; the "?" and "mixed" rows are the ones to discuss.
+- Citation counts use a rough pattern (see 2).
