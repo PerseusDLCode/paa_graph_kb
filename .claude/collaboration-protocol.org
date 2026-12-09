@@ -332,9 +332,11 @@ Added 2026-12-09 (Cliff's decision, via Claude Chat). The =inbox/=
 directory is gitignored: deleting a file there destroys it. So the
 inbox carries work in progress, never the record.
 
-1. *Direction is in the filename.* Tasks for Claude Code are named
-   =inbox_<topic>_<date>.org=. Reports from Claude Code to Cliff and
-   Claude Chat are named =report_<topic>_<date>.org=.
+1. *Direction is in the directory and the filename.* Tasks for Claude
+   Code go in =inbox/=, named =inbox_<topic>_<date>.org=. Reports from
+   Claude Code to Cliff and Claude Chat go in =outbox/= (also at the
+   repository root, gitignored), named =report_<topic>_<date>.org=.
+   Updated 2026-12-09: reports were first kept in =inbox/=.
 2. *Reports are cover letters.* Anything durable a task produces goes
    into git: a doc under =docs/=, an =agenda.org= or =docs/forum.org=
    entry, a commit message, or a PR description. The report summarises
@@ -346,9 +348,10 @@ inbox carries work in progress, never the record.
 4. *Reports are removed when the reader has finished with them.* Once
    Cliff and Claude Chat have read a report and acted on it, a later
    task says which reports to remove, and Claude Code removes them
-   (Claude Chat cannot delete files in Cliff's folders).
+   from =outbox/= (Claude Chat cannot delete files in Cliff's folders).
 
-The inbox should therefore list only what still awaits action.
+=inbox/= should therefore list only what still awaits action, and
+=outbox/= only what still awaits reading.
 
 ** Where documents live
 
