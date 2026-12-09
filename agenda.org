@@ -283,6 +283,43 @@ updated on =feature/process/paa-xml-rename=. The remote to set is now
 Completion criterion: =xml= transferred (done); every other repository
 moved, archived or explicitly left, with the outcome noted here.
 
+** TODO Visual Graph picture of the Douris walk, after the rebuild
+:PROPERTIES:
+:CUSTOM_ID: process/visual-graph-walk
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-08
+:DEPENDS: process/rebuild-ham-graph, track-a/template-restructure
+:END:
+For the project deck ("The Perseus Art and Archaeology Knowledge Graph"):
+a GraphDB Visual Graph screenshot of the Douris kylix (Perseus aa_4361 =
+HAM 1925.30.129) as the graph-native counterpart of the walk slide.
+Wait until (1) the HAM graph is rebuilt without its Perseus duplicates and
+(2) Perseus productions are attached to their objects (template-restructure
+item 4), so the picture shows the painter and no doubled nodes. The
+CONSTRUCT query for the neighbourhood is in the Claude Chat session of
+2026-12-08; ask for it again if needed.
+
+** TODO New GraphDB repositories paa and paa_dev, configured explicitly
+:PROPERTIES:
+:CUSTOM_ID: process/graphdb-repositories
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-09
+:END:
+Cliff's decision: replace the =demo= repository with two repositories whose
+configuration lives in git: =paa= (store of record) and =paa_dev= (rehearsal
+store; every non-trivial load runs here first). Scratch repositories need no
+config in git. This task: config files for both, creation and teardown
+documented in =docs/GRAPHDB_INFERENCING.md=, the repository a setting of the
+loader and of =run_constructs= (default =paa_dev=), =paa_dev= created and
+loaded with the current pipeline, golden files and =queries/demos/= run against
+it and compared with =demo=. Do not create =paa= or retire =demo=: both wait
+for Cliff and for the Perseus remodel
+([[file:docs/forum.org::#track-a/perseus-as-description][track-a/perseus-as-description]]).
+Overlaps =process/repository-rebuild=. See =track-a/graphdb-sameas=.
+
+Completion criterion: configs committed; =paa_dev= loaded; parity report
+against =demo= written; the report is an inbox note for Cliff.
+
 * Track A — Harvesting
 
 ** TODO Audit every AAT ID; move the mappings to reviewed CSV tables
@@ -542,6 +579,27 @@ See [[file:docs/forum.org::#track-a/vocabulary-crosswalk][track-a/vocabulary-cro
 
 Completion criterion: the property is no longer staged, or a comment at the
 staging line says why it stays.
+
+** TODO Revisit owl:sameAs reasoning in the GraphDB repository :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/graphdb-sameas
+:SOURCE: chat/2026-12-09
+:END:
+Nothing is broken: sameAs reasoning is off by design, on two counts. The
+=demo= repository uses =rdfsplus-optimized=, and GraphDB's sameAs
+optimisation runs in every ruleset except Empty, RDFS and RDFS-Plus; and the
+repository has =disableSameAs = true=. The decision and its trade-offs are
+in =docs/GRAPHDB_INFERENCING.md= ("Ruleset and owl:sameAs"). Cliff wants to
+revisit it because the cross-catalogue object links are the case where
+identity reasoning would pay off. Points to settle:
+- how much an accession-number mismatch would cost once identity spreads
+  (one wrong link merges two objects, and the error spreads along chains);
+- inferred triples land in the implicit graph, so queries using GRAPH
+  patterns would need rewriting;
+- the alternative of a CONSTRUCT step that materializes only the
+  cross-record properties we need, keeping the RDFS-Plus repository;
+- timing relative to =process/rebuild-ham-graph=, since a ruleset change
+  means rebuilding the repository.
 
 ** TODO Birth and death data missing from staging :trackA:
 :PROPERTIES:
