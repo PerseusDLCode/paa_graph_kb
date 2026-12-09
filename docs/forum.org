@@ -1774,3 +1774,25 @@ only). So: 300 for "Perseus objects linked", 480 for "=owl:sameAs= triples",
 https://github.com/PerseusDLCode/paa_project/discussions/13 ("Proposal: link
 commentary in the original XML records directly to the museum objects where
 possible"). Decisions will be recorded back here.
+
+** Process: moving and retiring the perseus-aa repositories
+:PROPERTIES:
+:CUSTOM_ID: process/perseus-aa-migration
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-03
+:END:
+Tracks the cleanup of the =perseus-aa= organization. The task and the
+triage are in [[file:agenda.org::#process/perseus-aa-migration][process/perseus-aa-migration]].
+
+[2026-12-09] The damaged top-level copy of the XML is removed from
+=PerseusDLCode/paa_xml= (https://github.com/PerseusDLCode/paa_xml/pull/1, for
+Cliff to merge); =original/= is the authoritative copy. Reasoning:
+[[file:docs/paa_xml_toplevel_2026-12-09.org][docs/paa_xml_toplevel_2026-12-09.org]]
+(task =process/paa-xml-toplevel=).
+
+Still to do to complete the =perseus-aa= cleanup:
+- Regenerate =perseus-aa/json=, =perseus-aa/rdf= (235 files carry U+1DD7 for
+  ç) and the site's CSV metadata (=perseus-aa.github.io/_data/metadata-*.csv=)
+  from the new converter, then archive those repositories.
+- Archive or move the remaining =perseus-aa= repositories per the triage in
+  the agenda item.
