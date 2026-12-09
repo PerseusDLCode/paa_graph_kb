@@ -126,6 +126,6 @@ LIMIT 20
 - Entity resolution via owl:sameAs (records of the same object only; authority links use la:equivalent)
 
 ## Next Steps
-- owl:sameAs reasoning is disabled in the `demo` repository (RDFS-Plus (Optimized)); see docs/GRAPHDB_INFERENCING.md for the trade-offs of enabling it
+- owl:sameAs reasoning is disabled in the `demo`, `paa_dev` and `paa` repositories (RDFS-Plus (Optimized); config in `config/graphdb/`); see docs/GRAPHDB_INFERENCING.md for the trade-offs of enabling it
 - Add reconciliation for external AAT/Geonames alignment
 - Expand entity resolution to other institutions (Boston, Cleveland, etc.)

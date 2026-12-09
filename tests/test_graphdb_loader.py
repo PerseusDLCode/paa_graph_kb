@@ -272,3 +272,11 @@ def test_merge_takes_the_union(tmp_path: Path) -> None:
                                     encoding="utf-8")
     assert merge([tmp_path / "a.ttl", tmp_path / "b.ttl"], tmp_path / "out.ttl") == 3
     assert len(Graph().parse(tmp_path / "out.ttl")) == 3
+
+
+def test_repository_defaults_to_the_rehearsal_store(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv("REPOSITORY", raising=False)
+    monkeypatch.setenv("GRAPHDB_BASE", "http://graphdb")
+    assert Connection.from_env(tmp_path / "missing_env").repository == "paa_dev"
+    monkeypatch.setenv("REPOSITORY", "paa")
+    assert Connection.from_env(tmp_path / "missing_env").repository == "paa"

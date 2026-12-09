@@ -1,5 +1,6 @@
 # Copy to graphdb_env and fill in values
 GRAPHDB_BASE=http://localhost:7200
-REPOSITORY=demo
+# paa_dev is the rehearsal store; paa is the store of record (config/graphdb/)
+REPOSITORY=paa_dev
 
 # Graph names are not set here: they are in graphs.toml (one file per graph).

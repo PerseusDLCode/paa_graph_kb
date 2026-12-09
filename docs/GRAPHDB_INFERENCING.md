@@ -378,11 +378,50 @@ GRAPH <http://aa.perseus.org/graph/linkedart/HAM> {
 3. Check "Ruleset" is "RDFS-Plus (Optimized)" (any ruleset from RDFS upward gives class hierarchies)
 4. Check the query is not wrapped in a `GRAPH` pattern: inferred triples are never in named graphs
 
+## Repositories
+
+Two repositories are defined in git, in `config/graphdb/` (the two files differ only in id and label):
+
+| Repository | Role | State (2026-12-09) |
+|------------|------|--------------------|
+| `paa_dev` | rehearsal store: every non-trivial load runs here first | created and loaded |
+| `paa` | store of record | not created: waits for Cliff and for `track-a/perseus-as-description` |
+| `demo` | the earlier repository, still serving | to be retired once `paa` exists |
+
+The loader's default repository is `paa_dev` (`REPOSITORY` in `graphdb_env`, or the environment, overrides it);
+loading `paa` means naming it. Scratch repositories can be created ad hoc and need no config in git.
+
+Every setting the project depends on is written out in the config files; the file was started from
+`GET /rest/repositories/demo/download-ttl`, so the settings equal `demo`'s: ruleset `rdfsplus-optimized`,
+`disable-sameAs` true, entity index size 10,000,000, entity id size 32, base URL `http://example.org/owlim#`,
+predicate list and literal index on, context index and FTS off. SHACL validation settings are not in the file
+(GraphDB defaults, the same as `demo`).
+
+Create (the id comes from the file):
+
+```bash
+curl -X POST http://localhost:7200/rest/repositories \
+  -H 'Content-Type: multipart/form-data' -F config=@config/graphdb/paa_dev.ttl
+```
+
+Check the result with `GET /rest/repositories/paa_dev` and compare `params` with the other repository's.
+
+Tear down (this deletes the repository's data; look at the id first):
+
+```bash
+curl -X DELETE http://localhost:7200/rest/repositories/paa_dev
+```
+
+Or use Setup → Repositories in the Workbench. Load the graphs with
+`REPOSITORY=paa_dev pdm run python -m paa_graph_kb.graphdb.loader load --all` (graphs that `graphs.toml` locks are
+skipped).
+
 ## Ruleset and owl:sameAs
 
-**Current configuration** (read from `GET /rest/repositories/demo`, 2026-12-02): ruleset
-`rdfsplus-optimized`, `disableSameAs = true`. Earlier versions of this guide said OWL-Horst; the
-repository has not run OWL-Horst.
+**Current configuration** (read from `GET /rest/repositories/demo`, 2026-12-02, and unchanged in
+`config/graphdb/paa.ttl` and `paa_dev.ttl`, 2026-12-09): ruleset `rdfsplus-optimized`,
+`disableSameAs = true`. Earlier versions of this guide said OWL-Horst; the repository has not run
+OWL-Horst. Repositories are described in "Repositories" below.
 
 RDFS-Plus covers everything the rest of this guide relies on. Checked against the repository on
 2026-12-02, counting with inference off and on:
