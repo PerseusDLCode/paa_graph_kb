@@ -186,3 +186,4 @@ data/
 
 # Claude Chat handoffs to Claude Code (see .claude/collaboration-protocol.org)
 inbox/
+docs/*.html
