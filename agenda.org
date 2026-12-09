@@ -193,6 +193,14 @@ in one direction). Then replace the graph through the loader and retire
 place on 2026-12-02 come out of the templates. Re-check
 =queries/research/01=, which labels sources by graph.
 
+Precondition (added 2026-12-09, Claude Chat): the Perseus image Linked
+Art exists only inside the HAM graph. Before the HAM graph is replaced,
+regenerate it into its own named graph with templates 24 and 25
+(=src/paa_graph_kb/resources/templates/24_construct_perseus_images.rq=,
+=25_link_perseus_images.rq=), load it into =paa_dev=, and check its
+count against what the HAM graph holds (see =process/perseus-images-graph=).
+Do not run the rebuild until that count is recorded.
+
 Completion criterion: HAM graph rebuilt from its file, difference
 report in =docs/= with a pointer in the forum, =run_constructs.sh=
 removed, the guard from =process/graphdb-guard-unsafe-targets= lifted.

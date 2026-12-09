@@ -45,7 +45,7 @@
             graphdb:query-limit-results "0" ;
 
             # Settable in the file but otherwise hidden in the UI and in the RDF4J console
-            graphdb:base-URL "http://example.org/owlim#" ;
+            graphdb:base-URL "https://aa.perseus.org/id/" ;
             graphdb:defaultNS "" ;
             graphdb:imports "" ;
             graphdb:repository-type "file-repository" ;
