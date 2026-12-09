@@ -193,6 +193,14 @@ in one direction). Then replace the graph through the loader and retire
 place on 2026-12-02 come out of the templates. Re-check
 =queries/research/01=, which labels sources by graph.
 
+Precondition (added 2026-12-09, Claude Chat): the Perseus image Linked
+Art exists only inside the HAM graph. Before the HAM graph is replaced,
+regenerate it into its own named graph with templates 24 and 25
+(=src/paa_graph_kb/resources/templates/24_construct_perseus_images.rq=,
+=25_link_perseus_images.rq=), load it into =paa_dev=, and check its
+count against what the HAM graph holds (see =process/perseus-images-graph=).
+Do not run the rebuild until that count is recorded.
+
 Completion criterion: HAM graph rebuilt from its file, difference
 report in =docs/= with a pointer in the forum, =run_constructs.sh=
 removed, the guard from =process/graphdb-guard-unsafe-targets= lifted.
@@ -299,7 +307,7 @@ item 4), so the picture shows the painter and no doubled nodes. The
 CONSTRUCT query for the neighbourhood is in the Claude Chat session of
 2026-12-08; ask for it again if needed.
 
-** TODO New GraphDB repositories paa and paa_dev, configured explicitly
+** DONE New GraphDB repositories paa and paa_dev, configured explicitly
 :PROPERTIES:
 :CUSTOM_ID: process/graphdb-repositories
 :ASSIGNEES: Claude Code
@@ -319,6 +327,18 @@ Overlaps =process/repository-rebuild=. See =track-a/graphdb-sameas=.
 
 Completion criterion: configs committed; =paa_dev= loaded; parity report
 against =demo= written; the report is an inbox note for Cliff.
+
+[2026-12-09] Done on =feature/process/graphdb-repositories=, for Claude Chat
+Review (shared infrastructure). =config/graphdb/paa.ttl= and =paa_dev.ttl=
+equal =demo='s settings (read from =download-ttl=; nothing changed);
+=paa_dev= created and loaded with =load --all=; the loader defaults to
+=paa_dev=; documented in =docs/GRAPHDB_INFERENCING.md= ("Repositories").
+=run_constructs= (Python) writes a file, not a repository, so it has no
+repository setting; the shell version is disabled. Parity: every graph
+matches except =graph/linkedart/HAM= (locked, so not loaded: 2,053,348 triples in
+=demo=, 0 in =paa_dev=); demo queries 01 and 02 match, 03 and 04 differ only
+by the Perseus duplicates in =demo='s HAM graph. =paa= not created and =demo=
+not retired, as instructed.
 
 * Track A — Harvesting
 

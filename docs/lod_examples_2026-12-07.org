@@ -85,9 +85,11 @@ object layer: 63.
 
 * 2. The same object in two catalogues
 
-The graph =graph/equivalences= holds 480 =owl:sameAs= triples (each pair appears
-in both directions, and Perseus objects appear under both the Perseus and the
-HAM graph). Deduplicated: *300 Perseus objects, each linked to exactly one
+The graph =graph/equivalences= holds 480 =owl:sameAs= triples (960 triples with the
+=rdfs:comment= on each link's subject). HAM and Met pairs appear in both
+directions (118 x 2 and 62 x 2); the 120 Getty links in one direction only
+(Perseus to Getty). Perseus objects appear under both the Perseus and the
+HAM graph. Deduplicated: *300 Perseus objects, each linked to exactly one
 object elsewhere: 118 HAM, 62 Met, 120 Getty.* No Perseus object is linked to
 two other catalogues. All are (a). Basis in every case: the accession number
 matched (the =rdfs:comment= says so); nothing was matched on title. Full list

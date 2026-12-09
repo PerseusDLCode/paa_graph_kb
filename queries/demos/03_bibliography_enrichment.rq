@@ -25,4 +25,5 @@ WHERE {
     ?biblioNote rdf:value ?rawMarkup .
   }
 }
+ORDER BY ?obj ?biblioNote
 LIMIT 10

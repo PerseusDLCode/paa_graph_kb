@@ -4,7 +4,7 @@ This document explains how CIDOC-CRM inferencing works in GraphDB and provides q
 
 ## Overview
 
-The `demo` repository's **RDFS-Plus (Optimized)** ruleset (`rdfsplus-optimized`) automatically generates **inferred triples** based on the CIDOC-CRM ontology. These inferences include:
+The project repositories' (`paa`, `paa_dev`; see [Repositories](#repositories)) **RDFS-Plus (Optimized)** ruleset (`rdfsplus-optimized`) automatically generates **inferred triples** based on the CIDOC-CRM ontology. These inferences include:
 
 1. **Inverse properties** (P108 ↔ P108i, P14 ↔ P14i, etc.)
 2. **Class hierarchies** (E12_Production is also E2_Temporal_Entity)
@@ -378,11 +378,55 @@ GRAPH <http://aa.perseus.org/graph/linkedart/HAM> {
 3. Check "Ruleset" is "RDFS-Plus (Optimized)" (any ruleset from RDFS upward gives class hierarchies)
 4. Check the query is not wrapped in a `GRAPH` pattern: inferred triples are never in named graphs
 
+## Repositories
+
+Two repositories are defined in git, in `config/graphdb/` (the two files differ only in id and label):
+
+| Repository | Role | State (2026-12-09) |
+|------------|------|--------------------|
+| `paa_dev` | rehearsal store: every non-trivial load runs here first | created and loaded |
+| `paa` | store of record | not created: waits for Cliff and for `track-a/perseus-as-description` |
+| `demo` | the earlier repository, still serving | kept until the Perseus remodel (`track-a/perseus-as-description`) and the HAM rebuild (`process/rebuild-ham-graph`) are done; then retired |
+
+The loader's default repository is `paa_dev` (`REPOSITORY` in `graphdb_env`, or the environment, overrides it);
+loading `paa` means naming it. Scratch repositories can be created ad hoc and need no config in git.
+
+Every setting the project depends on is written out in the config files; the file was started from
+`GET /rest/repositories/demo/download-ttl`, so the settings equal `demo`'s: ruleset `rdfsplus-optimized`,
+`disable-sameAs` true, entity index size 10,000,000, entity id size 32,
+predicate list and literal index on, context index and FTS off. The base URL was `demo`'s default
+(`http://example.org/owlim#`) when `paa_dev` was created; the files now say `https://aa.perseus.org/id/`, the
+namespace of minted IRIs (relative IRIs are not used in the data, so the value has no effect on queries). GraphDB
+did not require recreating `paa_dev` for this: its stored value is still the old one, and `paa` will get the new one
+when it is created. SHACL validation settings are not in the file
+(GraphDB defaults, the same as `demo`).
+
+Create (the id comes from the file):
+
+```bash
+curl -X POST http://localhost:7200/rest/repositories \
+  -H 'Content-Type: multipart/form-data' -F config=@config/graphdb/paa_dev.ttl
+```
+
+Check the result with `GET /rest/repositories/paa_dev` and compare `params` with the other repository's.
+
+Tear down (this deletes the repository's data; look at the id first):
+
+```bash
+curl -X DELETE http://localhost:7200/rest/repositories/paa_dev
+```
+
+Or use Setup → Repositories in the Workbench. Load the graphs with
+`REPOSITORY=paa_dev pdm run python -m paa_graph_kb.graphdb.loader load --all` (graphs that `graphs.toml` locks are
+skipped).
+
 ## Ruleset and owl:sameAs
 
-**Current configuration** (read from `GET /rest/repositories/demo`, 2026-12-02): ruleset
-`rdfsplus-optimized`, `disableSameAs = true`. Earlier versions of this guide said OWL-Horst; the
-repository has not run OWL-Horst.
+**Current configuration** (`paa` and `paa_dev`, defined in `config/graphdb/paa.ttl` and `paa_dev.ttl`; read
+from `GET /rest/repositories/demo` on 2026-12-02 and identical in `demo`): ruleset `rdfsplus-optimized`,
+`disableSameAs = true`. Earlier versions of this guide said OWL-Horst; no repository has run OWL-Horst.
+Repositories are described in "Repositories" above; to create or tear one down from the files, see there.
+`demo` is kept until the Perseus remodel and the HAM rebuild are done, then retired.
 
 RDFS-Plus covers everything the rest of this guide relies on. Checked against the repository on
 2026-12-02, counting with inference off and on:
@@ -418,8 +462,8 @@ trade-offs.
 **Against:**
 - `owl:sameAs` is transitive and copies every statement across. One wrong accession match merges two
   different objects, and an error anywhere in a chain spreads to every record in it.
-- The benefit is narrow: only object-record links are still `owl:sameAs` (480 triples in the
-  equivalences graph), by design.
+- The benefit is narrow: only object-record links are still `owl:sameAs` (480 triples; the
+  equivalences graph holds 960, the other 480 being an `rdfs:comment` on each link's subject), by design.
 - Functional or inverse-functional property declarations in any loaded ontology would create new
   `owl:sameAs` links on their own. Check the CIDOC-CRM and Linked Art files before switching.
 - Inferred triples go to GraphDB's implicit graph, never into named graphs. Most of our queries use
@@ -455,11 +499,67 @@ trade-offs.
 | rdfs:label (on objects) | 8,806 |
 | P1_is_identified_by (on objects) | 301,191 |
 
+## Parity check: `paa_dev` against `demo` (2026-12-09)
+
+`paa_dev` was created from `config/graphdb/paa_dev.ttl`; its `params` matched `demo`'s key by key. It was loaded
+with `load --all` (the loader skips graphs `graphs.toml` locks).
+
+| Graph | demo | paa_dev |
+|-------|-----:|--------:|
+| equivalences | 960 | 960 |
+| linkedart/Met | 1,203,536 | 1,203,536 |
+| linkedart/Perseus | 138,225 | 138,225 |
+| staging/HAM | 518,957 | 518,957 |
+| staging/Met | 1,350,108 | 1,350,108 |
+| staging/Perseus | 131,004 | 131,004 |
+| staging/Perseus-images | 541,482 | 541,482 |
+| cidoc-crm ontology | 4,282 | 4,282 |
+| getty | 115,432 | 115,432 |
+| **linkedart/HAM** | 2,053,348 | **0** |
+
+The HAM Linked Art graph is locked: it holds the Perseus duplicates and the only copy of the Perseus image Linked
+Art, so `paa_dev` lacks it until `process/rebuild-ham-graph`. That is not a defect. `paa_dev` has no Perseus-images
+Linked Art graph either; in `demo` it exists only inside the HAM graph, and `process/rebuild-ham-graph` now lists
+regenerating it first as a precondition. Golden tests: 87 passed; the Perseus Linked Art load reports 7,279 SHACL
+violations (not enforced, as before).
+
+**Demo queries** (`queries/demos/`). Queries 03 and 04 now have `ORDER BY` (with `LIMIT 10` kept) so the same rows
+are compared. 01 and 02 return the same ten rows on both repositories (as sets; they have no `ORDER BY`, so the order
+differs). 03 and 04 differ on the first ten rows because `demo` also holds the Perseus duplicates in its HAM graph:
+without `LIMIT`, 03 gives 7,967 rows on `demo` and 3,772 on `paa_dev`, 04 gives 3,062 and 1,364. Restricted to the
+Perseus and Met Linked Art graphs (`FROM`), the full ordered results are identical on both (03: 3,772 rows, 04:
+1,111).
+
+### The equivalences graph
+
+960 triples, all asserted (the count is the same with inference on and off, and no `owl:sameAs` exists outside this
+graph): 480 `owl:sameAs` and 480 `rdfs:comment`, one comment per link, on the link's subject. The 480 `sameAs` are
+300 links from Perseus objects, in these directions:
+
+| Target | Links | Stored as | `sameAs` triples |
+|--------|------:|-----------|-----------------:|
+| HAM | 118 | both directions | 236 |
+| Met | 62 | both directions | 124 |
+| Getty | 120 | Perseus to Getty only | 120 |
+
+Use **300** for "Perseus objects linked to another catalogue", **480** for "`owl:sameAs` triples", **960** for
+"triples in the equivalences graph". (The earlier 712 to 960 in `agenda.org` is the graph growing when the Met links
+were loaded; it is a history note, not a conflict.)
+
+**Where the Getty links come from.** `src/paa_graph_kb/utils/getty_reconciliation.py` takes the Perseus objects whose
+`stg:institution` contains "Getty" (125) and their `stg:accessionNumber`, asks the Getty collection SPARQL endpoint
+(`https://data.getty.edu/museum/collection/sparql`) in batches of 50 for the `E22_Human-Made_Object` whose
+`P1_is_identified_by` / `P190_has_symbolic_content` equals that accession string exactly, and writes
+`owl:sameAs` plus an `rdfs:comment` ("Perseus Accession: ...") to `data/reconciliation/perseus_getty_links.ttl`
+(120 matched). The Perseus IRI is the SHA256 of the staging id. If two Getty objects carry one accession string, the
+last returned wins. There is no Make rule for it yet; the file was loaded into the equivalences graph.
+The HAM and Met links are written by `cli/entity_resolution.py` and `utils/met_entity_resolution.py`.
+
 ---
 
-**Last updated:** 2025-11-11; ruleset section and ruleset line 2026-12-02
+**Last updated:** 2025-11-11; ruleset section 2026-12-02; repositories and parity check 2026-12-09
 **GraphDB version:** 10.x
-**Ruleset:** RDFS-Plus (Optimized), `owl:sameAs` reasoning disabled (checked 2026-12-02)
+**Ruleset:** RDFS-Plus (Optimized), `owl:sameAs` reasoning disabled, in `paa` and `paa_dev` (`config/graphdb/`) and in `demo` (checked 2026-12-09)
 
 The statistics table above dates from 2025-11-11, when only HAM data was loaded.
 **CIDOC-CRM version:** 7.1.3

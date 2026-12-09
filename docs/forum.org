@@ -1758,3 +1758,13 @@ findings 1 and 2: Perseus productions already lack =P108_has_produced=.
 The entries =track-a/graphdb-sameas= and =process/graphdb-repositories= named
 in the proposal were not in =docs/forum.org= or =agenda.org= when this was
 added.
+
+[2026-12-09] Claude Code, clarifying the figure above: the equivalences graph
+holds 960 triples, of which 480 are =owl:sameAs= (all asserted; none inferred)
+and 480 are =rdfs:comment=, one per link, on the link's subject. The 480
+=sameAs= are 300 links from Perseus objects: 118 to HAM and 62 to Met (each
+stored in both directions, 2 x 180 = 360) and 120 to Getty (Perseus to Getty
+only). So: 300 for "Perseus objects linked", 480 for "=owl:sameAs= triples",
+960 for "triples in the graph". The Getty links come from
+=src/paa_graph_kb/utils/getty_reconciliation.py=, by exact accession number
+(see =docs/GRAPHDB_INFERENCING.md=, "Parity check").

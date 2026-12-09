@@ -21,7 +21,8 @@ Decided in docs/forum.org, process/reproducible-graph-builds. For each graph:
 The load log is JSON Lines at $PAA_LOAD_LOG (default data/graphdb_load_log.jsonl);
 the Decision keeps it with the harvest snapshots once their place is settled.
 Connection settings come from graphdb_env (GRAPHDB_BASE, REPOSITORY), which
-the environment overrides.
+the environment overrides. REPOSITORY defaults to paa_dev, the rehearsal store;
+loading the store of record (paa) means naming it (process/graphdb-repositories).
 """
 
 from __future__ import annotations
@@ -51,6 +52,7 @@ from paa_graph_kb.utils.iri_check import check_graph
 from paa_graph_kb.utils.rdf_parse import parse_graph
 
 GRAPHDB_ENV = Path(__file__).with_name("graphdb_env")
+DEFAULT_REPOSITORY = "paa_dev"
 DEFAULT_LOG = Path("data/graphdb_load_log.jsonl")
 TIMEOUT = int(os.getenv("LOAD_TIMEOUT", "900"))
 
@@ -73,9 +75,9 @@ class Connection:
     def from_env(cls, env_file: Path = GRAPHDB_ENV) -> Connection:
         values = dotenv_values(env_file) if env_file.exists() else {}
         base = os.getenv("GRAPHDB_BASE") or values.get("GRAPHDB_BASE")
-        repo = os.getenv("REPOSITORY") or values.get("REPOSITORY")
-        if not base or not repo:
-            raise LoadError(f"GRAPHDB_BASE and REPOSITORY must be set (in {env_file} or the environment)")
+        repo = os.getenv("REPOSITORY") or values.get("REPOSITORY") or DEFAULT_REPOSITORY
+        if not base:
+            raise LoadError(f"GRAPHDB_BASE must be set (in {env_file} or the environment)")
         return cls(base.rstrip("/"), repo)
 
     @property
