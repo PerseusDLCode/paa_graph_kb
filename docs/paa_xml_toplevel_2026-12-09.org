@@ -1,0 +1,149 @@
+#+TITLE: The top-level XML in paa_xml: what it is, and what to do with it
+#+DATE: [2026-12-09 Wed]
+#+AUTHOR: Claude Code, for Cliff and Claude Chat
+
+Task =process/paa-xml-toplevel=. Nothing in =paa_xml= was changed. Cliff
+decides; the change itself would be a PR to =PerseusDLCode/paa_xml=.
+
+* Recommendation
+
+*Remove the top-level copy.* It has no deliberate corrections (every
+difference from =original/= is damage or reformatting), four of its 22
+files are not well-formed XML, nothing we can see reads it, and a tested
+converter already produces correct text from =original/=. Regeneration
+would only be worth it if someone wants an entity-resolved XML; in that
+case generate it from =original/= with =src/paa_graph_kb/utils/perseus_entities.py=
+(HTML5 table plus the three Perseus entities), commit the script, and put
+the result somewhere that is not mistaken for the source. Keeping files
+is not supported by the evidence (see Findings, 3). A one-line README
+change should say that =original/= is the source.
+
+* Method
+
+Both parsed and as text. For each of the 22 top-level =*.xml= files, the
+expected top-level text is the file in =original/= with its DOCTYPE line
+dropped and every named entity except the five XML built-ins resolved with
+=perseus_entities.py= (the table confirmed in Claude Chat's Review,
+2026-12-04). That was compared with the top-level file line by line, with
+every differing line classified character by character. Separately, both
+files were parsed (the entities in =original/= as numeric references, the
+top-level file after resolving what it left unresolved) and compared record
+by record (children of the root) and field by field: tag sequence,
+attributes, text. The script was run from a scratch directory and is not
+kept; the method above reproduces it.
+
+* Findings
+
+** 1. What is in each copy
+
+=original/= holds the 22 XML files and five DTDs (=AAKeywords.dtd=,
+=Artifact.dtd=, =ArtifactImg.dtd=, =ImageNames.dtd=, =Images.dtd=). The top
+level holds the same 22 XML files and no DTDs, and no file exists in one
+place only except the DTDs. The record counts are identical in every file,
+in the same order. There are no structural differences (tags, attributes,
+element order).
+
+** 2. Every difference, classified
+
+| File | Records | ç damaged | Entities left unresolved | Parses as XML | Whitespace |
+|------+---------+-----------+--------------------------+---------------+------------|
+| AAKeywords.xml | 22489 | 0 | 0 | yes | |
+| ArtifactImg1987_1991.xml | 23792 | 117 | 0 | yes | |
+| ArtifactImg1992_1998.xml | 18990 | 181 | 0 | yes | |
+| ArtifactImg1999_PS.xml | 20337 | 0 | 1 | NO | |
+| BuildingArtifact.xml | 424 | 1 | 0 | yes | |
+| CoinArtifact.xml | 1305 | 1 | 15 | NO | |
+| GemArtifact.xml | 140 | 0 | 0 | yes | |
+| ImageNames.xml | 84469 | 0 | 0 | yes | |
+| Images1.xml to Images11.xml (11 files) | 10,133 to 25,699 each | 0 | 0 | yes | CRLF to LF, final newline added |
+| SculptureArtifact.xml | 2003 | 2 | 10 | NO | |
+| SiteArtifact.xml | 78 | 4 | 0 | yes | |
+| VaseArtifact.xml | 1909 | 163 | 244 | NO | |
+| *Total* | | *469* | *270* | 4 of 22 fail | |
+
+- *Character damage, ç* (469 occurrences in 7 files). =&ccedil;= became
+  U+1DD7 COMBINING LATIN SMALL LETTER C CEDILLA instead of U+00E7 (so
+  "Franᷗois Vase", 163 times in the vase file; also image captions and
+  credits: 117 in =ArtifactImg1987_1991= and 181 in =ArtifactImg1992_1998=).
+  Every =&ccedil;= in the originals is damaged; none came through correctly.
+- *Character damage, entities left in place* (270 references in 4 files).
+  The top-level files contain references that are undefined without the
+  DTD, so a parser stops: =Parse error: undefined entity= at
+  =VaseArtifact.xml= line 10111, =CoinArtifact.xml= 9541,
+  =SculptureArtifact.xml= 2727, =ArtifactImg1999_PS.xml= 340279. Names and
+  counts: =epig-rough= 184, =lsqb= 17, =rsqb= 15, =koppa= 11, =colon= 7,
+  =longs= 5, =sol= 5, =lpar= 5, =rpar= 4, =oslash= 4, =inodot= 4,
+  =verbar= 3, =gbreve= 2, =acute= 1, =uml= 1, =Rcaron= 1, =cedil= 1.
+- *Whitespace.* The eleven =Images*.xml= files were CRLF with tabs and no
+  final newline in =original/=; the top level is LF with a final newline,
+  and trailing spaces and tabs are stripped on every line of every file
+  that had them (21 lines in =ArtifactImg1987_1991=, 33 in =ImageNames=,
+  1 in =ArtifactImg1999_PS=, and the trailing tabs in the =Images*= files).
+  No field's text differs by whitespace alone.
+- *DOCTYPE.* The =<!DOCTYPE ... SYSTEM "...dtd">= line is removed from all
+  22 files.
+- *Structural:* none. *Deliberate corrections:* none found. Every
+  differing line is one of the kinds above.
+
+** 3. How the top-level copy was made
+
+=paa_xml= history is four commits. The top-level files arrive in =bdce67e=
+(2025-02-01, "original xml files with entities resolved"), one day after
+the originals were moved into =original/= (=26f6934=).
+=perseus-aa/utils= (cloned for this check) has =src/utils/convert_entities.py=,
+a stdin filter that replaces entities line by line with =re.sub= and
+prints each line after =rstrip()=. It was added on 2025-04-01 (=cbbb207=),
+two months after the top-level commit, so it is not the script that made
+the copy. It is its later form, and it matches the damage:
+=&ccedil;= maps to U+1DD7 (line 53), and the =rstrip()= and =print= explain
+the stripped trailing whitespace, LF endings and final newline. The
+unresolved entities are the ones the table lacks (or, in two cases,
+=koppa= and =cedil=, that the later version has and the earlier evidently
+did not). It also converts =&lt;= and =&gt;=, which the top-level files
+keep, so the version used differs from the committed one. This is an
+inference: the 2025-02 version was not committed in any repository we
+can see (=utils=, =transformers=, =json=, =site-generator=).
+
+** 4. Who reads the top-level copy
+
+- *=paa_graph_kb=:* nothing. =cli/perseus_xml_to_json.py= refuses any
+  =--xml-dir= not named =original=; =dotenv=, the =Makefile= and the tests
+  name =original/= only.
+- *=perseus-aa= repositories* (local clones of =perseus-aa.github.io=,
+  =json=, =rdf=, =rdf-compiler=, =images=, =airtable-to-cb=, plus fresh
+  clones of =utils=, =transformers=, =site-generator=): no reference to
+  =paa_xml= or to the top-level file names. =utils/src/utils/foo.xml= is a
+  vase sample with the U+1DD7 damage.
+- *=paa_project=, =paa_vocabularies=:* no reference.
+- *GitHub code search* of the =perseus-aa=, =PerseusDLCode= and =PerseusDL=
+  organisations for the three file names returned nothing, but that search
+  is unreliable for repositories it has not indexed, so treat it as weak
+  evidence. Giulia's work was not visible to me (no local checkout).
+- *Downstream damage:* U+1DD7 is in =perseus-aa/json/images/images.json=,
+  235 files in =perseus-aa/rdf= (=images.ttl= and =images/*.ttl=),
+  and in =perseus-aa.github.io/_data/metadata-full.csv= and
+  =metadata-medium.csv=. Those were made from the same entity table, not
+  read from =paa_xml=, as far as the repositories show. They need their own
+  fix or regeneration; that is outside this task.
+- =paa_graph_kb= had the same damage in its old Perseus images data
+  (kept in =data/backup/perseus-before-encoding-fix-2026-12-03/=); the
+  regenerated =data/perseus/images.json= has none.
+
+* Candidates for removal in =paa_graph_kb/data/perseus/=
+
+=artifacts.json= and =objects.json~= are byte-identical (27,482,576 bytes,
+2026-07-16), the old copy whose entities were dropped
+(=docs/perseus_json_regeneration.org=). No code, test, Makefile target or
+query reads either (=grep= over =src=, =tests=, =Makefile=, =queries=,
+=config=); the current =objects.json= (2026-12-04) is what staging reads.
+They are gitignored and exist only on Cliff's machine, so deleting them is
+local and irreversible; the loader backup in
+=data/backup/perseus-before-encoding-fix-2026-12-03/= keeps the pre-fix
+generated files.
+
+* What this did not check
+
+- Whether the 2025-02 conversion script exists on anyone's machine.
+- The =perseus-aa= repositories and the CollectionBuilder site beyond a
+  text search; what they are built from today.
+- Anything on GitHub that is not cloned locally.
