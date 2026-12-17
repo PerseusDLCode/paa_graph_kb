@@ -813,7 +813,7 @@ anyway. Merge is Cliff's call.
 not reloaded for the koppa/longs change; =track-a/perseus-greek-unicode=
 reloads the Perseus graphs.
 
-** TODO Convert Beta Code Greek to Unicode in the Perseus records
+** DONE Convert Beta Code Greek to Unicode in the Perseus records
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-greek-unicode
 :ASSIGNEES: Claude Code
@@ -885,6 +885,49 @@ reviewers. Psi-or-upsilon list added to the report and workbook
 Sheet). Before merge: Cliff's decisions on Review findings 1 (Y for
 upsilon) and 3 (lowercase letters in capitals), the agreed per-span
 repairs added, the workbook rebuilt.
+
+[2026-12-17] Cliff: merge the converter as it is. As far as can be told
+the reviewers have not looked at the workbook: no reply, no edits in the
+Drive copy (revisions of 2026-12-04 only), and no Google Sheet version
+was found. The conversion is faithful to the encoding, so it does not
+wait for them. What does wait is the part that rewrites text (Y for
+upsilon, lowercase letters in capitals), moved to
+=track-a/perseus-greek-repairs= below. Checks before merge: 152 tests
+pass; =ruff= and =mypy= are clean on the files this branch touches. The
+sample check by Cliff and Giulia, part of the completion criterion
+above, goes with the follow-up task.
+
+** TODO Apply the reviewed repairs to the Greek conversion
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-greek-repairs
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-17
+:DEPENDS: track-a/perseus-greek-unicode
+:END:
+Follow-up to =track-a/perseus-greek-unicode=; the Review is in
+[[file:docs/forum.org::#track-a/perseus-greek-unicode][docs/forum.org]]
+(findings 1 and 3). The converted Greek is faithful to the encoding, but
+some of it is wrong Greek: about half of the 54 spans containing Ψ are
+upsilon typed as Y (ΔΙΟΝΨΣΟΣ for Διόνυσος), and 14 spans have a lowercase
+letter inside a word in capitals. Until these are repaired, a search for
+Διόνυσος misses the affected spans.
+
+1. Get the reviewers' answers. Cliff re-sends the workbook as a native
+   Google Sheet (the Drive copy is an =.xlsx=) with a date. The "Psi or
+   upsilon?" tab and the 12 conventions matter most.
+2. From the answers, write the per-span repairs as a listed table, like
+   =REPAIRS= in =src/paa_graph_kb/utils/perseus_betacode.py=: no blanket
+   rule for Y, since real psi occurs (χέρνιψ, ΕΓΡΑΨΕΝ).
+3. Any convention the reviewers reject is changed in the converter, with
+   a test from a real span.
+4. Rebuild the workbook (=make perseus-greek-review=), regenerate the
+   Perseus JSON, and check that object IRIs are unchanged.
+
+Review-gated: Claude Chat Review before merge.
+
+Completion criterion: every one of the 54 Ψ spans and 14 mixed-case
+spans has a reviewer's answer applied or an explained exception; the
+12 conventions are answered; tests pass; object IRIs unchanged.
 
 ** TODO Normalize whitespace in text-keyed IRI hashes
 :PROPERTIES:

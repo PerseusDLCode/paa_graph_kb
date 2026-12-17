@@ -1245,6 +1245,16 @@ shapes could have typed Y for chi; the "Other" answer covers it, and
 ΕΥΨΥΜΙΔΕΙ is one span to look at with that in mind. Agree with the
 per-span repair list, and with the readings in finding 3.
 
+**** Decision (update)
+[2026-12-17] Cliff: the reviewers have not answered, and nothing shows
+they have seen the workbook. Merge the converter as it is; it is
+faithful to the encoding and the IRIs are unchanged. Findings 1 and 3
+(Y for upsilon, lowercase letters in capitals) are not decided and not
+repaired here: they move to
+[[file:../agenda.org::#track-a/perseus-greek-repairs][agenda.org]], and wait
+for the reviewers. Giulia works from the JSON in the meantime, so she
+should be told that the Greek has known Y-for-upsilon errors.
+
 ** Process: harvest and integration protocol
 :PROPERTIES:
 :CUSTOM_ID: process/harvest-integration-protocol
