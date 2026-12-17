@@ -1,0 +1,3 @@
+source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
+artist,all,300025103,artists (visual artists),exact,proposed,,,"audit: ""constituent"" -> artists: needs an expert"
+constituent,all,300025103,artists (visual artists),exact,proposed,,,"audit: ""constituent"" -> artists: needs an expert"

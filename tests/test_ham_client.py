@@ -2,8 +2,7 @@
 from __future__ import annotations
 
 import os
-from typing import Any, Dict
-from unittest.mock import Mock, patch
+from unittest.mock import patch
 
 import pytest
 
@@ -201,16 +200,11 @@ class TestIterObjects:
 
     def test_iter_objects_with_params(self, ham_client, sample_object_data):
         """Test object iteration with query parameters."""
-        page_data = {
-            "info": {"page": 1, "pages": 1},
-            "records": [sample_object_data]
-        }
-
         with patch.object(ham_client, '_iter_model') as mock_iter:
             mock_iter.return_value = iter([HAMObject.model_validate(sample_object_data)])
 
             params = {"culture": "Greek", "hasimage": 1}
-            objects = list(ham_client.iter_objects(params=params))
+            list(ham_client.iter_objects(params=params))
 
             mock_iter.assert_called_once()
             # Check that params were passed correctly (4th positional argument)

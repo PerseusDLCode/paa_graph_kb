@@ -828,6 +828,92 @@ changes it.
 [to be recorded]. Tasks, pending the Decision except the first, at
 [[file:../agenda.org::#process/graphdb-guard-unsafe-targets][agenda.org]].
 
+**** Implementation: manifest and loader
+[2026-12-04] Claude Code, on =feature/process/graph-manifest-loader=
+(task =process/graph-manifest-loader=). Review-gated.
+
+- Manifest =src/paa_graph_kb/graphdb/graphs.toml= as decided (TOML, one
+  table per graph: =iri=, =file=, =build= as a Make target, =layer=,
+  =source=, =description=), plus optional =shacl=, =shacl_enforce= and
+  =locked=. CLI: =python -m paa_graph_kb.graphdb.manifest list | iri | file=.
+  =graphdb_env= keeps only the connection.
+- Loader =src/paa_graph_kb/graphdb/loader.py=: refuses locked graphs;
+  parses the file; stops on IRIs a strict parser rejects (shared check,
+  =utils/iri_check.py=, for =track-a/shacl-coverage=) and on SHACL
+  violations; replaces the graph with a Graph Store Protocol =PUT=;
+  checks the graph's count against the file's; appends to a JSON Lines
+  load log. Every Make load target now goes through it; the two scripts
+  that appended (=load_to_graph.sh=, =load_staging.sh=) are removed.
+- One file per graph: the equivalences graph and the ontology graph had
+  several; =make equivalences= and =make ontology= now merge them into
+  one file each. The Met had no Make targets; added =met-staging=, its
+  Linked Art file and =met-entity-resolution=. Regenerating the
+  Perseus–HAM and Perseus–Met links from today's staging gives files
+  identical to those loaded.
+- Renamed =graph/images/Perseus= to =graph/staging/Perseus-images=
+  (Decision 2): loaded under the new name, identical content checked by
+  hash, old graph dropped; READMEs updated. No query named it.
+- Live run: all 8 unlocked graphs loaded through the loader in under two
+  minutes, every count equal to its file; repository size unchanged
+  (6,057,334). Loading the equivalences graph again left the same
+  triples (same hash of the graph as downloaded). =linkedart/HAM= is
+  locked in the manifest until =process/rebuild-ham-graph=: loading it
+  from its file would delete the Perseus image Linked Art.
+
+For Cliff:
+1. *Perseus Linked Art fails SHACL*: 7,279 violations, mostly E22
+   without a production. The graph loaded today has them too. Set to
+   =shacl_enforce = false= (report and log, load anyway) until you decide
+   whether to fix the data or the shapes; Met conforms and is enforced.
+2. *Getty graph name*: kept as =urn:graph:getty=. Decision 2's
+   =graph/{layer}/{source}= pattern would make it
+   =graph/linkedart/Getty=; not renamed without a decision.
+3. *Load log*: =$PAA_LOAD_LOG=, default =data/graphdb_load_log.jsonl=,
+   until the snapshot location is settled; =snapshot= is null for now.
+   Its hash is of the loader's own sorted N-Triples, so a GraphDB export
+   can differ in spelling (it escapes tabs in literals, rdflib does not)
+   while holding the same triples.
+4. Local copies of =graphdb_env= still list the old graph names; only the
+   guarded =run_constructs.sh= reads them, and it goes in
+   =process/rebuild-ham-graph=.
+5. Not part of this task: =make clean= deletes =data/reconciliation/=,
+   which holds the hand-made AAT mapping files.
+
+**** Review: manifest and loader
+[2026-12-06] Claude Chat (recorded by Claude Code from =inbox/rop.org=).
+Gate for =track-a/aat-audit=: AAT steps 1-2 (ID inventory, Getty label
+fetch) may proceed; no graph is rebuilt or reloaded until the fixes below
+are on this branch and it is merged to =dev= (or the AAT branch is based
+on it).
+- Must fix: (1) rdflib normalizes literal lexical forms on parse
+  ("01"^^xsd:integer -> "1"; malformed "true "^^xsd:boolean -> "false");
+  set =rdflib.NORMALIZE_LITERALS = False= before any parse in the loader
+  and =merge_rdf=, with a test that non-canonical values load unchanged.
+- Should fix, before the Getty reload: (2) the hash is unstable for files
+  with blank nodes (rdflib relabels them on each parse): hash a canonical
+  form and test it; (3) the Getty JSON-LD fetches the Linked Art
+  @context on every parse: keep a copy in the repo and map it locally.
+- Later, not gating: a Make rule for =perseus_getty_links.ttl= (which
+  =$(EQUIVALENCES)= now requires); prerequisites for =$(MET_STAGING)=;
+  wrap parse errors, requests exceptions and HTTP errors from the count
+  query as =LoadError= so one failure does not abort a =--all= run; log a
+  count mismatch as a failed load; make the default load-log path
+  relative to =--root=; document that the IRI check accepts only http(s)
+  and catch =ValueError= from =urlsplit=.
+
+**** Implementation: review fixes
+[2026-12-06] Claude Code. Items 1-3 done; the "later" items are not.
+New =src/paa_graph_kb/utils/rdf_parse.py= (=parse_graph=) is the one
+parse path for the loader and =merge_rdf=; the canonical hash is in
+=prepare= in =graphdb/loader.py=; the context copy is
+=graphdb/contexts/linked-art-v1.1.0.json=; tests in
+=tests/test_graphdb_loader.py=. Found on the way: pyshacl's =validate()=
+sets =NORMALIZE_LITERALS= back to True when it returns, so setting the
+flag once at import would not have held for a =--all= run; =parse_graph=
+sets it on every call, and a test resets it first. The Getty bundle
+parses to the same 115,432 triples from the local context as from the
+network one. Awaiting merge to =dev=.
+
 ** Track A: Perseus JSON lost non-ASCII characters
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-json-encoding
@@ -1324,3 +1410,493 @@ Two design consequences:
 
 **** Decision
 [pending] After team discussion (=paa_project= issue).
+
+** Track A: AAT mappings audit and shared vocabulary tables
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-vocabulary-tables
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-05
+:DISPOSITION: adopt
+:END:
+
+The AAT mappings in =src/paa_graph_kb/vocabularies/aat_mappings.py= (142
+entries: 35 object types, 38 materials, 26 cultures, 16 classifications,
+27 techniques) were written in one session (436a37f, 2025-11-04) from
+memory and never checked against the AAT.
+
+**** Research
+[2026-12-05] Claude Chat. All 124 distinct IDs were looked up in Getty's
+SPARQL endpoint (=gvp:prefLabelGVP=) and the labels compared with the
+terms. About 86 entries are plausible (some need an expert: greek ->
+"Hellenic", statuette -> "figures (representations)"); about 22 point
+at a real concept that is wrong; 24 have no AAT label at all. Examples:
+- Cultures: etruscan -> "Nyanga (language)", phoenician -> "Gnathian
+  (pottery style)", mesopotamian -> "Late Bronze Age", korean -> "oasis
+  settlements"; roman (300220890) and cypriot (300020207) have no label.
+  In the Met data alone those cover 5,194 (Roman) and 2,840 (Cypriot)
+  objects.
+- Object types: hydria -> "mastoi", lekythos -> "neck amphorae", pyxis ->
+  "portfolios (containers)", jar -> "Containers (hierarchy name)";
+  oinochoe (300199042) has no label.
+- Materials: lead -> "manganese", tin -> "cadmium (metal)", pigment ->
+  "bronze (metal)", faience -> "weather tile", granite -> "pietra di
+  paragone".
+- Techniques: forging -> "origami", watercolor painting ->
+  "cinematography", dyeing -> "repoussé", repoussé -> "drawing
+  (metalworking)"; red figure (300252548) and black figure (300252547)
+  have no label.
+The role IDs hard-coded in templates 17 and 27 come from the same kind of
+source (one already found wrong: "attributed" -> the "style of"
+concept). Together with the lookup bug Giulia's dashboard found
+(substring matching, first key wins), the AAT links in the graph cannot
+be relied on until this is fixed. A wrong link is worse than none.
+
+Note for running the check: neither Claude Chat's container nor the
+remote shell reaches vocab.getty.edu, and long GET queries are refused
+(403); a POST to =https://vocab.getty.edu/sparql.json= with
+=query=...= works.
+
+**** Decision
+[2026-12-05] Cliff: adopt. The mapping tables become a shared,
+human-revisable, version-controlled dataset, like the harvest snapshots
+(=paa_project= issue to follow: a =paa_vocabularies= repository,
+reviewed by pull request, checked against Getty in CI). Until that
+repository exists, the tables live as CSV in =paa_graph_kb= in the
+format below, ready to move. Task at
+[[file:../agenda.org::#track-a/aat-audit][agenda.org]].
+
+[2026-12-05] Cliff has created =PerseusDLCode/paa_vocabularies=. The
+temporary location in =paa_graph_kb= (=src/paa_graph_kb/vocabularies/aat/=)
+still holds for =track-a/aat-audit=, so that task is not held up; the
+move is a separate task, below. Repository layout, review rules and CI
+are proposed by pull request, so the team can discuss them there. Task at
+[[file:../agenda.org::#track-a/aat-tables-to-vocabularies][agenda.org]].
+
+[2026-12-07] Claude Code, proposal for Cliff to decide (Claude Chat's review,
+item 3): how =paa_graph_kb= pins a version of =paa_vocabularies=. Today the
+loader reads a directory (=PAA_AAT_TABLES= or =--vocab=) and =run_constructs=
+prints the table hash and the checkout's git commit, so every graph names what
+it was built from; nothing enforces which version is checked out. Options:
+(1) git submodule at =vendor/paa_vocabularies=: the commit is recorded in
+=paa_graph_kb='s own history and a build cannot silently use another, at the
+cost of submodule friction for Giulia and CI; (2) a tag (=aat-YYYY-MM-DD=) set
+after each reviewed merge, with the tag named in a config file and checked at
+build: readable and loose, but a tag can move; (3) a commit hash in a config
+file, checked at build against the checkout's HEAD: as strict as (1) without
+submodules, but the hash must be bumped by hand. My suggestion, if you want
+one: (3), the check failing the build on a mismatch or a dirty checkout, with
+=--allow-unpinned= for development. Nothing is implemented beyond the printed
+commit.
+
+**** Review
+[2026-12-07] Claude Chat, on =feature/track-a/aat-tables-to-vocabularies= (3092404).
+
+Read: feature/track-a/aat-tables-to-vocabularies at 3092404 (diff
+against dev). Not read: PerseusDLCode/paa_vocabularies is private and
+unreachable from Claude Chat's session, so the README, the workflow and
+tools/aat_check.py are reviewed from the request's description only.
+
+***** Assessment
+The move is clean: paa_graph_kb keeps no copy of the tables, the
+package-data glob is gone, run_constructs records the table hash and
+the paa_vocabularies commit, and the byte-identical Met build
+(1,203,711 triples) is the right completion check.
+
+***** On the questions asked
+1. Fixture. Sound for what it guards (templates against goldens), but
+   it can't catch an interaction with the full tables: the
+   ring -> "measuring devices" bug (e127c76) appeared only once the full
+   tables were merged. Keep the 22-row fixture for unit tests, and add
+   an integration test marked @pytest.mark.vocab that runs only when
+   PAA_AAT_TABLES_FULL points at a real checkout. It runs the lookup
+   over the HAM and Met staging terms and compares link counts with a
+   recorded baseline. Run it locally before each merge that touches
+   lookups or tables.
+   Also: conftest uses os.environ.setdefault, so a developer with
+   PAA_AAT_TABLES set in their shell silently runs the unit tests
+   against the full tables. Force the fixture for unit tests
+   (monkeypatch in an autouse fixture); the integration test reads
+   PAA_AAT_TABLES_FULL explicitly.
+2. tables_dir failing without configuration: right. No silent fallback
+   to ../paa_vocabularies/aat. A build from tables nobody chose has
+   untrustworthy provenance. Make the error helpful instead: if
+   ../paa_vocabularies/aat exists, the message names it and the line to
+   set (export PAA_AAT_TABLES=...).
+3. tables_provenance degrading quietly: make the degradation visible.
+   When git is absent or the directory is not a checkout, print
+   "paa_vocabularies commit unknown" instead of omitting it, so a
+   graph built from an untracked copy says so.
+4. README: not reviewed (private repo). Cliff to check that it says a
+   proposed row links (as the code does) and that reviewed means a
+   named reviewer and a date.
+5. Getty in CI: don't let a Getty outage block PRs, but don't make the
+   check optional for changed rows either. Distinguish the two failure
+   kinds in tools/aat_check.py: Getty unreachable or 5xx = a warning
+   (neutral exit code, or one retry then warn); an ID that is absent or
+   whose label differs = a failure. Run on PRs that touch aat/**, plus
+   a weekly scheduled run that catches Getty-side label changes and
+   retirements, which no PR would.
+6. Files left in paa_vocabularies: equivalences.ttl,
+   perseus_*_links.ttl and perseus_met_unmatched.txt are generated
+   (make equivalences, the entity-resolution targets). They don't
+   belong in a hand-reviewed vocabulary repo: they would drift from
+   what the Makefile builds, and two copies of one file is the problem
+   this task removed. Delete them there; they belong with the harvest
+   snapshots or are rebuilt. bibliography_abbreviations_manual.txt is
+   hand-made and does belong. Keep it, and later give it the same
+   columns as the AAT tables (status, reviewer, date) when Track B
+   takes it up.
+
+***** Also noticed
+- There are two run_constructs.py (src/paa_graph_kb/ and
+  src/paa_graph_kb/cli/), and this change had to edit both. Add an
+  agenda item to make one a thin wrapper of the other. Not in this
+  task.
+
+***** Changes before merge
+- (1) Force the fixture in conftest; the integration test can follow
+  as its own small task.
+- (2) Helpful error message.
+- (3) "commit unknown".
+(5) and (6) are changes in paa_vocabularies: a PR there, after this
+merge.
+
+***** Disposition for Cliff
+Merge after the three small changes above. Then: the paa_vocabularies
+PR for (5) and (6); your decision on pinning. Claude Chat's view on
+pinning, for what it's worth: a commit hash in a small config file
+that run_constructs checks against the checkout (warn on mismatch),
+rather than a submodule.
+
+[2026-12-07] Claude Code: changes (1) to (3) are in 5d69b3e on the branch (the
+fixture is forced by an autouse fixture; the golden test and generator pass it
+explicitly; the unconfigured error names a sibling checkout; provenance says
+"commit unknown"). Agenda items added for the integration test, for the single
+=run_constructs=, and for the =paa_vocabularies= pull request of (5) and (6).
+Awaiting Cliff's decision on pinning and the merge.
+
+**** Decision
+[2026-12-07] Cliff: the README reads as expected. Pinning: a commit hash in a
+small config file that =run_constructs= checks against the checkout (warn on
+mismatch), not a submodule (agreeing with Claude Chat's view and Claude Code's
+suggestion). The branch is merged into =dev=.
+
+** Track A: SPARQL CONSTRUCT template audit, questions for Cliff
+:PROPERTIES:
+:CUSTOM_ID: track-a/template-audit
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-07
+:END:
+
+Read-only audit of the 29 templates and =run_constructs.py=; report in
+=docs/template_audit_2026-12-07.org= and golden files in
+=tests/fixtures/templates/= on =feature/track-a/template-audit=. Nothing
+was edited, rebuilt or reloaded. The gate in
+[[file:../agenda.org::#track-a/aat-audit][track-a/aat-audit]] still holds.
+Each question names the report section it comes from.
+
+1. (§7) Templates 08, 15, 16 and 18 bind IRIs inside =OPTIONAL= from
+   variables bound outside it. rdflib, the engine of =run_constructs.py=,
+   drops those nodes; the live GraphDB graph has them (414 of 414 HAM
+   persons have a name node; 4578 descriptions; 20796 dimensions). A
+   rebuild through =make linkedart-local= would lose them. Fix by moving the
+   =BIND= out of the =OPTIONAL=, before any rebuild?
+   - Cliff: yes.
+2. (§1) Person IRIs: HAM =personid= and Met =constituentID= share no value
+   today (0 of 414 and 649), but the ranges overlap. Put the source into the
+   person IRI now (changes every person IRI), or keep the bare integer and
+   check for collisions at each load?
+   - Cliff: Better to change all the person IRIs now.
+3. (§1) Identifier nodes omit the source, so 6 object numbers shared by a
+   HAM and a Met object give one node for two objects. Add the source to the
+   hash in 09 and 19, 24?
+   - Cliff: yes
+4. (§1) Perseus productions (21) use another IRI scheme and
+   =P108i_was_produced_by=. Make them match 02, 04, 10, 17?
+   - Cliff: yes
+5. (§7, §9) Template 25 matches nothing in the Makefile builds, and took more
+   than 20 minutes when forced. Drop it and link images at staging time?
+   - Cliff: yes
+6. (§3) One mechanism for the vocabulary tables: =run_constructs.py= takes
+   =--vocab= (a =paa_vocabularies= checkout) and the templates join on it.
+   Agreed, instead of generated =VALUES= blocks?
+   - Cliff: yes
+7. (§4) Role mapping out of 17 and 27 into one template keyed on the role
+   type, with no default and a report of unmapped roles (today 6 staging
+   occurrences would lose their /creators/ link). Agreed?
+   - Cliff: yes
+8. (§5) Linked Art shape: roles as parts of the production instead of
+   =PC14=, qualifiers (=attributed to=, =workshop of=) out of the role
+   cascade, donors and owners out of production, iconography as a visual
+   item as in 29 instead of a typed note (20). Which to do, and in what order?
+9. (§5) =rdfs:label= on Getty IRIs: keep or drop?
+   - Cliff: Show me examples of those labels so I can decide.
+10. (§6) Make 26 to 29 general over =?src= and let 16/17 take the Met, or
+    keep the Met templates?
+    - Cliff: let's discuss. Giulia may well continue to refine the Met workflow;
+      What are the pros and cons?
+11. (§8) Drop 16's overlap with 26 on the Met persons, and template 18
+    (no current data)?
+    - Cliff: yes
+
+**** Decision
+[2026-12-07] Cliff: adopt the recommended answers in
+[[#track-a/template-restructure][track-a/template-restructure]], with the
+remarks above. Settled in discussion: (8) order agreed: (a) donor and owner
+out of production and qualifiers out of the role cascade, (b) roles as
+parts of the production, (c) iconography as a visual item, after talking
+with Giulia; (9) drop =rdfs:label= on Getty IRIs; if display labels are
+wanted, take them from the vocabulary tables in their own graph; (10) split:
+26-29 that are general in substance take =?src= (28, 29 first), persons get
+one staging convention that every source emits, and what is truly
+Met-specific (ULAN handling, Met classification practice) stays in Met
+templates, with per-source golden tests guarding cross-source changes. The
+=track-a/aat-audit= reload gate still holds until phase 4. Phases 1 and 2 may
+start.
+
+** Track A: plan after the template audit (Claude Chat)
+:PROPERTIES:
+:CUSTOM_ID: track-a/template-restructure
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-07
+:END:
+Recommended answers to the eleven questions in
+[[#track-a/template-audit][track-a/template-audit]], for Cliff to confirm
+there. Record his answers in that entry before starting any item that
+changes the graph's shape. Items marked [no shape change] may start once the
+plan is confirmed. The reload gate in
+[[file:../agenda.org::#track-a/aat-audit][track-a/aat-audit]] still holds until
+phase 4. New tasks that came out of the audit:
+[[file:../agenda.org::#track-a/met-classification-mapping][met-classification-mapping]],
+[[file:../agenda.org::#track-a/birth-death-staging][birth-death-staging]].
+
+**** Recommended answers
+1. BIND inside OPTIONAL (08, 15, 16, 18): fix now [no shape change]. Move
+   each BIND after its OPTIONAL; an unbound input then leaves the node
+   unbound in every engine. rdflib follows SPARQL 1.1 here (an OPTIONAL
+   group is evaluated on its own, then joined); GraphDB passed outer
+   bindings in. The golden files were made with rdflib and record the
+   loss: regenerate them in the same commit and review the diff, which
+   should be additions only (names, notes, dimensions, captions). This is
+   now a precondition of process/rebuild-ham-graph.
+2. Person IRIs: put the source in the hash now, while the graph is being
+   rebuilt anyway; no collision check at every load. Same change for
+   publication, name-node and birth/death timespan IRIs (16, 18).
+3. Identifier nodes: add the source to the hash in 09, 19, 24. The 6
+   HAM/Met object numbers show this one is real today.
+4. Perseus productions (21): use the 02/04/10/17 IRI scheme and
+   P108_has_produced.
+5. Template 25: drop it; emit the image-to-object link at staging time.
+6. --vocab option for run_constructs.py (a paa_vocabularies checkout,
+   joined in the templates, its commit recorded in the output): agreed,
+   instead of generated VALUES blocks.
+7. Role mapping: one template keyed on the role type, one table row per
+   role string (aat/roles), no default, unmapped roles reported.
+   "Artist and publisher" maps to two roles. The 6 occurrences of
+   "Source", "Alternative attribution" and "Previous attribution" lose
+   their creators link, correctly.
+8. Linked Art shape, in this order: (a) donor and owner out of
+   production, and attribution qualifiers out of the role cascade;
+   (b) roles as parts of the production instead of PC14; (c) iconography
+   as a visual item, as template 29 does, decided with Giulia first.
+9. rdfs:label on Getty IRIs: drop. If display labels are wanted, take
+   one per IRI from the vocabulary tables, in their own graph.
+10. Make 26-29 general over ?src; do it together with 2.
+11. Drop 16's overlap with 26 on Met persons (follows from 10); delete 18.
+
+**** Phases
+1. [no shape change] Fix the BIND-in-OPTIONAL bug (1) and the
+   VALUES/FILTER joins in 04 and 11 (audit section 9); regenerate the
+   golden files and review the diff.
+2. [no shape change] --vocab in run_constructs.py; aat/roles,
+   aat/statement_types, aat/dimension_types, aat/units and aat/types
+   tables in paa_vocabularies (every ID through utils/aat_check.py, a
+   reviewer per row); templates 04, 11, 17, 27 and the statement types
+   read from them. Corrected AAT IDs (track-a/aat-audit) land here.
+3. Shape changes, after Cliff's answers: 2, 3, 4, 10, 11, then 7 and 8
+   (a), (b). Item 8 (c) waits for the conversation with Giulia.
+4. Rebuild every unlocked graph through the loader; unlock linkedart/HAM
+   per process/rebuild-ham-graph.
+
+[2026-12-07] Claude Code, for Claude Chat's review of the AAT tables: three
+role rows in =vocabularies/aat/roles.csv= are interim. "attributed" maps to
+/attributed to (attribution qualifier)/ and "donor" and "owner" to
+/collectors/, and templates 17 and 27 still put all three in the production.
+They stay only until phase 3 (a) takes the qualifiers out of the role cascade
+and the donors and owners out of the production; the three rows carry the same
+note.
+
+[2026-12-08] Claude Code, from [[#track-a/vocabulary-crosswalk][track-a/vocabulary-crosswalk]]:
+two questions there belong to these phases. Phase 2: whether every kind of
+term goes through the SPARQL join (=--vocab=) rather than the Python lookup
+(question 2). Phase 3: whether every kind of term ends as a PAAP type node
+=la:equivalent= to AAT, which keeps the museum's term (question 2), and
+whether only /exact/ rows become =la:equivalent=, with /broader/ and /related/
+written as SKOS mapping links (question 3). Phase 2 also decides
+=stg:techniqueAAT=:
+[[file:../agenda.org::#track-a/unused-technique-aat][unused-technique-aat]].
+
+** Track A: how PAAP crosswalks museum vocabularies (Claude Chat)
+:PROPERTIES:
+:CUSTOM_ID: track-a/vocabulary-crosswalk
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-07
+:END:
+Written after Giulia suggested a cross-walk table among vocabularies. The
+document describes the crosswalk PAAP already has (a hub through AAT, the
+staging graph, the two routes the tables take into the graph, queries that
+read the museum-to-museum view back out, and extensions). It is in
+=PerseusDLCode/paa_project=, =doc/vocabulary_crosswalk.org=, branch
+=docs/vocabulary-crosswalk=. Questions 2 and 3 belong with phases 2 and 3 of
+[[#track-a/template-restructure][track-a/template-restructure]]. Two tasks
+came out of it:
+[[file:../agenda.org::#track-a/aat-lookup-source-scope][aat-lookup-source-scope]],
+[[file:../agenda.org::#track-a/unused-technique-aat][unused-technique-aat]].
+
+**** Open questions
+1. *Is this the crosswalk Giulia had in mind?* A hub through AAT, with
+   museum-to-museum views derived by query, or direct pairings between
+   museums' own terms where AAT has nothing to say?
+2. *One route and one shape.* Should every kind of term go through the SPARQL
+   join and end as a PAAP type node =la:equivalent= to AAT? That shape keeps
+   the museum's term, which the crosswalk needs. To be settled in phases 2 and
+   3 of the template restructure.
+3. *Match strength.* Should only /exact/ rows become =la:equivalent=, with
+   /broader/ and /related/ rows written as SKOS mapping links?
+4. *PAAP concepts.* Where AAT has no concept, should PAAP mint its own? If so,
+   who reviews them, and under what IRI pattern?
+5. *Publishing.* Should each build save the crosswalk as a CSV in
+   =paa_vocabularies=, for use outside PAAP?
+
+** PROPOSAL Perseus records describe objects; holding institutions define them
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-as-description
+:SOURCE: chat/2026-12-09
+:STATUS: proposed
+:DISCUSSION: https://github.com/PerseusDLCode/paa_project/discussions/13
+:END:
+*Problem.* The graph models each Perseus record as an object (E22) and links
+it to the holding institution's object with =owl:sameAs= (300 links: 118 HAM,
+62 Met, 120 Getty). But Perseus holds none of these objects: its records are
+a scholarly catalogue about objects held elsewhere. Modelling them as objects
+forces identity claims, duplicate nodes (the HAM duplicates behind
+=process/rebuild-ham-graph=), and the sameAs reasoning question
+(=track-a/graphdb-sameas=).
+
+*Proposal.* There is one object node per object, defined by its holding
+institution. Perseus contributes statements about it:
+- Perseus's descriptive text and catalogue entry as a document about the
+  object (Linked Art =subject_of=, a LinguisticObject);
+- Perseus's attributions, dates, ware and shape classifications as attribute
+  assignments (E13, Linked Art =attributed_by= on the object) carried out by Perseus, so that
+  disagreements are kept and credited: Perseus "follower of Douris" and the
+  Met "Douris" are two assignments on one object;
+- the match between a Perseus record and an institutional object as a PAAP
+  assertion with its basis (accession number) and review status, reviewable
+  like the vocabulary mappings.
+
+*Objects with no harvested holder* (most of the catalogue: institutions with
+no API, private collections, moved or deaccessioned objects, accession
+numbers that no longer resolve). PAAP mints a provisional object node, typed
+or flagged as provisional. When the holder's record arrives and the match is
+approved, the Perseus statements move to the institutional object and the
+provisional node is retired, with the change recorded. This rule must be
+written down before any remodel.
+
+*Consequences.*
+- The =owl:sameAs= object links become references; the sameAs reasoning
+  question mostly disappears.
+- The HAM duplicates disappear as a category.
+- Queries that start from a Perseus IRI must be rewritten; the Perseus
+  object IRIs (=aa_NNNN=) need a stable home, at least as identifiers of the
+  Perseus documents.
+- The remodel happens in =paa_dev= (=process/graphdb-repositories=); the HAM
+  rebuild is folded into it.
+
+*Open questions for the team.*
+- Does this fit Giulia's mapping and cross-collection discovery work, and
+  should the match-review model be shared with it?
+- How should provisional nodes be identified and published?
+- Which Perseus statements are worth modelling as E13 assignments, and which
+  can stay as text in the document?
+
+**** Analysis (Claude Code, 2026-12-09)
+*Linked Art check.* One pattern in the proposal was wrong and is corrected
+above: an attribute assignment on an object hangs from the object as
+=attributed_by= (crm:P140i), not =assigned_by=. =assigned_by= (crm:P141i)
+goes on the /value/ being assigned (an Identifier, a Name). Source: the
+Linked Art 1.1.0 JSON-LD context the repo ships
+(=src/paa_graph_kb/graphdb/contexts/linked-art-v1.1.0.json=) and
+linked.art/model/assertion. =subject_of= (crm:P129i) for a document about the
+object is a valid term in that context; the model pages I could read
+(assertion, base, object, aboutness, document) do not show it, and show a
+description as =referred_to_by= with a LinguisticObject classified AAT 300435416
+(Description). Which of the two the catalogue entry should use is a question
+for the proposal, not settled here. =assigned_property= is the
+AttributeAssignment's property name (P177); a catalogue-entry part of a
+published work is modelled with =part_of= on the LinguisticObject. The
+assertion page says an AttributeAssignment's =timespan= is when the assignment
+was made, not the period it holds true.
+
+*Current code the proposal would touch* (nothing changed):
+- =src/paa_graph_kb/resources/templates/19_construct_perseus_core.rq=: mints
+  the Perseus E22 (=/id/thing/<hash>=); this is the node that would become a
+  document or provisional node.
+- =20_construct_perseus_iconography.rq=, =23_construct_perseus_sources.rq=:
+  descriptions and sources attached to the Perseus object (=P67i=).
+- =21_construct_perseus_painter.rq=: painter as production on the Perseus
+  object (=P108i=); would become an =attributed_by= assignment.
+- =22_construct_perseus_shape_ware.rq=: shape and ware as =P2_has_type= on the
+  Perseus object; likewise.
+- =24_construct_perseus_images.rq=, =25_link_perseus_images.rq=: images hang
+  from the Perseus object (=la:digitally_shown_by=).
+- =src/paa_graph_kb/cli/entity_resolution.py= (Perseus-HAM, line 123) and
+  =src/paa_graph_kb/utils/met_entity_resolution.py= (Perseus-Met, lines
+  69-70): where the =owl:sameAs= links are written. I did not look for the
+  source of the Getty links.
+- The loaded =graph/equivalences= (480 triples) and the HAM graph's Perseus
+  duplicates.
+Template numbers and the staging model are in
+[[file:../docs/lod_examples_2026-12-07.org][lod_examples_2026-12-07.org]]
+findings 1 and 2: Perseus productions already lack =P108_has_produced=.
+
+The entries =track-a/graphdb-sameas= and =process/graphdb-repositories= named
+in the proposal were not in =docs/forum.org= or =agenda.org= when this was
+added.
+
+[2026-12-09] Claude Code, clarifying the figure above: the equivalences graph
+holds 960 triples, of which 480 are =owl:sameAs= (all asserted; none inferred)
+and 480 are =rdfs:comment=, one per link, on the link's subject. The 480
+=sameAs= are 300 links from Perseus objects: 118 to HAM and 62 to Met (each
+stored in both directions, 2 x 180 = 360) and 120 to Getty (Perseus to Getty
+only). So: 300 for "Perseus objects linked", 480 for "=owl:sameAs= triples",
+960 for "triples in the graph". The Getty links come from
+=src/paa_graph_kb/utils/getty_reconciliation.py=, by exact accession number
+(see =docs/GRAPHDB_INFERENCING.md=, "Parity check").
+
+[2026-12-09] The team discussion is at
+https://github.com/PerseusDLCode/paa_project/discussions/13 ("Proposal: link
+commentary in the original XML records directly to the museum objects where
+possible"). Decisions will be recorded back here.
+
+** Process: moving and retiring the perseus-aa repositories
+:PROPERTIES:
+:CUSTOM_ID: process/perseus-aa-migration
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-03
+:END:
+Tracks the cleanup of the =perseus-aa= organization. The task and the
+triage are in [[file:agenda.org::#process/perseus-aa-migration][process/perseus-aa-migration]].
+
+[2026-12-09] The damaged top-level copy of the XML is removed from
+=PerseusDLCode/paa_xml= (https://github.com/PerseusDLCode/paa_xml/pull/1, for
+Cliff to merge); =original/= is the authoritative copy. Reasoning:
+[[file:docs/paa_xml_toplevel_2026-12-09.org][docs/paa_xml_toplevel_2026-12-09.org]]
+(task =process/paa-xml-toplevel=).
+
+Still to do to complete the =perseus-aa= cleanup:
+- Regenerate =perseus-aa/json=, =perseus-aa/rdf= (235 files carry U+1DD7 for
+  ç) and the site's CSV metadata (=perseus-aa.github.io/_data/metadata-*.csv=)
+  from the new converter, then archive those repositories.
+- Archive or move the remaining =perseus-aa= repositories per the triage in
+  the agenda item.

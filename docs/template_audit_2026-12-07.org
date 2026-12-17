@@ -1,0 +1,233 @@
+#+TITLE: SPARQL CONSTRUCT template audit
+#+DATE: [2026-12-07 Mon]
+
+Task =track-a/template-audit= (inbox handoff from Claude Chat, 2026-12-07). Read-only: no template was
+edited, no graph rebuilt or reloaded. Scope: the 29 templates in =src/paa_graph_kb/resources/templates/= and
+=src/paa_graph_kb/run_constructs.py=. Questions that need Cliff are in the forum entry
+[[file:forum.org::#track-a/template-audit][track-a/template-audit]]; this report lists, it decides nothing.
+
+Method: every template was run with rdflib 7.5.0 (the engine of =run_constructs.py=) over the real staging
+files in =data/staging/= (local-only): =ham_staging.ttl=, =met_staging.ttl=, =perseus_objects.ttl=,
+=perseus_images.ttl=. Live GraphDB (=demo= repository) was queried read-only. Golden files for the later
+restructuring are in =tests/fixtures/templates/= (regenerate with =tests/fixtures/templates/generate.py=).
+
+* Summary
+| # | Finding | Section |
+|-
+| 1 | The templates give different output in rdflib and in GraphDB. Four templates (08, 15, 16, 18) bind IRIs inside =OPTIONAL= from a variable bound outside it; rdflib leaves them unbound, the live graph shows GraphDB did not. A rebuild through =run_constructs.py= would drop names, notes, image dimensions, captions and rights that the live graph has. | 1, 7 |
+| 2 | Person-IRI collision (HAM personid vs Met constituentID): *not real today* (0 shared ids in staging, 0 in GraphDB); latent. | 1 |
+| 3 | The same =id/identifier/= node is minted for two museums' objects when their object numbers coincide (6 cases HAM/Met), because the source is not in the hash. | 1 |
+| 4 | Perseus productions (21) are minted and linked differently from every other production (02, 04, 10, 17, 27). | 1 |
+| 5 | Template 25 cannot match in the Makefile builds (needs object and image staging in one graph) and took over 20 minutes on the merged data when forced. | 7, 9 |
+| 6 | Role cascade copied into 17 and 27; its AAT and its labels disagree. Techniques and classifications are defined in three places each. | 2, 4 |
+| 7 | 116 AAT ID occurrences are hard-coded in templates; proposal: a second input to =run_constructs.py= (section 3). | 3 |
+| 8 | Linked Art: PC14/=P14.1=, qualifiers as roles, typed iconography note, =rdfs:label= on Getty IRIs. | 5 |
+| 9 | Template 18 produces nothing on any current staging; 16 and 26 mint the same Met persons. | 8 |
+| 10 | Slowest: 25, 24 (merged), 11, 04. Rewriting the =VALUES= join in 04 and 11 is 2.5 times faster with identical output. | 9 |
+
+* 1. IRI minting
+** Person-IRI collision check (the suspected one)
+Templates 16 (=16_construct_persons.rq:81=), 17 (=:78=) and 26 (=:62-64=) mint =id/person/{personid}= from a
+bare integer. Measured:
+- Staging: 414 distinct HAM =personid= (range 17317 to 70435); 649 distinct Met =constituentID= (range 33738
+  to 206403). *Intersection: 0.* Perseus staging has no =stg:Person= nodes.
+- GraphDB, graphs =linkedart/HAM= and =linkedart/Met=: persons with integer IRIs and a production: 414 and
+  649; persons in both graphs: 0.
+So today no two people are merged. It is latent: the two ranges overlap (574 of the 649 Met ids fall inside the
+HAM range), the Met staging holds only part of the Met's constituents, and any new source with integer ids
+adds a chance. Not in the hash: the source. Same pattern, same risk: =id/publication/{pubid}= (18:77),
+=id/digital/= for HAM images (15:85 includes the source, fine) and the timespans =id/timespan/= for births and
+deaths (16:99,115, =personid= only).
+** Other patterns
+| Pattern (about 30 in all) | Minted by | Inputs | Source in hash? |
+|-
+| =id/thing/= | 01-14, 15, 17, 19-23, 25, 27-29 | =SHA256(src:oid)= (19-23, 25: =src:perseusId=) | yes |
+| =id/event/= (production) | 02, 04, 10, 17, 27: =SHA256("prod|"+src:oid)=; 21: =SHA256("prod-"+src+"-"+id)= | | yes, but two schemes (finding 4) |
+| =id/event/= (acquisition, birth, death, publication) | 14, 16, 18 | =acq|src:oid=; =birth|personid=; =death|personid=; =pubcreation|pubid= | 14 yes; 16, 18 no |
+| =id/person/= | 16, 17, 26, 27 integer; 26, 27 =SHA256("ulan|"+ULAN)= or =SHA256("met|name|"+name)=; 21 =SHA256("painter-"+name)=; 18 =SHA256(name)= | | no, for all |
+| =id/identifier/= | 09 =objnum|=, =refnum|=; 19 =perseus|=, =acc|=, =beazley|=; 24 =imgid|=, =archive|= | lowercased literal | *no* (finding 3) |
+| =id/text/= | 06, 20 hash the lowercased text; 08, 15 hash the object or image id; 23 hashes the object | | 06, 20: no (shared by identical text, by design); 08: via =?obj= |
+| =id/name/= | 01 =title|text=; 16, 18, 26 include the person or publication | | no |
+| =id/type/=, =type/role/=, =type/gender/=, =type/culture/=, =type/format/=, =type/subject/= | 01, 04, 11, 14, 16, 17, 19, 22, 26, 27, 29 | prefix + lowercased label (29: Getty IRI or label) | no, by design (shared vocabulary nodes) |
+| =id/type/color=, =type/publication=, =type/role/publisher= | 13, 18 | literal | n/a |
+| =id/dimension/= | 07 =src:oid|dims=; 15 =imgw|imageid=, =imgh|imageid= | | 07 yes, 15 no |
+| =id/timespan/= | 10 =src:oid=; 14 =acq|year=; 16 =birth|id=; 18 =pubyear|id= | | 10 yes |
+| =id/digital/= | 15 =src:img:imageid=; 28 =met:img:URL= | | yes |
+| =id/visual/= | 24 =src:image:imageId=; 29 =subjects|met:oid= | | yes |
+| =id/group/=, =id/place/=, =id/period/=, =id/right/=, =id/feature/=, =id/assignment/=, =id/service/iiif/=, =id/publication/= | 12, 19 (group); 02, 16 (place); 02 (period); 15, 28 (right); 13; 17, 18, 27; 15; 18 | label or id | assignment: yes (17, 27), no (18) |
+| =api.harvardartmuseums.org/period/{id}= and =/place/{id}= | 02:27, 02:37 | HAM ids | external IRI minted in a template used for all sources |
+Entities minted differently by two templates:
+- Production: 21:37 =SHA256("prod-"+src+"-"+perseusId)= against 02:23 =SHA256("prod|"+src+":"+oid)=. Perseus objects
+  get a production that is linked with =P108i_was_produced_by= (21:10) while every other source uses
+  =P108_has_produced= from the production (02:7, 17:36). Perseus person (21:41) is a name hash that matches
+  nothing in 16, 17 or 26.
+- Met person name nodes: 16:86 hashes =personid= into the name node, 26:68 hashes the person IRI, so if both
+  produce a name for one person (they do: finding 9) there are two "Primary name" nodes.
+- Role assignment: 17:81-82 and 27:61-62 hash identically; 18:115 a different layout.
+** Identifier nodes shared between museums
+09:24 hashes =objnum|lcase(objectnumber)= with no source. HAM and Met staging share 6 lowercased object numbers
+(=1972.228=, =1996.228=, =2000.276=, =2002.283=, =2002.284=, =2005.104=), so each yields one =E42_Identifier= node
+that identifies one HAM and one Met object. Case-folding in hashes (06:24,29, 09:24,29, 12:22,27) has the
+same shape: 4 credit-line and 6 provenance texts in HAM, and 4 credit lines in Met, differ only by case, so one
+node holds two different =P190_has_symbolic_content= values. (The loader commit =387659f= keeps literals
+unchanged and hashes the canonical form on its side; these templates do not.)
+
+* 2. Duplicated logic
+| Logic | Where | Differences |
+|-
+| Role cascade (role string to AAT ID and label) | 17:92-111, 27:66-83 | identical text; copied on purpose (27:16) |
+| Technique to AAT | 04:30-62 (31 entries); =aat_mappings.TECHNIQUES=; =data/reconciliation/techniques_aat_manual.txt= | they disagree: wheel thrown aat:300053141 against wheel-made aat:300053143, black glaze aat:300404385 against aat:300014910 (AAT audit) |
+| Classification to AAT | 11:32-70 (37 entries); =aat_mappings.CLASSIFICATIONS=; =classifications_aat_manual.txt= | HAM: 29 distinct values, all 8830 occurrences mapped. Met: 30 distinct, 10482 of 33598 occurrences unmapped (glass 2839, gold and silver 1882, bronzes 1784, terracottas 1780, stone sculpture 996, ...) |
+| Object IRI =SHA256(src:oid)= | 25 templates, written out each time (some with =STR(?src)=, some without) | one change of scheme touches 25 files |
+| Production IRI | 02, 04, 10, 17, 27 (and 21 differently) | see 1 |
+| Production label | 17:73-75, 27:53-55 | identical |
+| Image-node construction | 15 (HAM), 24 (Perseus), 28 (Met) | three shapes for the same thing: 15 and 28 =la:DigitalObject=; 24 =E36_Visual_Item= with an =E38_Image= IIIF service; 05 a third (the URL itself in =la:digitally_shown_by=) |
+| Person name, sort name, gender, culture | 16, 26 | same pattern, different hash input |
+| Birth/death timespans, =xsd:integer= year | 10, 14, 16, 18 | 14 and 18 use =xsd:gYear=, 10 and 16 =xsd:integer= (the comments at 10:25 and 16:100 give the reason) |
+| Statement notes (credit, provenance, description, commentary, label text, condition, summary, bibliography) | 06, 08, 20, 23 | two hash schemes (text, or object) and two label styles |
+
+* 3. Hard-coded vocabulary
+Inventory: AAT IDs 116 occurrences in templates (comments included); label literals for types about 45.
+Verdicts on each ID are in =docs/aat_audit_2026-12-06.org=; none are re-judged here and no new ID is proposed.
+| Content | Where | Table it belongs in |
+|-
+| techniques | 04 | =aat/techniques= (exists) |
+| classifications | 11 | =aat/classifications= (exists) |
+| role to AAT | 17, 27 | =aat/roles= (needed) |
+| statement (note) types: description, commentary, label text, caption, alt text, condition, bibliography, iconography, summary, attribution qualifier | 08:16-31, 15:43,49,55, 20:18,24,30, 21:25, 23:18 | =aat/statement_types= (needed) |
+| dimension types and units: dimensions, height, width, pixels | 07:40, 15:30-39 | =aat/dimension_types=, =aat/units= (needed) |
+| ceramic shape and ware parent types | 22:16,21 | =aat/types= (needed) |
+| type labels without AAT ("Color", "Publication", "Publisher", "Credit line", "Provenance", ...) | 06, 09, 13, 18 | =labels= (small; could stay in templates) |
+| culture, material, object type, gender | not in templates: staging carries the AAT from =aat_mappings.py= | =aat/cultures=, =aat/materials=, =aat/object_types= (exist per AAT audit) |
+** Mechanism: one proposal
+Give =run_constructs.py= a second input: =--vocab <path to a paa_vocabularies checkout>=. It reads the CSV tables,
+adds them to the input graph as triples (=voc:table=, =voc:key=, =voc:aat=, =voc:label=, =voc:status=), and records
+the checkout's commit in its output header. Templates then join: =?row voc:table "technique" ; voc:key ?lookupKey ;
+voc:aat ?aatURI=. Why this and not a generated =VALUES= block:
+- A generated block puts machine-written text into the templates, so the template files differ between builds and
+  the golden files (and git history) stop meaning anything; this way the template text is constant.
+- The table version used is a recorded input of the build, which is what the =paa_vocabularies= task wants.
+- A join on the key is an indexed lookup. Measured (section 9): the =VALUES= plus =FILTER(?a = ?b)= pattern in
+  04 and 11 costs 2.5 times more than the same =VALUES= joined on the key.
+- Rows with =status= other than reviewed can be excluded in one place, and an unknown key gets no mapping (section 4).
+Cost: =run_constructs.py= gains an option, and the GraphDB route (disabled) would need the triples loaded too.
+
+* 4. Role cascade (17, 27)
+The role to AAT mapping depends only on the role string. Both templates mint the role type identically
+(=id/type/role/= + =SHA256(lcase(role))=: 17:85, 27:63), so the mapping can live in one template keyed on the role
+type, run once, over distinct role strings. Staging holds few distinct roles:
+| Role (staging) | Count | Cascade result today |
+|-
+| HAM "Coin Constituent" | 291 | =constituent= aat:300025103 (label "creator") |
+| HAM "Artist" | 124 | aat:300025103 |
+| HAM "Author" | 1 | aat:300025492 |
+| HAM "Alternative attribution", "Previous attribution" | 1 each | default aat:300386174 |
+| Met "Artist" | 2747 | aat:300025103 |
+| Met "Source" | 4 | default aat:300386174 |
+| Met "Maker" | 1 | aat:300386167, which the Getty endpoint says is /ghee/ (AAT audit) |
+| Met "Artist and publisher" | 1 | aat:300025103 only; "publisher" is lost |
+Assessment of moving it out, with no default: an unknown role gets no =la:equivalent= and is listed in a report;
+here that would be "Source", "Alternative attribution" and "Previous attribution" (6 occurrences), which today
+are asserted to be /creators/. The substring tests are also fragile: "attributed" does not match "Alternative
+attribution", and "maker" matches any role containing it. The mapping would become one table row per role string
+(=aat/roles=) rather than =CONTAINS=. Attribution qualifiers should leave the role mapping altogether (section 5).
+The =?aatLabel= cascade (17:105-111, 27:77-83) asserts =rdfs:label= on the Getty IRI and disagrees with the ID
+cascade: "maker" gets the label "creator" with the ghee ID; "constituent" gets "creator" with the /artists/ ID;
+"owner" and "donor" get "creator" and "donor" with the /collectors/ ID. The two cascades differ in their keys
+(8 IDs from 8 tests, 5 labels from 5 tests).
+
+* 5. Linked Art conformance
+Sources: Linked Art model pages read on 2026-12-07 (a fetch agent's extracts, with page URLs). Where a page
+does not say, this is stated; no AAT ID below is new and none has been through =utils/aat_check.py= beyond the
+AAT audit.
+| Template and line | Practice | Linked Art |
+|-
+| 17:42-45, 27:27-30, 18:50-52 | =PC14_carried_out_by=, =P01_has_domain=, =P02_has_range=, =P14.1_in_the_role_of= | "Not stated": the production page (https://linked.art/model/object/production/) uses =carried_out_by= and, for several contributors, "we follow the partitioning pattern of creating separate parts of the main =Production= activity", each part with its own =carried_out_by=. The base page (https://linked.art/model/base/, "Partitioning of Internal Constructs") shows a role as =classified_as= on a part. So the role goes on a part of the production, not on a property class. |
+| 17:97-98, 27:71-72, 21:21-25 | "attributed to" and "workshop of" as roles | Linked Art pages show "after", "in the style of" and "in the manner of" as =influenced_by= on the production (summary of the page; the exact wording was not read), and uncertain attribution as an =AttributeAssignment= (https://linked.art/model/assertion/: "an attribution of an artist that is possibly true, but might only be an informed guess"). "Attributed to" and "workshop of" as named terms: not stated on the pages read. Cliff has decided to follow Linked Art's conventions, so these leave the role cascade and the typed note in 21. |
+| 17:99-100, 27:73-74 | donor and owner as =P14_carried_out_by= of the production | https://linked.art/model/object/ownership/: ownership is an Acquisition, "=transferred_title_to=" in the most recent one; previous owners are Acquisitions with =transferred_title_from= and =transferred_title_to=. Neither is a production. Today a "donor" role would make a donor a producer. (In staging only the roles above occur; "owner" and "donor" appear in no row, so it is latent.) |
+| 01:16-17, 04:12-17, 11:12-17, 17:53-54, 27:36-37 | =rdfs:label= on external (Getty) IRIs | Linked Art uses =_label= on every entity ("Every entity SHOULD have exactly one label, and must not have more than one", base page) and shows labels on AAT and ULAN references. Whether to label an external entity: not stated. Here the Getty IRI gets a label from the data, which can give it two (01:16 =?typeLabel= and 04 =?techniqueLabel=, per object). |
+| 08, 15, 20, 22, 23 | statement types | Descriptions: the page https://linked.art/model/object/aboutness/ gives aat:300435416 as "recommended classification for descriptions" (used at 08:16,31 and 15:43; the AAT audit calls it plausible). The same page gives a Brief Text classification. Per the physical-object page, "Dimension Statement" is aat:300435430, which template 20:18 uses for /iconography/ (the AAT audit: /dimensions description/, wrong concept). Credit line and commentary: not stated; 08:21 (commentaries) is aat:300056130, /color (perceived attribute)/ in the AAT audit. |
+| 20:15-18 | iconography as a typed note | https://linked.art/model/object/aboutness/: the object =shows= a VisualItem, which =represents=, =represents_instance_of_type= (for unidentified instances) or is =about= a Type; style is =classified_as= on the VisualItem. A typed note for iconography: not stated. Template 29 already follows this pattern (29:35-47), so 20 differs from 29 inside one repository. |
+| 07:36-44, 15:29-39 | dimensions | The physical-object page (https://linked.art/model/object/physical/): a dimension has a value, =classified_as= (e.g. height aat:300055644) and a unit (centimeters aat:300379098); a dimension statement is a note classified as "Dimension Statement". 07 has a statement note typed as a dimension node (=E54_Dimension= with =P190=), which is the third thing. |
+| 15, 28 | digital objects | https://linked.art/model/digital/: =DigitalObject=, =access_point=, =conforms_to=; format as a string like "image/jpeg". 15:25-26 types the format as an =E55_Type= node. |
+| 16:18, 26:32, 29:44 | equivalence | https://linked.art/model/base/: =equivalent= must identify the entity, not a page about it ("/page/ulan/" must not be used). 26:55 passes the ULAN =stg:ulanId= as it is; the test fixture in =tests/test_met_templates.py= uses a =/page/ulan/= URL (=ULAN= constant at line 15), so check what staging holds. 29 already separates Getty page IRIs into =rdfs:seeAlso=. |
+
+* 6. Source-specific templates
+| Template | Hard-codes | Verdict |
+|-
+| 26 (=:50=), 27 (=:41,49,50=) | =stg:source "met"= | person scheme (ULAN, name hash) is general; the literal "met" is not. 16 and 17 are HAM-shaped by =personid=. One person pair of templates should serve both |
+| 28 (=:40,45,46=), 29 (=:50,67,68=) | "met" | general in substance (image URL hash; subjects). Replace by =?src= |
+| 19-23, 25 | =stg:PerseusObject= | 19, 22, 23 (identifiers, shape and ware, sources) could be general over properties; 21 (painter) and 25 (join on common name) are Perseus-specific |
+| 24 | =stg:PerseusImage= | image shape differs from 15 and 28 (finding in section 2) |
+| 02 (=:27,37=) | HAM API IRIs for period and place | a HAM template in a general file |
+| 13 (colors), 15 (images), 16/17 (=personid=) | HAM staging properties | HAM-shaped by data, general in form |
+PAAP prioritises work that applies across institutions; 01-12, 14 are already general over =stg:Object=.
+
+* 7. Dependencies between templates
+=run_constructs.py= runs each template against the staging graph alone (=run_constructs.py:46=, one =--staging=
+file). Triples one template produces are never read by another: none of the 29 reads =crm:= output. Two silent
+dependencies exist:
+1. *Template 25 needs two staging files.* =25_link_perseus_images.rq:10-18= matches a =stg:PerseusObject= and a
+   =stg:PerseusImage= in one graph. The Makefile builds =perseus_linkedart= from =perseus_objects.ttl= only and
+   =perseus_images_linkedart= from =perseus_images.ttl= only (Makefile, =$(PERSEUS_LINKEDART)= and
+   =$(PERSEUS_IMAGES_LINKEDART)= rules), so 25 matches nothing in either build; it matches only when the two
+   files are loaded together, in GraphDB, where =run_constructs.sh= (disabled) was the runner.
+2. *Engine dependence* (finding 1): =08:39,44,49,54=, =15:105,110,116,122,128,134=, =16:86,92,98,99,114,115= and
+   =18:82,88,99,100,115= bind a node IRI inside an =OPTIONAL { ... }= from a variable bound outside it (=?obj=,
+   =?imageid=, =?personid=, =?pubid=). In a SPARQL group the =OPTIONAL= part is evaluated on its own, so that
+   variable is unbound there and the =BIND= yields nothing (rdflib: shown directly: =STR(?personid)= inside the
+   group is unbound while the same expression outside it is bound). Consequence, measured on rdflib output
+   against the live GraphDB graphs:
+   | | rdflib (=run_constructs.py=, HAM fixture and full staging) | live GraphDB graph =linkedart/HAM= |
+   |-
+   | "Primary name" nodes on HAM persons (16) | 0 | 414 of 414 |
+   | notes "Description" / "Commentary" / "Label text" (08) | 0 (the HAM golden file holds none) | 4578 / 84 / 24 |
+   | "Caption" / "Image Description" notes (15) | 0 | 619 / 194 |
+   | =E54_Dimension= with value (15) | 0 | 20796 |
+   The live graph was therefore built by an engine that lets the right side of an =OPTIONAL= see left-side bindings
+   (my inference, from the data: the templates are the only producers of those nodes). Births and deaths are 0 in
+   both, which is a data fact: no staging file holds =stg:personBirthYear=. *A rebuild through the current
+   pipeline (rdflib, =make linkedart-local=) would therefore lose those triples.* Fix to be decided: move each
+   =BIND= out of the =OPTIONAL= (an =IF(BOUND(...))= or a BIND after it), which is engine-neutral.
+
+* 8. Dead and overlapping templates
+| Template | Output on current staging | Note |
+|-
+| 18 publications | 0 on HAM, Met, Perseus | needs =stg:Publication=; HAM staging has none; also affected by finding 1 |
+| 04 techniques | 0 on Met, 23124 triples on HAM | Met staging has no =stg:technique= |
+| 13 colors | 0 on Met, 201263 on HAM | Met staging has no =stg:colorName= |
+| 15 images | 0 on Met | needs =stg:imageid=; 28 covers Met |
+| 24 images | 1,046,434 triples on objects + images merged | 0 on =perseus_objects.ttl= (needs =stg:PerseusImage=) |
+| 25 links | 0 in both Makefile builds (finding 5) | see section 7 |
+| 16 and 26 | 16 gives 82 triples on Met staging; 26 gives 12737 | same =id/person/= IRI for the persons both match (the 2 in the Met fixture are among 26's 23), two =rdfs:label= values (display name, name) and two "Primary name" nodes under a lenient engine (1) |
+| 17 and 27 | disjoint by design (=FILTER NOT EXISTS { ?p stg:personid }= at 27:46) | 0 assignments in common in the Met fixture |
+| 05 and 15 | same HAM objects | 05 asserts the URL as =la:digitally_shown_by=, 15 a =DigitalObject= |
+| 07 | one statement note per HAM and Met object | does not do the structured dimensions its header describes |
+Perseus templates 19-23 produce nothing on HAM and Met staging, and 26-29 nothing on HAM or Perseus: as designed.
+
+* 9. Performance
+Measured with rdflib 7.5.0. The three full-staging runs ran concurrently on one machine, so absolute seconds are
+inflated; ranking is reliable. Staging load: HAM 7.6 s, Met 20.3 s, Perseus objects 1.9 s.
+| Template | HAM | Met | Perseus |
+|-
+| 25_link_perseus_images | n/a | n/a | killed after more than 20 min on objects + images (672,486 triples) |
+| 24_construct_perseus_images | n/a | n/a | 42.2 s (objects + images; 1,046,434 triples) |
+| 11_construct_classification | 9.5 s | 41.3 s | |
+| 01_construct_object_core | 5.7 s | 17.6 s | |
+| 10_construct_timespan | 4.2 s | 15.9 s | |
+| 28_construct_met_images | | 13.3 s | |
+| 13_construct_colors | 11.5 s | | |
+| 15_construct_images | 10.0 s | | |
+| 04_construct_techniques | 7.5 s | 0.5 s | |
+Suggestions for the measured ones only:
+- 04 and 11: the =VALUES (?val ?aat)= plus =FILTER(?lookupKey = ?val)= inside an =OPTIONAL= is a cross product. Naming
+  the =VALUES= variable =?lookupKey= (=?classKey=) and removing the =FILTER= gives the same number of triples and, run
+  alone: 11 on HAM 9.7 s to 3.95 s, 11 on Met 41.6 s to 15.9 s, 04 on HAM 8.1 s to 3.4 s. Section 3's join does this too.
+- 25: it joins every object to every image on a free string (=perseusName= = =imageName=) with no source filter;
+  not tested further. It takes a join key rather than a rewrite: an image-to-object link emitted at staging time.
+- The rest scale with the output (Met 01: 173,958 triples in 17.6 s); no change suggested.
+
+* Findings that change the shape of the graph (for Cliff; decided nowhere here)
+Person IRI scheme (1); production IRI and direction for Perseus (4); source in identifier hashes (3); role
+parts instead of =PC14= (5); donor and owner out of production (5); iconography as a visual item (5); typed
+notes for qualifiers (5); one image shape (2). All are in the forum entry as numbered questions.

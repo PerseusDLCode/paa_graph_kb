@@ -1,0 +1,112 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/0a728b4f03ef2433a0cd575b7e0c24cdb2f855488a8021eb47f39931795f00bf> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/f7410323eb3ce7b37a4ab9642e5b1371add92fec434cfb1f527c43428ceea2b6> .
+
+<https://aa.perseus.org/id/thing/0cbf76a7e87fd48a79aca2eef75f581340c39ab063e589c74ddd5d4d8fdf4047> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/9353c8b9e627a03103b5f83d16c926328c4daf30ddd4e3bbc7af6483d8110000> .
+
+<https://aa.perseus.org/id/thing/2443cb55fa95ff43f7b4b68dba85dd3636dfe406b79e94ecca12b1dcd4a88350> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/f0760ad8c973914eb397611186d2bc7dfc08a8babb9681f54509694b61bf8d0c> .
+
+<https://aa.perseus.org/id/thing/32a72e3107c857e147ce745ef6f7f6bee4b5f919f5d359967b002b52dc233520> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/c6ebd34bee04966194befe6c912076a9da3430d68d8ca25638ab2a6824275eea> .
+
+<https://aa.perseus.org/id/thing/4aa2b25dc09c5d2f87675bce635b648936cd074e6f282d60dca3cdc35c4a8cef> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/2199bcd0a0efb7151c110d2007a57b8ce562808dc5b764168b6ba53d399910b6> .
+
+<https://aa.perseus.org/id/thing/51cdae2bc64614d627e2f1ee16d5c5502a58b91c82d5ef72f6c372233d1e5c3a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/e8b10ab4f9984c1e119c928093b42ca986d1293aad28883bf3e3a903c763a5c0> .
+
+<https://aa.perseus.org/id/thing/5fd3e735ada1f1e5772a14b559c5d2c8f0c9627d718be950e6af0ff06335548a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/11921fc44e95e86311687574cc6c5d78dc648b0b559b3f38e513dc27ffff954c> .
+
+<https://aa.perseus.org/id/thing/688d1a672e394fafe8fe5ad436b04392c581f116a376d778dc485d26369055d5> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/febb89e5cfe332c620ebd55a2a248da21d8e0e151491c87dc6a65359c77a2f51> .
+
+<https://aa.perseus.org/id/thing/6957db8138cefbe00bd40cfc5c310fad3bd709d15c62163ccdb11dfae331c1d6> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/081e515363deab9959109b75cc4f87bdf3b96e3e3fe1f0574250413805511cdf> .
+
+<https://aa.perseus.org/id/thing/b67c3d17170eae758d38972288e04e77d7e38f9ec337762d8ab8dcd7afda4020> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/99aab9cc86406225f04cb237d69fe52a89d6b48837fefac72d13797947d953e4> .
+
+<https://aa.perseus.org/id/thing/dc8b23f04ea010d4c2eb2b5ee20abfddaccdfdd6336434018449d548efc16f17> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/ab9d5e1c8614429c4788200612ea6065acd5c5588cd0cd1a361c0247a5167100> .
+
+<https://aa.perseus.org/id/thing/e7428f89866d780d8707406d7577e3c31d18f1220cf95b995cc3c8a11151757b> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1ec6ab6efcd42b72f8f979962e9c9ede7713e654728eff2609ca27a6931b82be> .
+
+<https://aa.perseus.org/id/text/081e515363deab9959109b75cc4f87bdf3b96e3e3fe1f0574250413805511cdf> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "Kurtz 1975, xxi, 211, pl. 32.4; Fairbanks 1907, 257, 258" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>Kurtz 1975, xxi, 211, pl. 32.4</bibl>; <bibl>Fairbanks 1907, 257, 258</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/11921fc44e95e86311687574cc6c5d78dc648b0b559b3f38e513dc27ffff954c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "Arias & Hirmer 1962, 299, pl. 55; Beazley 1986, 55, pls. 54.2 and 55.2; Boardman 1979, 55, pl. 88; Simon 1975b, 95, pl. 25; LIMC, 3, s.v. Dionysos, n. 415 with plate.; Carpenter 1986, pls. 19b and 20a; Hedreen 1992, 87-88, pls. 29 a-b" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>Arias &amp; Hirmer 1962, 299, pl. 55</bibl>; <bibl>Beazley 1986, 55, pls. 54.2 and 55.2</bibl>; <bibl>Boardman 1979, 55, pl. 88</bibl>; <bibl>Simon 1975b, 95, pl. 25</bibl>; <bibl>LIMC, 3, s.v. Dionysos, n. 415 with plate.</bibl>; <bibl>Carpenter 1986, pls. 19b and 20a</bibl>; <bibl>Hedreen 1992, 87-88, pls. 29 a-b</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/1ec6ab6efcd42b72f8f979962e9c9ede7713e654728eff2609ca27a6931b82be> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "von Bothmer RISD Bulletin XLIII (1957) pp. 1-3, figs. 1 and 2" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>von Bothmer RISD Bulletin XLIII (1957) pp. 1-3, figs. 1 and 2</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/2199bcd0a0efb7151c110d2007a57b8ce562808dc5b764168b6ba53d399910b6> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "Rumpf 1927, 20, pls. 40-44; Simon 1975b, 84-84, pl. 19; Schefold 1978, 26, pls. 176 and 232; LIMC, 3, s.v. Boreadai, n. 7 (with plate), s.v. Dionysos, n. 763; Carpenter 1986, 77 and 111; Hedreen 1992, 50, 73, 77-78, 87, pl. 22" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>Rumpf 1927, 20, pls. 40-44</bibl>; <bibl>Simon 1975b, 84-84, pl. 19</bibl>; <bibl>Schefold 1978, 26, pls. 176 and 232</bibl>; <bibl>LIMC, 3, s.v. Boreadai, n. 7 (with plate), s.v. Dionysos, n. 763</bibl>; <bibl>Carpenter 1986, 77 and 111</bibl>; <bibl>Hedreen 1992, 50, 73, 77-78, 87, pl. 22</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/9353c8b9e627a03103b5f83d16c926328c4daf30ddd4e3bbc7af6483d8110000> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "CVA, USA 2, RISD 1, p. 27, Pl.20: 2 a-b" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>CVA, USA 2, RISD 1, p. 27, Pl.20: 2 a-b</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/99aab9cc86406225f04cb237d69fe52a89d6b48837fefac72d13797947d953e4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "B. Cohen 1978, 379 ff., pl. 86, 2,3; J. Neils \"The Loves of Theseus: An Early Cup by Oltos,\" AJA 85 (1981), 177-179 pl. 40-41, fig. 1, 3, 4; Smith 1896" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>B. Cohen 1978, 379 ff., pl. 86, 2,3</bibl>; <bibl>J. Neils \"The Loves of Theseus: An Early Cup by Oltos,\" <hi rend=ital>AJA</hi> 85 (1981), 177-179 pl. 40-41, fig. 1, 3, 4</bibl>; <bibl>Smith 1896</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/ab9d5e1c8614429c4788200612ea6065acd5c5588cd0cd1a361c0247a5167100> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "Pollitt 1987" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<bibl>Pollitt 1987</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/c6ebd34bee04966194befe6c912076a9da3430d68d8ca25638ab2a6824275eea> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "CVA, Munich 4, pls. 193; 195, 1-2; Kurtz 1989" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>CVA, Munich 4, pls. 193; 195, 1-2</bibl>; <bibl>Kurtz 1989</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/e8b10ab4f9984c1e119c928093b42ca986d1293aad28883bf3e3a903c763a5c0> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "CVA, Robinson 3; Buitron 1972." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p>CVA, Robinson 3; Buitron 1972."^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/f0760ad8c973914eb397611186d2bc7dfc08a8babb9681f54509694b61bf8d0c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "D.A. Amyx \"Xenokles in Seattle,\" AJA 66 (1962): 229-232.; CVA, Great Britain 1, British Museum 1, 1926, 5." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>D.A. Amyx \"Xenokles in Seattle,\" <hi rend=ital>AJA</hi> 66 (1962): 229-232.</bibl>; <bibl>CVA, Great Britain 1, British Museum 1, 1926, 5</bibl>."^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/f7410323eb3ce7b37a4ab9642e5b1371add92fec434cfb1f527c43428ceea2b6> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "CVA, Boston 2, USA 19, 44, pl. 102" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>CVA, Boston 2, USA 19, 44, pl. 102</bibl>"^^rdf:HTML .
+
+<https://aa.perseus.org/id/text/febb89e5cfe332c620ebd55a2a248da21d8e0e151491c87dc6a65359c77a2f51> a crm:E33_Linguistic_Object ;
+    rdfs:label "Bibliographic references"@en ;
+    crm:P190_has_symbolic_content "CVA, Great Britain, British Museum 1931, 7." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300026497> ;
+    rdf:value "<p><bibl>CVA, Great Britain, British Museum 1931, 7.</bibl>"^^rdf:HTML .
+

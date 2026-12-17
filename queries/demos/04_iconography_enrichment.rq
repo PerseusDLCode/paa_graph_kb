@@ -16,4 +16,5 @@ WHERE {
   ?note crm:P2_has_type aat:300435430 ;
         crm:P190_has_symbolic_content ?iconography .
 }
+ORDER BY ?obj ?iconography
 LIMIT 10

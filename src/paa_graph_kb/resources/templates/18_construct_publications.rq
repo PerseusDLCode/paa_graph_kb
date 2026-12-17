@@ -69,6 +69,9 @@ CONSTRUCT {
   ?publication dcterms:isReferencedBy ?url .
 }
 WHERE {
+  # BIND after its OPTIONAL, not inside it: a BIND inside cannot see variables bound outside the OPTIONAL in
+  # engines that follow SPARQL 1.1 (rdflib), so the node was dropped. IF(BOUND(..), .., ?unbound) leaves it
+  # unbound when the input is missing.
   # Find publication nodes in staging graph
   ?pubStaging a stg:Publication ;
               stg:publicationid ?pubid .
@@ -79,14 +82,14 @@ WHERE {
   # Title
   OPTIONAL {
     ?pubStaging stg:publicationTitle ?title .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("pubtitle|", STR(?pubid), "|", LCASE(?title))))) AS ?titleNode )
   }
+  BIND( IF(BOUND(?title), IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("pubtitle|", STR(?pubid), "|", LCASE(?title))))), ?unbound) AS ?titleNode )
 
   # Subtitle
   OPTIONAL {
     ?pubStaging stg:publicationSubtitle ?subtitle .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("pubsubtitle|", STR(?pubid), "|", LCASE(?subtitle))))) AS ?subtitleNode )
   }
+  BIND( IF(BOUND(?subtitle), IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("pubsubtitle|", STR(?pubid), "|", LCASE(?subtitle))))), ?unbound) AS ?subtitleNode )
 
   # Citation
   OPTIONAL {
@@ -96,11 +99,11 @@ WHERE {
   # Publication year
   OPTIONAL {
     ?pubStaging stg:publicationYear ?pubYearInt .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("pubcreation|", STR(?pubid))))) AS ?creationEvent )
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/timespan/", SHA256(CONCAT("pubyear|", STR(?pubid))))) AS ?pubTimespan )
     BIND( STRDT(STR(?pubYearInt), xsd:gYear) AS ?pubYear )
     BIND( CONCAT("Published: ", STR(?pubYearInt)) AS ?yearLabel )
   }
+  BIND( IF(BOUND(?pubYearInt), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("pubcreation|", STR(?pubid))))), ?unbound) AS ?creationEvent )
+  BIND( IF(BOUND(?pubYearInt), IRI(CONCAT("https://aa.perseus.org/id/timespan/", SHA256(CONCAT("pubyear|", STR(?pubid))))), ?unbound) AS ?pubTimespan )
 
   # Authors
   OPTIONAL {
@@ -112,9 +115,9 @@ WHERE {
   OPTIONAL {
     ?pubStaging stg:publisher ?publisherName .
     BIND( IRI(CONCAT("https://aa.perseus.org/id/group/", SHA256(LCASE(?publisherName)))) AS ?publisherGroup )
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/assignment/", SHA256(CONCAT("pub|", STR(?pubid), "|publisher:", LCASE(?publisherName))))) AS ?publisherAssignment )
     BIND( IRI("https://aa.perseus.org/id/type/role/publisher") AS ?publisherRole )
   }
+  BIND( IF(BOUND(?publisherName), IRI(CONCAT("https://aa.perseus.org/id/assignment/", SHA256(CONCAT("pub|", STR(?pubid), "|publisher:", LCASE(?publisherName))))), ?unbound) AS ?publisherAssignment )
 
   # Identifiers
   OPTIONAL { ?pubStaging stg:isbn ?isbn }

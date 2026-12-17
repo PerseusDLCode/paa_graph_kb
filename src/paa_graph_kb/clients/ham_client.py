@@ -1,13 +1,11 @@
 from __future__ import annotations
 
 import argparse
-import json
 import os
-from pathlib import Path
-from typing import Any, Dict, Iterator, Optional, Type, TypeVar
+from typing import Any, Dict, Iterator, Optional, TypeVar
 
 from dotenv import load_dotenv
-from pydantic import BaseModel, ValidationError
+from pydantic import BaseModel
 
 from paa_graph_kb.clients.base_client import Client
 from paa_graph_kb.models.ham.models import (
@@ -42,7 +40,7 @@ class HAMClient(Client):
             cache_dir = os.getenv("OBJ_DIR", "data/ham/objects")
 
         super().__init__(
-            os.getenv("HAM_API_BASE"),
+            os.getenv("HAM_API_BASE"),  # type: ignore[arg-type]  # unset fails in Client.__init__ (see tests)
             os.getenv("HAM_APIKEY"),
             cache_dir=cache_dir,
             use_cache=use_cache,

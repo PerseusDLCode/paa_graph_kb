@@ -1,0 +1,45 @@
+#+TITLE: Review request: the AAT tables move to paa_vocabularies (2026-12-07)
+
+For Claude Chat. Review-gated (shared infrastructure: AAT conventions). Task =track-a/aat-tables-to-vocabularies=
+in =agenda.org=; the pinning question is the forum note under =track-a/aat-vocabulary-tables= (dated 2026-12-07).
+Write the Review as a section of that forum entry (or an inbox file if the checkout is not on clean =dev=), ending
+with a disposition for Cliff.
+
+* What to read
+- Branch =feature/track-a/aat-tables-to-vocabularies= of =paa_graph_kb= (tip after this file; implementation 416df28).
+  =git diff dev...HEAD= is about 25 files; the substance is =src/paa_graph_kb/vocabularies/aat_tables.py=
+  (=tables_dir=, =tables_provenance=), =run_constructs.py= (both copies), =tests/conftest.py=, =tests/fixtures/aat/=.
+- =PerseusDLCode/paa_vocabularies=, =main= at ac36d0e (PR 1, merged by Cliff): =aat/*.csv=, =tools/aat_check.py=,
+  =tests/=, =.github/workflows/check.yml=, =README.md=.
+
+* What was done, and how it was checked
+1. Tables moved unchanged (tree of ac36d0e equals the PR commit e63cb3c; table hash bbc0d7d7...): same columns, rows,
+   =status= values (all =proposed=). Source: =track-a/aat-audit=, reviewed by you on 2026-12-07.
+2. =paa_graph_kb= keeps no copy. =tables_dir= requires =PAA_AAT_TABLES= or =--vocab= and raises otherwise.
+   =run_constructs= prints the table hash and the checkout's git commit (=+dirty= if edited).
+3. =aat_check= moved to =paa_vocabularies/tools/aat_check.py=, standalone, plus a shape check. CI there runs the
+   tests and the live Getty check: green on the PR; 0 problems locally.
+4. Tests here read a 22-row fixture (the rows whose IDs appear in the golden files); goldens unchanged. The suite
+   passes (251) with the fixture and with the full tables from the merged =main=; ruff and mypy are clean.
+5. Completion check of the task: the Met staging built from the old location (packaged tables) and from the
+   =paa_vocabularies= checkout gives byte-identical Turtle (1,203,711 triples, sha256 1e4a99b6...). Not re-run after
+   the merge: the tables are byte-identical.
+6. The two hand-made AAT files in =paa_vocabularies= were removed after listing differences: every term was in the
+   tables; 7 classification and 17 technique IDs differ because the audit found the old IDs wrong (README).
+
+* Please look at
+- Is the fixture a sound guard? It is derived from the golden files, so a template change that reads another row
+  would fail loudly only if that row is in the fixture. Is that enough, or should the fixture be a fuller copy?
+- =tables_dir= failing without configuration: right for CI and the loader, or should it fall back to a sibling
+  checkout =../paa_vocabularies/aat= for development?
+- =tables_provenance= shells out to =git= (no failure when it is absent or the directory is not a checkout).
+- The README's workflow and reviewer roles (Cliff: structure and shared pipeline; Giulia: museum terms;
+  classicists: Greek and Roman terms), =scope= semantics, and that =proposed= rows link.
+- The workflow runs the live Getty check on every PR: a Getty outage fails CI. Accept, or make it non-blocking?
+- Left untouched in =paa_vocabularies=: =equivalences.ttl=, =perseus_*_links.ttl=, =perseus_met_unmatched.txt=,
+  =bibliography_abbreviations_manual.txt=. They are not AAT tables; they overlap =data/reconciliation/=.
+
+* Not part of this review
+- Pinning a =paa_vocabularies= version (submodule, tag, or hash): Cliff decides, from the forum note.
+- Phase 2 of =track-a/template-restructure= (more tables), and step 6 of =track-a/aat-audit= (reload).
+- The old =fetch_labels= status test was not carried over; the fake-Getty check test covers most of it.

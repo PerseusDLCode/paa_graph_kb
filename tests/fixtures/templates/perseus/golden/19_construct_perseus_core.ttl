@@ -1,0 +1,267 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/thing/0a728b4f03ef2433a0cd575b7e0c24cdb2f855488a8021eb47f39931795f00bf> a crm:E22_Human-Made_Object ;
+    rdfs:label "Tondo: Gorgoneion<lb>Side A: Between small eyes, a frontal mask of Dionysos<lb>Side B: The same as Side A"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/06077bdc90c91251b6b8896fc2122b8907557962e2a9414e01a5f60af64a291d>,
+        <https://aa.perseus.org/id/identifier/6d6ea363c6bf981cd28335677a580f15bd5c37001c92179288f176a4aed2ae8a>,
+        <https://aa.perseus.org/id/identifier/fc841f832038c8ef8b8288c444bc560d5c8d67dee3b96bcb410f70139d38662c> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/3c986aa41641cea5bf9f4d381a574d36814a4ded36bf8b315930b473d82a124b> .
+
+<https://aa.perseus.org/id/thing/0cbf76a7e87fd48a79aca2eef75f581340c39ab063e589c74ddd5d4d8fdf4047> a crm:E22_Human-Made_Object ;
+    rdfs:label "Standing woman and youth"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/78b879e110502a03f62b0f607511067cd914ddb213934d0b1dd77e5c31d857c9>,
+        <https://aa.perseus.org/id/identifier/7c3b0dbcf2aed31b08983e120fee01f18bd9afd2ae043824a1c4ee58aff81797>,
+        <https://aa.perseus.org/id/identifier/e3dac96ba565373b2c241e6b67fe1098447c355d4d4b581a59a08b2048659f03> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/48e5ef1cb33dbbcd126fa12df5e2a7b343f2572f2b4952563abe526735eb7856> .
+
+<https://aa.perseus.org/id/thing/2443cb55fa95ff43f7b4b68dba85dd3636dfe406b79e94ecca12b1dcd4a88350> a crm:E22_Human-Made_Object ;
+    rdfs:label "Ext. Side A: Zeus, Poseidon, and Hades between Pegasi. Side B: Demeter, Hermes, Persephone, Pluto (or Dionysos?), vine branch. Int.: Nike."@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0d37c8f43f05d7166ca8765b7c88de560b31f8ada15a28480e1635200fde56e7>,
+        <https://aa.perseus.org/id/identifier/3e6926bec852c7d0fb4a9e310c1ad23af771846ba61f706c0246db8b1cba3040>,
+        <https://aa.perseus.org/id/identifier/c8bf326f4f642a5957821631deb74a5a741d31ee30218337d357f63010afbb10> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/50e0ca26d183f834590c87c9d068c77bf4e19871c4b67f76542a68fd00a9fe6c> .
+
+<https://aa.perseus.org/id/thing/32a72e3107c857e147ce745ef6f7f6bee4b5f919f5d359967b002b52dc233520> a crm:E22_Human-Made_Object ;
+    rdfs:label "Side A: Satyr. Side B: Satyr."@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/56090ddd449e1d4b3709ebc05f53b8501b34febe7d7f33887e9e5e22ac9a25f8>,
+        <https://aa.perseus.org/id/identifier/5e76e6fd43f2fbc9cc691112a776f1853f1ba7259afa604c1bae93a15f4ed715>,
+        <https://aa.perseus.org/id/identifier/c4299102a58177836063d53b6fc86a8c878b8f9226e44438a77aefa096e89e6f> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/0d1f32c3222e1d67f2df9c60bcfe2abe0f4b535a40652c734c3ed23acd9a0cb4> .
+
+<https://aa.perseus.org/id/thing/4aa2b25dc09c5d2f87675bce635b648936cd074e6f282d60dca3cdc35c4a8cef> a crm:E22_Human-Made_Object ;
+    rdfs:label "Exterior: eyes; silens and nymphs dancing and in erotic attitudes<lb>Interior: Side A: Phineus; the Horai; Boreads pursuing the Harpies; Side B: Dionysos and Ariadne in a chariot with silens and nymphs; Tondo: Satyr's mask"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/a427f358212ba55fc7722a42498ad37708f2a45fc4c134e918687f5caaa69c87>,
+        <https://aa.perseus.org/id/identifier/c88384502e6aa50a312b1d287111ec31f9432b2e6a2df5b6f27e78556cf56fe5>,
+        <https://aa.perseus.org/id/identifier/ed19fde1b72f455e7db4e435a92a5bd06be9d325c011612756e1cf533681c2a8> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/cf94c7fa99e342280df2f05df1c474dee09f45313b4823ee18b93a52628d5be5> .
+
+<https://aa.perseus.org/id/thing/51cdae2bc64614d627e2f1ee16d5c5502a58b91c82d5ef72f6c372233d1e5c3a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Dionysos seated amid attendants and gods."@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/010dba038138129cb20f60d85648f3fdd4fd940934abeb6b2f666e95f4a591a5>,
+        <https://aa.perseus.org/id/identifier/5299bde03e6091834af64ebb30ab221b12b0646aae113383de11fd015a6e2f24>,
+        <https://aa.perseus.org/id/identifier/db268e824787a51d3d21be26e5dc2a70e5c2b31c44bde4978cd9c5876b41f717> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/e6ecb43c97d4e07dcc1f41f190e1de876e9efb150cc7daec192a1767eb4e5d87> .
+
+<https://aa.perseus.org/id/thing/5fd3e735ada1f1e5772a14b559c5d2c8f0c9627d718be950e6af0ff06335548a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Side A: silens making wine. Side B: Dionysos and silens dancing. Shoulder: Dionysos seated, with silens and nymphs. Lid: animal frieze."@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/9143f7444f17ad9c4f3a46c21f4d3e19910ea04403be44f80214243ad13e6e46>,
+        <https://aa.perseus.org/id/identifier/a3fcd6ce2c3e2bd3d8f522df913008da27cb796a666930ba4f5aad3b47ca1674>,
+        <https://aa.perseus.org/id/identifier/bbccc5efa38c49df60edc8609bc8587de6d23af7d437d2e2eba0bca2875b8292> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/cf94c7fa99e342280df2f05df1c474dee09f45313b4823ee18b93a52628d5be5> .
+
+<https://aa.perseus.org/id/thing/688d1a672e394fafe8fe5ad436b04392c581f116a376d778dc485d26369055d5> a crm:E22_Human-Made_Object ;
+    rdfs:label "Shoulder: Dionysiac group<lb>Body: Two heroes quarreling"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0c2cb0510c04a5b851b4214d162e8142981d0d52bdff720668c76e1703672e8b>,
+        <https://aa.perseus.org/id/identifier/7733e8ce80063c67c0c75193c688edb8f574b8d69fc7b5a3b620a08c8b25608c>,
+        <https://aa.perseus.org/id/identifier/9b9ac41345795746480153ca184a751d26cefac2878c36075431eca5bc7f0af9> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/50e0ca26d183f834590c87c9d068c77bf4e19871c4b67f76542a68fd00a9fe6c> .
+
+<https://aa.perseus.org/id/thing/6957db8138cefbe00bd40cfc5c310fad3bd709d15c62163ccdb11dfae331c1d6> a crm:E22_Human-Made_Object ;
+    rdfs:label "A youthful warrior being carried off by Sleep and Death."@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/49f2a6db80d310b3e8bfba226d31b6ca006f910f6fcd47f67f1ef3a2cce32542>,
+        <https://aa.perseus.org/id/identifier/812049ffb7dfa09a73119f275ab3ae1e07887cd8e8304d1d5535081514fb335c>,
+        <https://aa.perseus.org/id/identifier/92afe452d13dd84d52071f6c8aeaff7902e03b08c99453c99800ea2b2290301f> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/50e0ca26d183f834590c87c9d068c77bf4e19871c4b67f76542a68fd00a9fe6c> .
+
+<https://aa.perseus.org/id/thing/b67c3d17170eae758d38972288e04e77d7e38f9ec337762d8ab8dcd7afda4020> a crm:E22_Human-Made_Object ;
+    rdfs:label "Side A: Theseus abducting Antiope. Side. B: Man (or youth) and woman between two mounted youths. Int: Theseus and rescued maiden(?)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/005afa4fac24c1b9c2becb674abeb713303568cfcf05104803fd88f27a53b2a6>,
+        <https://aa.perseus.org/id/identifier/95ef6a1c4646ee7d330b88a6a5e1c10a31d9aa4ba7e495661179a9af2f97dcbd>,
+        <https://aa.perseus.org/id/identifier/c841cfd27516e07906641c6c651f0c499b1dbff1f43917d0290e96f322c3352d> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/50e0ca26d183f834590c87c9d068c77bf4e19871c4b67f76542a68fd00a9fe6c> .
+
+<https://aa.perseus.org/id/thing/dc8b23f04ea010d4c2eb2b5ee20abfddaccdfdd6336434018449d548efc16f17> a crm:E22_Human-Made_Object ;
+    rdfs:label "Poseidon and Theseus"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0ee08c5d779fb0fdd1a2feb8b624f7bb94a759f206c75926737dd2df6f04a662>,
+        <https://aa.perseus.org/id/identifier/b43950bebe3a2c1ed74cf8e1faa15459c32a0dc716147e99673820611ed17ed9>,
+        <https://aa.perseus.org/id/identifier/c738fa6ac69fa3079ddec2258a459b3db19cd7cb83e558790b6cd6c1e27002d7> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/0e9c3f99d18d25b5d3e4abf748b15d8ff3acda66093702a92cf7864458a86cb3> .
+
+<https://aa.perseus.org/id/thing/e7428f89866d780d8707406d7577e3c31d18f1220cf95b995cc3c8a11151757b> a crm:E22_Human-Made_Object ;
+    rdfs:label "Nike descending with vase"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/1379aa75d07bad59c248966464e1ffbd28cb645fd4e3bb3f5fa52f436e113d6b>,
+        <https://aa.perseus.org/id/identifier/4005e6bfabcfabac6213137f756bb56cd9a902dfafa029d2e76afbad12fe7bea>,
+        <https://aa.perseus.org/id/identifier/a5af9618c77832ea9fb300e883a804d12f26649be0fc6c150c0984210b69ffc4> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/48e5ef1cb33dbbcd126fa12df5e2a7b343f2572f2b4952563abe526735eb7856> .
+
+<https://aa.perseus.org/id/group/0d1f32c3222e1d67f2df9c60bcfe2abe0f4b535a40652c734c3ed23acd9a0cb4> a crm:E74_Group ;
+    rdfs:label "Munich" .
+
+<https://aa.perseus.org/id/group/0e9c3f99d18d25b5d3e4abf748b15d8ff3acda66093702a92cf7864458a86cb3> a crm:E74_Group ;
+    rdfs:label "Yale" .
+
+<https://aa.perseus.org/id/group/3c986aa41641cea5bf9f4d381a574d36814a4ded36bf8b315930b473d82a124b> a crm:E74_Group ;
+    rdfs:label "Museum of Fine Arts, Boston" .
+
+<https://aa.perseus.org/id/group/e6ecb43c97d4e07dcc1f41f190e1de876e9efb150cc7daec192a1767eb4e5d87> a crm:E74_Group ;
+    rdfs:label "Harvard Art Museums" .
+
+<https://aa.perseus.org/id/identifier/005afa4fac24c1b9c2becb674abeb713303568cfcf05104803fd88f27a53b2a6> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "E 41" .
+
+<https://aa.perseus.org/id/identifier/010dba038138129cb20f60d85648f3fdd4fd940934abeb6b2f666e95f4a591a5> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "217539" .
+
+<https://aa.perseus.org/id/identifier/06077bdc90c91251b6b8896fc2122b8907557962e2a9414e01a5f60af64a291d> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "01.8057" .
+
+<https://aa.perseus.org/id/identifier/0c2cb0510c04a5b851b4214d162e8142981d0d52bdff720668c76e1703672e8b> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "B 327" .
+
+<https://aa.perseus.org/id/identifier/0d37c8f43f05d7166ca8765b7c88de560b31f8ada15a28480e1635200fde56e7> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "B 425" .
+
+<https://aa.perseus.org/id/identifier/0ee08c5d779fb0fdd1a2feb8b624f7bb94a759f206c75926737dd2df6f04a662> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4402" .
+
+<https://aa.perseus.org/id/identifier/1379aa75d07bad59c248966464e1ffbd28cb645fd4e3bb3f5fa52f436e113d6b> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "6285" .
+
+<https://aa.perseus.org/id/identifier/3e6926bec852c7d0fb4a9e310c1ad23af771846ba61f706c0246db8b1cba3040> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4829" .
+
+<https://aa.perseus.org/id/identifier/4005e6bfabcfabac6213137f756bb56cd9a902dfafa029d2e76afbad12fe7bea> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "56.061" .
+
+<https://aa.perseus.org/id/identifier/49f2a6db80d310b3e8bfba226d31b6ca006f910f6fcd47f67f1ef3a2cce32542> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "216353" .
+
+<https://aa.perseus.org/id/identifier/5299bde03e6091834af64ebb30ab221b12b0646aae113383de11fd015a6e2f24> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4348" .
+
+<https://aa.perseus.org/id/identifier/56090ddd449e1d4b3709ebc05f53b8501b34febe7d7f33887e9e5e22ac9a25f8> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "201817" .
+
+<https://aa.perseus.org/id/identifier/5e76e6fd43f2fbc9cc691112a776f1853f1ba7259afa604c1bae93a15f4ed715> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "2311" .
+
+<https://aa.perseus.org/id/identifier/6d6ea363c6bf981cd28335677a580f15bd5c37001c92179288f176a4aed2ae8a> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4954" .
+
+<https://aa.perseus.org/id/identifier/7733e8ce80063c67c0c75193c688edb8f574b8d69fc7b5a3b620a08c8b25608c> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "302033" .
+
+<https://aa.perseus.org/id/identifier/78b879e110502a03f62b0f607511067cd914ddb213934d0b1dd77e5c31d857c9> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4593" .
+
+<https://aa.perseus.org/id/identifier/7c3b0dbcf2aed31b08983e120fee01f18bd9afd2ae043824a1c4ee58aff81797> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "25.087" .
+
+<https://aa.perseus.org/id/identifier/812049ffb7dfa09a73119f275ab3ae1e07887cd8e8304d1d5535081514fb335c> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4817" .
+
+<https://aa.perseus.org/id/identifier/9143f7444f17ad9c4f3a46c21f4d3e19910ea04403be44f80214243ad13e6e46> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "L 265" .
+
+<https://aa.perseus.org/id/identifier/92afe452d13dd84d52071f6c8aeaff7902e03b08c99453c99800ea2b2290301f> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "D 58" .
+
+<https://aa.perseus.org/id/identifier/95ef6a1c4646ee7d330b88a6a5e1c10a31d9aa4ba7e495661179a9af2f97dcbd> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4801" .
+
+<https://aa.perseus.org/id/identifier/9b9ac41345795746480153ca184a751d26cefac2878c36075431eca5bc7f0af9> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4836" .
+
+<https://aa.perseus.org/id/identifier/a3fcd6ce2c3e2bd3d8f522df913008da27cb796a666930ba4f5aad3b47ca1674> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_5004" .
+
+<https://aa.perseus.org/id/identifier/a427f358212ba55fc7722a42498ad37708f2a45fc4c134e918687f5caaa69c87> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "L 164" .
+
+<https://aa.perseus.org/id/identifier/a5af9618c77832ea9fb300e883a804d12f26649be0fc6c150c0984210b69ffc4> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4578" .
+
+<https://aa.perseus.org/id/identifier/b43950bebe3a2c1ed74cf8e1faa15459c32a0dc716147e99673820611ed17ed9> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "205653" .
+
+<https://aa.perseus.org/id/identifier/bbccc5efa38c49df60edc8609bc8587de6d23af7d437d2e2eba0bca2875b8292> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "310451" .
+
+<https://aa.perseus.org/id/identifier/c4299102a58177836063d53b6fc86a8c878b8f9226e44438a77aefa096e89e6f> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_4724" .
+
+<https://aa.perseus.org/id/identifier/c738fa6ac69fa3079ddec2258a459b3db19cd7cb83e558790b6cd6c1e27002d7> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "1913.143" .
+
+<https://aa.perseus.org/id/identifier/c841cfd27516e07906641c6c651f0c499b1dbff1f43917d0290e96f322c3352d> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "200441" .
+
+<https://aa.perseus.org/id/identifier/c88384502e6aa50a312b1d287111ec31f9432b2e6a2df5b6f27e78556cf56fe5> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "18504" .
+
+<https://aa.perseus.org/id/identifier/c8bf326f4f642a5957821631deb74a5a741d31ee30218337d357f63010afbb10> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "302436" .
+
+<https://aa.perseus.org/id/identifier/db268e824787a51d3d21be26e5dc2a70e5c2b31c44bde4978cd9c5876b41f717> a crm:E42_Identifier ;
+    rdfs:label "Accession number"@en ;
+    crm:P190_has_symbolic_content "1960.347" .
+
+<https://aa.perseus.org/id/identifier/e3dac96ba565373b2c241e6b67fe1098447c355d4d4b581a59a08b2048659f03> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "203821" .
+
+<https://aa.perseus.org/id/identifier/ed19fde1b72f455e7db4e435a92a5bd06be9d325c011612756e1cf533681c2a8> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_5009" .
+
+<https://aa.perseus.org/id/identifier/fc841f832038c8ef8b8288c444bc560d5c8d67dee3b96bcb410f70139d38662c> a crm:E42_Identifier ;
+    rdfs:label "Beazley number"@en ;
+    crm:P190_has_symbolic_content "302638" .
+
+<https://aa.perseus.org/id/group/48e5ef1cb33dbbcd126fa12df5e2a7b343f2572f2b4952563abe526735eb7856> a crm:E74_Group ;
+    rdfs:label "RISD" .
+
+<https://aa.perseus.org/id/group/cf94c7fa99e342280df2f05df1c474dee09f45313b4823ee18b93a52628d5be5> a crm:E74_Group ;
+    rdfs:label "Würzburg" .
+
+<https://aa.perseus.org/id/group/50e0ca26d183f834590c87c9d068c77bf4e19871c4b67f76542a68fd00a9fe6c> a crm:E74_Group ;
+    rdfs:label "British Museum" .
+
+<https://aa.perseus.org/id/type/e00e514b3fa8dd8ff02284f8259ed3c9336008d9ec32f210731bb64e207cc4ac> a crm:E55_Type ;
+    rdfs:label "Vase" .
+

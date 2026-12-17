@@ -1,0 +1,1 @@
+Moved to https://github.com/PerseusDLCode/paa_project/blob/main/doc/perseus_field_inventory_2026-12-09.org (the works CSV is next to it).

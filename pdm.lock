@@ -5,7 +5,7 @@
 groups = ["default", "dev"]
 strategy = []
 lock_version = "4.6.0"
-content_hash = "sha256:e989b882e65649ce922830ec8d5bd90cd6cfd3babb1dd0dc3cece565fc457691"
+content_hash = "sha256:d87f00589250021d494cf77726cdace0ac07cd390d8f34ba8300efa0d5aafb7b"
 
 [[metadata.targets]]
 requires_python = ">=3.12"
@@ -687,6 +687,18 @@ dependencies = [
 files = [
     {file = "typer-0.20.0-py3-none-any.whl", hash = "sha256:5b463df6793ec1dca6213a3cf4c0f03bc6e322ac5e16e13ddd622a889489784a"},
     {file = "typer-0.20.0.tar.gz", hash = "sha256:1aaf6494031793e4876fb0bacfa6a912b551cf43c1e63c800df8b1a866720c37"},
+]
+
+[[package]]
+name = "types-requests"
+version = "2.33.0.20261030"
+summary = ""
+dependencies = [
+    "urllib3",
+]
+files = [
+    {file = "types_requests-2.33.0.20261030-py3-none-any.whl", hash = "sha256:06cfc2e92399bf46eda78a65cd0e2203d29ebbeede78b4ab0a5922f749ce1492"},
+    {file = "types_requests-2.33.0.20261030.tar.gz", hash = "sha256:42d75eb02ed0f8220904c8fc08d3129742e7fce42fd5cf706395c8bb4c0ad990"},
 ]
 
 [[package]]

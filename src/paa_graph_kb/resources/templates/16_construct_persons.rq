@@ -73,6 +73,9 @@ CONSTRUCT {
                rdfs:label ?culture .
 }
 WHERE {
+  # BIND after its OPTIONAL, not inside it: a BIND inside cannot see variables bound outside the OPTIONAL in
+  # engines that follow SPARQL 1.1 (rdflib), so the node was dropped. IF(BOUND(..), .., ?unbound) leaves it
+  # unbound when the input is missing.
   # Find person nodes in staging graph
   ?personStaging a stg:Person ;
                  stg:personid ?personid .
@@ -83,24 +86,24 @@ WHERE {
   # Primary name
   OPTIONAL {
     ?personStaging stg:personDisplayName ?displayName .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("person|", STR(?personid), "|", LCASE(?displayName))))) AS ?nameNode )
   }
+  BIND( IF(BOUND(?displayName), IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("person|", STR(?personid), "|", LCASE(?displayName))))), ?unbound) AS ?nameNode )
 
   # Sortable name
   OPTIONAL {
     ?personStaging stg:personAlphaSort ?alphaSort .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("sort|", STR(?personid), "|", LCASE(?alphaSort))))) AS ?sortNameNode )
   }
+  BIND( IF(BOUND(?alphaSort), IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("sort|", STR(?personid), "|", LCASE(?alphaSort))))), ?unbound) AS ?sortNameNode )
 
   # Birth information
   OPTIONAL {
     ?personStaging stg:personBirthYear ?birthYearRaw .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("birth|", STR(?personid))))) AS ?birth )
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/timespan/", SHA256(CONCAT("birth|", STR(?personid))))) AS ?birthTimespan )
     # Use xsd:integer for year values (GraphDB has issues with negative xsd:gYear)
     BIND(STRDT(STR(?birthYearRaw), xsd:integer) AS ?birthYear)
     BIND(CONCAT("Birth year: ", STR(?birthYearRaw)) AS ?birthLabel)
   }
+  BIND( IF(BOUND(?birthYearRaw), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("birth|", STR(?personid))))), ?unbound) AS ?birth )
+  BIND( IF(BOUND(?birthYearRaw), IRI(CONCAT("https://aa.perseus.org/id/timespan/", SHA256(CONCAT("birth|", STR(?personid))))), ?unbound) AS ?birthTimespan )
 
   OPTIONAL {
     ?personStaging stg:personBirthPlace ?birthPlace .
@@ -111,12 +114,12 @@ WHERE {
   # Death information
   OPTIONAL {
     ?personStaging stg:personDeathYear ?deathYearRaw .
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("death|", STR(?personid))))) AS ?death )
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/timespan/", SHA256(CONCAT("death|", STR(?personid))))) AS ?deathTimespan )
     # Use xsd:integer for year values (GraphDB has issues with negative xsd:gYear)
     BIND(STRDT(STR(?deathYearRaw), xsd:integer) AS ?deathYear)
     BIND(CONCAT("Death year: ", STR(?deathYearRaw)) AS ?deathLabel)
   }
+  BIND( IF(BOUND(?deathYearRaw), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("death|", STR(?personid))))), ?unbound) AS ?death )
+  BIND( IF(BOUND(?deathYearRaw), IRI(CONCAT("https://aa.perseus.org/id/timespan/", SHA256(CONCAT("death|", STR(?personid))))), ?unbound) AS ?deathTimespan )
 
   OPTIONAL {
     ?personStaging stg:personDeathPlace ?deathPlace .

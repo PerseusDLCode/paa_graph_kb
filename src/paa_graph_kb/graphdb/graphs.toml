@@ -1,0 +1,108 @@
+# The named graphs in GraphDB, each loaded from exactly one file.
+#
+# Files are the record; GraphDB is a disposable copy (docs/forum.org,
+# process/reproducible-graph-builds). Load a graph with
+#     python -m paa_graph_kb.graphdb.loader load NAME
+# which replaces the graph's contents with the file's (never appends).
+#
+# Per graph:
+#   iri          graph name; graph/{layer}/{source} under http://aa.perseus.org/
+#   file         the one source file, relative to the repository root
+#   build        the Make target that builds the file
+#   layer        staging | linkedart | equivalences | ontology
+#   source       the collection the triples come from
+#   description  one line
+#   shacl        optional: SHACL shapes the file must conform to before loading
+#   shacl_enforce  optional, default true; false: report violations, load anyway
+#   locked       optional: why the graph must not be loaded from its file yet
+
+[graphs.ham-staging]
+iri = "http://aa.perseus.org/graph/staging/HAM"
+file = "data/staging/ham_staging.ttl"
+build = "staging"
+layer = "staging"
+source = "HAM"
+description = "Harvard Art Museums records, staged"
+
+[graphs.ham-linkedart]
+iri = "http://aa.perseus.org/graph/linkedart/HAM"
+file = "data/linkedart/ham_linkedart.ttl"
+build = "data/linkedart/ham_linkedart.ttl"
+layer = "linkedart"
+source = "HAM"
+description = "Harvard Art Museums records as Linked Art"
+shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
+locked = """The graph also holds the only copy of the Perseus image Linked Art \
+and duplicates of the Perseus objects (process/reproducible-graph-builds). \
+Loading it from its file would delete them. Unlock in process/rebuild-ham-graph, \
+after process/perseus-images-graph."""
+
+[graphs.perseus-staging]
+iri = "http://aa.perseus.org/graph/staging/Perseus"
+file = "data/staging/perseus_objects.ttl"
+build = "perseus-staging-objects"
+layer = "staging"
+source = "Perseus"
+description = "Perseus A&A artifact records, staged"
+
+[graphs.perseus-images-staging]
+iri = "http://aa.perseus.org/graph/staging/Perseus-images"
+file = "data/staging/perseus_images.ttl"
+build = "perseus-staging-images"
+layer = "staging"
+source = "Perseus"
+description = "Perseus A&A image records, staged (was graph/images/Perseus)"
+
+[graphs.perseus-linkedart]
+iri = "http://aa.perseus.org/graph/linkedart/Perseus"
+file = "data/linkedart/perseus_linkedart.ttl"
+build = "data/linkedart/perseus_linkedart.ttl"
+layer = "linkedart"
+source = "Perseus"
+description = "Perseus A&A artifact records as Linked Art"
+shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
+# 7,279 violations on 2026-12-04 (mostly E22 without a production): the
+# loaded graph has them too. Not enforced until Cliff decides whether to fix
+# the data or the shapes (process/graph-manifest-loader).
+shacl_enforce = false
+
+[graphs.met-staging]
+iri = "http://aa.perseus.org/graph/staging/Met"
+file = "data/staging/met_staging.ttl"
+build = "met-staging"
+layer = "staging"
+source = "Met"
+description = "Metropolitan Museum Greek and Roman Art records, staged from the API cache"
+
+[graphs.met-linkedart]
+iri = "http://aa.perseus.org/graph/linkedart/Met"
+file = "data/linkedart/met_linkedart.ttl"
+build = "data/linkedart/met_linkedart.ttl"
+layer = "linkedart"
+source = "Met"
+description = "Metropolitan Museum Greek and Roman Art records as Linked Art"
+shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
+
+[graphs.getty]
+iri = "urn:graph:getty"
+file = "data/staging/getty_bundle.json"
+build = "getty-bundle"
+layer = "linkedart"
+source = "Getty"
+description = "Getty Museum Linked Art, as published (JSON-LD bundle)"
+
+[graphs.equivalences]
+iri = "http://aa.perseus.org/graph/equivalences"
+file = "data/reconciliation/equivalences.ttl"
+build = "equivalences"
+layer = "equivalences"
+source = "all"
+description = "Cross-collection identity links (Perseus to HAM, Getty, Met)"
+
+[graphs.ontology]
+iri = "http://www.cidoc-crm.org/cidoc-crm/"
+file = "data/ontology/cidoc_crm.ttl"
+build = "ontology"
+layer = "ontology"
+source = "CIDOC-CRM"
+description = "CIDOC-CRM v7.1.3, property classes and supplement, for inference"

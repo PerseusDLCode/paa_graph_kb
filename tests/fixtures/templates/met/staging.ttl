@@ -1,0 +1,1094 @@
+@prefix stg: <https://aa.perseus.org/staging#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://aa.perseus.org/staging/o/met:239950> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300199042> ;
+    stg:accessionyear 1874 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/239950> ;
+    stg:classification "Terracottas" ;
+    stg:creditline "The Cesnola Collection, Purchased by subscription, 1874–76" ;
+    stg:culture "East Greek, Milesian, Fikellura"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -560 ;
+    stg:dated "ca. 560–550 BCE" ;
+    stg:dateend -550 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions "H. of a 5 3/4 in. (14.6 cm); length of b 3 1/2 in. (8.9 cm)" ;
+    stg:galleryNumber "171" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:239950/0>,
+        <https://aa.perseus.org/staging/image/met:239950/1> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:239950/0>,
+        <https://aa.perseus.org/staging/measurement/met:239950/1> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:239950-artist>,
+        <https://aa.perseus.org/staging/person/met:52760> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:239950/0>,
+        <https://aa.perseus.org/staging/subject/met:239950/1>,
+        <https://aa.perseus.org/staging/subject/met:239950/2>,
+        <https://aa.perseus.org/staging/subject/met:239950/3>,
+        <https://aa.perseus.org/staging/subject/met:239950/4> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2026-02-07T04:59:02.893000+00:00"^^xsd:dateTime ;
+    stg:objectid 239950 ;
+    stg:objectnumber "74.51.365a, b" ;
+    stg:periodLabel "Archaic"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP114676.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP114676.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Fragment of a terracotta oinochoe (jug)"@en ;
+    stg:typeLabel "Oinochoe, fragmentary"@en,
+        "Terracottas"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116297419> .
+
+<https://aa.perseus.org/staging/o/met:245623> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300198903> ;
+    stg:accessionyear 1891 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/245623> ;
+    stg:classification "Vases" ;
+    stg:creditline "Edward C. Moore Collection, Bequest of Edward C. Moore, 1891" ;
+    stg:culture "Greek, South Italian, Lucanian"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -420 ;
+    stg:dated "ca. 420–400 BCE" ;
+    stg:dateend -400 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """18 1/16 in. (45.9 cm)\r
+Mouth: 19 cm (7 1/2 in.)\r
+Diameter: 13 3/4 in. × 6 7/16 in. (35 × 16.3 cm)\r
+Width (with handles): 16 5/16 in. (41.5 cm)""" ;
+    stg:galleryNumber "161" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:245623/0>,
+        <https://aa.perseus.org/staging/image/met:245623/1> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:245623/0>,
+        <https://aa.perseus.org/staging/measurement/met:245623/1>,
+        <https://aa.perseus.org/staging/measurement/met:245623/2>,
+        <https://aa.perseus.org/staging/measurement/met:245623/3>,
+        <https://aa.perseus.org/staging/measurement/met:245623/4> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:245623-artist>,
+        <https://aa.perseus.org/staging/person/met:49282> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:245623/0>,
+        <https://aa.perseus.org/staging/subject/met:245623/1> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork true ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2025-03-06T04:54:30+00:00"^^xsd:dateTime ;
+    stg:objectid 245623 ;
+    stg:objectnumber "91.1.466" ;
+    stg:periodLabel "Classical"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP111810.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP111810.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta hydria (water jar)"@en ;
+    stg:typeLabel "Hydria"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116289909> .
+
+<https://aa.perseus.org/staging/o/met:246244> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300198842> ;
+    stg:accessionyear 1896 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/246244> ;
+    stg:classification "Vases" ;
+    stg:creditline "Purchase, 1896" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -499 ;
+    stg:dated "ca. 490 BCE" ;
+    stg:dateend -480 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """H. 3 7/16 in. (8.8 cm)\r
+diameter  7 11/16 in. (19.5 cm)""" ;
+    stg:galleryNumber "157" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:246244/0>,
+        <https://aa.perseus.org/staging/image/met:246244/1> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:246244/0>,
+        <https://aa.perseus.org/staging/measurement/met:246244/1>,
+        <https://aa.perseus.org/staging/measurement/met:246244/2>,
+        <https://aa.perseus.org/staging/measurement/met:246244/3> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:246244-artist>,
+        <https://aa.perseus.org/staging/person/met:49106> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:246244/0>,
+        <https://aa.perseus.org/staging/subject/met:246244/1>,
+        <https://aa.perseus.org/staging/subject/met:246244/2>,
+        <https://aa.perseus.org/staging/subject/met:246244/3> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2026-05-12T04:56:55.423000+00:00"^^xsd:dateTime ;
+    stg:objectid 246244 ;
+    stg:objectnumber "96.9.191" ;
+    stg:periodLabel "Archaic"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP-18103-002.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP-18103-002.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta kylix (drinking cup)"@en ;
+    stg:typeLabel "Kylix"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116402274> .
+
+<https://aa.perseus.org/staging/o/met:246568> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300198855> ;
+    stg:accessionyear 1896 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/246568> ;
+    stg:classification "Vases" ;
+    stg:creditline "Purchase by subscription, 1896" ;
+    stg:culture "Greek, South Italian, Apulian"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -375 ;
+    stg:dated "ca. 375–350 BCE" ;
+    stg:dateend -350 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """H. with handles 17 3/16 in. (43.7 cm)\r
+H. without handles 17 in. (43.2 cm)""" ;
+    stg:galleryNumber "161" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:246568/0> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:246568/0>,
+        <https://aa.perseus.org/staging/measurement/met:246568/1> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:246568-artist>,
+        <https://aa.perseus.org/staging/person/met:49467> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:246568/0>,
+        <https://aa.perseus.org/staging/subject/met:246568/1>,
+        <https://aa.perseus.org/staging/subject/met:246568/2> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2026-05-12T04:56:55.423000+00:00"^^xsd:dateTime ;
+    stg:objectid 246568 ;
+    stg:objectnumber "96.18.42" ;
+    stg:periodLabel "Late Classical"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/32406.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/32406.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta column-krater (mixing bowl)"@en ;
+    stg:typeLabel "Column-krater"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116290330> .
+
+<https://aa.perseus.org/staging/o/met:246580> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300199042> ;
+    stg:accessionyear 1896 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/246580> ;
+    stg:classification "Vases" ;
+    stg:creditline "Purchase by subscription, 1896" ;
+    stg:culture "Greek, Corinthian"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -590 ;
+    stg:dated "ca. 590–570 BCE" ;
+    stg:dateend -570 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """H. with handle 15 11/16 in. (39.9 cm)\r
+H. without handle  13 11/16 in. (34.8 cm)""" ;
+    stg:galleryNumber "171" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:246580/0> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:246580/0>,
+        <https://aa.perseus.org/staging/measurement/met:246580/1> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:246580-artist>,
+        <https://aa.perseus.org/staging/person/met:49475> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:246580/0>,
+        <https://aa.perseus.org/staging/subject/met:246580/1> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2026-05-12T04:56:55.423000+00:00"^^xsd:dateTime ;
+    stg:objectid 246580 ;
+    stg:objectnumber "96.18.62" ;
+    stg:periodLabel "Middle Corinthian"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP119949.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP119949.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta oinochoe (jug)"@en ;
+    stg:typeLabel "Oinochoe"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116290192> .
+
+<https://aa.perseus.org/staging/o/met:246585> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300198842> ;
+    stg:accessionyear 1896 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/246585> ;
+    stg:classification "Vases" ;
+    stg:creditline "Purchase by subscription, 1896" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -475 ;
+    stg:dated "mid-5th century BCE" ;
+    stg:dateend -425 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions "H. 3 7/8 in. (9.9 cm); diameter  9 1/4 in. (23.5 cm)" ;
+    stg:galleryNumber "171" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:246585/0>,
+        <https://aa.perseus.org/staging/image/met:246585/1>,
+        <https://aa.perseus.org/staging/image/met:246585/2>,
+        <https://aa.perseus.org/staging/image/met:246585/3>,
+        <https://aa.perseus.org/staging/image/met:246585/4> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:246585/0>,
+        <https://aa.perseus.org/staging/measurement/met:246585/1> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:246585-artist>,
+        <https://aa.perseus.org/staging/person/met:49106> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:246585/0> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2026-05-12T04:56:55.423000+00:00"^^xsd:dateTime ;
+    stg:objectid 246585 ;
+    stg:objectnumber "96.18.68" ;
+    stg:periodLabel "Classical"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP145846.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP145846.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta kylix (drinking cup)"@en ;
+    stg:typeLabel "Kylix"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116289943> .
+
+<https://aa.perseus.org/staging/o/met:246673> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300198855> ;
+    stg:accessionyear 1896 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/246673> ;
+    stg:classification "Vases" ;
+    stg:creditline "Purchase, 1896" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -460 ;
+    stg:dated "ca. 460 BCE" ;
+    stg:dateend -460 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """H. 21 3/8 in. (54.3 cm)\r
+diameter of mouth  13 1/2 in. (34.3 cm)""" ;
+    stg:galleryNumber "171" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:246673/0>,
+        <https://aa.perseus.org/staging/image/met:246673/1> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:246673/0>,
+        <https://aa.perseus.org/staging/measurement/met:246673/1> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:246673-artist>,
+        <https://aa.perseus.org/staging/person/met:49479> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:246673/0>,
+        <https://aa.perseus.org/staging/subject/met:246673/1> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2025-12-20T04:50:39.430000+00:00"^^xsd:dateTime ;
+    stg:objectid 246673 ;
+    stg:objectnumber "96.19.1" ;
+    stg:periodLabel "Classical"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP233561.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP233561.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta column-krater (vase for mixing wine and water)"@en ;
+    stg:typeLabel "Column-krater"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116289009> .
+
+<https://aa.perseus.org/staging/o/met:246737> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300043202> ;
+    stg:accessionyear 1898 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/246737> ;
+    stg:classification "Vases" ;
+    stg:creditline "Gift of F. W. Rhinelander, 1898" ;
+    stg:culture "Greek, Chalcidian"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -525 ;
+    stg:dated "last quarter of 6th century BCE" ;
+    stg:dateend -500 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """5 3/8 in. (13.7 cm)\r
+Other: 10 7/8 in. (27.6 cm)\r
+alien foot removed: 2 1/16 × 4 15/16 in. (5.2 × 12.5 cm)""" ;
+    stg:galleryNumber "171" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:246737/0>,
+        <https://aa.perseus.org/staging/image/met:246737/1>,
+        <https://aa.perseus.org/staging/image/met:246737/2>,
+        <https://aa.perseus.org/staging/image/met:246737/3> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:246737/0>,
+        <https://aa.perseus.org/staging/measurement/met:246737/1>,
+        <https://aa.perseus.org/staging/measurement/met:246737/2>,
+        <https://aa.perseus.org/staging/measurement/met:246737/3> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:246737-artist>,
+        <https://aa.perseus.org/staging/person/met:49383> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:246737/0>,
+        <https://aa.perseus.org/staging/subject/met:246737/1>,
+        <https://aa.perseus.org/staging/subject/met:246737/2> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2025-03-06T04:54:30+00:00"^^xsd:dateTime ;
+    stg:objectid 246737 ;
+    stg:objectnumber "98.8.25" ;
+    stg:periodLabel "Archaic"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/LC-98_8_25-2.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/LC-98_8_25-2.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta kylix (drinking cup)"@en ;
+    stg:typeLabel "Kylix, eye-cup"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116288802> .
+
+<https://aa.perseus.org/staging/o/met:246990> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300047090>,
+        <http://vocab.getty.edu/aat/300047600> ;
+    stg:accessionyear 1903 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/246990> ;
+    stg:classification "Stone Sculpture" ;
+    stg:creditline "Gift of Mrs. Frederick F. Thompson, 1903" ;
+    stg:culture "Roman"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300220890> ;
+    stg:datebegin 1 ;
+    stg:dated "1st–3rd century CE" ;
+    stg:dateend 299 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """Overall: 56 3/8 in. (143.2 cm)\r
+Storage (weight on standard pallett): 843lb. (382.4kg)""" ;
+    stg:galleryNumber "634" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:246990/0> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:246990/0>,
+        <https://aa.perseus.org/staging/measurement/met:246990/1> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:33738> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:246990/0>,
+        <https://aa.perseus.org/staging/subject/met:246990/1> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Marble"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300011443> ;
+    stg:metadataDate "2026-06-16T04:51:27.217000+00:00"^^xsd:dateTime ;
+    stg:objectid 246990 ;
+    stg:objectnumber "03.12.7" ;
+    stg:periodLabel "Imperial"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP-14287-134.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP-14287-134.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Marble statue of Dionysos seated on a panther"@en ;
+    stg:typeLabel "Statue of Dionysos on a panther"@en,
+        "Stone Sculpture"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116402313> .
+
+<https://aa.perseus.org/staging/o/met:248698> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300198842> ;
+    stg:accessionyear 1912 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/248698> ;
+    stg:classification "Vases" ;
+    stg:creditline """Rogers Fund, 1912 (12.231.2)\r
+Anonymous Gift, 1971 (1971.54)\r
+Gift of E.D. Blake Vermeule, 1972 (1972.39.1, .2)""" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -490 ;
+    stg:dated "ca. 490 BCE" ;
+    stg:dateend -490 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions "H. with handle  4 15/16 in. (12.6 cm)" ;
+    stg:galleryNumber "157" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:248698/0>,
+        <https://aa.perseus.org/staging/image/met:248698/1>,
+        <https://aa.perseus.org/staging/image/met:248698/2>,
+        <https://aa.perseus.org/staging/image/met:248698/3> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:248698/0> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:248698-artist>,
+        <https://aa.perseus.org/staging/person/met:49162>,
+        <https://aa.perseus.org/staging/person/met:49169> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:248698/0>,
+        <https://aa.perseus.org/staging/subject/met:248698/1> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2026-06-26T04:49:41.897000+00:00"^^xsd:dateTime ;
+    stg:objectid 248698 ;
+    stg:objectnumber "12.231.2" ;
+    stg:periodLabel "Late Archaic"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-001.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP-18104-001.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta kylix (drinking cup)"@en ;
+    stg:typeLabel "Kylix"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116402460> .
+
+<https://aa.perseus.org/staging/o/met:249097> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300047090> ;
+    stg:accessionyear 1916 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/249097> ;
+    stg:classification "Stone Sculpture" ;
+    stg:creditline "Rogers Fund, 1916" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -575 ;
+    stg:dated "mid-6th century BCE" ;
+    stg:dateend -525 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions "Overall: 12 1/2 x 33 1/2in. (31.8 x 85.1cm)" ;
+    stg:galleryNumber "154" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:249097/0>,
+        <https://aa.perseus.org/staging/image/met:249097/1> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:249097/0>,
+        <https://aa.perseus.org/staging/measurement/met:249097/1>,
+        <https://aa.perseus.org/staging/measurement/met:249097/2>,
+        <https://aa.perseus.org/staging/measurement/met:249097/3> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:249097-artist>,
+        <https://aa.perseus.org/staging/person/met:48973> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:249097/0> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork true ;
+    stg:material "Limestone"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300011286> ;
+    stg:metadataDate "2026-08-18T04:48:11.003000+00:00"^^xsd:dateTime ;
+    stg:objectid 249097 ;
+    stg:objectnumber "16.174.6" ;
+    stg:periodLabel "Archaic"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DT361131.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DT361131.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Front of a limestone block from the stepped base of a funerary monument"@en ;
+    stg:typeLabel "Stele, inscribed base"@en,
+        "Stone Sculpture"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116291753> .
+
+<https://aa.perseus.org/staging/o/met:254892> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300043202> ;
+    stg:accessionyear 1956 ;
+    stg:catalogPage <https://www.metmuseum.org/art/collection/search/254892> ;
+    stg:classification "Vases" ;
+    stg:creditline "Fletcher Fund, 1956" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -540 ;
+    stg:dated "ca. 540 BCE" ;
+    stg:dateend -540 ;
+    stg:department "Greek and Roman Art" ;
+    stg:dimensions """H. 6 9/16 in. (16.7 cm)\r
+width with handles  12 1/4 in. (31.2 cm)\r
+diameter  9 3/16 in. (23.3 cm)""" ;
+    stg:galleryNumber "155" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/met:254892/0> ;
+    stg:hasMeasurement <https://aa.perseus.org/staging/measurement/met:254892/0>,
+        <https://aa.perseus.org/staging/measurement/met:254892/1>,
+        <https://aa.perseus.org/staging/measurement/met:254892/2> ;
+    stg:hasPerson <https://aa.perseus.org/staging/person/met:254892-artist>,
+        <https://aa.perseus.org/staging/person/met:49202>,
+        <https://aa.perseus.org/staging/person/met:49394> ;
+    stg:hasSubject <https://aa.perseus.org/staging/subject/met:254892/0> ;
+    stg:isHighlight false ;
+    stg:isPublicDomain true ;
+    stg:isTimelineWork false ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:metadataDate "2025-12-20T04:50:39.430000+00:00"^^xsd:dateTime ;
+    stg:objectid 254892 ;
+    stg:objectnumber "56.171.34" ;
+    stg:periodLabel "Archaic"@en ;
+    stg:primaryImage <https://images.metmuseum.org/CRDImages/gr/original/DP218740.jpg> ;
+    stg:primaryImageSmall <https://images.metmuseum.org/CRDImages/gr/web-large/DP218740.jpg> ;
+    stg:repository "Metropolitan Museum of Art, New York, NY" ;
+    stg:source "met" ;
+    stg:title "Terracotta kylix: lip-cup (drinking cup)"@en ;
+    stg:typeLabel "Kylix, lip-cup"@en,
+        "Vases"@en ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q116290194> .
+
+<https://aa.perseus.org/staging/image/met:239950/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP114676.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:239950/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP121651.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:245623/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP111810.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:245623/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP113215.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:246244/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP-18103-002.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:246244/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP-18103-001.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:246568/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/32406.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:246580/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP119949.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:246585/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP145846.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:246585/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP145847.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:246585/2> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP119989.jpg> ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/met:246585/3> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP119990.jpg> ;
+    stg:displayOrder 3 .
+
+<https://aa.perseus.org/staging/image/met:246585/4> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP119991.jpg> ;
+    stg:displayOrder 4 .
+
+<https://aa.perseus.org/staging/image/met:246673/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP233561.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:246673/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP233560.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:246737/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/LC-98_8_25-2.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:246737/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/LC-98_8_25-4.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:246737/2> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/LC-98_8_25-3.jpg> ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/met:246737/3> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/LC-98_8_25-1.jpg> ;
+    stg:displayOrder 3 .
+
+<https://aa.perseus.org/staging/image/met:246990/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP-14287-134.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:248698/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-001.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:248698/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-002.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:248698/2> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-003.jpg> ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/met:248698/3> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-004.jpg> ;
+    stg:displayOrder 3 .
+
+<https://aa.perseus.org/staging/image/met:249097/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DT361131.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/met:249097/1> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/GR74.jpg> ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/met:254892/0> stg:baseImageURL <https://images.metmuseum.org/CRDImages/gr/original/DP218740.jpg> ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/measurement/met:239950/0> stg:measurementDescription "length of b" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Length" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 8.9 .
+
+<https://aa.perseus.org/staging/measurement/met:239950/1> stg:measurementDescription "height of a" ;
+    stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 14.61 .
+
+<https://aa.perseus.org/staging/measurement/met:245623/0> stg:measurementDescription "with handles" ;
+    stg:measurementElement "Width" ;
+    stg:measurementType "Width" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 41.5 .
+
+<https://aa.perseus.org/staging/measurement/met:245623/1> stg:measurementElement "Diameter" ;
+    stg:measurementType "Body" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 35.0 .
+
+<https://aa.perseus.org/staging/measurement/met:245623/2> stg:measurementElement "Diameter" ;
+    stg:measurementType "Foot" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 16.3 .
+
+<https://aa.perseus.org/staging/measurement/met:245623/3> stg:measurementElement "Mouth" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 19.0 .
+
+<https://aa.perseus.org/staging/measurement/met:245623/4> stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 45.9 .
+
+<https://aa.perseus.org/staging/measurement/met:246244/0> stg:measurementElement "Other" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 19.51 .
+
+<https://aa.perseus.org/staging/measurement/met:246244/1> stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 8.79 .
+
+<https://aa.perseus.org/staging/measurement/met:246244/2> stg:measurementDescription "with handles " ;
+    stg:measurementElement "Diameter" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 26.035051 .
+
+<https://aa.perseus.org/staging/measurement/met:246244/3> stg:measurementDescription "with handles " ;
+    stg:measurementElement "Diameter" ;
+    stg:measurementType "Weight" ;
+    stg:measurementUnit "kg" ;
+    stg:measurementValue 0.31755033 .
+
+<https://aa.perseus.org/staging/measurement/met:246568/0> stg:measurementDescription "height without handles" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 43.21 .
+
+<https://aa.perseus.org/staging/measurement/met:246568/1> stg:measurementDescription "height with handles" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 43.69 .
+
+<https://aa.perseus.org/staging/measurement/met:246580/0> stg:measurementDescription "height without handle" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 34.8 .
+
+<https://aa.perseus.org/staging/measurement/met:246580/1> stg:measurementDescription "height with handle" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 39.9 .
+
+<https://aa.perseus.org/staging/measurement/met:246585/0> stg:measurementElement "Other" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 23.5 .
+
+<https://aa.perseus.org/staging/measurement/met:246585/1> stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 9.91 .
+
+<https://aa.perseus.org/staging/measurement/met:246673/0> stg:measurementDescription "diameter of mouth" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 34.29 .
+
+<https://aa.perseus.org/staging/measurement/met:246673/1> stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 54.31 .
+
+<https://aa.perseus.org/staging/measurement/met:246737/0> stg:measurementElement "Other" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 27.61 .
+
+<https://aa.perseus.org/staging/measurement/met:246737/1> stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 13.69 .
+
+<https://aa.perseus.org/staging/measurement/met:246737/2> stg:measurementDescription "alien foot removed" ;
+    stg:measurementElement "Overall" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 12.49 .
+
+<https://aa.perseus.org/staging/measurement/met:246737/3> stg:measurementDescription "alien foot removed" ;
+    stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 5.2387605 .
+
+<https://aa.perseus.org/staging/measurement/met:246990/0> stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 143.2 .
+
+<https://aa.perseus.org/staging/measurement/met:246990/1> stg:measurementDescription "weight on standard pallett" ;
+    stg:measurementElement "Storage" ;
+    stg:measurementType "Weight" ;
+    stg:measurementUnit "kg" ;
+    stg:measurementValue 382.3823 .
+
+<https://aa.perseus.org/staging/measurement/met:248698/0> stg:measurementDescription "height with handle" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 12.6 .
+
+<https://aa.perseus.org/staging/measurement/met:249097/0> stg:measurementElement "Overall" ;
+    stg:measurementType "Depth" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 85.09 .
+
+<https://aa.perseus.org/staging/measurement/met:249097/1> stg:measurementElement "Overall" ;
+    stg:measurementType "Width" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 31.75 .
+
+<https://aa.perseus.org/staging/measurement/met:249097/2> stg:measurementDescription "Greatest Width" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Width" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 31.75 .
+
+<https://aa.perseus.org/staging/measurement/met:249097/3> stg:measurementDescription "greatest length" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Length" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 85.09 .
+
+<https://aa.perseus.org/staging/measurement/met:254892/0> stg:measurementDescription "width with handles" ;
+    stg:measurementElement "Other" ;
+    stg:measurementType "Width" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 31.19 .
+
+<https://aa.perseus.org/staging/measurement/met:254892/1> stg:measurementElement "Overall" ;
+    stg:measurementType "Height" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 16.69 .
+
+<https://aa.perseus.org/staging/measurement/met:254892/2> stg:measurementElement "Other" ;
+    stg:measurementType "Diameter" ;
+    stg:measurementUnit "cm" ;
+    stg:measurementValue 23.3363 .
+
+<https://aa.perseus.org/staging/person/met:239950-artist> a stg:Person ;
+    stg:personAlphaSort "Altenburg Painter" ;
+    stg:personDisplayName "Altenburg Painter" ;
+    stg:personName "Altenburg Painter" ;
+    stg:personPrefix "Attributed to the" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500046500> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q436826> .
+
+<https://aa.perseus.org/staging/person/met:245623-artist> a stg:Person ;
+    stg:personAlphaSort "Amykos Painter" ;
+    stg:personDisplayName "Amykos Painter" ;
+    stg:personName "Amykos Painter" ;
+    stg:personPrefix "Attributed to the" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500017075> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q16145891> .
+
+<https://aa.perseus.org/staging/person/met:246244-artist> a stg:Person ;
+    stg:personAlphaSort "Makron" ;
+    stg:personDisplayName "Makron" ;
+    stg:personName "Makron" ;
+    stg:personPrefix "Attributed to" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500008500> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q427706> .
+
+<https://aa.perseus.org/staging/person/met:246568-artist> a stg:Person ;
+    stg:personAlphaSort "Painter of the Bari Orestes" ;
+    stg:personDisplayName "Painter of the Bari Orestes" ;
+    stg:personName "Painter of the Bari Orestes" ;
+    stg:personPrefix "Attributed to the" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500100148> .
+
+<https://aa.perseus.org/staging/person/met:246580-artist> a stg:Person ;
+    stg:personAlphaSort "Painter of Munich 237" ;
+    stg:personDisplayName "Painter of Munich 237" ;
+    stg:personName "Painter of Munich 237" ;
+    stg:personPrefix "Attributed to the" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500046891> .
+
+<https://aa.perseus.org/staging/person/met:246585-artist> a stg:Person ;
+    stg:personAlphaSort "Makron" ;
+    stg:personDisplayName "Makron" ;
+    stg:personName "Makron" ;
+    stg:personPrefix "Attributed to a follower of" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500008500> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q427706> .
+
+<https://aa.perseus.org/staging/person/met:246673-artist> a stg:Person ;
+    stg:personAlphaSort "Boreas Painter" ;
+    stg:personDisplayName "Boreas Painter" ;
+    stg:personName "Boreas Painter" ;
+    stg:personPrefix "Attributed to the" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500097712> .
+
+<https://aa.perseus.org/staging/person/met:246737-artist> a stg:Person ;
+    stg:personAlphaSort "Phineus Painter" ;
+    stg:personDisplayName "Phineus Painter" ;
+    stg:personName "Phineus Painter" ;
+    stg:personPrefix "Attributed to the" ;
+    stg:personRole "Artist" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500000339> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q18710601> .
+
+<https://aa.perseus.org/staging/person/met:248698-artist> a stg:Person ;
+    stg:personAlphaSort "Euphronios" ;
+    stg:personDisplayName "Euphronios" ;
+    stg:personName "Euphronios" ;
+    stg:personPrefix "Signed by" ;
+    stg:personRole "Artist" ;
+    stg:personSuffix "as potter" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500116286> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q358508> .
+
+<https://aa.perseus.org/staging/person/met:249097-artist> a stg:Person ;
+    stg:personAlphaSort "Phaidimos" ;
+    stg:personDisplayName "Phaidimos" ;
+    stg:personName "Phaidimos" ;
+    stg:personPrefix "Signed by" ;
+    stg:personRole "Artist" ;
+    stg:personSuffix "as sculptor" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500066896> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q11923359> .
+
+<https://aa.perseus.org/staging/person/met:254892-artist> a stg:Person ;
+    stg:personAlphaSort "Tleson" ;
+    stg:personDisplayName "Tleson" ;
+    stg:personName "Tleson" ;
+    stg:personPrefix "Signed by" ;
+    stg:personRole "Artist" ;
+    stg:personSuffix "as potter" ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500116420> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q2437495> .
+
+<https://aa.perseus.org/staging/person/met:33738> a stg:Person ;
+    stg:personAlphaSort "Duquesnoy François" ;
+    stg:personDateBegin 1594 ;
+    stg:personDateEnd 1643 ;
+    stg:personDisplayName "François Duquesnoy" ;
+    stg:personName "François Duquesnoy" ;
+    stg:personRole "Artist" ;
+    stg:personid 33738 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500115495> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q960381> .
+
+<https://aa.perseus.org/staging/person/met:48973> a stg:Person ;
+    stg:personName "Signed by Phaidimos" ;
+    stg:personRole "Artist" ;
+    stg:personid 48973 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500066896> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q11923359> .
+
+<https://aa.perseus.org/staging/person/met:49162> a stg:Person ;
+    stg:personName "Attributed to Euphronios",
+        "Signed by Euphronios" ;
+    stg:personRole "Artist" ;
+    stg:personid 49162 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500116286> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q358508> .
+
+<https://aa.perseus.org/staging/person/met:49169> a stg:Person ;
+    stg:personName "Attributed to Onesimos",
+        "Attributed to/as Onesimos",
+        "Onesimos" ;
+    stg:personRole "Artist" ;
+    stg:personid 49169 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500115465> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q475054> .
+
+<https://aa.perseus.org/staging/person/met:49202> a stg:Person ;
+    stg:personName "Attributed to the Tleson Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 49202 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500023750> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q2437484> .
+
+<https://aa.perseus.org/staging/person/met:49282> a stg:Person ;
+    stg:personName "Attributed to the Amykos Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 49282 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500017075> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q16145891> .
+
+<https://aa.perseus.org/staging/person/met:49383> a stg:Person ;
+    stg:personName "Attributed to the Phineus Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 49383 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500000339> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q18710601> .
+
+<https://aa.perseus.org/staging/person/met:49394> a stg:Person ;
+    stg:personName "Attributed to Tleson",
+        "Signed by Tleson" ;
+    stg:personRole "Artist" ;
+    stg:personid 49394 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500116420> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q2437495> .
+
+<https://aa.perseus.org/staging/person/met:49467> a stg:Person ;
+    stg:personName "Attributed to the Painter of the Bari Orestes" ;
+    stg:personRole "Artist" ;
+    stg:personid 49467 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500100148> .
+
+<https://aa.perseus.org/staging/person/met:49475> a stg:Person ;
+    stg:personName "Attributed to the Painter of Munich 237" ;
+    stg:personRole "Artist" ;
+    stg:personid 49475 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500046891> .
+
+<https://aa.perseus.org/staging/person/met:49479> a stg:Person ;
+    stg:personName "Attributed to the Boreas Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 49479 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500097712> .
+
+<https://aa.perseus.org/staging/person/met:52760> a stg:Person ;
+    stg:personName "Attributed to the Altenburg Painter" ;
+    stg:personRole "Artist" ;
+    stg:personid 52760 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500046500> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q436826> .
+
+<https://aa.perseus.org/staging/subject/met:239950/0> stg:subject "Birds"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300266506> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q5113> .
+
+<https://aa.perseus.org/staging/subject/met:239950/1> stg:subject "Griffins"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300379594> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q130223> .
+
+<https://aa.perseus.org/staging/subject/met:239950/2> stg:subject "Sphinx"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300375739> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q151480> .
+
+<https://aa.perseus.org/staging/subject/met:239950/3> stg:subject "Deer"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300250308> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q685795> .
+
+<https://aa.perseus.org/staging/subject/met:239950/4> stg:subject "Lions"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300310388> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q140> .
+
+<https://aa.perseus.org/staging/subject/met:245623/0> stg:subject "Male Nudes"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300189568> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q40446> .
+
+<https://aa.perseus.org/staging/subject/met:245623/1> stg:subject "Women"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300025943> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q467> .
+
+<https://aa.perseus.org/staging/subject/met:246244/0> stg:subject "Men"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300025928> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q8441> .
+
+<https://aa.perseus.org/staging/subject/met:246244/1> stg:subject "Women"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300025943> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q467> .
+
+<https://aa.perseus.org/staging/subject/met:246244/2> stg:subject "Dancing"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300389779> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q43393537> .
+
+<https://aa.perseus.org/staging/subject/met:246244/3> stg:subject "Castanets"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300041917> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q183932> .
+
+<https://aa.perseus.org/staging/subject/met:246568/0> stg:subject "Men"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300025928> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q8441> .
+
+<https://aa.perseus.org/staging/subject/met:246568/1> stg:subject "Women"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300025943> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q467> .
+
+<https://aa.perseus.org/staging/subject/met:246568/2> stg:subject "Processions"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300069290> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q898830> .
+
+<https://aa.perseus.org/staging/subject/met:246580/0> stg:subject "Animals"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300249525> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q729> .
+
+<https://aa.perseus.org/staging/subject/met:246580/1> stg:subject "Lions"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300310388> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q140> .
+
+<https://aa.perseus.org/staging/subject/met:246585/0> stg:subject "Men"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300025928> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q8441> .
+
+<https://aa.perseus.org/staging/subject/met:246673/0> stg:subject "Women"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300025943> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q467> .
+
+<https://aa.perseus.org/staging/subject/met:246673/1> stg:subject "Zeus"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/page/ia/901000671> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q34201> .
+
+<https://aa.perseus.org/staging/subject/met:246737/0> stg:subject "Eyes"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300400484> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q7364> .
+
+<https://aa.perseus.org/staging/subject/met:246737/1> stg:subject "Maenads"@en ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q209599> .
+
+<https://aa.perseus.org/staging/subject/met:246737/2> stg:subject "Satyrs"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300379732> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q163709> .
+
+<https://aa.perseus.org/staging/subject/met:246990/0> stg:subject "Animals"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300249525> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q729> .
+
+<https://aa.perseus.org/staging/subject/met:246990/1> stg:subject "Dionysus"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/page/ia/901001029> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q41680> .
+
+<https://aa.perseus.org/staging/subject/met:248698/0> stg:subject "Male Nudes"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300189568> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q40446> .
+
+<https://aa.perseus.org/staging/subject/met:248698/1> stg:subject "Herakles"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/page/ia/901000042> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q122248> .
+
+<https://aa.perseus.org/staging/subject/met:249097/0> stg:subject "Poetry"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300055931> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q482> .
+
+<https://aa.perseus.org/staging/subject/met:254892/0> stg:subject "Birds"@en ;
+    stg:subjectAAT <http://vocab.getty.edu/aat/300266506> ;
+    stg:subjectWikidata <http://www.wikidata.org/entity/Q5113> .
+
+<https://aa.perseus.org/staging/person/met:49106> a stg:Person ;
+    stg:personAlphaSort "Macronian" ;
+    stg:personDisplayName "Macronian" ;
+    stg:personName "Attributed as Follower of Makron",
+        "Attributed as School of Makron",
+        "Attributed to Makron",
+        "Attributed to a follower of Makron",
+        "Attributed to the /Attributed as School of Makron",
+        "Attributed to the Followers of Makron",
+        "Attributed to the School of Makron",
+        "Macronian" ;
+    stg:personRole "Artist" ;
+    stg:personSuffix "[DvB]" ;
+    stg:personid 49106 ;
+    stg:ulanId <http://vocab.getty.edu/ulan/500008500> ;
+    stg:wikidataId <http://www.wikidata.org/entity/Q427706> .
+

@@ -13,10 +13,10 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
-from typing import Dict, Set, Tuple
+from typing import Dict, Tuple, cast
 
 from rdflib import Graph, Literal, Namespace, URIRef
-from rdflib.namespace import OWL, RDF, RDFS
+from rdflib.namespace import OWL, RDFS
 
 STG = Namespace("https://aa.perseus.org/staging#")
 CRM = Namespace("http://www.cidoc-crm.org/cidoc-crm/")
@@ -47,30 +47,30 @@ def find_matches_by_accession(
         Dictionary mapping accession number to (perseus_uri, ham_uri) tuple
     """
     # Build Perseus Harvard accession number index
-    perseus_harvard = {}
+    perseus_harvard: dict[str, URIRef] = {}
     for s in perseus_g.subjects(predicate=STG.institution):
         inst = str(perseus_g.value(s, STG.institution))
         if "Harvard" in inst:
             acc = perseus_g.value(s, STG.accessionNumber)
             if acc:
-                perseus_harvard[str(acc)] = s
+                perseus_harvard[str(acc)] = cast(URIRef, s)
 
     # Build HAM object number index
-    ham_objects = {}
+    ham_objects: dict[str, URIRef] = {}
     for s in ham_g.subjects(predicate=STG.objectnumber):
         objnum = str(ham_g.value(s, STG.objectnumber))
-        ham_objects[objnum] = s
+        ham_objects[objnum] = cast(URIRef, s)
 
     # Find matches
-    matches = {}
-    for acc, perseus_uri in perseus_harvard.items():
-        if acc in ham_objects:
-            matches[acc] = (perseus_uri, ham_objects[acc])
+    matches: dict[str, tuple[URIRef, URIRef]] = {}
+    for accession, perseus_uri in perseus_harvard.items():
+        if accession in ham_objects:
+            matches[accession] = (perseus_uri, ham_objects[accession])
 
     return matches
 
 
-def generate_hash_from_staging_uri(staging_uri: str) -> str:
+def generate_hash_from_staging_uri(staging_uri: str) -> str | None:
     """
     Extract the hash from a staging URI.
 
@@ -186,7 +186,7 @@ def main() -> None:
                 break
 
     # Generate equivalence graph
-    print(f"\n🔗 Generating owl:sameAs statements...")
+    print("\n🔗 Generating owl:sameAs statements...")
     equiv_g = generate_equivalence_graph(matches, perseus_g, ham_g)
     print(f"   Generated {len(equiv_g)} triples")
 
