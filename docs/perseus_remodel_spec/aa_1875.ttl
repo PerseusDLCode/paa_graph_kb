@@ -1,0 +1,65 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix la: <https://linked.art/ns/terms/> .
+@prefix dig: <http://www.ics.forth.gr/isl/CRMdig/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix entry: <https://aa.perseus.org/id/entry/> .
+@prefix prov: <https://aa.perseus.org/id/provisional/> .
+@prefix match: <https://aa.perseus.org/id/match/> .
+@prefix ptype: <https://aa.perseus.org/id/type/> .
+
+# aa_1875, Mantinea statue base: the record names no holder. Its three slabs have
+# records of their own (Athens, NM 215, 216, 217) that name it in in_whole.
+
+# The entry: one text per record. crm:P129i_is_subject_of on the object is inferred.
+entry:aa_1875 a crm:E33_Linguistic_Object ;
+    rdfs:label "Perseus catalogue entry: Mantinea statue base"@en ;
+    crm:P2_has_type aat:300026098 ;               # commentaries
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/2b42a0e47c4f52a55abf7c59d182e1265247c3a45e0fb30c30291e93ab7fdd54> ;
+    crm:P106i_forms_part_of <https://aa.perseus.org/id/text/perseus-catalogue> ;
+    crm:P129_is_about prov:aa_1875 ;
+    crm:P190_has_symbolic_content """Pausanias (Paus. 8.9.1) noted that images of the Muses and Marsyas playing the flutes decorated the base of the (cult) statue group of Leto, Apollo, and Artemis. [...]"""@en ;   # plain text of the TEI, abridged here
+    la:digitally_carried_by <https://aa.perseus.org/id/entry/aa_1875/tei> .
+
+<https://aa.perseus.org/id/identifier/2b42a0e47c4f52a55abf7c59d182e1265247c3a45e0fb30c30291e93ab7fdd54> a crm:E42_Identifier ;
+    rdfs:label "Perseus ID"@en ;
+    crm:P190_has_symbolic_content "aa_1875" .
+
+<https://aa.perseus.org/id/entry/aa_1875/tei> a dig:D1_Digital_Object ;
+    dc:format "application/tei+xml" ;
+    la:access_point <https://raw.githubusercontent.com/PerseusDLCode/paa_xml/main/tei/aa_1875.xml> .
+
+<https://aa.perseus.org/id/text/perseus-catalogue> a crm:E33_Linguistic_Object ;
+    rdfs:label "Perseus Art & Archaeology Catalogue"@en .
+
+prov:aa_1875 a crm:E22_Human-Made_Object ;
+    rdfs:label "Mantinea statue base"@en ;
+    crm:P2_has_type ptype:provisional-object ;     # see question 6
+    crm:P46_is_composed_of prov:aa_1963 , prov:aa_1964 , prov:aa_1878 ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/provisional/aa_1875/findspot> ,
+        <https://aa.perseus.org/id/provisional/aa_1875/sculptor> .
+
+prov:aa_1963 a crm:E22_Human-Made_Object ; rdfs:label "Athens, NM 215"@en .
+prov:aa_1964 a crm:E22_Human-Made_Object ; rdfs:label "Athens, NM 216"@en .
+prov:aa_1878 a crm:E22_Human-Made_Object ; rdfs:label "Athens, NM 217"@en .
+
+<https://aa.perseus.org/id/provisional/aa_1875/findspot> a crm:E33_Linguistic_Object ;
+    rdfs:label "Findspot"@en ;
+    crm:P190_has_symbolic_content "Found at Mantinea (in 1887)"@en .
+<https://aa.perseus.org/id/provisional/aa_1875/sculptor> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the workshop of Praxiteles"@en .
+
+<https://aa.perseus.org/id/provisional/aa_1875/production> a crm:E12_Production ;
+    crm:P108_has_produced prov:aa_1875 ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/provisional/aa_1875/timespan> .
+<https://aa.perseus.org/id/provisional/aa_1875/timespan> a crm:E52_Time-Span ;
+    rdfs:label "ca. 330 to ca. 320 BCE"@en .
+
+ptype:provisional-object a crm:E55_Type ;
+    rdfs:label "PAAP provisional object"@en .
+
+# Paus. 8.9.1 stays in the TEI as <bibl n="Paus. 8.9.1">. Resolving it to a CTS URN
+# and linking it in the graph is Track B's work.

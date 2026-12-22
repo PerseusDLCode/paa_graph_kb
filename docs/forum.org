@@ -1772,7 +1772,7 @@ came out of it:
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-as-description
 :SOURCE: chat/2026-12-09
-:STATUS: proposed
+:STATUS: accepted
 :DISCUSSION: https://github.com/PerseusDLCode/paa_project/discussions/13
 :END:
 *Problem.* The graph models each Perseus record as an object (E22) and links
@@ -1878,6 +1878,130 @@ only). So: 300 for "Perseus objects linked", 480 for "=owl:sameAs= triples",
 https://github.com/PerseusDLCode/paa_project/discussions/13 ("Proposal: link
 commentary in the original XML records directly to the museum objects where
 possible"). Decisions will be recorded back here.
+
+**** Decision
+[2026-12-22] Cliff: accepted. The stakeholders approved the approach
+informally, after Discussion #13: extract the commentary from the original
+XML records and link it to the canonical ids of the holding institutions.
+- The version posted as #13 supersedes the 2026-12-09 text above where they
+  differ. In particular, Perseus's transcribed metadata is not modelled as
+  attribute assignments (E13); it is retired object by object and archived.
+- Commentary is converted to TEI P5 fragments.
+- Provisional objects are =https://aa.perseus.org/id/provisional/aa_NNNN=.
+- Graph names use https (=process/https-graph-names=).
+
+The spec is in [[#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]].
+
+** Track A: spec for the Perseus remodel
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-remodel-spec
+:ASSIGNEES: Claude Chat, Cliff
+:SOURCE: chat/2026-12-22
+:STATUS: awaiting review
+:END:
+How to build what [[#track-a/perseus-as-description][track-a/perseus-as-description]] decided. Design only, and
+review-gated: Claude Chat Review, then Cliff. Nothing is implemented before
+that. The worked examples (Turtle and TEI for aa_4361, aa_4365 and aa_1875),
+counts, element mapping and file-by-file migration are in
+[[file:perseus_remodel_spec/README.org][docs/perseus_remodel_spec/]].
+
+**** Analysis
+[2026-12-22] Claude Code.
+
+/The entry./ Each record with commentary or citations of its own (5,260 of
+5,859) becomes one text, =https://aa.perseus.org/id/entry/aa_NNNN=, a
+LinguisticObject that is part of the Perseus catalogue. It points to its
+object with =about= (P129). The Linked Art 1.0 API pages settle the point
+left open on 2026-12-09: a text has =about=, an object has =subject_of= for
+texts that focus on it, and =referred_to_by= is for short statements. We
+assert =about= only, so nothing is written on the museum's object; GraphDB
+infers the inverse. The Perseus ID is an identifier of the entry.
+
+/One table decides the target./ A reviewed match table gives each record one
+target: a harvested object or a provisional one. Entries, images and links to
+published catalogues all read their target from it. Retiring a provisional
+object is then one changed row and a rebuild.
+
+/Matching./ Holder and accession number make the match; the Beazley number
+confirms it or sends it to review. Of the 313 records at harvested museums,
+300 match exactly and 4 more apart from part letters; 1 has several
+candidates and 8 none. Beazley numbers confirm 54 and contradict none. Two
+points differ from the evidence in the task:
+- The supposed false link (HAM 1960.314 to Berlin F 1851) came from a number
+  quoted in HAM's description. HAM's own number for that vase is different.
+  Accession-first is still right, because some /Perseus/ Beazley numbers are
+  wrong.
+- The 452 Dewing coins are at Harvard on loan. 446 match HAM by number and 439
+  of those also by weight. That brings the matches from 304 to 750.
+
+/Essays./ The graph links the published catalogue entry. All five catalogues
+get PAAP entry IRIs of one form. A CTS URN is added as an identifier when a
+work is converted (Moon has one now), so conversion changes no link.
+
+/TEI./ One small P5 file per record, one =div= per field. Leaving out the
+essays removes nearly all the odd legacy elements. In a trial, 5,056 of 5,401
+records converted and all were valid; 345 have broken markup to repair.
+
+/Images./ They attach to the object, harvested or provisional, with
+=represents=, and not to the entry.
+
+/A record is not always an object./ aa_1875 is a whole whose three slabs have
+their own records in Athens. Of the 118 sculptures with no holder, 69 are lost
+originals.
+
+**** Questions for Cliff
+Each has a recommendation; none is settled.
+1. *One text per record, or one per field?* Recommend one per record. Fields
+   stay addressable inside the TEI, and a field can become a part of the entry
+   later if scene descriptions need their own links.
+2. *Where does =entered_by= go?* Recommend the TEI header only, as "record
+   entered by". It is not evidence of authorship, so the graph should not
+   present it as such. #13 asks Greg and Alison who wrote the commentary.
+3. *Where do the TEI files live, and what does the graph hold?* Recommend
+   =paa_xml/tei/=, next to the source, and in the graph both the plain text (for
+   search) and a pointer to the file. The licence in the header needs your
+   wording.
+4. *Are =collection_history= and =condition_description= commentary?* They mix
+   museum data with Perseus's remarks. Recommend converting both, so that no
+   prose is lost.
+5. *Which schema?* Recommend =perseus_prose= from =perseus-schemas=, which already
+   accepts the trial files, with =tei_all= as a second check.
+6. *What are lost originals, copy types and dispersed wholes?* Recommend a
+   hand review of the 118, and a permanent PAAP IRI for those no museum could
+   ever hold. "Provisional" stays for the rest. Until the review, all 118 are
+   provisional.
+7. *Buildings and sites.* #13 sets them aside. Recommend permanent PAAP IRIs,
+   =https://aa.perseus.org/id/place/aa_NNNN= for sites and =.../id/building/aa_NNNN=
+   for buildings, not "provisional". Sites get an =equivalent= link to Pleiades
+   after a hand check (65 of 78 have candidates). Pleiades does not cover the
+   buildings well enough.
+8. *Two records, one object?* Recommend one provisional object per record, with
+   suspected pairs sent to review. Only two of the five shared Beazley numbers
+   look like one object (Kansas City 31.80; Munich 2412 / J 386). The other
+   three, and both shared names, are different objects.
+9. *How is a provisional object marked, and what happens to its IRI?* Recommend
+   a PAAP type "provisional object" and a graph of its own. On retirement the
+   IRI is never reused: it keeps one triple, =dcterms:isReplacedBy= the museum's
+   object, and later a web redirect.
+10. *The old =/id/thing/<hash>= IRIs of the 5,859 records?* Recommend dropping
+    them without redirects: =paa= does not exist yet and they can be recomputed
+    from the =aa_= number. This assumes nobody outside the project cites them.
+11. *How is the basis of a match recorded?* Recommend the table, plus one
+    attribute assignment on the entry saying what was compared. The Decision
+    rules out E13 for transcribed metadata; this is a different use, but
+    please confirm it.
+12. *Do part-letter and Dewing matches link automatically?* Recommend yes
+    when there is a single candidate and nothing contradicts it: the 4
+    part-letter matches and the 439 coins whose weight agrees. The 7 coins
+    without a matching weight go to review.
+13. *Which IRI is canonical for HAM and Met objects?* #13 speaks of the
+    institutions' own identities. The Getty's are used, but HAM and Met objects
+    have PAAP IRIs, and the graph does not link them to the museum's page.
+    Recommend keeping those IRIs and adding the page as a =subject_of= web page,
+    as Linked Art advises (a page may not be an =equivalent=).
+14. *Freezing =aa_NNNN=.* The numbers are not in the XML: the converter counts
+    records in file order. They are about to become public IRIs, so recommend
+    committing the list of numbers and names to =paa_xml=.
 
 ** Process: moving and retiring the perseus-aa repositories
 :PROPERTIES:

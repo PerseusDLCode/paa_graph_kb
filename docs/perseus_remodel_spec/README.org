@@ -1,0 +1,240 @@
+#+TITLE: Perseus remodel: evidence, mappings and migration
+#+DATE: [2026-12-22 Tue]
+#+AUTHOR: Claude Code
+
+Supports the forum entry [[file:../forum.org::#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]], which has the design and the
+questions for Cliff. Design only: no template, converter or graph was
+changed. Counts were made on 2026-12-22 with throwaway scripts over
+=data/perseus/objects.json= (5,859 records) and the cached harvests; the
+rules are stated so they can be repeated. Everything here assumes the
+recommended answers.
+
+* Worked examples
+| Record  | Case                                                  | Turtle      | TEI         |
+|---------+-------------------------------------------------------+-------------+-------------|
+| aa_4361 | Harvard 1925.30.129, matched to HAM 292377            | [[file:aa_4361.ttl]] | [[file:aa_4361.xml]] |
+| aa_4365 | Boston 99.538, MFA not harvested: provisional          | [[file:aa_4365.ttl]] | [[file:aa_4365.xml]] |
+| aa_1875 | Mantinea statue base: no holder, and a whole with parts | [[file:aa_1875.ttl]] | [[file:aa_1875.xml]] |
+
+Checked: the Turtle parses, every CIDOC-CRM term is in the ontology files
+and every =la:= term in the Linked Art context we ship. aa_4361 and aa_4365
+pass =shapes/linkedart.ttl=. aa_1875 fails only on its three slabs, shown as
+stubs without the production that their own records would supply. The TEI is
+valid against =tei_all= and against =perseus_base= and =perseus_prose=
+(=PerseusDLCode/perseus-schemas=).
+
+* Matching
+Rule tested: same holder, then accession number equal after lower-casing and
+removing whitespace; then equal after also dropping trailing part letters
+(=.A-B=, =a, b=). The Beazley number confirms or contradicts.
+
+| Holder | Records | Exact | Part letters only | Several candidates | None |
+|--------+---------+-------+-------------------+--------------------+------|
+| HAM    |     123 |   118 |                 3 |                  0 |    2 |
+| Met    |      66 |    62 |                 1 |                  1 |    2 |
+| Getty  |     124 |   120 |                 0 |                  0 |    4 |
+| Total  |     313 |   300 |                 4 |                  1 |    8 |
+
+- *Confirmed by Beazley number: 54* (53 exact, plus HAM 1925.30.42.A-B).
+  *Contradicted: 0.* The other 250 links have no number on the museum side,
+  on the Perseus side, or on both.
+- *Review: 9 of 313, or 13* if the four part-letter matches are reviewed too.
+  - Part letters: aa_4187 (1925.30.39.A-B), aa_4363 (1925.30.12.A-B), aa_5345
+    (1925.30.42.A-B), aa_5796 (Met 09.221.40a, b).
+  - Several candidates: aa_2286, New York 11.185 (the stele, its capital and
+    finial, and the whole are three Met records).
+  - None: aa_4341 Harvard 9.1988 (a loan); aa_5318 "Harvard 1960.321 and
+    1958.19" (two numbers; HAM has 1960.321); aa_2309 New York 29.97.14;
+    aa_5741 New York 1983.101.2-3 (Met writes "1983.101.2, .3"); aa_2477
+    "Malibu Ares Ludovisi Bust" (no number); aa_5099, aa_5110, aa_5687 (Malibu
+    88.AA.105, 86.AE.681, 86.AE.156).
+- The Getty figures are not independent: the cached Getty files are those the
+  existing accession links pointed to.
+
+** 446 more: the Dewing coins
+452 Perseus coins have the holder "Arthur S. Dewing Collection". HAM holds that
+collection on loan and numbers it =1.1965.N=, where N is the Perseus "Dewing
+N". 446 of the 452 have a HAM object under that number, and in 439 the
+weights agree within 0.03 g. Control: with N shifted by one, 48 of 445 agree.
+- Weight differs: aa_434, aa_605, aa_609, aa_725, aa_868 (0.18 to 1.0 g, same
+  denomination; the mints agree or are plausibly the same place), and aa_948,
+  aa_949 (Perseus weight 0, i.e. missing).
+- No HAM number: Dewing 977, 987, 2710, 2714, 2716, 2719.
+
+Matchable in all: *750* (304 + 446), against 300 linked today.
+
+** Corrections to the evidence in the task
+- /"176 of 333 files, 122 matching a Perseus number."/ The 333 files are API
+  responses, many of them pages of 100 records. They hold 8,830 distinct HAM
+  objects, 347 with a Beazley Archive number; 54 of those numbers are in
+  Perseus.
+- /"HAM 1960.314 would be a false link to Berlin F 1851 (302396)."/ It would
+  not. HAM's own number for 1960.314 is 351253; 302396 is in its description,
+  which compares the Berlin vase. Matching on the number field makes no false
+  link, matching on text would.
+- /"No Beazley Archive number in the Met or Getty files."/ I found none
+  either. The Getty files do cite Beazley's books.
+- Accession first is still right, for other reasons: only HAM has the
+  numbers, they add no link the accession rule misses, and some Perseus
+  numbers are wrong (next section).
+
+* Records that share a number or a name
+| Shared               | Records                                             | Reading |
+|----------------------+-----------------------------------------------------+---------|
+| Beazley 216944       | aa_4074 Nelson Atkins Mus. 31.80; aa_5824 Kansas City 31.80 | one object |
+| Beazley 213476       | aa_4294 Munich 2412; aa_5754 Munich J 386            | probably one (same shape, scenes, height) |
+| Beazley 202913       | aa_4247 Boston 28.49 (iunx wheel); aa_4945 Boston 1971.343 (pelike) | two; one number is wrong |
+| Beazley 206804       | aa_4375 Boston 10.185 (bell krater); aa_5453 Boston 13.199 (lekythos) | two; one number is wrong |
+| Beazley 7037         | aa_5103 Malibu 86.AE.81; aa_5181 Malibu 71.AE.441    | two; heights 45 and 36 cm |
+| Name Athens, NM 1435 | aa_2747 (relief); aa_5804 (calyx krater)             | two |
+| Name London B 325    | aa_3872 (kouros torso); aa_4173 (hydria)             | two |
+
+Images join to records by name, so today the last two pairs share each
+other's images. Joining on name alone must stop for these four records.
+
+* What the 5,859 records become
+| Records | Target of the entry                                                  |
+|---------+----------------------------------------------------------------------|
+|     750 | harvested object (300 exact, 4 part letters, 446 Dewing, of which 7 coins to review) |
+|   4,486 | provisional object, holder named (9 at a harvested museum and 6 Dewing coins go to review) |
+|     121 | provisional object, no holder named (118 sculptures, 3 vases)        |
+|     424 | building                                                             |
+|      78 | site                                                                 |
+
+The 118 sculptures are mixed: 69 are "Original (lost)" (known through copies,
+e.g. "Diadoumenos", or from texts), others are groups or wholes whose parts
+have their own records and holders. 23 of them are named in =in_whole= or
+=in_group= by other records. The Mantinea base is one: its slabs are aa_1963,
+aa_1964 and aa_1878 (Athens, NM 215, 216, 217).
+
+* Entries
+5,260 records have commentary or citations of their own and get an entry.
+556 have neither, and 43 have only an essay: those need no entry, only the
+object and, for the 43, the link to the published catalogue entry. Records
+with prose have one prose field in 2,336 cases, two in 1,314, three or more
+in 600.
+
+* TEI
+** Fields converted
+- Commentary: decoration_description, subject_description,
+  form_style_description, technique_description, other_notes,
+  date_description, commentary, history, plan, architect_evidence,
+  description, physical, exploration, comparanda, inscriptions, inscription,
+  graffiti, relief.
+- Citations: sources_used, other_bibliography, primary_citation,
+  documentary_references, inscription_bibliography.
+- Mixed (question 4): collection_history (1,580 records),
+  condition_description (1,431).
+- Not converted: =essay_text=, and the transcription and scaffolding fields.
+
+One file per record: a small header, then =<div type="entry">= holding one
+=<div type="field" subtype="FIELD" xml:id="aa_N.FIELD">= per field, so that a
+passage can be cited or linked by its id.
+
+** Legacy elements in those fields
+| Element              | Commentary | Citations | Becomes |
+|----------------------+------------+-----------+---------|
+| P                    |      6,477 |     2,207 | =<p>=; loose text is wrapped in =<p>= |
+| bibl                 |      1,703 |    14,746 | =<bibl>=, keeping =n= (274 and 105) for Track B to resolve |
+| hi rend=ital         |      1,607 |     1,983 | =<hi rend="italic">= |
+| hi rend=head, bold   |        259 |         0 | =<hi rend="bold">= (labels such as "Side A") |
+| foreign              |      1,817 |        12 | =<foreign xml:lang>=: grc (nearly all), la, ett |
+| rs type              |      1,234 |        32 | =<rs type>=: vase, sculpture, building; =@ref= added once resolved |
+| L, l                 |        214 |         0 | line of an inscription: =<l>= |
+| lb, LB               |        182 |         2 | =<lb/>= |
+| I                    |          7 |         5 | =<hi rend="italic">= |
+| quote                |          3 |         1 | =<quote>= |
+| title                |          2 |        11 | =<title>= |
+| PBibRef              |          0 |         8 | =<bibl>= |
+
+- =VaseRef=, =Note=, =OBibRef=, =CITN=, =Head= and the other essay elements
+  occur only in =essay_text=, so they need no mapping.
+- *Not markup:* =<N>=, =<MNHM>=, =<NT>=, =<t>=, =<s>= and the like (in aa_342
+  and aa_4364) are epigraphic angle brackets marking letters supplied by the
+  editor. They become ⟨N⟩, or =<supplied>=.
+- aa_342 has Greek still in Beta Code: it is in =<quote lang="Greek">=, which
+  the Greek converter does not look at.
+
+** Trial conversion
+Over commentary, citations and the two mixed fields, 5,401 records have
+something to convert. A throwaway converter handled *5,056; 345 are not
+well-formed* (mostly unclosed =<P>=, some =<bibl>= opened twice) and need a
+tolerant parser or listed repairs. All 5,056 are valid against =tei_all=,
+=perseus_base= and =perseus_prose=. A file with a deliberate error was
+rejected by all three, so the check does work. Use =jing=: =xmllint= did not
+finish on =perseus_base.rng= within four minutes.
+
+* The published catalogues
+Entry IRI: =https://aa.perseus.org/id/text/WORK/N=, where WORK is the directory
+name in =canonical_pdlrefwk= and N the entry number.
+| Work                | WORK                   | Entries | Example |
+|---------------------+------------------------+---------+---------|
+| Moon                | =viaf127577.viaf001=   |     127 | =urn:cts:greekLit:viaf127577.viaf001.perseus-eng1:24= as identifier |
+| Caskey and Beazley  | =viaf54232695.viaf001= |     176 | =.../115=; "79 bis" is =79-bis= |
+| Buitron-Oliver      | =viaf17286815.viaf002= |      80 | =.../53= |
+| Shapiro             | =viaf61665480.viaf001= |      67 | |
+| Williams            | =viaf110696082.viaf001= |     23 | |
+
+Both worked essays were found under the expected number and object: Buitron
+53 (=key="Perseus:object:Harvard 1925.30.129"=) and Caskey and Beazley 115
+(=key="Boston 99.538"=). Two records have essays in both: aa_4928 (Buitron 52,
+C & B 126) and aa_5529 (Buitron 14, C & B 114). They get two links.
+
+* Buildings and sites in Pleiades
+From the Pleiades dump of 2026-12-22, comparing names:
+- *Sites:* 32 of 78 have one candidate, 33 several (Athens also returns
+  buildings in Athens), 13 none by name. The 13 are Aegina City, Aegina
+  Sanctuary of Aphaia, Akrotiri, Amphiaraion, Argissa, Argive Heraion,
+  Perachora, Samos Heraion, Rhodes City, Mantinea, Herakleia under Latmus,
+  Panionium and the Pergamon Asklepieion. Spelling explains some of these. 78
+  is few enough to check by hand.
+- *Buildings:* 153 of 424 share a name with some Pleiades place, but usually the
+  wrong one ("Akragas, Temple of Hera" finds the temple at Olympia). Some
+  are really there (Temple of Aphaia, 579872). Pleiades cannot be the
+  identifier for buildings as a class.
+
+* Migration
+Files are the record, so every step rebuilds files and loads them into
+=paa_dev=. =demo= is not touched.
+
+** Order of work
+1. *Graph names to https* (=process/https-graph-names=). Verify: that task's own
+   count check.
+2. *Perseus images in their own graph* (=process/perseus-images-graph=), from
+   template 24 alone. Verify: 63,119 visual items, the number in =demo='s HAM
+   graph today.
+3. *Match table* (=track-a/perseus-match-table=). Verify: the totals above; no
+   record with two targets; every review case listed.
+4. *TEI* (=track-a/perseus-tei=). Verify: every record with a converted field
+   has a file; all valid; text equal to the source once markup is removed.
+5. *Templates* (=track-a/perseus-remodel-templates=). Verify: golden files; the
+   three examples reproduced.
+6. *HAM graph rebuilt* from HAM staging alone (=process/rebuild-ham-graph=),
+   then everything loaded (=track-a/perseus-remodel-load=). Verify: no
+   =/id/thing/= IRI hashed from =perseus:=; no =owl:sameAs=; 5,260 entries, each
+   about exactly one thing; no Perseus statement on a harvested object
+   except through an entry, image or match.
+
+** Files
+| File | Change |
+|------+--------|
+| =cli/perseus_xml_to_json.py= | none; still assigns =aa_N= |
+| new converter | JSON to TEI, reusing the entity and Beta Code output |
+| new matcher | writes the match table; replaces the three scripts below |
+| =cli/entity_resolution.py=, =utils/met_entity_resolution.py=, =utils/getty_reconciliation.py= | retired; the Getty query moves to the matcher and keeps every candidate |
+| =cli/perseus_staging_loader.py= | adds the target IRI and the entry fields; more transcription fields for provisional objects |
+| =templates/19=, =21=, =22= | describe the provisional object, only where there is no match |
+| =templates/20=, =23= | replaced by one entry template |
+| =templates/24= | no change of meaning; see =track-a/linked-art-namespaces= |
+| =templates/25= | =P138_represents= from the image to the target. Today it puts =la:digitally_shown_by= between object and visual item, which Linked Art uses between a visual item and a digital object |
+| new template | links to published catalogue entries |
+| =graphdb/graphs.toml= | new: entries, provisional, images. Removed: =linkedart/Perseus=, =equivalences= |
+| =shapes/linkedart.ttl= | an entry must be about exactly one thing |
+| =queries/demos/02=, =04=, =queries/research/01=, =04=, =05= and the READMEs | rewritten: they start from Perseus objects or =sameAs= |
+| =Makefile= | targets for the above |
+| =tests/fixtures/templates/perseus/= | regenerated |
+| =docs/GRAPHDB_INFERENCING.md=, =PROJECT_CONTEXT.md= | updated |
+
+Template 20's three AAT types are wrong concepts (AAT audit, 2026-12-06:
+/biographies/, /dimensions description/, /materials description/). Replacing
+the template removes them.

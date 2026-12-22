@@ -1361,6 +1361,81 @@ Completion criterion: every one of the 54 Ψ spans and 14 mixed-case
 spans has a reviewer's answer applied or an explained exception; the
 12 conventions are answered; tests pass; object IRIs unchanged.
 
+** TODO Review and approve the Perseus remodel spec
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-remodel-spec
+:ASSIGNEES: Claude Chat, Cliff
+:SOURCE: chat/2026-12-22
+:END:
+The spec and 14 questions are in [[file:docs/forum.org::#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]].
+The four tasks after this one wait for it. =track-a/perseus-wares-aat= stays
+on hold until then.
+
+Completion criterion: a Review and a dated Decision answering the questions
+are in the forum entry.
+
+** TODO Perseus match table
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-match-table
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-22
+:DEPENDS: track-a/perseus-remodel-spec
+:END:
+One reviewed table giving each Perseus record its target object, the basis
+of the match and its review status. Replaces the three =owl:sameAs= scripts;
+several candidates go to review instead of the last one winning. Commit the
+list of =aa_NNNN= numbers first (question 14). Review-gated.
+
+Completion criterion: every record has exactly one target or an open review
+row; totals agree with =docs/perseus_remodel_spec/README.org= or the
+difference is explained; tests cover part letters, several candidates and a
+contradicting Beazley number.
+
+** TODO Convert Perseus commentary to TEI P5
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-tei
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-22
+:DEPENDS: track-a/perseus-remodel-spec
+:END:
+Field list, element mapping and the broken records are in
+=docs/perseus_remodel_spec/README.org=. Reuse the entity and Beta Code
+handling. Includes aa_342, whose Greek is still Beta Code.
+Best run after =track-a/perseus-greek-repairs=, or re-run once it is done.
+
+Completion criterion: one file per record that has a converted field; all
+valid against the schema chosen in the spec; a test shows no text is lost;
+every repair to broken markup is listed.
+
+** TODO Perseus templates for entries and provisional objects
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-remodel-templates
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-22
+:DEPENDS: track-a/perseus-match-table, track-a/perseus-tei, process/perseus-images-graph
+:END:
+Replace or change templates 19-23 and 25, add the published-catalogue links,
+and update shapes, manifest, golden files and queries, as listed in the spec.
+Take in the shape and ware work of =track-a/perseus-wares-aat= if it is off
+hold. Review-gated.
+
+Completion criterion: the three worked examples come out of the templates;
+golden files reviewed; Claude Chat Review recorded.
+
+** TODO Load the Perseus remodel into paa_dev
+:PROPERTIES:
+:CUSTOM_ID: track-a/perseus-remodel-load
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-22
+:DEPENDS: track-a/perseus-remodel-templates, process/rebuild-ham-graph
+:END:
+Load every graph into =paa_dev= and run the checks in the spec's migration
+section. Do not touch =demo=, and do not create =paa= (Cliff decides).
+
+Completion criterion: all the checks pass; no =owl:sameAs= and no Perseus
+=/id/thing/= IRI remains in =paa_dev=; demo queries rewritten and run; a count
+report is in =docs/=.
+
 ** TODO Normalize whitespace in text-keyed IRI hashes
 :PROPERTIES:
 :CUSTOM_ID: track-a/normalized-hash-keys

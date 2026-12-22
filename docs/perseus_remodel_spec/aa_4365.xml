@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc><titleStmt><title>Perseus Art &amp; Archaeology Catalogue: Boston 99.538</title><respStmt><resp>record entered by</resp><name>Beth McIntosh</name></respStmt></titleStmt><publicationStmt><publisher>Perseus Digital Library</publisher><idno type="perseus">aa_4365</idno></publicationStmt><sourceDesc><p>VaseArtifact.xml, PerseusDLCode/paa_xml, original/</p></sourceDesc></fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="entry" xml:id="aa_4365"><head>Boston 99.538</head>
+<div type="field" subtype="decoration_description" xml:id="aa_4365.decoration_description"><p>On sides A and B, nearly identical scenes of Herakles driving the Cretan Bull, that on side A in black figure, on side B in red figure. Herakles drives the bull to the right to sacrifice, holding a club in his right hand, and in his left a rope which passes around the horns of the bull, and a bundle of spits secured by slides. Herakles wears a short chiton, a lion skin, a belt, and has a sword and quiver slung at his left side and two wineskins over his left arm. The bull's head is filleted for sacrifice. Behind the bull, a tree.</p><p>On side A, added red is used for Herakles' beard, belt, quiver, one wineskin, and parts of the bull's mane and testicles, lines on its neck and ribs and one on the hindquarters. On side B, most of Herakles' figure has relief contour, and parts of the bull and the tree. Brown used for Herakles' knees, fingers and toes, wrist, elbows, the lion's eye and other details.</p>
+</div>
+<div type="field" subtype="collection_history" xml:id="aa_4365.collection_history"><p>In collection of Basseggio in 1842 and hence possible Vulci provenience. Later in collections of Joly de Bammeville and Forman.</p>
+</div>
+<div type="field" subtype="sources_used" xml:id="aa_4365.sources_used"><p><bibl>Caskey &amp; Beazley, 3, 7-8</bibl></p>
+</div>
+<div type="field" subtype="primary_citation" xml:id="aa_4365.primary_citation"><p><bibl>ABV, 255, 6</bibl>; <bibl>ARV2, 4, 12.</bibl></p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc><titleStmt><title>Perseus Art &amp; Archaeology Catalogue: Harvard 1925.30.129</title><respStmt><resp>record entered by</resp><name>Michael Padgett</name></respStmt></titleStmt><publicationStmt><publisher>Perseus Digital Library</publisher><idno type="perseus">aa_4361</idno></publicationStmt><sourceDesc><p>VaseArtifact.xml, PerseusDLCode/paa_xml, original/</p></sourceDesc></fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="entry" xml:id="aa_4361"><head>Harvard 1925.30.129</head>
+<div type="field" subtype="decoration_description" xml:id="aa_4361.decoration_description"><p><hi rend="italic">Side A</hi>: Dionysos with two pairs of satyrs and maenads. Dionysos is in the center, moving to the right but looking back to the left. He wears a chiton and himation. His hair is in a krobylos secured by a wreath of ivy. In his raised left hand is an ivy branch; in his lowered right, a kantharos, which the satyr at left hastens to fill from a trefoil jug. This satyr is in profile, while the one at right, on the other side of the god, turns to face the viewer, his mask-like head cocked at an angle, as though curious as to whom we might be. He is ithyphallic and wears a red ivy wreath (all the other satyrs wear red fillets), and like the other satyrs on the cup, his ribs, abdominal muscles, and other subtle anatomical features are rendered in brown, diluted glaze, which in his case is also used to suggest the hairs of the chest. Two maenads frame the scene at either side. Both wear chitons and himations and carry thyrsoi, and both gesture toward the central trio with hands concealed by the sleeves of their chitons (so-called "wings). The one at left is badly damaged; she stands frontally, but it is not clear which way she faces. The one at right moves away from the action but looks back toward it. <hi rend="italic">Side B</hi>: Two satyrs and three maenads. A satyr stands at the left carrying a drinking horn (<hi rend="italic">keros</hi>) in his right hand and gesturing with his left hand at a maenad, whose right arm crosses his in defense. The satyr's torso and left leg are frontal, but his right leg is in profile to the left and his head to the right. His hairy chest is rendered with dilute glaze. In front and to the right of the maenad is a second satyr, who attacks another maenad at right, grabbing her throat with his left hand and making a fist with his right. The maenad gestures imploringly as she flees to the right, her head turned back toward her attacker. The satyr wears a red fillet. At far right, a third maenad, badly damaged, gestures with a "winged" limb. All of the maenads wear chitons, himations, and sakkoi; those at left and center carry thyrsoi. <hi rend="italic">Tondo</hi>: Satyr and maenad. An ithyphallic satyr has seized a maenad by the wrist and shoulder, pulling her close to him. She tries to flee to the right, but turns to stare into her attacker's eyes. In her left hand she holds a thyrsos, which judging from scenes on other vases she may use to beat off the impending rape (e.g. <rs type="vase">Harvard 1925.30.130</rs>, below). The ivy leaves on the thyrsos are carefully and individually drawn with relief lines, unlike the black leaves of the thyrsoi in the exterior scenes. The maenad wears a sakkos, chiton, and himation, the latter with a darker border than those of the other maenads. The satyr wears a red fillet, which the artists has supplemented over the brow with a band of reserved circles, perhaps beading or a poor attempt at a wreath (or an even poorer substitute for the <hi rend="italic">Buckellöckchen</hi> of the satyrs on Side B). At lower left is an amorphous shape representing a rock or hummock, above which floats a drinking horn. The figures stand on a reserved exergue.</p><p>The tondo border consists of single stopt maeanders alternating with blackened saltire squares, a scheme often employed by Douris. The exterior baseline is a simple reserved line. Beneath each handle are a pair of addorsed palmettes with coiling tendrils, the latter extending up to enclose a palmette on either side of the handle. The underside of the foot is black, save for a reserved band around the edge.</p>
+</div>
+<div type="field" subtype="comparanda" xml:id="aa_4361.comparanda"><p>Cf. <rs type="vase">Cleveland 508.15</rs> (<bibl>ARV2, 436, 111</bibl>); and <rs type="vase">Boston 00.499</rs> (<bibl>ARV2, 435, 89</bibl>).</p>
+</div>
+<div type="field" subtype="inscriptions" xml:id="aa_4361.inscriptions"><p>Inscription in the tondo, to the left of the satyr: <foreign xml:lang="grc">ͰΕ ΠΑΙΣ ΚΑΛΕ</foreign> ("the girl is beautiful").</p>
+</div>
+<div type="field" subtype="graffiti" xml:id="aa_4361.graffiti"><p>The graffito formerly on the foot, described by Hoppin (<bibl>CVA, Hoppin-Gallatin, USA 1, 7</bibl>) was on an alien fragment, now removed.</p>
+</div>
+<div type="field" subtype="relief" xml:id="aa_4361.relief"><p>The hairs over the brows of the satyrs on Side B are rendered as raised dots (<hi rend="italic">Buckellöckchen</hi>).</p>
+</div>
+<div type="field" subtype="collection_history" xml:id="aa_4361.collection_history"><p>Bequest of Joseph C. Hoppin. Bought in Athens in 1896. Since the reputed find-spot is Capua, this demonstrates that not everything purchased in Greece was found there; the same is true of Italy.</p>
+</div>
+<div type="field" subtype="sources_used" xml:id="aa_4361.sources_used"><p>CVA, Hoppin-Gallatin; Buitron 1972.</p>
+</div>
+<div type="field" subtype="other_bibliography" xml:id="aa_4361.other_bibliography"><p><bibl>CVA, Hoppin-Gallatin, USA 1, 7, pls. 9-10</bibl>; <bibl>Buitron 1972, 100-101, no. 53</bibl>.</p>
+</div>
+<div type="field" subtype="primary_citation" xml:id="aa_4361.primary_citation"><p><bibl>ARV2, 436, 112</bibl>; <bibl>Beazley Addenda 2, 238</bibl></p>
+</div>
+</div>
+</body>
+</text>
+</TEI>
