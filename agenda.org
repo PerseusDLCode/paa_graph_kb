@@ -183,7 +183,7 @@ for them today (any difference explained).
 :CUSTOM_ID: process/rebuild-ham-graph
 :ASSIGNEES: Claude Code
 :SOURCE: chat/2026-12-02
-:DEPENDS: process/perseus-images-graph
+:DEPENDS: process/perseus-images-graph, track-a/harvest-ham-ancient
 :END:
 Build HAM Linked Art locally from HAM staging only, compare it with the
 current HAM graph minus its Perseus content, and account for every
@@ -244,6 +244,10 @@ be rebuilt even after the museum's API data has changed.
 
 Completion criterion: the current Met and HAM caches archived and
 referenced from the load log; the procedure written down.
+
+[2026-12-23] The HAM cache holds our API key: HAM repeats the request address in
+=info.next= and =info.prev=. Strip =apikey= from the cached files before any snapshot
+leaves Cliff's machine. The key is not in the git history.
 
 [2026-12-05] The snapshot layout and the harvest protocol are under
 discussion: =paa_project= issues #7 (shared data spaces) and "Harvest
@@ -2021,6 +2025,27 @@ On =feature/process/https-graph-names=, branched from =feature/track-a/harvest-c
 *** Review (Claude Chat, 2026-12-23, after the merge)
 Approved. 346 tests pass; no Cleveland object lacks its culture or medium text; no http
 graph name in live code. Merged to =dev= [2026-12-23].
+
+** TODO Harvest all of Harvard's ancient Mediterranean art :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/harvest-ham-ancient
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-23
+:END:
+Our HAM cache was made with =culture=Greek= and =hasimage=1=, so it lacks Roman, Etruscan,
+Persian, Punic and most Cypriot objects, and everything without a picture. Decided by
+Cliff, 2026-12-23. Part 1 counts and recommends a scope; Part 2, the harvest, waits for
+Cliff's answer. To be done before =process/rebuild-ham-graph=. Review-gated.
+
+Completion criterion: every object in the scope is in a new cache and in a staging file
+built from that cache; every object of the old cache is there or listed as left out; the
+match table is rebuilt against it and each changed row reported.
+
+*** Analysis: scope (2026-12-23)
+Counts: [[file:docs/ham_scope_2026-12-23.org]]. The department has 27,963 objects, 18,655 of
+them coins; 959 have no picture. Recommended: all of it, with and without pictures, in
+280 requests with =fields=*=. A harvest by department loses 33 cached objects, none of
+them a match target. Waiting for Cliff.
 
 * Track B — Annotation / Curation
 

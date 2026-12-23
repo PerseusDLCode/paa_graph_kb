@@ -1,0 +1,275 @@
+#+TITLE: Harvard's ancient department: what a wider harvest would hold
+#+DATE: [2026-12-23 Wed]
+#+AUTHOR: Claude Code
+
+For =track-a/harvest-ham-ancient=, Part 1. Counts from the HAM API on 2026-12-23; nothing was
+harvested. "Department" is the Department of Ancient and Byzantine Art & Numismatics.
+The search is =q=department:"Department of Ancient and Byzantine Art & Numismatics"=.
+
+* Totals
+| | With picture | Without | All |
+|---+---+---+---|
+| Coins | 18,196 | 459 | 18,655 |
+| Not coins | 8,808 | 500 | 9,308 |
+|---+---+---+---|
+| All | 27,004 | 959 | 27,963 |
+
+* By culture, grouped
+The grouping is mine; the full list is at the end.
+| Culture | All | Coins | Not coins | Without a picture |
+|---+---+---+---+---|
+| Greek and Aegean (Greek, Mycenaean, Minoan, Cycladic, Helladic, Hellenistic, South Italian, Graeco-Roman) | 9,682 | 6,851 | 2,831 | 227 |
+| Roman (all kinds) | 8,739 | 6,882 | 1,857 | 336 |
+| Byzantine | 4,535 | 3,827 | 708 | 134 |
+| Egyptian and Coptic | 547 | 1 | 546 | 34 |
+| Etruscan and Italic | 447 | 17 | 430 | 15 |
+| Cypriot | 127 | 0 | 127 | 5 |
+| Punic and Phoenician | 120 | 106 | 14 | 5 |
+| All other cultures named | 1,830 | 593 | 1,237 | 147 |
+| No culture given | 1,936 | 378 | 1,558 | 56 |
+|---+---+---+---+---|
+| Total | 27,963 | 18,655 | 9,308 | 959 |
+
+* By classification
+| Classification | With picture | Without |
+|---+---+---|
+| coins | 18,196 | 459 |
+| fragments | 2,249 | 85 |
+| vessels | 1,667 | 89 |
+| sculpture | 1,526 | 46 |
+| seals | 702 | 5 |
+| jewelry | 543 | 50 |
+| tools and equipment | 314 | 101 |
+| lighting devices | 372 | 6 |
+| architectural elements | 140 | 66 |
+| gems | 163 | 22 |
+| material specimens | 181 | 1 |
+| textile arts | 150 | 0 |
+| amulets | 112 | 3 |
+| weapons and ammunition | 89 | 0 |
+| tokens | 71 | 7 |
+| mosaics | 61 | 7 |
+| brick stamps | 58 | 0 |
+| inscriptions | 49 | 2 |
+| paintings | 40 | 4 |
+| plaques | 39 | 4 |
+| tablets | 35 | 1 |
+| mirrors | 35 | 0 |
+| riding equipment | 28 | 0 |
+| medals and medallions | 27 | 0 |
+| rubbings | 23 | 0 |
+| furniture | 22 | 0 |
+| armor | 18 | 0 |
+| musical instruments | 16 | 0 |
+| accessories (non-art) | 13 | 0 |
+| recreational artifacts | 11 | 1 |
+| ritual implements | 11 | 0 |
+| artists' tools | 9 | 0 |
+| measuring devices | 9 | 0 |
+| cameos | 8 | 0 |
+| unidentified | 6 | 0 |
+| furnishings | 3 | 0 |
+| manuscripts | 2 | 0 |
+| photographs | 2 | 0 |
+| (not assigned) | 1 | 0 |
+| boxes | 1 | 0 |
+| casts | 1 | 0 |
+| straus materials | 1 | 0 |
+
+* Cached objects outside the department (33)
+Checked against the live API: the other 8,803 of our 8,836 cached objects are all still in the
+department. (The cache was 8,830 until six Dewing coins were added on 2026-12-23.) These 33 are
+not, and none is a target in the match table on =feature/track-a/perseus-match-table=.
+| HAM | Number | Title | Classification | Date |
+|---+---+---+---+---|
+| [[https://hvrd.art/o/54847][54847]] | 2005.9 | Saint Andrew | Paintings | 16th-17th century |
+| [[https://hvrd.art/o/71715][71715]] | 1927.284 | Embroidered Band | Textile Arts |  |
+| [[https://hvrd.art/o/72152][72152]] | 1927.285 | Embroidery Band | Textile Arts |  |
+| [[https://hvrd.art/o/101537][101537]] | P1985.30.77 | Colonnade of the Temple at Luxor | Photographs | c. 1880 |
+| [[https://hvrd.art/o/101540][101540]] | P1985.30.69 | Arab Singers | Photographs | c. 1880 |
+| [[https://hvrd.art/o/101807][101807]] | P1985.30.78 | Untitled (the grand hall and obelisk at Karnak) | Photographs | c. 1880 |
+| [[https://hvrd.art/o/101812][101812]] | P1985.30.55 | Thebes, Entry to the Tomb of the King | Photographs | c. 1880 |
+| [[https://hvrd.art/o/194357][194357]] | 8.1999 | The Holy Trinity and Saints Athenasius, Basil, John Chrysostom, and Gregory | Prints | 1845 |
+| [[https://hvrd.art/o/194746][194746]] | 7.1999 | The Virgin Glykophilousa (Sweet-loving Virgin) | Prints | 1845 |
+| [[https://hvrd.art/o/198460][198460]] | 1960.751.18 | Fragment of an Embroidered Mat | Textile Arts |  |
+| [[https://hvrd.art/o/211183][211183]] | 1960.751.11 | Epimanikion depicting the Angel Gabriel | Textile Arts | 18th century |
+| [[https://hvrd.art/o/211193][211193]] | 1960.751.9 | Epimanikion depicting the Annunciation | Textile Arts | 19th century |
+| [[https://hvrd.art/o/211264][211264]] | 1960.751.10 | Epimanikion depicting the Virgin Mary | Textile Arts | 18th century |
+| [[https://hvrd.art/o/214338][214338]] | 1960.751.12 | Epimanikion depicting the Raising of Lazarus | Textile Arts | 18th century |
+| [[https://hvrd.art/o/214588][214588]] | 1960.751.13 | Epimanikion depicting the Annunciation | Textile Arts | 18th century |
+| [[https://hvrd.art/o/214590][214590]] | 1960.751.16 | Epimanikion depicting the Raising of Lazarus | Textile Arts | 18th century |
+| [[https://hvrd.art/o/214731][214731]] | 1960.751.4 | Epitrachelion | Textile Arts | 17th century |
+| [[https://hvrd.art/o/214797][214797]] | 1927.170 | Embroidered table cloth | Textile Arts | 19th century |
+| [[https://hvrd.art/o/214822][214822]] | 1927.244 | Textile Fragment | Textile Arts |  |
+| [[https://hvrd.art/o/214835][214835]] | 1941.280 | Embroidered lace trim | Textile Arts |  |
+| [[https://hvrd.art/o/214869][214869]] | 1941.281.B | Strip of Lace Trim | Textile Arts |  |
+| [[https://hvrd.art/o/214977][214977]] | 1941.281.A | Strip of Lace Trim | Textile Arts |  |
+| [[https://hvrd.art/o/215064][215064]] | 1916.374 | Textile Fragment with Woven Border | Textile Arts |  |
+| [[https://hvrd.art/o/215106][215106]] | 1916.380 | Embroidered trim | Textile Arts |  |
+| [[https://hvrd.art/o/215182][215182]] | 1916.376 | Embroidered Lace Trim | Textile Arts |  |
+| [[https://hvrd.art/o/215270][215270]] | 1927.283 | Embroidered Band | Textile Arts |  |
+| [[https://hvrd.art/o/219272][219272]] | 1958.160 | The Embrace of Saint Peter and Saint Paul | Paintings | c. 1500 |
+| [[https://hvrd.art/o/221497][221497]] | 1951.31.29 | Figure of Christ with Book | Paintings | 16th century |
+| [[https://hvrd.art/o/228921][228921]] | 1951.31.27 | Saint Peter the Athenite | Paintings | 17th-18th century |
+| [[https://hvrd.art/o/230679][230679]] | 1940.118 | Tobacco Pouch | Textile Arts | 19th century |
+| [[https://hvrd.art/o/230680][230680]] | 1940.119 | Pillow | Textile Arts | 19th century |
+| [[https://hvrd.art/o/231796][231796]] | 1920.44.124 | Crucifix with Saints and Angels | Sculpture | 17th-18th century |
+| [[https://hvrd.art/o/283830][283830]] | P1982.380 | Thebes, An Impression of the Rameseum | Photographs | c. 1905 |
+
+* Ancient objects in other departments
+Searching the main ancient cultures (Greek, Roman, Etruscan, Cypriot, Egyptian, Byzantine and
+so on) outside the department gives 462 objects, 347 of them in Islamic & Later Indian Art. Only
+3 have an end date of 600 CE or earlier, all sculpture in the Busch-Reisinger Museum. Undated
+objects were not examined.
+
+* How to fetch
+- 100 objects a page: 280 requests. HAM asks for no more than 2,500 a day
+  (https://github.com/harvardartmuseums/api-docs). Paging past 10,000 results works (tested).
+- Ordinary list pages leave out =places=, =terms=, =titles=, =exhibitions= and
+  =gallery=. 0 of our 8,830 paged objects have them. With =fields=*= a list search returned
+  =places=, =terms= and =titles= (tested on one object, not on a page of 100).
+
+* By culture, in full
+1,936 objects have no culture and are not listed here.
+| Culture, as HAM words it | With picture | Without | of which coins |
+|---+---+---+---|
+| greek | 8,766 | 213 | 6,756 |
+| roman | 4,837 | 251 | 3,262 |
+| byzantine | 4,389 | 133 | 3,824 |
+| roman provincial | 2,279 | 46 | 2,320 |
+| roman imperial | 750 | 28 | 774 |
+| roman republican | 516 | 11 | 525 |
+| egyptian | 374 | 16 | 1 |
+| etruscan | 272 | 12 | 11 |
+| mycenaean | 279 | 2 | 0 |
+| unidentified culture | 132 | 31 | 6 |
+| iranian | 160 | 0 | 0 |
+| coptic | 137 | 18 | 0 |
+| italic | 145 | 3 | 5 |
+| anatolian | 143 | 0 | 0 |
+| jewish | 131 | 2 | 132 |
+| syrian | 128 | 0 | 0 |
+| cypriot | 103 | 5 | 0 |
+| iberian | 93 | 14 | 66 |
+| minoan | 96 | 2 | 0 |
+| hellenistic | 87 | 2 | 60 |
+| celtic | 83 | 0 | 73 |
+| punic | 82 | 0 | 76 |
+| british, english | 2 | 72 | 0 |
+| graeco-roman | 64 | 2 | 1 |
+| near eastern | 62 | 0 | 1 |
+| avar | 58 | 0 | 0 |
+| south italian | 51 | 5 | 6 |
+| european | 47 | 1 | 22 |
+| cycladic | 45 | 0 | 0 |
+| hellenistic or early roman | 43 | 1 | 26 |
+| parthian | 42 | 0 | 36 |
+| sasanian | 39 | 0 | 11 |
+| persian | 22 | 11 | 19 |
+| syro-hittite | 32 | 0 | 0 |
+| hurrian | 30 | 0 | 0 |
+| mesopotamian | 28 | 1 | 0 |
+| graeco-bactrian | 26 | 1 | 27 |
+| seleucid | 27 | 0 | 26 |
+| siculo-punic | 18 | 5 | 23 |
+| achaemenid | 21 | 1 | 1 |
+| indo-greek | 21 | 0 | 21 |
+| roman? | 21 | 0 | 1 |
+| sumerian | 21 | 0 | 0 |
+| italian | 19 | 1 | 5 |
+| cypriot? | 19 | 0 | 0 |
+| neo-assyrian | 18 | 1 | 0 |
+| assyrian | 17 | 1 | 1 |
+| german | 18 | 0 | 17 |
+| ostrogoth | 17 | 0 | 17 |
+| helladic | 15 | 0 | 0 |
+| anglo-saxon | 14 | 0 | 0 |
+| levantine | 13 | 0 | 0 |
+| mauretanian | 12 | 0 | 12 |
+| norman | 12 | 0 | 12 |
+| berber | 10 | 1 | 11 |
+| phoenician | 11 | 0 | 3 |
+| bulgarian | 10 | 0 | 10 |
+| crusader | 10 | 0 | 10 |
+| byzantine? | 8 | 1 | 1 |
+| samarian | 4 | 5 | 0 |
+| italo-corinthian | 8 | 0 | 0 |
+| neo-babylonian | 8 | 0 | 0 |
+| scythian | 7 | 1 | 2 |
+| greek? | 7 | 0 | 2 |
+| islamic | 6 | 1 | 1 |
+| nabataean | 6 | 0 | 6 |
+| pre-columbian | 6 | 0 | 0 |
+| hittite | 5 | 0 | 0 |
+| indo-scythian | 5 | 0 | 5 |
+| philisto-arabian | 5 | 0 | 5 |
+| urartian | 5 | 0 | 0 |
+| carthaginian | 4 | 0 | 4 |
+| central asian | 4 | 0 | 0 |
+| east asian | 4 | 0 | 0 |
+| indian | 4 | 0 | 4 |
+| lydian | 3 | 1 | 0 |
+| neo-sumerian | 4 | 0 | 0 |
+| sabaean | 4 | 0 | 3 |
+| vandalic | 4 | 0 | 4 |
+| american | 3 | 0 | 1 |
+| armenian | 3 | 0 | 3 |
+| chinese | 3 | 0 | 1 |
+| himyarite | 3 | 0 | 3 |
+| irish | 3 | 0 | 0 |
+| late roman or byzantine | 3 | 0 | 1 |
+| neo-hittite | 3 | 0 | 0 |
+| swiss | 3 | 0 | 0 |
+| viking | 3 | 0 | 0 |
+| akkadian | 2 | 0 | 0 |
+| amlash | 2 | 0 | 0 |
+| babylonian | 2 | 0 | 0 |
+| canadian | 2 | 0 | 0 |
+| central asian? | 2 | 0 | 0 |
+| chinese? | 2 | 0 | 1 |
+| etruscan (?) | 2 | 0 | 0 |
+| graeco-persian | 2 | 0 | 0 |
+| graeco-scythian | 2 | 0 | 0 |
+| greek or etruscan | 2 | 0 | 0 |
+| italian? | 2 | 0 | 0 |
+| lycian | 2 | 0 | 2 |
+| meroitic | 2 | 0 | 0 |
+| neo-hittite ? | 2 | 0 | 0 |
+| ottoman | 2 | 0 | 2 |
+| semitic | 2 | 0 | 2 |
+| turkish | 2 | 0 | 1 |
+| uruk | 2 | 0 | 0 |
+| aksumite | 1 | 0 | 0 |
+| arabo-byzantine | 1 | 0 | 1 |
+| british | 1 | 0 | 0 |
+| celto-iberian | 1 | 0 | 1 |
+| coptic? | 1 | 0 | 0 |
+| egyptian? | 1 | 0 | 0 |
+| elamite | 1 | 0 | 0 |
+| ethiopian | 1 | 0 | 0 |
+| faliscan | 1 | 0 | 0 |
+| frankish | 1 | 0 | 1 |
+| french | 1 | 0 | 0 |
+| gallo-roman | 1 | 0 | 0 |
+| germanic | 1 | 0 | 1 |
+| hungarian | 1 | 0 | 1 |
+| israeli | 1 | 0 | 1 |
+| italian, lombard | 1 | 0 | 0 |
+| italian, northern italian | 1 | 0 | 1 |
+| japanese | 1 | 0 | 1 |
+| judaean | 1 | 0 | 1 |
+| macedonian | 0 | 1 | 1 |
+| mitannian | 1 | 0 | 0 |
+| nuragic | 1 | 0 | 0 |
+| oscan | 1 | 0 | 1 |
+| peruvian | 1 | 0 | 0 |
+| portuguese | 1 | 0 | 1 |
+| sardinian | 1 | 0 | 0 |
+| serbian | 1 | 0 | 1 |
+| sino-scythian | 1 | 0 | 0 |
+| south arabian | 1 | 0 | 0 |
+| syro-hittite or phoenician | 1 | 0 | 0 |
+| teotihuacan | 1 | 0 | 0 |
+| ubaid | 1 | 0 | 0 |
+| urartian? | 1 | 0 | 0 |
+| villanovan | 1 | 0 | 0 |
