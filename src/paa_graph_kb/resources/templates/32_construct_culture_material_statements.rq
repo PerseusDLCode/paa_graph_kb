@@ -1,0 +1,43 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX aat:  <http://vocab.getty.edu/aat/>
+
+# ============================================================================
+# Template 32: culture and material as the museum words them
+# ============================================================================
+#
+# The AAT links (templates 01 and 03) name a shared concept, so the museum's own
+# wording ("East Greek, probably Milesian") is kept here, as statements on the
+# object. One node per object, as template 08, not one shared by equal text.
+# Statement types: aat:300435431 "culture note" (Linked Art names no culture
+# statement) and aat:300435429 "materials/technique description" (Linked Art's
+# materials statement, https://linked.art/model/object/physical/).
+# ============================================================================
+
+CONSTRUCT {
+  ?obj a crm:E22_Human-Made_Object ;
+       crm:P67i_is_referred_to_by ?noteCulture , ?noteMaterial .
+
+  ?noteCulture a crm:E33_Linguistic_Object ;
+               rdfs:label "Culture"@en ;
+               crm:P190_has_symbolic_content ?culture ;
+               crm:P2_has_type aat:300435431 .
+
+  ?noteMaterial a crm:E33_Linguistic_Object ;
+                rdfs:label "Material"@en ;
+                crm:P190_has_symbolic_content ?material ;
+                crm:P2_has_type aat:300435429 .
+}
+WHERE {
+  ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid .
+  OPTIONAL { ?s stg:objectIRI ?museumIRI }  # the museum's own address, if staged
+  BIND( COALESCE(?museumIRI, IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid)))))) AS ?obj )
+
+  OPTIONAL { ?s stg:culture ?culture }
+  OPTIONAL { ?s stg:material ?material }
+  FILTER(BOUND(?culture) || BOUND(?material))
+
+  BIND( IF(BOUND(?culture), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("culture|", STR(?obj))))), ?unbound) AS ?noteCulture )
+  BIND( IF(BOUND(?material), IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("material|", STR(?obj))))), ?unbound) AS ?noteMaterial )
+}

@@ -1,0 +1,171 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/0be5d4f5956202fc048370e047404188d34a62afd1c27eb814e44b1d8f04d732>,
+        <https://aa.perseus.org/id/text/37b675b35703ad2996715d158ab2b797063592072e304bcc459d8a22b9fd6f66> .
+
+<https://clevelandart.org/art/1924.197> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/43e460370fc40a46ee58ac1db74cb4427b05a3da549ead26fe1fdc919a7120d3>,
+        <https://aa.perseus.org/id/text/9edf020fceffefea19115b8a700bc009dd41c39ac1aaf37a2e4c5f3f3284e7e1> .
+
+<https://clevelandart.org/art/1924.259> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/d2dfd48a37a907150c6e0988207cb20285a6c9249c6321a903df12518e2f3f6f>,
+        <https://aa.perseus.org/id/text/d977c1887970d9737f807e34e9e14dbb944f5424a2abcf290ed94a83df55230d> .
+
+<https://clevelandart.org/art/1924.533> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/22b05bcf64bedd9b2ff7cf8ad48db100d4468fc90c9ddf906897c7ce54768524>,
+        <https://aa.perseus.org/id/text/96d5dc8bdaec3f4722820e8247cca1ea2373d608e6d87cd4db6df6c80ad84e70> .
+
+<https://clevelandart.org/art/1924.872> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/56d1e9be99501f31eefca82d2381c7a88854cb4c07478d641b1cafbf95241dec>,
+        <https://aa.perseus.org/id/text/f469de73efb45712db70c0ac71c665de3b287e4b25c9e8a6ed1e4c9c4e57aba9> .
+
+<https://clevelandart.org/art/1926.549> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/5a558d873a5539fb04a96fc90ab44efc2b8c1e9e9c29adeea013560b99895cb4>,
+        <https://aa.perseus.org/id/text/62d73785ec0c7d01e2cd856f30235b4d6d20eb0be1576cd5b674ee3931db290a> .
+
+<https://clevelandart.org/art/1927.433> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/8de039710c131992e051a884f28d262390fe45f2cd8b9f820ce87d46f8bf76ac>,
+        <https://aa.perseus.org/id/text/af0a55afe583ec42a5ec9111cf15a697e70438bcbfd356061c70cf71ca65f8f3> .
+
+<https://clevelandart.org/art/1927.6> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/74de38d77def6f142aeeef101af6f7db210cfb2002106164d6014d89dbbf3103>,
+        <https://aa.perseus.org/id/text/f7a465004f4fde67a98cec255d1dd524872ca7af841ad24e8876b78126e8eea2> .
+
+<https://clevelandart.org/art/1928.660> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/7ac88d10fcb045ba8b0e128609819b9b75eee2d8a813b98f34d87a78aa03e2d0>,
+        <https://aa.perseus.org/id/text/863194f43374c1220dcd64369a5d57efb192aca6bac8ac3f49d24736a5e490b7> .
+
+<https://clevelandart.org/art/1928.859> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/9408897589149642f89b8899d24a8668de81aee4ed633ec510f598bfab257ce2>,
+        <https://aa.perseus.org/id/text/e9f31643a5be2fabde402bf69fe56033bd4279424629360378285dc1fa4336fe> .
+
+<https://clevelandart.org/art/1929.134> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/32f44e4186b7347cff250d5c18c2cff731f2ed786c4ac88ca2be83b120889753>,
+        <https://aa.perseus.org/id/text/8b9ed1710fda158e6249901caf196e8871de2007e42c9f1c1e29c2376e457ca8> .
+
+<https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/65e2e38700bcca56e41043274708206a31f08164537fb9865294fd34a6936469>,
+        <https://aa.perseus.org/id/text/b48851be9e48c6510b2ee02cb375803b06686a14f2595235c08e3b869203e882> .
+
+<https://aa.perseus.org/id/text/0be5d4f5956202fc048370e047404188d34a62afd1c27eb814e44b1d8f04d732> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/22b05bcf64bedd9b2ff7cf8ad48db100d4468fc90c9ddf906897c7ce54768524> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/32f44e4186b7347cff250d5c18c2cff731f2ed786c4ac88ca2be83b120889753> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/37b675b35703ad2996715d158ab2b797063592072e304bcc459d8a22b9fd6f66> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/43e460370fc40a46ee58ac1db74cb4427b05a3da549ead26fe1fdc919a7120d3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/56d1e9be99501f31eefca82d2381c7a88854cb4c07478d641b1cafbf95241dec> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Etruscan (Etrusco-Corinthian)"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/5a558d873a5539fb04a96fc90ab44efc2b8c1e9e9c29adeea013560b99895cb4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/62d73785ec0c7d01e2cd856f30235b4d6d20eb0be1576cd5b674ee3931db290a> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/65e2e38700bcca56e41043274708206a31f08164537fb9865294fd34a6936469> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/74de38d77def6f142aeeef101af6f7db210cfb2002106164d6014d89dbbf3103> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/7ac88d10fcb045ba8b0e128609819b9b75eee2d8a813b98f34d87a78aa03e2d0> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/863194f43374c1220dcd64369a5d57efb192aca6bac8ac3f49d24736a5e490b7> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/8b9ed1710fda158e6249901caf196e8871de2007e42c9f1c1e29c2376e457ca8> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/8de039710c131992e051a884f28d262390fe45f2cd8b9f820ce87d46f8bf76ac> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/9408897589149642f89b8899d24a8668de81aee4ed633ec510f598bfab257ce2> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/96d5dc8bdaec3f4722820e8247cca1ea2373d608e6d87cd4db6df6c80ad84e70> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/9edf020fceffefea19115b8a700bc009dd41c39ac1aaf37a2e4c5f3f3284e7e1> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/af0a55afe583ec42a5ec9111cf15a697e70438bcbfd356061c70cf71ca65f8f3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/b48851be9e48c6510b2ee02cb375803b06686a14f2595235c08e3b869203e882> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/d2dfd48a37a907150c6e0988207cb20285a6c9249c6321a903df12518e2f3f6f> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/d977c1887970d9737f807e34e9e14dbb944f5424a2abcf290ed94a83df55230d> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/e9f31643a5be2fabde402bf69fe56033bd4279424629360378285dc1fa4336fe> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek, Attic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/f469de73efb45712db70c0ac71c665de3b287e4b25c9e8a6ed1e4c9c4e57aba9> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/f7a465004f4fde67a98cec255d1dd524872ca7af841ad24e8876b78126e8eea2> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "ceramic"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+

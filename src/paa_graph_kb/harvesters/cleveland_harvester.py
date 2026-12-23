@@ -37,6 +37,8 @@ _GROUP = re.compile(r"\b(group|class|workshop)\b", re.I)
 # No AAT link for doubtful terms, nor for three that the tables would link wrongly because only a shorter
 # term is in them: "South Italian" (to modern Italian), electrum (to silver), "Greco-Roman" (to Roman).
 _NO_LINK = re.compile(r"\?|\bor\b|\bpossibly\b|south italian|electrum|greco-roman", re.I)
+# A forgery, or a work "in the style of" a culture, is not of that culture. The statement keeps the wording.
+_NOT_OF = re.compile(r"forgery|\bstyle\b", re.I)
 _BAPD = re.compile(r"\bBAPD\s*#?\s*(\d+)")
 
 
@@ -84,7 +86,8 @@ def artwork_to_staging(g: Graph, obj: ClevelandArtwork) -> None:
     ):
         if value:
             g.add((s, prop, _lit(plain(value))))
-    _aat(g, s, STG.cultureAAT, linkable(culture), "cultures")
+    if obj.type != "Forgery" and not _NOT_OF.search(culture):
+        _aat(g, s, STG.cultureAAT, linkable(culture), "cultures")
     _aat(g, s, STG.aatType, linkable(obj.type), "object_types")
     _aat(g, s, STG.materialAAT, linkable(obj.technique), "materials")
 

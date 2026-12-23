@@ -97,3 +97,24 @@ def test_client_reads_all_pages_and_rejects_a_short_answer(monkeypatch: pytest.M
         "info": {"total": 4}, "data": rows[params["skip"]:]})
     with pytest.raises(RuntimeError, match="3 records received, 4 expected"):
         client.artworks()
+
+
+@pytest.mark.parametrize("culture,kind,linked", [
+    ("Greek", "Sculpture", 1), ("Greek", "Forgery", 0),
+    ("Greek, style of 2nd Century", "Sculpture", 0), ("Greek forgery", "Jewelry", 0),
+])
+def test_no_culture_link_for_forgeries_and_style_of(culture: str, kind: str, linked: int) -> None:
+    assert len(list(staged(culture=[culture], type=kind).objects(None, STG.cultureAAT))) == linked
+
+
+def test_no_staged_culture_or_medium_is_missing_from_its_object() -> None:
+    g = Graph().parse(Path(__file__).parent / "fixtures/templates/cleveland/staging.ttl", format="turtle")
+    out = construct("32_construct_culture_material_statements.rq", g)
+    checked = 0
+    for prop in (STG.culture, STG.material):
+        for s, text in g.subject_objects(prop):
+            obj = g.value(s, STG.objectIRI)
+            assert text in [t for note in out.objects(obj, CRM.P67i_is_referred_to_by)
+                            for t in out.objects(note, CRM.P190_has_symbolic_content)]
+            checked += 1
+    assert checked
