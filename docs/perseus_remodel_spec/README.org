@@ -92,10 +92,11 @@ words are Perseus's. Proposed check, run on the built files and again after load
 *Status types.* Provisional and permanent are for objects PAAP names (case 3). An
 object in case 2 has neither.
 
-*Which holders can be in case 2.* Of the twelve largest not harvested, only the
+*Which holders can be in case 2.* "Permanent" is strict (Cliff, 2026-12-23): the
+museum must say so. Of the twelve largest not harvested, only the
 Louvre (182 objects) and Berlin (130) were found to say that their ids are
 permanent. The MFA, the British Museum, Penn, Bowdoin and Cleveland have an address
-for each object, but no such promise was found, so as the rule is worded they are in
+for each object, but no such promise was found, so they are in
 case 3 until harvested. That includes Boston 99.538, the worked example, whose page
 is =https://collections.mfa.org/objects/153401=. Sources: the holders table
 (https://github.com/PerseusDLCode/paa_project/pull/16).

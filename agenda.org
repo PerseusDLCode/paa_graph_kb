@@ -1721,7 +1721,7 @@ Completion criterion: qualifier-aware staging and templates merged
 after Claude Chat's Review; fixtures cover each qualifier; HAM and
 Perseus output unchanged or differences explained.
 
-** TODO Rank and verify next harvester candidates
+** DONE Rank and verify next harvester candidates
 :PROPERTIES:
 :CUSTOM_ID: track-a/next-harvester-priority
 :ASSIGNEES: Cliff, Claude Chat
@@ -1751,6 +1751,9 @@ status is now checked for the twelve largest holders
 (https://github.com/PerseusDLCode/paa_project/pull/16). Recommended: ask the MFA for
 data now, and harvest Cleveland, Penn, the Louvre and Berlin in that order; reasons
 in the forum entry. Still open: Cliff's Decision.
+
+Done [2026-12-23]: Cliff approved the order, including letters to the MFA and the
+British Museum. The Decision is in the forum entry.
 
 * Track B — Annotation / Curation
 

@@ -114,6 +114,11 @@ The first four give 457 objects; with the MFA, 2,045 of the 4,471. For Athens
 National (569), the Acropolis (188), Munich (189 in two museums), Bowdoin (93) and
 Tampa (81) no data was found: they keep PAAP ids unless a museum answers a letter.
 
+**** Decision: the order
+[2026-12-23] Cliff. Approved as recommended: write to the MFA for data now, and to
+the British Museum about data and licence; harvest Cleveland, Penn, the Louvre and
+Berlin, in that order.
+
 ** Track B: citation-resolution approach — lessons from NVS's cascade
 :PROPERTIES:
 :CUSTOM_ID: track-b/citation-resolution-approach
@@ -2239,6 +2244,11 @@ no such promise was found (2,105 objects). The spec reads the rule strictly, so
 those get PAAP ids until harvested. Recommend keeping it strict: the British Museum's
 earlier addresses, also said to be permanent, stopped working in 2018. The museum's
 page can still be recorded as a web page about the object.
+
+**** Decision: "permanent" is strict
+[2026-12-23] Cliff. As recommended. A museum's id is used before its record is
+harvested only if the museum says that the id is permanent. Otherwise the object
+gets a PAAP id until then.
 
 ** Process: moving and retiring the perseus-aa repositories
 :PROPERTIES:
