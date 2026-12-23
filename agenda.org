@@ -1755,6 +1755,93 @@ in the forum entry. Still open: Cliff's Decision.
 Done [2026-12-23]: Cliff approved the order, including letters to the MFA and the
 British Museum. The Decision is in the forum entry.
 
+** TODO Ask the MFA and the British Museum for data
+:PROPERTIES:
+:CUSTOM_ID: track-a/museum-data-letters
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-23
+:END:
+Decision in [[file:docs/forum.org::#track-a/next-harvester-priority][track-a/next-harvester-priority]]. The MFA holds 1,588 of the objects not yet
+harvested, the British Museum about 280. Drafts are in
+=outbox/letters_museum_data_2026-12-23.org=, for Cliff to edit and send.
+
+Completion criterion: both letters sent, with the dates noted here; each answer, or
+its absence after a reminder, recorded in the forum entry with what it means for
+harvesting.
+
+** TODO Harvest Cleveland
+:PROPERTIES:
+:CUSTOM_ID: track-a/harvest-cleveland
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-23
+:END:
+First in the order decided in [[file:docs/forum.org::#track-a/next-harvester-priority][track-a/next-harvester-priority]]. 58 Perseus objects.
+Open API and bulk files, CC0 (sources in https://github.com/PerseusDLCode/paa_project/pull/16). Perseus shortens
+the year: "Cleveland 26.549" is 1926.549. Use version 5 of the API (2026-12-17), not
+the version 4 documentation. Before starting, Cliff decides the scope: the Perseus
+objects only, or all Greek and Roman objects. Staging pipeline as for the other
+museums; review-gated.
+
+Completion criterion: every one of the 58 is matched to a Cleveland record or listed
+with the reason (86.204 was not found as 1986.204); object IRIs are the museum's
+addresses, with the pattern in one function and a test; output passes the shapes;
+Claude Chat Review recorded.
+
+** TODO Harvest Penn
+:PROPERTIES:
+:CUSTOM_ID: track-a/harvest-penn
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-23
+:DEPENDS: track-a/harvest-cleveland
+:END:
+Second in the order. 87 Perseus objects. One CSV file of the whole collection, CC BY
+4.0. The site refuses scripts, so Cliff downloads the file in a browser from
+https://www.penn.museum/collections/objects/data.php and confirms the licence there:
+both were read only in a search engine's copy (https://github.com/PerseusDLCode/paa_project/pull/16).
+First check that the file has the object number and the number used in object
+addresses (=/collections/object/275076=).
+
+Completion criterion: as for Cleveland, for the 87; the credit the licence asks for is
+in the graph; the file's date and address are recorded.
+
+** TODO Harvest the Louvre
+:PROPERTIES:
+:CUSTOM_ID: track-a/harvest-louvre
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-23
+:DEPENDS: track-a/harvest-penn
+:END:
+Third in the order. 182 Perseus objects. JSON for each record, Etalab Open Licence for
+the text, ARKs as permanent ids (sources in https://github.com/PerseusDLCode/paa_project/pull/16).
+- Step 1, matching numbers to ARKs, is useful before any harvest: it gives the
+  objects their museum ids (=museum-id= in the match table).
+- Two objects in different departments can share a number, so check the department.
+- The site met a script with a robot check, and its robots.txt disallows
+  =/search/export=. Agree with Cliff how to look the numbers up, or ask the Louvre.
+  Do not work around the check.
+
+Completion criterion: as for Cleveland, for the 182; every ARK match has its number
+and department checked; source and date of update are credited as the licence asks.
+
+** TODO Harvest Berlin
+:PROPERTIES:
+:CUSTOM_ID: track-a/harvest-berlin
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-23
+:DEPENDS: track-a/harvest-louvre
+:END:
+Fourth in the order. 130 Perseus objects. Permanent ids
+(=https://id.smb.museum/object/NNN=) and a search that finds an inventory number with
+its prefix (https://github.com/PerseusDLCode/paa_project/pull/16).
+- Step 1, finding the ids, is useful before any harvest, as for the Louvre.
+- 55 names are bare numbers ("Berlin 1790") and need their prefix worked out first.
+- No public API was found, though one was announced in 2022. Ask the museum before
+  planning to read pages.
+- The licence is stated on each record, so store it for each object.
+
+Completion criterion: as for Cleveland, for the 130; prefixes that were worked out are
+listed for review.
+
 * Track B — Annotation / Curation
 
 ** DONE Pilot citation-resolution cascade against real Perseus bibliography data
