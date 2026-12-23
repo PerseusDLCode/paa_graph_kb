@@ -1845,6 +1845,67 @@ its prefix (https://github.com/PerseusDLCode/paa_project/pull/16).
 Completion criterion: as for Cleveland, for the 130; prefixes that were worked out are
 listed for review.
 
+** TODO One label per AAT concept :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-labels
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-23
+:END:
+Stop writing museum wording as =rdfs:label= on AAT concepts (templates 01, 03, 04,
+11, 17, 27); give each concept one label, from the reviewed tables in
+=paa_vocabularies=. Needed before HAM and Met are rebuilt. See finding 8 of
+=docs/template_audit_2026-12-07.org= and
+[[file:docs/forum.org::#track-a/template-restructure][track-a/template-restructure]]. Review-gated.
+
+Completion criterion: every AAT concept the templates name has at most one label,
+taken from the tables; a test covers it; golden diffs reviewed.
+
+** TODO Link every material of a mixed medium :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/mixed-materials
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-23
+:END:
+An object gets one material link at most ("gold and glass").
+
+Completion criterion: a mixed medium links each material the tables hold, with a
+test.
+
+** TODO Decide whether a technique may be inferred from a title :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/technique-from-titles
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-23
+:END:
+Cleveland names red-figure (32), black-figure (35) and white-ground (5) only in
+titles, so its vases do not meet HAM's red-figure concept.
+
+Completion criterion: Cliff's decision recorded; if yes, a task for the mapping.
+
+** TODO A reviewed table of makers across museums :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/shared-makers
+:ASSIGNEES: Cliff, Giulia
+:SOURCE: chat/2026-12-23
+:END:
+Cleveland's 29 painters are a good start for a reviewed table of makers across
+museums, in =paa_vocabularies=. To discuss with Giulia first.
+
+Completion criterion: the discussion is recorded, with the table task or the reason
+against it.
+
+** TODO Cleveland: the unmatched Perseus records :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/cleveland-unmatched
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-23
+:END:
+Perseus 17.145 stays unmatched. 84.52 waits for Cliff to compare its pictures with
+Cleveland 1984.52.
+
+Completion criterion: 84.52 is matched or listed as unmatched in
+=docs/cleveland_perseus_matches_2026-12-23.csv=.
+
 * Track B — Annotation / Curation
 
 ** DONE Pilot citation-resolution cascade against real Perseus bibliography data
