@@ -252,3 +252,18 @@ stg:credits         a rdfs:Property ; rdfs:label "Credits"@en ;
                       rdfs:comment "Image credits, attribution, or copyright information"@en .
 stg:iiifImageService a rdfs:Property ; rdfs:label "IIIF Image Service"@en ;
                       rdfs:comment "IIIF Image API service base URL"@en .
+
+# ========================================
+# Properties first used for the Cleveland Museum of Art
+# ========================================
+stg:objectIRI       a rdfs:Property ; rdfs:label "Object IRI"@en ;
+                      rdfs:comment "The address the museum publishes for the object. Templates use it as the object's IRI; without it they mint one"@en .
+stg:partOf          a rdfs:Property ; rdfs:label "Part of"@en ;
+                      rdfs:comment "Object IRI of the whole that this object is a part of"@en .
+stg:attribution     a rdfs:Property ; rdfs:label "Attribution"@en ;
+                      rdfs:comment "The museum's attribution as text, with its qualifier"@en .
+stg:madeBy          a rdfs:Property ; rdfs:label "Made by"@en ;
+                      rdfs:comment "A maker (stg:Person or stg:Group) whom the museum names without a doubtful qualifier"@en .
+stg:Group           a rdfs:Class ; rdfs:label "Staging Group"@en ;
+                      rdfs:comment "A group, class or workshop of vase-painters"@en .
+stg:findspot        a rdfs:Property ; rdfs:label "Findspot"@en .

@@ -1,0 +1,62 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://aa.perseus.org/id/event/2350b30e7c10762b411d3c84dd7097b488e37727afb84254214864f62f3fa839> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1928.859> .
+
+<https://aa.perseus.org/id/event/53a134279d1947f6f0504b25c96fe2024c0d5a233e02cffdc59a93f26c15875c> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1927.6> .
+
+<https://aa.perseus.org/id/event/577cba6dbbfe9d5b70866dda6c06ad023ce3e3ccef251cf1357f578c668999f9> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.259> .
+
+<https://aa.perseus.org/id/event/717fc1f6a19b94c683d7c92524148ae688c540f89e4713ace017179999f080f6> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.533> .
+
+<https://aa.perseus.org/id/event/7475691a6e723d36309ee95220d1027aa6af5d28d286aebb07358646e66c3a67> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1926.549> .
+
+<https://aa.perseus.org/id/event/7617541ea97550867782ee1b87efc3018bb1020db9491cf7a362a43ec25f136c> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1928.660> .
+
+<https://aa.perseus.org/id/event/7b92735a3b70c411ba0decdcb8323a6ab89ed0fb05ed1b97a86ee18959c94521> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1929.134> .
+
+<https://aa.perseus.org/id/event/8ab0086e0be957f3d198e89098041145d2eed44e5a03bf20eae29fb85e52615c> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1915.533.d> .
+
+<https://aa.perseus.org/id/event/a6369525d68434e4b8df8d8768a0d775589eedeff0fb43b9aac1fb84557daa38> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.197> .
+
+<https://aa.perseus.org/id/event/ab792d56985503f95d652df4abac8fd3fe9283a6aab7864d1bd8d3125302b0ee> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1927.433> .
+
+<https://aa.perseus.org/id/event/f248f493eeb293a155df18abc2bb8f0884ddda8640484e8c2928f55956fb1158> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.872> .
+
+<https://aa.perseus.org/id/event/fb18eea5ab43375233983456d0a78ce65c215a89cca54bfaa0ddbd6a204480ee> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1929.135> .
+
+<https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1924.197> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1924.259> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1924.533> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1924.872> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1926.549> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1927.433> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1927.6> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1928.660> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1928.859> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1929.134> a crm:E22_Human-Made_Object .
+
+<https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object .
+

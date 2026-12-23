@@ -35,6 +35,7 @@ SOURCES = {
     # source: (staging files, object class)
     "ham": (["ham_staging.ttl"], URIRef(STG + "Object")),
     "met": (["met_staging.ttl"], URIRef(STG + "Object")),
+    "cleveland": (["cleveland_staging.ttl"], URIRef(STG + "Object")),
     "perseus": (["perseus_objects.ttl", "perseus_images.ttl"], URIRef(STG + "PerseusObject")),
 }
 

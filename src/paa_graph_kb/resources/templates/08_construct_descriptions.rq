@@ -34,7 +34,8 @@ WHERE {
   # BIND after its OPTIONAL: a BIND inside the OPTIONAL cannot see ?obj in engines that follow SPARQL 1.1
   # (rdflib), so the node was dropped. IF(BOUND(...), ..., ?unbound) leaves it unbound when the input is missing.
   ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid .
-  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid))))) AS ?obj )
+  OPTIONAL { ?s stg:objectIRI ?museumIRI }  # the museum's own address, if staged
+  BIND( COALESCE(?museumIRI, IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid)))))) AS ?obj )
 
   OPTIONAL {
     ?s stg:description ?desc .

@@ -1,0 +1,102 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/0669cc05be8cace5ed0cadd9d3f767feec3f8b6d1e0859807fdfcf6261d706db> .
+
+<https://clevelandart.org/art/1924.197> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/fe696b8f791cb05665323e39720405fa2a55933a094d03c936e31d01f4d01ff3> .
+
+<https://clevelandart.org/art/1924.259> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/d83c724b7c7580eaba8d7a7e56dfbad54ef1b27a669b521b7e52abfc62191e35> .
+
+<https://clevelandart.org/art/1924.533> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/7385ee5a525f994ad2938e93a3f1b76bbf4c4bce362bcf93359cfcf1cbb884dd> .
+
+<https://clevelandart.org/art/1924.872> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/a1ee778f0887647114a25855b21b62ee9261cf17747e7f9345b7e1d39f80f1a7> .
+
+<https://clevelandart.org/art/1926.549> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/afe5cb0b3d736c6cf4aad43403fc4b67e7fcaa637cc154fa234535464f669c78> .
+
+<https://clevelandart.org/art/1927.433> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/9f99ecab24e75f15edbde23d6056ac5cd5409d3abfda36668afd27656f7a23d6> .
+
+<https://clevelandart.org/art/1927.6> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/0e263e6cab64e3376ee271512e70ea637b5e6ad9e639fbfb577e23275c1d96b3> .
+
+<https://clevelandart.org/art/1928.660> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/2e0bc5a5eeca2c561c431fad2250427df5fc87cb3ea76a08954a96ca2e493641> .
+
+<https://clevelandart.org/art/1928.859> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/fc7fb7896fc1764dcf87d89b45a56a6a73d99961122be13daad3b6c343b2936e> .
+
+<https://clevelandart.org/art/1929.134> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/8d9f72196482bbaffab62ea3677a49188d150cc4e1cecd189945a0041141c4da> .
+
+<https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/1219ebe3e84d303bbbf3d82a1b0aa012607563bb99b7c2ddc153dc93907b5523> .
+
+<https://aa.perseus.org/id/dimension/0669cc05be8cace5ed0cadd9d3f767feec3f8b6d1e0859807fdfcf6261d706db> a crm:E54_Dimension ;
+    rdfs:label "Overall: 0.4 cm (3/16 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 0.4 cm (3/16 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/0e263e6cab64e3376ee271512e70ea637b5e6ad9e639fbfb577e23275c1d96b3> a crm:E54_Dimension ;
+    rdfs:label "Overall: 60 cm (23 5/8 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 60 cm (23 5/8 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/1219ebe3e84d303bbbf3d82a1b0aa012607563bb99b7c2ddc153dc93907b5523> a crm:E54_Dimension ;
+    rdfs:label "Overall: 32.4 cm (12 3/4 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 32.4 cm (12 3/4 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/2e0bc5a5eeca2c561c431fad2250427df5fc87cb3ea76a08954a96ca2e493641> a crm:E54_Dimension ;
+    rdfs:label "Overall: 43.5 x 16.5 cm (17 1/8 x 6 1/2 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 43.5 x 16.5 cm (17 1/8 x 6 1/2 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/7385ee5a525f994ad2938e93a3f1b76bbf4c4bce362bcf93359cfcf1cbb884dd> a crm:E54_Dimension ;
+    rdfs:label "Overall: 41.5 cm (16 5/16 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 41.5 cm (16 5/16 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/8d9f72196482bbaffab62ea3677a49188d150cc4e1cecd189945a0041141c4da> a crm:E54_Dimension ;
+    rdfs:label "Overall: 31.7 cm (12 1/2 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 31.7 cm (12 1/2 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/9f99ecab24e75f15edbde23d6056ac5cd5409d3abfda36668afd27656f7a23d6> a crm:E54_Dimension ;
+    rdfs:label "Overall: 49.5 cm (19 1/2 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 49.5 cm (19 1/2 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/a1ee778f0887647114a25855b21b62ee9261cf17747e7f9345b7e1d39f80f1a7> a crm:E54_Dimension ;
+    rdfs:label "Overall: 63.2 cm (24 7/8 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 63.2 cm (24 7/8 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/afe5cb0b3d736c6cf4aad43403fc4b67e7fcaa637cc154fa234535464f669c78> a crm:E54_Dimension ;
+    rdfs:label "Diameter: 40.6 cm (16 in.); Overall: 42.5 cm (1..."@en ;
+    crm:P190_has_symbolic_content "Diameter: 40.6 cm (16 in.); Overall: 42.5 cm (16 3/4 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/d83c724b7c7580eaba8d7a7e56dfbad54ef1b27a669b521b7e52abfc62191e35> a crm:E54_Dimension ;
+    rdfs:label "Overall: 36.2 cm (14 1/4 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 36.2 cm (14 1/4 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/fc7fb7896fc1764dcf87d89b45a56a6a73d99961122be13daad3b6c343b2936e> a crm:E54_Dimension ;
+    rdfs:label "Overall: 49.5 cm (19 1/2 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 49.5 cm (19 1/2 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/fe696b8f791cb05665323e39720405fa2a55933a094d03c936e31d01f4d01ff3> a crm:E54_Dimension ;
+    rdfs:label "Diameter: 40.4 cm (15 7/8 in.); Overall: 41 cm ..."@en ;
+    crm:P190_has_symbolic_content "Diameter: 40.4 cm (15 7/8 in.); Overall: 41 cm (16 1/8 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<http://vocab.getty.edu/aat/300055642> a crm:E55_Type ;
+    rdfs:label "dimensions"@en .
+

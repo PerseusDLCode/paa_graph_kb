@@ -19,7 +19,8 @@ CONSTRUCT {
 WHERE {
   ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid .
   BIND( SHA256(CONCAT(?src, ":", STR(?oid))) AS ?h )
-  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", ?h)) AS ?obj )
+  OPTIONAL { ?s stg:objectIRI ?museumIRI }  # the museum's own address, if staged
+  BIND( COALESCE(?museumIRI, IRI(CONCAT("https://aa.perseus.org/id/thing/", ?h))) AS ?obj )
   BIND( IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("prod|", ?src, ":", STR(?oid))))) AS ?prod )
 
   OPTIONAL {

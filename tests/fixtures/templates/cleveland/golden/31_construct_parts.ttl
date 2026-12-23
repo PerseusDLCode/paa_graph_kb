@@ -1,0 +1,4 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://clevelandart.org/art/1915.533.d> crm:P46i_forms_part_of <https://clevelandart.org/art/1915.533> .
+

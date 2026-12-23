@@ -18,6 +18,7 @@ only the scheme made consistent. Anything else is returned unchanged.
 from __future__ import annotations
 
 import re
+from urllib.parse import quote
 
 _GETTY_CONCEPT = re.compile(r"^https?://vocab\.getty\.edu/(?:page/)?(aat|ulan|tgn)/(\d+)/?(?:[?#].*)?$", re.I)
 _GETTY_IA_PAGE = re.compile(r"^https?://vocab\.getty\.edu/(?:page/)?ia/(\d+)/?(?:[?#].*)?$", re.I)
@@ -38,3 +39,8 @@ def canonical_iri(url: str) -> str:
     if m := _WIKIDATA.match(text):
         return f"http://www.wikidata.org/entity/{m.group(1).upper()}"
     return text
+
+
+def cleveland_object_iri(accession_number: str) -> str:
+    """The address the Cleveland Museum of Art publishes for an object, used as the object's IRI."""
+    return f"https://clevelandart.org/art/{quote(accession_number)}"

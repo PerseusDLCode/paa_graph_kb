@@ -1,0 +1,41 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1924.197> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1924.259> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1924.533> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1924.872> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1926.549> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1927.433> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1927.6> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1928.660> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1928.859> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1929.134> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
+    crm:P45_consists_of <http://vocab.getty.edu/aat/300235507> .
+
+<http://vocab.getty.edu/aat/300235507> rdfs:label "ceramic"@en .
+

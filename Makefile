@@ -14,7 +14,7 @@ export
 	graphdb-load-getty \
 	graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-all graphdb-guard \
 	met-staging met-entity-resolution equivalences ontology \
-	graphdb-load graphdb-load-met graphdb-check
+	graphdb-load graphdb-load-met graphdb-check cleveland-staging graphdb-load-cleveland
 
 # Configuration
 PYTHON := python
@@ -57,6 +57,10 @@ GETTY_BUNDLE := $(STAGING_DIR)/getty_bundle.json
 MET_STAGING := $(STAGING_DIR)/met_staging.ttl
 MET_LINKEDART := $(LINKEDART_DIR)/met_linkedart.ttl
 
+# Cleveland data files
+CLEVELAND_STAGING := $(STAGING_DIR)/cleveland_staging.ttl
+CLEVELAND_LINKEDART := $(LINKEDART_DIR)/cleveland_linkedart.ttl
+
 # Reconciliation Links
 PERSEUS_HAM_LINKS := $(RECONCILIATION_DIR)/perseus_ham_links.ttl
 PERSEUS_GETTY_LINKS := $(RECONCILIATION_DIR)/perseus_getty_links.ttl
@@ -96,6 +100,7 @@ help:
 	@echo "  make entity-resolution   - Generate Perseus-HAM links"
 	@echo "  make getty-bundle        - Bundle cached Getty JSON-LDs into single file"
 	@echo "  make met-staging         - Stage the Met API cache"
+	@echo "  make cleveland-staging   - Harvest Cleveland's Greek and Roman art and stage it"
 	@echo "  make equivalences        - Merge the Perseus-HAM, -Getty and -Met links into one file"
 	@echo "  make ontology            - Merge CIDOC-CRM and companions into one file"
 	@echo ""
@@ -192,6 +197,19 @@ $(MET_LINKEDART): $(MET_STAGING)
 		--templates $(TEMPLATES_DIR) \
 		--out $(MET_LINKEDART)
 
+# Cleveland: staging from the API (cached in CLEVELAND_OBJ_DIR), Linked Art from staging
+cleveland-staging: $(CLEVELAND_STAGING)
+$(CLEVELAND_STAGING):
+	@mkdir -p $(STAGING_DIR)
+	$(PYTHON) -m paa_graph_kb.harvesters.cleveland_harvester --out $(CLEVELAND_STAGING)
+
+$(CLEVELAND_LINKEDART): $(CLEVELAND_STAGING)
+	@mkdir -p $(LINKEDART_DIR)
+	$(PYTHON) -m paa_graph_kb.run_constructs \
+		--staging $(CLEVELAND_STAGING) \
+		--templates $(TEMPLATES_DIR) \
+		--out $(CLEVELAND_LINKEDART)
+
 # Entity Resolution (Perseus <-> Met)
 met-entity-resolution: $(PERSEUS_MET_LINKS)
 $(PERSEUS_MET_LINKS): $(PERSEUS_OBJECTS_TTL) $(MET_STAGING)
@@ -285,6 +303,9 @@ graphdb-perseus-all: graphdb-load-perseus-staging graphdb-load-perseus-linkedart
 
 graphdb-load-met: $(MET_STAGING) $(MET_LINKEDART) $(GRAPHDB_ENV)
 	$(LOADER) load met-staging met-linkedart
+
+graphdb-load-cleveland: $(CLEVELAND_STAGING) $(CLEVELAND_LINKEDART) $(GRAPHDB_ENV)
+	$(LOADER) load cleveland-staging cleveland-linkedart
 
 graphdb-load-getty: $(GETTY_BUNDLE) $(GRAPHDB_ENV)
 	$(LOADER) load getty

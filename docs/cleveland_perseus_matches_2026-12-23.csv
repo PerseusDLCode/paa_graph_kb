@@ -1,0 +1,59 @@
+perseus_id,perseus_name,result,museum_iri,museum_title,basis,beazley_number,beazley_check,note
+aa_3868,Cleveland 65.24,matched,https://clevelandart.org/art/1965.24,Dancer,accession number,,not in both,
+aa_3869,Cleveland 77.41,matched,https://clevelandart.org/art/1977.41,Rider,accession number,,not in both,
+aa_3870,Cleveland 53.125,matched,https://clevelandart.org/art/1953.125,Torso of a Kouros,accession number,,not in both,
+aa_3871,Cleveland 55.684,matched,https://clevelandart.org/art/1955.684,Athlete Making an Offering,accession number,,not in both,
+aa_4188,Cleveland 88.8,matched,https://clevelandart.org/art/1988.8,Red-Figure Ram-Head Rhyton (Drinking Vessel): Symposiasts; Satyr and Maenad,accession number,44593,agrees,
+aa_4189,Cleveland 88.65,matched,https://clevelandart.org/art/1988.65,Heron-Shaped Figure Vase (Oil Vessel),accession number,,not in both,
+aa_4190,Cleveland 88.41,returned-to-italy,,,,,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_4191,Cleveland 87.209,returned-to-italy,,,,,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_4192,Cleveland 86.88,matched,https://clevelandart.org/art/1986.88,Black-Figure Oinochoe (Wine Jug): Hercle (Herakles) and Pholos; Cattle (of Geryon?),accession number,,not in both,
+aa_4193,Cleveland 86.204,returned-to-italy,,,,,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_4194,Cleveland 86.203,returned-to-italy,,,,,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_4195,Cleveland 86.202,returned-to-italy,,,,,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_4196,Cleveland 86.201,returned-to-italy,,,,,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_4197,Cleveland 86.200,returned-to-italy,,,,,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_4198,Cleveland 85.175,matched,https://clevelandart.org/art/1985.175,Black-Figure Kantharos (Drinking Cup): Lizards Flanking Tree (A); Ducks (B),accession number,,not in both,
+aa_4199,Cleveland 85.1,matched,https://clevelandart.org/art/1985.1,Black-Figure Lekythos (Oil Vessel): Pan Presenting Hare to Woman,accession number,,not in both,
+aa_4200,Cleveland 82.142,matched,https://clevelandart.org/art/1982.142,Red-Figure Squat Lekythos (Oil Vessel): Birth of Erichthonios,accession number,10161,agrees,
+aa_4201,Cleveland 81.6,matched,https://clevelandart.org/art/1981.6,Patera with Fluted Handle and Ram Head Finial,accession number,,not in both,
+aa_4202,Cleveland 79.69,matched,https://clevelandart.org/art/1979.69,Red-Figure Janiform Kantharos (Two-Sided Head-Shaped Drinking Cup): Satyr and African,accession number,10160,agrees,
+aa_4203,Cleveland 78.60,matched,https://clevelandart.org/art/1978.60,Piriform (Pear-Shaped) Jar,accession number,,not in both,
+aa_4204,Cleveland 77.166,matched,https://clevelandart.org/art/1977.166,Stemless Kylix,accession number,,not in both,Perseus: skyphos; Cleveland: stemless kylix
+aa_4205,Cleveland 74.10,matched,https://clevelandart.org/art/1974.10,Black-Figure Nikosthenic Amphora (Storage Vessel): Dancing Youths; Sphinxes and Lions; Satyrs and Maenads,accession number,201945,agrees,
+aa_4206,Cleveland 70.16,matched,https://clevelandart.org/art/1970.16,"Black-Figure Neck-Amphora (Storage Vessel): Herakles and Nemean Lion (A); Dionysos, Satyrs, and Maenads (B)",accession number,1494,agrees,
+aa_4207,Cleveland 65.78,matched,https://clevelandart.org/art/1965.78,Siana Cup (Black-Figure Kylix [Drinking Cup]): Horseman and Warriors,accession number,758,agrees,
+aa_4208,Cleveland 29.978,matched,https://clevelandart.org/art/1929.978,Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull,accession number,303205,agrees,
+aa_4209,Cleveland 29.135,matched,https://clevelandart.org/art/1929.135,"Black-Figure White-Ground Lekythos (Oil Vessel): Horseman, Horse between Warriors, Dog",accession number,759,agrees,
+aa_4210,Cleveland 27.6,matched,https://clevelandart.org/art/1927.6,"Geometric Neck-Handled Amphora (Storage Vessel): Prothesis (Laying out of Corpse), Mourners, Chariots",accession number,,not in both,
+aa_4211,Cleveland 26.549,matched,https://clevelandart.org/art/1926.549,Red-Figure Column Krater (Mixing Vessel): Komos (Revel),accession number,206434,agrees,
+aa_4212,Cleveland 26.242,matched,https://clevelandart.org/art/1926.242,Fragmentary Red-Figure Kylix (Drinking Cup): Warrior Sacrificing Ram,accession number,,not in both,
+aa_4213,Cleveland 26.241,matched,https://clevelandart.org/art/1926.241,Black-Figure Neck-Amphora (Storage Vessel): Departing Warriors (A); Dionysos and Satyrs (B),accession number,5776,agrees,
+aa_4214,Cleveland 24.536,matched,https://clevelandart.org/art/1924.536,Fragment from Black-Figure Amphora (Storage Vessel): Musicians,accession number,3627,agrees,
+aa_4215,Cleveland 24.259,matched,https://clevelandart.org/art/1924.259,Geometric Pitcher: Swans,accession number,,not in both,
+aa_4216,Cleveland 24.197,matched,https://clevelandart.org/art/1924.197,Red-Figure Column Krater (Mixing Vessel): Komos (Revel),accession number,206446,agrees,
+aa_4217,Cleveland 23.644,matched,https://clevelandart.org/art/1923.644,Black-Figure Neck-Amphora of Panathenaic Shape (Storage Vessel),accession number,1497,agrees,
+aa_4218,Cleveland 16.1062,matched,https://clevelandart.org/art/1916.1062,Black-Figure Oinochoe (Wine Jug): Boxers,accession number,351293,agrees,
+aa_4219,Cleveland 15.533F,matched,https://clevelandart.org/art/1915.533.f,Fragment from Black-Figure Neck-Amphora of Panathenaic Shape (Storage Vessel): Apollo with Lyre,accession number and part letter,,not in both,
+aa_4220,Cleveland 15.533D-E,matched,https://clevelandart.org/art/1915.533.d,Fragment from Red-Figure Oinochoe (Wine Jug) or Hydria (Water Jar): Woman Holding Box,former number 15.533d & e,216536,agrees,
+aa_4221,Cleveland 15.533C,matched,https://clevelandart.org/art/1915.533.c,Fragment from Black-Figure Neck-Amphora (Storage Vessel): Satyr and Horse,accession number and part letter,762,agrees,
+aa_4222,Cleveland 15.533B,matched,https://clevelandart.org/art/1915.533.b,Fragment from Red-Figure Cup: Woman,accession number and part letter,,not in both,
+aa_4223,Cleveland 15.533A,matched,https://clevelandart.org/art/1915.533.a,Fragment from Black-Figure Neck-Amphora of Panathenaic Shape (Storage Vessel): Apollo and Zeus,accession number and part letter,,not in both,
+aa_4224,Cleveland 15.532,matched,https://clevelandart.org/art/1915.532,Protocorinthian (Early Black-Figure) Aryballos (Oil Flask): Animals,accession number,,not in both,
+aa_4877,Cleveland 78.59,matched,https://clevelandart.org/art/1978.59,Red-Figure Lekythos (Oil Vessel): Athena Slaying Giant (body); Satyr between Maenads (shoulder),accession number,5168,agrees,
+aa_4878,Cleveland 76.89,matched,https://clevelandart.org/art/1976.89,"Red-Figure Eye Cup: Warriors (A), Musician and Youths (B)",accession number,200027,agrees,
+aa_4879,Cleveland 75.1,matched,https://clevelandart.org/art/1975.1,Black-Figure Hydria (Water Vessel): Frontal Quadriga (Body); Theseus and Minotaur (Shoulder),accession number,5188,agrees,
+aa_4880,Cleveland 71.46,matched,https://clevelandart.org/art/1971.46,Black-Figure Dinos (Mixing Vessel): Warships (Int.); Heroic Scenes (Top),accession number,5166,agrees,
+aa_4881,Cleveland 66.114,matched,https://clevelandart.org/art/1966.114,White-Ground Lekythos (Oil Vessel): Atalanta and Erotes,accession number,275976,agrees,
+aa_4882,Cleveland 508.15,matched,https://clevelandart.org/art/1915.718,"Red-Figure Kylix (Drinking Cup): Dionysos and Satyr (I); Satyrs and Maenads (A, B)",former number 508.1915,205157,agrees,
+aa_4883,Cleveland 30.104,matched,https://clevelandart.org/art/1930.104,Red-Figure Column Krater (Mixing Vessel): Apollo and Goddesses with Chariot (A); Komos (Revel) (B),accession number,205789,agrees,
+aa_4884,Cleveland 28.859,matched,https://clevelandart.org/art/1928.859,White-Ground Lekythos (Oil Vessel): Youths at Tomb,accession number,217811,agrees,
+aa_4885,Cleveland 28.660,matched,https://clevelandart.org/art/1928.660,Red-Figure Lekythos (Oil Vessel): Warrior Cutting Hair,accession number,207549,agrees,
+aa_4886,Cleveland 27.433,matched,https://clevelandart.org/art/1927.433,Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B),accession number,302236,agrees,
+aa_5748,Cleveland 27.145,matched,https://clevelandart.org/art/1927.145,"Black-Figure Loutrophoros-Amphora (Ritual Water Vessel): Prothesis (Laying out of Corpse), Mourners",accession number,761,agrees,
+aa_5749,Cleveland 26.553,matched,https://clevelandart.org/art/1926.553,Red-Figure Squat Lekythos (Oil Vessel): Eros and Woman,accession number,757,agrees,
+aa_5753,Cleveland 84.52,in-another-department,,,,,,"1984.52, Bovine Finial (Greece or Turkey, Thracian), is in Egyptian and Ancient Near Eastern Art; the Perseus record has only a name and images, so the pictures have to be compared"
+aa_5755,Cleveland 74.37,matched,https://clevelandart.org/art/1974.37,Recumbent Animal on Grater or Scraper,accession number,,not in both,"Perseus type ""Vase"", but its image caption is an animal figurine, as at Cleveland"
+aa_5757,Cleveland 17.145,not-found,,,,,,"no record 1917.145 in the API; the Perseus record has only a name. Perhaps a slip for 27.145, which has its own record (aa_5748)"
+aa_5822,Cleveland 77.92,returned-to-italy,,,,10159,,Not in the API. Returned under the agreement of November 2008: https://traffickingculture.org/encyclopedia/case-studies/cleveland-museum-of-art-returns-to-italy-2008/
+aa_5854,Cleveland 24.355,matched,https://clevelandart.org/art/1924.355,Black-Figure Olpe (Wine Jug): Rooster,accession number,,not in both,

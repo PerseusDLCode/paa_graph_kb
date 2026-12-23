@@ -1,0 +1,111 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
+    rdfs:label "Fragment from Red-Figure Oinochoe (Wine Jug) or Hydria (Water Jar): Woman Holding Box"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/84c0e7fcb3d6d353428eebbf3c44a2ef3143b920cd555fddee49a15de1561874> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1924.197> a crm:E22_Human-Made_Object ;
+    rdfs:label "Red-Figure Column Krater (Mixing Vessel): Komos (Revel)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/ff44c531be8ef5fb92b06433f8a23641e63e400bc525880f9e0b0c432b0dc151> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1924.259> a crm:E22_Human-Made_Object ;
+    rdfs:label "Geometric Pitcher: Swans"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/a88ca86a65a6456ad60146b695a21f66b5bb1c16676362835cabeced875b03cd> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1924.533> a crm:E22_Human-Made_Object ;
+    rdfs:label "Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/fdb71369b2ed9d4fb20edaf64610264c8d255f49321cdd64dc1ec4786be3b11e> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1924.872> a crm:E22_Human-Made_Object ;
+    rdfs:label "Black-Figure Neck-Amphora (Storage Vessel): Animal Friezes"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/754fa605c4c69a285eafbead2c926015c77442700182b2e37f23a7031a29c8c9> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300020471> .
+
+<https://clevelandart.org/art/1926.549> a crm:E22_Human-Made_Object ;
+    rdfs:label "Red-Figure Column Krater (Mixing Vessel): Komos (Revel)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/ff44c531be8ef5fb92b06433f8a23641e63e400bc525880f9e0b0c432b0dc151> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1927.433> a crm:E22_Human-Made_Object ;
+    rdfs:label "Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/49c380cc4c162c65d797aff660a310371081eccf46988de248597c5cae94ec28> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1927.6> a crm:E22_Human-Made_Object ;
+    rdfs:label "Geometric Neck-Handled Amphora (Storage Vessel): Prothesis (Laying out of Corpse), Mourners, Chariots"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/3648c6836c6ff92c222722927ea0341e293ddcdaf8b978905df3403f72e7f947> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1928.660> a crm:E22_Human-Made_Object ;
+    rdfs:label "Red-Figure Lekythos (Oil Vessel): Warrior Cutting Hair"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/6ad2b14b7213320964d66b81d523b89ef031a43bd913d34e1f240cb81e923757> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1928.859> a crm:E22_Human-Made_Object ;
+    rdfs:label "White-Ground Lekythos (Oil Vessel): Youths at Tomb"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/2ff20a7b5179fa0bef117d5ef335e4b0e35d99ec2082c596f422a8540e3d089b> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1929.134> a crm:E22_Human-Made_Object ;
+    rdfs:label "Black-Figure Lekythos (Oil Vessel): Seated Men, Warriors and Horse"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/27846b19ad54b2dfe49396b59a3ef82ac756bbafd23c09ad92f29d56da17a7ce> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
+    rdfs:label "Black-Figure White-Ground Lekythos (Oil Vessel): Horseman, Horse between Warriors, Dog"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/bbad316bb829e938539014d49ee40846fcd010305ad01fbd5152c27b2ce56f3f> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<http://vocab.getty.edu/aat/300020471> rdfs:label "Etruscan (Etrusco-Corinthian)"@en .
+
+<https://aa.perseus.org/id/name/27846b19ad54b2dfe49396b59a3ef82ac756bbafd23c09ad92f29d56da17a7ce> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Black-Figure Lekythos (Oil Vessel): Seated Men, Warriors and Horse"@en .
+
+<https://aa.perseus.org/id/name/2ff20a7b5179fa0bef117d5ef335e4b0e35d99ec2082c596f422a8540e3d089b> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "White-Ground Lekythos (Oil Vessel): Youths at Tomb"@en .
+
+<https://aa.perseus.org/id/name/3648c6836c6ff92c222722927ea0341e293ddcdaf8b978905df3403f72e7f947> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Geometric Neck-Handled Amphora (Storage Vessel): Prothesis (Laying out of Corpse), Mourners, Chariots"@en .
+
+<https://aa.perseus.org/id/name/49c380cc4c162c65d797aff660a310371081eccf46988de248597c5cae94ec28> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B)"@en .
+
+<https://aa.perseus.org/id/name/6ad2b14b7213320964d66b81d523b89ef031a43bd913d34e1f240cb81e923757> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Red-Figure Lekythos (Oil Vessel): Warrior Cutting Hair"@en .
+
+<https://aa.perseus.org/id/name/754fa605c4c69a285eafbead2c926015c77442700182b2e37f23a7031a29c8c9> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Black-Figure Neck-Amphora (Storage Vessel): Animal Friezes"@en .
+
+<https://aa.perseus.org/id/name/84c0e7fcb3d6d353428eebbf3c44a2ef3143b920cd555fddee49a15de1561874> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Fragment from Red-Figure Oinochoe (Wine Jug) or Hydria (Water Jar): Woman Holding Box"@en .
+
+<https://aa.perseus.org/id/name/a88ca86a65a6456ad60146b695a21f66b5bb1c16676362835cabeced875b03cd> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Geometric Pitcher: Swans"@en .
+
+<https://aa.perseus.org/id/name/bbad316bb829e938539014d49ee40846fcd010305ad01fbd5152c27b2ce56f3f> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Black-Figure White-Ground Lekythos (Oil Vessel): Horseman, Horse between Warriors, Dog"@en .
+
+<https://aa.perseus.org/id/name/fdb71369b2ed9d4fb20edaf64610264c8d255f49321cdd64dc1ec4786be3b11e> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads"@en .
+
+<https://aa.perseus.org/id/name/ff44c531be8ef5fb92b06433f8a23641e63e400bc525880f9e0b0c432b0dc151> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Red-Figure Column Krater (Mixing Vessel): Komos (Revel)"@en .
+
+<http://vocab.getty.edu/aat/300386130> rdfs:label "Greek, Attic"@en .
+

@@ -20,7 +20,7 @@ from paa_graph_kb.vocabularies.aat_tables import as_graph
 ROOT = Path(__file__).parent.parent
 FIXTURES = Path(__file__).parent / "fixtures/templates"
 TEMPLATES = sorted((ROOT / "src/paa_graph_kb/resources/templates").glob("*.rq"))
-SOURCES = ["ham", "met", "perseus"]
+SOURCES = ["ham", "met", "perseus", "cleveland"]
 
 
 @pytest.fixture(scope="module", params=SOURCES)

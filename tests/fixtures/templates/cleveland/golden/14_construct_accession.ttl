@@ -1,0 +1,93 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/ab2e99d3576cd6aa6dfc1d1b8e38ab7ccf72a09e589a465a89e6a224d0a39034> .
+
+<https://clevelandart.org/art/1924.197> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/de8bac753a0bafb13d747c99805a6969eaf45c8f3453888a1aab642a1aebf73d> .
+
+<https://clevelandart.org/art/1924.259> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/7b59dcd502be08605fdc057ce0f995443650df4dcd78a693c9f38ba71da82dec> .
+
+<https://clevelandart.org/art/1924.533> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/d30c30a773a97140d610ecd21e91da023e1742ae863bc05ef77280ab8a3f4f7c> .
+
+<https://clevelandart.org/art/1924.872> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/9ca54c6cc636ba371c82ab6c071b7507780f00b4d95ba26e999f6a07ae3188cc> .
+
+<https://clevelandart.org/art/1926.549> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/1fd8efff39492faed9c09eef68b18e3a75ffbdf5fde0fce40ed1a63c1d9fe414> .
+
+<https://clevelandart.org/art/1927.433> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/af9009ade1799aa9c6da225965f056ca119b341d84097c221eeca945c3366113> .
+
+<https://clevelandart.org/art/1927.6> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/1efa6d1066154e24c0b175d3f95ab4d2c83ec055392b43c93bb78c06de0399b5> .
+
+<https://clevelandart.org/art/1928.660> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/56b375dc41069d408d6f33fba2a43fd1b6d8fc3be62beaa23c8bb3ee402a2bbe> .
+
+<https://clevelandart.org/art/1928.859> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/d6e3bf0f4df9ff20e27a8ef94fa966e5a7cc37afb8e0e1d90ec9fd1bff8969d8> .
+
+<https://clevelandart.org/art/1929.134> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/42b77949da325eccf4f6877584dd4926b7688f4479e78a2aa7ced4a69422203c> .
+
+<https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
+    crm:P24i_changed_ownership_through <https://aa.perseus.org/id/event/db87531be0beb31d5fdb5d28bdd1608aba7c958ec633d661cf95e66a9093f537> .
+
+<https://aa.perseus.org/id/event/1efa6d1066154e24c0b175d3f95ab4d2c83ec055392b43c93bb78c06de0399b5> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/89ad86747a65eca067da73012f7bb240e5d709890de062b645fb06831ad659ae> .
+
+<https://aa.perseus.org/id/event/1fd8efff39492faed9c09eef68b18e3a75ffbdf5fde0fce40ed1a63c1d9fe414> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/384c54bd5fbeb81368751400344c9f96d3445f09e94fa7b7052e1c596ec6c9a0> .
+
+<https://aa.perseus.org/id/event/42b77949da325eccf4f6877584dd4926b7688f4479e78a2aa7ced4a69422203c> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/5b52c8c9ee6aa90a4e575bcdaf9d4879964308d3ad9a27667c59d60a61437e8c> .
+
+<https://aa.perseus.org/id/event/56b375dc41069d408d6f33fba2a43fd1b6d8fc3be62beaa23c8bb3ee402a2bbe> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/8644a9d046de1d138efc0a2213c298fbb7ceb6d6bb53ac9b36d83195ddfe562a> .
+
+<https://aa.perseus.org/id/event/7b59dcd502be08605fdc057ce0f995443650df4dcd78a693c9f38ba71da82dec> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/f41ab610b6d92938c7ddeaa56fbdf92ce050384320985dabdfe1c3ce280ebb0c> .
+
+<https://aa.perseus.org/id/event/9ca54c6cc636ba371c82ab6c071b7507780f00b4d95ba26e999f6a07ae3188cc> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/f41ab610b6d92938c7ddeaa56fbdf92ce050384320985dabdfe1c3ce280ebb0c> .
+
+<https://aa.perseus.org/id/event/ab2e99d3576cd6aa6dfc1d1b8e38ab7ccf72a09e589a465a89e6a224d0a39034> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/94a98dc95686853a1f5b14f034fccc0ec09e3bcf4d36882e8434006d8ce8cbb2> .
+
+<https://aa.perseus.org/id/event/af9009ade1799aa9c6da225965f056ca119b341d84097c221eeca945c3366113> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/89ad86747a65eca067da73012f7bb240e5d709890de062b645fb06831ad659ae> .
+
+<https://aa.perseus.org/id/event/d30c30a773a97140d610ecd21e91da023e1742ae863bc05ef77280ab8a3f4f7c> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/f41ab610b6d92938c7ddeaa56fbdf92ce050384320985dabdfe1c3ce280ebb0c> .
+
+<https://aa.perseus.org/id/event/d6e3bf0f4df9ff20e27a8ef94fa966e5a7cc37afb8e0e1d90ec9fd1bff8969d8> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/8644a9d046de1d138efc0a2213c298fbb7ceb6d6bb53ac9b36d83195ddfe562a> .
+
+<https://aa.perseus.org/id/event/db87531be0beb31d5fdb5d28bdd1608aba7c958ec633d661cf95e66a9093f537> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/5b52c8c9ee6aa90a4e575bcdaf9d4879964308d3ad9a27667c59d60a61437e8c> .
+
+<https://aa.perseus.org/id/event/de8bac753a0bafb13d747c99805a6969eaf45c8f3453888a1aab642a1aebf73d> a crm:E8_Acquisition ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/f41ab610b6d92938c7ddeaa56fbdf92ce050384320985dabdfe1c3ce280ebb0c> .
+
+<https://aa.perseus.org/id/timespan/384c54bd5fbeb81368751400344c9f96d3445f09e94fa7b7052e1c596ec6c9a0> a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1926"^^xsd:gYear .
+
+<https://aa.perseus.org/id/timespan/94a98dc95686853a1f5b14f034fccc0ec09e3bcf4d36882e8434006d8ce8cbb2> a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1916"^^xsd:gYear .
+
+<https://aa.perseus.org/id/timespan/5b52c8c9ee6aa90a4e575bcdaf9d4879964308d3ad9a27667c59d60a61437e8c> a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1929"^^xsd:gYear .
+
+<https://aa.perseus.org/id/timespan/8644a9d046de1d138efc0a2213c298fbb7ceb6d6bb53ac9b36d83195ddfe562a> a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1928"^^xsd:gYear .
+
+<https://aa.perseus.org/id/timespan/89ad86747a65eca067da73012f7bb240e5d709890de062b645fb06831ad659ae> a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1927"^^xsd:gYear .
+
+<https://aa.perseus.org/id/timespan/f41ab610b6d92938c7ddeaa56fbdf92ce050384320985dabdfe1c3ce280ebb0c> a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1924"^^xsd:gYear .
+

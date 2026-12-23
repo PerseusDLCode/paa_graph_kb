@@ -4,11 +4,11 @@ PREFIX la:   <https://linked.art/ns/terms/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # ============================================================================
-# Template 28: Met images
+# Template 28: Met and Cleveland images
 # ============================================================================
 #
-# One la:DigitalObject per Met image (the primary image and every additional
-# image). Template 15 cannot serve Met: it requires stg:imageid, and Met image
+# One la:DigitalObject per image (the primary image and every additional
+# image). Template 15 cannot serve them: it requires stg:imageid, and their image
 # nodes carry only stg:baseImageURL, stg:displayOrder and, when the record has
 # one, stg:copyright (the object's rights statement).
 #
@@ -19,7 +19,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 # Not mapped: stg:displayOrder (Linked Art has no ordering on
 # la:digitally_shown_by; the order is only in the staging graph), and the pixel
 # size, format and IIIF service that template 15 builds for HAM -- the Met API
-# provides none of them.
+# provides none of them, and Cleveland no IIIF service.
 # ============================================================================
 
 CONSTRUCT {
@@ -37,13 +37,15 @@ CONSTRUCT {
 }
 WHERE {
   ?s a stg:Object ;
-     stg:source "met" ;
+     stg:source ?src ;
      stg:objectid ?oid ;
      stg:hasImage ?imageNode .
   ?imageNode stg:baseImageURL ?accessURL .
+  FILTER(?src IN ("met", "cleveland"))
 
-  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT("met", ":", STR(?oid))))) AS ?obj )
-  BIND( IRI(CONCAT("https://aa.perseus.org/id/digital/", SHA256(CONCAT("met:img:", STR(?accessURL))))) AS ?digitalObj )
+  OPTIONAL { ?s stg:objectIRI ?museumIRI }  # the museum's own address, if staged
+  BIND( COALESCE(?museumIRI, IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid)))))) AS ?obj )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/digital/", SHA256(CONCAT(?src, ":img:", STR(?accessURL))))) AS ?digitalObj )
   BIND( REPLACE(STR(?accessURL), "^.*/", "") AS ?imageLabel )  # file name
 
   OPTIONAL {

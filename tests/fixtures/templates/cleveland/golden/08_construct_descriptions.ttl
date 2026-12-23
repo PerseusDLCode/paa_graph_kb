@@ -1,0 +1,99 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4af6a6df0741d0d083eca01eded6faac2faf1cd32edd53e020ec4771fc72fcc4> .
+
+<https://clevelandart.org/art/1924.197> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/cf8fd3be49d6765e76f07d55732e532628c7ae3b064fa4551d6b8f8bf3305a09> .
+
+<https://clevelandart.org/art/1924.259> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/8e89344e6f66ec734f5c0f1dfbf34e09fe6f1bff6e37fe3729de36a6ea6eb7fb> .
+
+<https://clevelandart.org/art/1924.533> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/9a984b14632d8c293a77b779f657244bf880c8f22b960fb408270004cc5dcf0c> .
+
+<https://clevelandart.org/art/1924.872> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/fd5b5bf9839b45d07aa9bd03a0bc9331617400a8266bb9398cdc56cbd61f3b8e> .
+
+<https://clevelandart.org/art/1926.549> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/7165953ecd02abeaf1378deb600508a0496901e9a37f3b8c8929beb85e361cd4> .
+
+<https://clevelandart.org/art/1927.433> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/cddff92f2f7544a0a76ac36a1b06e76e73b21adb1a24fa7beb6de09162ae2238> .
+
+<https://clevelandart.org/art/1927.6> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/44c5028a9e49d6b1c9147bcc25650ac2e0899ca550a755ce032e090b37b18342> .
+
+<https://clevelandart.org/art/1928.660> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/aa0b4594683d1615ab463de1b1b7fd80c9fa1119968235a4ddd591c4343de447> .
+
+<https://clevelandart.org/art/1928.859> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/8e321e8bb9e803250141175b55350fc8ac6f22976575a1783b43c76d612011fe> .
+
+<https://clevelandart.org/art/1929.134> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/392fd3acaa2e436394d8ef897a8ea63f372897e5c5dea313c41090c70936ff6c> .
+
+<https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/fcc6e87e72dfc73edd01d7fa4e47c7dc8ee36aba27bbcc130251c1e41ebc4370> .
+
+<https://aa.perseus.org/id/text/392fd3acaa2e436394d8ef897a8ea63f372897e5c5dea313c41090c70936ff6c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Four men decorate the body of this sturdy oil vessel, perhaps in a scene of homecoming. Unlike on later, white-ground lekythoi, the painter has used white only as an accent—now faded—on the shield and the clothing and broad-brimmed hats of some of the men. The letters scattered across the background do not spell any recognizable Greek words, perhaps suggesting an illiterate painter and/or clientele." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/44c5028a9e49d6b1c9147bcc25650ac2e0899ca550a755ce032e090b37b18342> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "This neck-amphora bears multiple forms of decoration related to funerary ritual. On the neck panels, mourners beat their heads or tear out their hair. Some surround a bier, a platform where the body of the deceased lies beneath a checkered cloth. Further down, a procession of two-horse chariots moves around the vase, whether headed to the cemetery or the battlefield. The snakes applied to the handles, neck, and rim may all allude to the underworld."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/4af6a6df0741d0d083eca01eded6faac2faf1cd32edd53e020ec4771fc72fcc4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "The relatively large eyes and head of this seated woman are characteristic of figures painted by the Shuvalov Painter, a painter known to have painted numerous small vases during the mid- to late fifth century BC. Along with many mythological subjects, the Shuvalov Painter often showed women in domestic settings, as here; the box or chest she holds could be a bridal gift."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/7165953ecd02abeaf1378deb600508a0496901e9a37f3b8c8929beb85e361cd4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Used for mixing wine and water at a symposium (drinking party), this vase bears images of komasts, or revelers, potentially mirroring the actions of its users. The three bearded men on side A stand out for their earrings, long drapery, and Eastern-style headdresses, and for the parasol held by one. Similar features have been noticed on numerous other red-figure vases, now called “Anakreontic” by scholars. This name refers to Anakreon, a 6th-century BC lyric poet from East Greece sometimes credited with inventing the barbitos, the long-stringed lyre played by the central figure on side A. The youths on side B, one draped, two nude and dancing, are less unusual." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/8e321e8bb9e803250141175b55350fc8ac6f22976575a1783b43c76d612011fe> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "This white-ground lekythos, a large funerary oil vessel, shows three youths at a tomb. The one seated in the center likely represents the deceased, while those standing on either side are mourners. Although much of the pigment is now lost, the strong use of line and three-quarter views have been cited by some scholars as possibly reflecting the lost works of the famous wall-painter Parrhasios."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/8e89344e6f66ec734f5c0f1dfbf34e09fe6f1bff6e37fe3729de36a6ea6eb7fb> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "A common shape in the Late Geometric period, the pitcher often attains large dimensions, offering the painter multiple zones for decoration. Here, standing leaves encircle the shoulder, while the neck and body bear wide bands with alternating squares of swans and swastikas. Also known as a hooked cross, the swastika appears frequently as a decorative motif in Greek Geometric pottery, without any clear meaning. The swans, though somewhat abstracted to modern eyes, likely represent one of many waterfowl species native to Greece."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/9a984b14632d8c293a77b779f657244bf880c8f22b960fb408270004cc5dcf0c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Two satyr-maenad pairs rush across this vase, similar but not identical to one another. The leading satyr is balding and infibulated, the trailing one more hirsute; the leading maenad carries a thyrsos, the trailing one two torches. On the reverse, a stock scene appears, with three youths standing, as if in conversation."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/aa0b4594683d1615ab463de1b1b7fd80c9fa1119968235a4ddd591c4343de447> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Whether cutting his hair or combing it, this solitary warrior seems to be contemplating his fate. If mythological, he may be Parthenopaios or another of the ill-fated Seven Against Thebes, a band of warriors tasked with overthrowing that central Greek city. The Seven left mementos for their loved ones before departing, and he may be cutting a lock of hair for this reason. The same motive might apply to historical soldiers as well, and he may represent one of the many Greeks who battled the Persians around the time this vase was made. Unfortunately, the inscriptions painted on either side of the figure seem to be nonsense—actual Greek letters that do not spell out recognizable names or words." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/cddff92f2f7544a0a76ac36a1b06e76e73b21adb1a24fa7beb6de09162ae2238> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Formerly owned by John Bateman, Esq., this amphora provided a name for the Bateman Group, five amphorae likely decorated by a single painter. On either side, a reserved panel holds a carefully composed scene: four striding soldiers above a fallen warrior; and four dancing satyrs around the wine god Dionysos. Similar scenes appear on other Bateman Group vases, as well as in the much larger body of work attributed to the more well-known Lysippides Painter."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/cf8fd3be49d6765e76f07d55732e532628c7ae3b064fa4551d6b8f8bf3305a09> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Used for mixing wine and water at a symposium (or drinking party), this column-krater speaks to the perils and pleasures of drinking. On one side, a bearded man holding a staff and a drinking cup leans forward, a red stream of vomit falling from his mouth. Before him is a nude young boy, holding a tortoiseshell lyre and a basket or pail. On the other side, a young man dances, holding a deep cup and wearing just one boot. On the neck above him, scratched in large letters, is the name SIMONOS, probably indicating that the vase once belonged to someone named Simon."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/fcc6e87e72dfc73edd01d7fa4e47c7dc8ee36aba27bbcc130251c1e41ebc4370> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Two armed warriors, each wearing a crested helmet and holding a spear and shield, flank a mounted horseman, who leads another horse. The warrior at right reaches up with one hand to the head of the second horse, raising the question of how he still holds his spear. Below, a dog twists to scratch itself and look back, its right hind foot apparently resting on one of the warrior’s." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/fd5b5bf9839b45d07aa9bd03a0bc9331617400a8266bb9398cdc56cbd61f3b8e> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Although seemingly simple in design, this amphora populated with animals (some mythological) and vegetal ornaments speaks to complex cultural intermingling in the ancient world. Known as “Etrusco-Corinthian,” the vase was made in Vulci, an Etruscan site with local workshops influenced by the Greek pottery imported there. These imports, especially from the ancient city of Corinth, helped to bring certain motifs and creatures borrowed from the Near East—such as the griffins here—to the Italian peninsula. Among several lively Etruscan elements on this vase are flowering rosettes, including one about to be eaten by a stag foraging in the upper band." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+

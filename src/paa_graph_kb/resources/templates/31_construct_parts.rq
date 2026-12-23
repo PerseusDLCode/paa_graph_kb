@@ -1,0 +1,12 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+
+# Template 31: a part and its whole, where the museum catalogues both
+# (Cleveland 1915.533.a is part of 1915.533).
+
+CONSTRUCT {
+  ?obj crm:P46i_forms_part_of ?whole .
+}
+WHERE {
+  ?s a stg:Object ; stg:objectIRI ?obj ; stg:partOf ?whole .
+}

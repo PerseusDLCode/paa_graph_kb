@@ -83,6 +83,23 @@ source = "Met"
 description = "Metropolitan Museum Greek and Roman Art records as Linked Art"
 shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
 
+[graphs.cleveland-staging]
+iri = "http://aa.perseus.org/graph/staging/Cleveland"
+file = "data/staging/cleveland_staging.ttl"
+build = "cleveland-staging"
+layer = "staging"
+source = "Cleveland"
+description = "Cleveland Museum of Art Greek and Roman Art records, staged from the API cache"
+
+[graphs.cleveland-linkedart]
+iri = "http://aa.perseus.org/graph/linkedart/Cleveland"
+file = "data/linkedart/cleveland_linkedart.ttl"
+build = "data/linkedart/cleveland_linkedart.ttl"
+layer = "linkedart"
+source = "Cleveland"
+description = "Cleveland Museum of Art Greek and Roman Art records as Linked Art"
+shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
+
 [graphs.getty]
 iri = "urn:graph:getty"
 file = "data/staging/getty_bundle.json"

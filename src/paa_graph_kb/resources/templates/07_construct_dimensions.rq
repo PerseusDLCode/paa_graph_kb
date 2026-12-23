@@ -52,8 +52,9 @@ WHERE {
   FILTER(STRLEN(STR(?dims)) > 0)
 
   # Generate deterministic IRIs
-  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/",
-                   SHA256(CONCAT(STR(?src), ":", STR(?oid))))) AS ?obj )
+  OPTIONAL { ?s stg:objectIRI ?museumIRI }  # the museum's own address, if staged
+  BIND( COALESCE(?museumIRI, IRI(CONCAT("https://aa.perseus.org/id/thing/",
+                   SHA256(CONCAT(STR(?src), ":", STR(?oid)))))) AS ?obj )
   BIND( IRI(CONCAT("https://aa.perseus.org/id/dimension/",
                    SHA256(CONCAT(STR(?src), ":", STR(?oid), "|dims")))) AS ?dimNode )
 

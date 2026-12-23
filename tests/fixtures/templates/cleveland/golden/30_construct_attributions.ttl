@@ -1,0 +1,211 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/event/2350b30e7c10762b411d3c84dd7097b488e37727afb84254214864f62f3fa839> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1928.859> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/group/c4fe3fc8234a7a8c621e0e6dc836309533bc607c88923e73d30f14760515f8a6> .
+
+<https://aa.perseus.org/id/event/53a134279d1947f6f0504b25c96fe2024c0d5a233e02cffdc59a93f26c15875c> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1927.6> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/group/0a6add471ae529dd914e5f291be4d1f447866828b57f05e441bcd34857bb4176> .
+
+<https://aa.perseus.org/id/event/577cba6dbbfe9d5b70866dda6c06ad023ce3e3ccef251cf1357f578c668999f9> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.259> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/5fb1c6414835f81c16e7a9aa2a13f29aded6274e67012b6d9266db4d6a1b385e> .
+
+<https://aa.perseus.org/id/event/717fc1f6a19b94c683d7c92524148ae688c540f89e4713ace017179999f080f6> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.533> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/7585da79ca5db89327b2a9c023169f0a1e4a6f1cee786342dd0cd2b787632cb0> .
+
+<https://aa.perseus.org/id/event/7475691a6e723d36309ee95220d1027aa6af5d28d286aebb07358646e66c3a67> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1926.549> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/9393c553f49aca78ec534e2a814082c986091e93c1dbda028ba6ba1777b4addf> .
+
+<https://aa.perseus.org/id/event/7617541ea97550867782ee1b87efc3018bb1020db9491cf7a362a43ec25f136c> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1928.660> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/d7081041e3898aa2b3eb9d2202ba2818026ec1f6be37fd5bc5046a0c506afba6> .
+
+<https://aa.perseus.org/id/event/7b92735a3b70c411ba0decdcb8323a6ab89ed0fb05ed1b97a86ee18959c94521> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1929.134> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/group/f238a8cab6ebf980ab666b62a3df02d9fa49757c20c2005930c5ebb26f08eeb4> .
+
+<https://aa.perseus.org/id/event/8ab0086e0be957f3d198e89098041145d2eed44e5a03bf20eae29fb85e52615c> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1915.533.d> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/e2fa87a0929f85542b9c64a259df147edef9cb32dbd385226e366219dec69fe2> .
+
+<https://aa.perseus.org/id/event/a6369525d68434e4b8df8d8768a0d775589eedeff0fb43b9aac1fb84557daa38> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.197> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/9393c553f49aca78ec534e2a814082c986091e93c1dbda028ba6ba1777b4addf> .
+
+<https://aa.perseus.org/id/event/ab792d56985503f95d652df4abac8fd3fe9283a6aab7864d1bd8d3125302b0ee> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1927.433> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/group/07114adb1f22c2b074f93fd69d69f3726d36257a775b30545b9f838aa96d831a> .
+
+<https://aa.perseus.org/id/event/f248f493eeb293a155df18abc2bb8f0884ddda8640484e8c2928f55956fb1158> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1924.872> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/171384a2ae7efff87343b77f95f9f1b414d9d0aa1e6f068c511abc75f45a6276> .
+
+<https://aa.perseus.org/id/event/fb18eea5ab43375233983456d0a78ce65c215a89cca54bfaa0ddbd6a204480ee> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1929.135> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/14218d1d83cfd0afc83f4a0ab87dd5ddf6b995767ee90550b9f00139292117a1> .
+
+<https://aa.perseus.org/id/group/07114adb1f22c2b074f93fd69d69f3726d36257a775b30545b9f838aa96d831a> a crm:E74_Group ;
+    rdfs:label "The Bateman Group" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/b48a062bba85d9b7df6e9dc74d80a9b92421be3b4f217e2b7425a1232b469ce4> .
+
+<https://aa.perseus.org/id/group/0a6add471ae529dd914e5f291be4d1f447866828b57f05e441bcd34857bb4176> a crm:E74_Group ;
+    rdfs:label "Workshop of Athens 894" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/057947f513ccc894e15353c7e4822607e4d2e8abd39583f8db422ba4d999c1c8> .
+
+<https://aa.perseus.org/id/group/c4fe3fc8234a7a8c621e0e6dc836309533bc607c88923e73d30f14760515f8a6> a crm:E74_Group ;
+    rdfs:label "Group R" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/18b78f2ae10d550572d46384d96139569d9a9e548e8947446cf6617b5c22054b> .
+
+<https://aa.perseus.org/id/group/f238a8cab6ebf980ab666b62a3df02d9fa49757c20c2005930c5ebb26f08eeb4> a crm:E74_Group ;
+    rdfs:label "Leagros Group" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/3e7c3bdc4d33435ccd341aa89d7ed6ffa618eb960ac5a1ece043de5ce46f8e51> .
+
+<https://aa.perseus.org/id/name/057947f513ccc894e15353c7e4822607e4d2e8abd39583f8db422ba4d999c1c8> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Workshop of Athens 894" .
+
+<https://aa.perseus.org/id/name/07952d0bc4987b33bbb44b5f9e391d2e55991dbee045478664c83ae097b6f572> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Shuvalov Painter" .
+
+<https://aa.perseus.org/id/name/18b78f2ae10d550572d46384d96139569d9a9e548e8947446cf6617b5c22054b> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Group R" .
+
+<https://aa.perseus.org/id/name/31ccf16b3b2966f54bac15c1a176a3a1f00df3f822729cde49e2613683f95cc1> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Naples Painter" .
+
+<https://aa.perseus.org/id/name/3e7c3bdc4d33435ccd341aa89d7ed6ffa618eb960ac5a1ece043de5ce46f8e51> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Leagros Group" .
+
+<https://aa.perseus.org/id/name/4883744d96c105c6cd0889ab8e45528e3cf9b7ea4aec94e8700f8211e44218ca> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Oionokles Painter" .
+
+<https://aa.perseus.org/id/name/5c27e6456a93abc0279fc2f88e4e21ea0dccc65978fe2eb1e0222428c49aa991> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "St. Louis Painter" .
+
+<https://aa.perseus.org/id/name/5ef8a6651808903bd6d7fc0a2391834f2ae7efe2c88676b4e7136c0545c51912> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Edinburgh Painter" .
+
+<https://aa.perseus.org/id/name/abf36d4d32893aa6a5a7840d94773f96e69df05555e35531a75f6060472e9b32> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Pig Painter" .
+
+<https://aa.perseus.org/id/name/b48a062bba85d9b7df6e9dc74d80a9b92421be3b4f217e2b7425a1232b469ce4> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "The Bateman Group" .
+
+<https://aa.perseus.org/id/name/db00962cba8624d2d005017f1100485f9fe807d31b6febb2c55a58f0c0a17c49> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Swan Painter" .
+
+<https://aa.perseus.org/id/person/14218d1d83cfd0afc83f4a0ab87dd5ddf6b995767ee90550b9f00139292117a1> a crm:E21_Person ;
+    rdfs:label "Edinburgh Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/5ef8a6651808903bd6d7fc0a2391834f2ae7efe2c88676b4e7136c0545c51912> .
+
+<https://aa.perseus.org/id/person/171384a2ae7efff87343b77f95f9f1b414d9d0aa1e6f068c511abc75f45a6276> a crm:E21_Person ;
+    rdfs:label "St. Louis Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/5c27e6456a93abc0279fc2f88e4e21ea0dccc65978fe2eb1e0222428c49aa991> .
+
+<https://aa.perseus.org/id/person/5fb1c6414835f81c16e7a9aa2a13f29aded6274e67012b6d9266db4d6a1b385e> a crm:E21_Person ;
+    rdfs:label "Swan Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/db00962cba8624d2d005017f1100485f9fe807d31b6febb2c55a58f0c0a17c49> .
+
+<https://aa.perseus.org/id/person/7585da79ca5db89327b2a9c023169f0a1e4a6f1cee786342dd0cd2b787632cb0> a crm:E21_Person ;
+    rdfs:label "Naples Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/31ccf16b3b2966f54bac15c1a176a3a1f00df3f822729cde49e2613683f95cc1> .
+
+<https://aa.perseus.org/id/person/d7081041e3898aa2b3eb9d2202ba2818026ec1f6be37fd5bc5046a0c506afba6> a crm:E21_Person ;
+    rdfs:label "Oionokles Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/4883744d96c105c6cd0889ab8e45528e3cf9b7ea4aec94e8700f8211e44218ca> .
+
+<https://aa.perseus.org/id/person/e2fa87a0929f85542b9c64a259df147edef9cb32dbd385226e366219dec69fe2> a crm:E21_Person ;
+    rdfs:label "Shuvalov Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/07952d0bc4987b33bbb44b5f9e391d2e55991dbee045478664c83ae097b6f572> .
+
+<https://aa.perseus.org/id/text/0af008a26ead049533a47b4059cc9fccdf69a0034ce6f76bf1291f39c7f0a9b4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Shuvalov Painter (Greek, Attic, active c. 440–410 BCE)" .
+
+<https://aa.perseus.org/id/text/1589b386708c768bedff86f54b8336367d3b49c324e9fbb2e480cdaecc2d8492> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Group R (Greek, Attic, active c. 420–410 BCE)" .
+
+<https://aa.perseus.org/id/text/230eb9fe0a18678b9a5c4a1314aecd3e9acc4fcf36a4b03166fbc2e4fd80cacb> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to The Bateman Group manner of Lysippides Painter (Greek, Attic, active c. 530–515 BCE)" .
+
+<https://aa.perseus.org/id/text/7b91d5eca863349435bd596b5fdebe98a14cb44b4c8b2a17582d51cb1d832aae> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Pig Painter (Greek, Attic, active c. 480–460 BCE)" .
+
+<https://aa.perseus.org/id/text/8e631a81f5966cc631f0a8199020b25cb5b4ed3e6152c31f6418a1137216976a> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Pig Painter (Greek, Attic, active c. 480–460 BCE)" .
+
+<https://aa.perseus.org/id/text/a9c995284e49033591100995b546578621e1500321dce64045f636d92eb8322c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Workshop of Athens 894 (Greek, Attic, Late Geometric llb)"@en .
+
+<https://aa.perseus.org/id/text/bb764fb6ae8d0c113503d6d8e08b2889dd32b77ddb4b805ccdfb8a69db19440e> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Naples Painter (Greek, Attic, active c. 450–430 BCE)" .
+
+<https://aa.perseus.org/id/text/c0143290fef88e177d8f6a6fa30ec7177a49ee1d9790825258b966ccb8dcfa9d> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to St. Louis Painter (Etruscan, active at Vulci, c. 600–580 BCE)" .
+
+<https://aa.perseus.org/id/text/dd29c650d3c5810b2145dec47915524c9aa3b83d0e1c8c5a0a3da5923756be0e> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Edinburgh Painter (Greek, Attic, active c. 505–485 BCE)" .
+
+<https://aa.perseus.org/id/text/efd97b45ee5cb061f0e3a64b023050d3f4912496fe55c5b67ca87fdb7b950218> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Swan Painter (Greek, Attic, Late Geometric Ib-IIa)"@en .
+
+<https://aa.perseus.org/id/text/f06a896b4d9a255e84b53067e4e0cb6b3a2d182243b7c53bad31da4605e6b2a0> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Leagros Group (Greek, Attic, active c. 520–500 BCE)" .
+
+<https://aa.perseus.org/id/text/ff355292cdfd86272f32aadab559e2c2ede28e8388c3d4d6a689b98b64d007c9> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Oionokles Painter (Greek, Attic, active c. 480–460 BCE)" .
+
+<https://clevelandart.org/art/1915.533.d> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/0af008a26ead049533a47b4059cc9fccdf69a0034ce6f76bf1291f39c7f0a9b4> .
+
+<https://clevelandart.org/art/1924.197> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/8e631a81f5966cc631f0a8199020b25cb5b4ed3e6152c31f6418a1137216976a> .
+
+<https://clevelandart.org/art/1924.259> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/efd97b45ee5cb061f0e3a64b023050d3f4912496fe55c5b67ca87fdb7b950218> .
+
+<https://clevelandart.org/art/1924.533> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/bb764fb6ae8d0c113503d6d8e08b2889dd32b77ddb4b805ccdfb8a69db19440e> .
+
+<https://clevelandart.org/art/1924.872> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/c0143290fef88e177d8f6a6fa30ec7177a49ee1d9790825258b966ccb8dcfa9d> .
+
+<https://clevelandart.org/art/1926.549> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/7b91d5eca863349435bd596b5fdebe98a14cb44b4c8b2a17582d51cb1d832aae> .
+
+<https://clevelandart.org/art/1927.433> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/230eb9fe0a18678b9a5c4a1314aecd3e9acc4fcf36a4b03166fbc2e4fd80cacb> .
+
+<https://clevelandart.org/art/1927.6> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/a9c995284e49033591100995b546578621e1500321dce64045f636d92eb8322c> .
+
+<https://clevelandart.org/art/1928.660> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/ff355292cdfd86272f32aadab559e2c2ede28e8388c3d4d6a689b98b64d007c9> .
+
+<https://clevelandart.org/art/1928.859> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1589b386708c768bedff86f54b8336367d3b49c324e9fbb2e480cdaecc2d8492> .
+
+<https://clevelandart.org/art/1929.134> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/f06a896b4d9a255e84b53067e4e0cb6b3a2d182243b7c53bad31da4605e6b2a0> .
+
+<https://clevelandart.org/art/1929.135> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/dd29c650d3c5810b2145dec47915524c9aa3b83d0e1c8c5a0a3da5923756be0e> .
+
+<https://aa.perseus.org/id/person/9393c553f49aca78ec534e2a814082c986091e93c1dbda028ba6ba1777b4addf> a crm:E21_Person ;
+    rdfs:label "Pig Painter" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/abf36d4d32893aa6a5a7840d94773f96e69df05555e35531a75f6060472e9b32> .
+

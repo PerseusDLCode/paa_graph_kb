@@ -1,0 +1,560 @@
+@prefix stg: <https://aa.perseus.org/staging#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://aa.perseus.org/staging/o/cleveland:106092> a stg:Object ;
+    stg:accessionyear 1924 ;
+    stg:attribution "Attributed to Pig Painter (Greek, Attic, active c. 480–460 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "Gift of Mrs. Leonard C. Hanna" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -470 ;
+    stg:dated "470–460 BCE" ;
+    stg:dateend -460 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Used for mixing wine and water at a symposium (or drinking party), this column-krater speaks to the perils and pleasures of drinking. On one side, a bearded man holding a staff and a drinking cup leans forward, a red stream of vomit falling from his mouth. Before him is a nude young boy, holding a tortoiseshell lyre and a basket or pail. On the other side, a young man dances, holding a deep cup and wearing just one boot. On the neck above him, scratched in large letters, is the name SIMONOS, probably indicating that the vase once belonged to someone named Simon."@en ;
+    stg:dimensions "Diameter: 40.4 cm (15 7/8 in.); Overall: 41 cm (16 1/8 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:106092/0>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/1>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/10>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/11>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/12>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/2>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/3>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/4>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/5>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/6>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/7>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/8>,
+        <https://aa.perseus.org/staging/image/cleveland:106092/9> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:10960> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1924.197> ;
+    stg:objectid 106092 ;
+    stg:objectnumber "1924.197" ;
+    stg:provenance "Collection of Cesare and Ercole Canessa (Before 1924); Leonard C. Hanna, Cleveland, OH, gifted to the Cleveland Museum of Art (By 1924); The Cleveland Museum of Art, Cleveland, OH (1924-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #206446" ;
+    stg:title "Red-Figure Column Krater (Mixing Vessel): Komos (Revel)"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:106153> a stg:Object ;
+    stg:accessionyear 1924 ;
+    stg:attribution "Attributed to Swan Painter (Greek, Attic, Late Geometric Ib-IIa)"@en ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "Dudley P. Allen Fund" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -745 ;
+    stg:dated "c. 740–730 BCE" ;
+    stg:dateend -725 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "A common shape in the Late Geometric period, the pitcher often attains large dimensions, offering the painter multiple zones for decoration. Here, standing leaves encircle the shoulder, while the neck and body bear wide bands with alternating squares of swans and swastikas. Also known as a hooked cross, the swastika appears frequently as a decorative motif in Greek Geometric pottery, without any clear meaning. The swans, though somewhat abstracted to modern eyes, likely represent one of many waterfowl species native to Greece."@en ;
+    stg:dimensions "Overall: 36.2 cm (14 1/4 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:106153/0>,
+        <https://aa.perseus.org/staging/image/cleveland:106153/1>,
+        <https://aa.perseus.org/staging/image/cleveland:106153/2>,
+        <https://aa.perseus.org/staging/image/cleveland:106153/3> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:377494> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1924.259> ;
+    stg:objectid 106153 ;
+    stg:objectnumber "1924.259" ;
+    stg:provenance "Costis Lembessis, sold to Brummer Gallery (?-1923); Brummer Gallery, New York, NY, sold to the Cleveland Museum of Art (1923-1924); The Cleveland Museum of Art, Cleveland, OH (1924-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #1001465" ;
+    stg:title "Geometric Pitcher: Swans"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:106464> a stg:Object ;
+    stg:accessionyear 1924 ;
+    stg:attribution "Attributed to Naples Painter (Greek, Attic, active c. 450–430 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "Gift of J. H. Wade" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -440 ;
+    stg:dated "440–430 BCE" ;
+    stg:dateend -430 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Two satyr-maenad pairs rush across this vase, similar but not identical to one another. The leading satyr is balding and infibulated, the trailing one more hirsute; the leading maenad carries a thyrsos, the trailing one two torches. On the reverse, a stock scene appears, with three youths standing, as if in conversation."@en ;
+    stg:dimensions "Overall: 41.5 cm (16 5/16 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:106464/0>,
+        <https://aa.perseus.org/staging/image/cleveland:106464/1> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:359190> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1924.533> ;
+    stg:objectid 106464 ;
+    stg:objectnumber "1924.533" ;
+    stg:provenance "Ludwig Pollak, Rome, Italy, sold to the Cleveland Museum of Art (?-1924); The Cleveland Museum of Art, Cleveland, OH (1924-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #216072" ;
+    stg:title "Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:106855> a stg:Object ;
+    stg:accessionyear 1924 ;
+    stg:attribution "Attributed to St. Louis Painter (Etruscan, active at Vulci, c. 600–580 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Etruscan" ;
+    stg:creditline "Gift of J. H. Wade" ;
+    stg:culture "Etruscan (Etrusco-Corinthian)"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300020471> ;
+    stg:datebegin -605 ;
+    stg:dated "c. 600–580 BCE" ;
+    stg:dateend -575 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Although seemingly simple in design, this amphora populated with animals (some mythological) and vegetal ornaments speaks to complex cultural intermingling in the ancient world. Known as “Etrusco-Corinthian,” the vase was made in Vulci, an Etruscan site with local workshops influenced by the Greek pottery imported there. These imports, especially from the ancient city of Corinth, helped to bring certain motifs and creatures borrowed from the Near East—such as the griffins here—to the Italian peninsula. Among several lively Etruscan elements on this vase are flowering rosettes, including one about to be eaten by a stag foraging in the upper band." ;
+    stg:dimensions "Overall: 63.2 cm (24 7/8 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:106855/0>,
+        <https://aa.perseus.org/staging/image/cleveland:106855/1> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:378718> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1924.872> ;
+    stg:objectid 106855 ;
+    stg:objectnumber "1924.872" ;
+    stg:provenance "Ludwig Pollak, Rome, Italy, sold to the Cleveland Museum of Art (?-1924); The Cleveland Museum of Art, Cleveland, OH (1924-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #1001482" ;
+    stg:title "Black-Figure Neck-Amphora (Storage Vessel): Animal Friezes"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:108878> a stg:Object ;
+    stg:accessionyear 1926 ;
+    stg:attribution "Attributed to Pig Painter (Greek, Attic, active c. 480–460 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "The A. W. Ellenberger, Sr., Endowment Fund" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -475 ;
+    stg:dated "c. 470–460 BCE" ;
+    stg:dateend -455 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Used for mixing wine and water at a symposium (drinking party), this vase bears images of komasts, or revelers, potentially mirroring the actions of its users. The three bearded men on side A stand out for their earrings, long drapery, and Eastern-style headdresses, and for the parasol held by one. Similar features have been noticed on numerous other red-figure vases, now called “Anakreontic” by scholars. This name refers to Anakreon, a 6th-century BC lyric poet from East Greece sometimes credited with inventing the barbitos, the long-stringed lyre played by the central figure on side A. The youths on side B, one draped, two nude and dancing, are less unusual." ;
+    stg:dimensions "Diameter: 40.6 cm (16 in.); Overall: 42.5 cm (16 3/4 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:108878/0>,
+        <https://aa.perseus.org/staging/image/cleveland:108878/1> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:10960> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1926.549> ;
+    stg:objectid 108878 ;
+    stg:objectnumber "1926.549" ;
+    stg:provenance "Mr. Mario de Ciccio, Naples, Italy, sold to the Cleveland Museum of Art (?-1926); The Cleveland Museum of Art, Cleveland, OH (1926-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #206434" ;
+    stg:title "Red-Figure Column Krater (Mixing Vessel): Komos (Revel)"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:109291> a stg:Object ;
+    stg:accessionyear 1927 ;
+    stg:attribution "Attributed to The Bateman Group manner of Lysippides Painter (Greek, Attic, active c. 530–515 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "The A. W. Ellenberger, Sr., Endowment Fund" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -535 ;
+    stg:dated "c. 530–520 BCE" ;
+    stg:dateend -515 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Formerly owned by John Bateman, Esq., this amphora provided a name for the Bateman Group, five amphorae likely decorated by a single painter. On either side, a reserved panel holds a carefully composed scene: four striding soldiers above a fallen warrior; and four dancing satyrs around the wine god Dionysos. Similar scenes appear on other Bateman Group vases, as well as in the much larger body of work attributed to the more well-known Lysippides Painter."@en ;
+    stg:dimensions "Overall: 49.5 cm (19 1/2 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:109291/0>,
+        <https://aa.perseus.org/staging/image/cleveland:109291/1> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:378972> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1927.433> ;
+    stg:objectid 109291 ;
+    stg:objectnumber "1927.433" ;
+    stg:provenance "Bateman Collection, London; C. Fongoli, Florence, Italy; G. Egidi, Florence, Italy, sold to the Cleveland Museum of Art (?-1927); The Cleveland Museum of Art, Cleveland, OH (1927-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #302236" ;
+    stg:title "Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B)"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:109391> a stg:Object ;
+    stg:accessionyear 1927 ;
+    stg:attribution "Attributed to Workshop of Athens 894 (Greek, Attic, Late Geometric llb)"@en ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "Purchase from the J. H. Wade Fund" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -725 ;
+    stg:dated "c. 720–700 BCE" ;
+    stg:dateend -655 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "This neck-amphora bears multiple forms of decoration related to funerary ritual. On the neck panels, mourners beat their heads or tear out their hair. Some surround a bier, a platform where the body of the deceased lies beneath a checkered cloth. Further down, a procession of two-horse chariots moves around the vase, whether headed to the cemetery or the battlefield. The snakes applied to the handles, neck, and rim may all allude to the underworld."@en ;
+    stg:dimensions "Overall: 60 cm (23 5/8 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:109391/0>,
+        <https://aa.perseus.org/staging/image/cleveland:109391/1> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:10987> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1927.6> ;
+    stg:objectid 109391 ;
+    stg:objectnumber "1927.6" ;
+    stg:provenance "Roussos, sold to Brummer Gallery (?-1926); Brummer Gallery, New York, NY, sold to the Cleveland Museum of Art (1926-1927); The Cleveland Museum of Art, Cleveland, OH (1927-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #1001463" ;
+    stg:title "Geometric Neck-Handled Amphora (Storage Vessel): Prothesis (Laying out of Corpse), Mourners, Chariots"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:110059> a stg:Object ;
+    stg:accessionyear 1928 ;
+    stg:attribution "Attributed to Oionokles Painter (Greek, Attic, active c. 480–460 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "The Charles W. Harkness Endowment Fund" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -485 ;
+    stg:dated "c. 480–470 BCE" ;
+    stg:dateend -465 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Whether cutting his hair or combing it, this solitary warrior seems to be contemplating his fate. If mythological, he may be Parthenopaios or another of the ill-fated Seven Against Thebes, a band of warriors tasked with overthrowing that central Greek city. The Seven left mementos for their loved ones before departing, and he may be cutting a lock of hair for this reason. The same motive might apply to historical soldiers as well, and he may represent one of the many Greeks who battled the Persians around the time this vase was made. Unfortunately, the inscriptions painted on either side of the figure seem to be nonsense—actual Greek letters that do not spell out recognizable names or words." ;
+    stg:dimensions "Overall: 43.5 x 16.5 cm (17 1/8 x 6 1/2 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:110059/0>,
+        <https://aa.perseus.org/staging/image/cleveland:110059/1> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:11009> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1928.660> ;
+    stg:objectid 110059 ;
+    stg:objectnumber "1928.660" ;
+    stg:provenance "Mario de Ciccio, Naples, Italy, sold to the Cleveland Museum of Art (?-1928); The Cleveland Museum of Art, Cleveland, OH (1928-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #207549" ;
+    stg:title "Red-Figure Lekythos (Oil Vessel): Warrior Cutting Hair"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:110237> a stg:Object ;
+    stg:accessionyear 1928 ;
+    stg:attribution "Attributed to Group R (Greek, Attic, active c. 420–410 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "Gift of the John Huntington Art and Polytechnic Trust" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -425 ;
+    stg:dated "c. 420–400 BCE" ;
+    stg:dateend -415 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "This white-ground lekythos, a large funerary oil vessel, shows three youths at a tomb. The one seated in the center likely represents the deceased, while those standing on either side are mourners. Although much of the pigment is now lost, the strong use of line and three-quarter views have been cited by some scholars as possibly reflecting the lost works of the famous wall-painter Parrhasios."@en ;
+    stg:dimensions "Overall: 49.5 cm (19 1/2 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:110237/0>,
+        <https://aa.perseus.org/staging/image/cleveland:110237/1>,
+        <https://aa.perseus.org/staging/image/cleveland:110237/2> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:11012> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1928.859> ;
+    stg:objectid 110237 ;
+    stg:objectnumber "1928.859" ;
+    stg:provenance "Dr. Jacob Hirsch, New York, NY, sold to the Cleveland Museum of Art (?-1928); The Cleveland Museum of Art, Cleveland, OH (1928-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #217811" ;
+    stg:title "White-Ground Lekythos (Oil Vessel): Youths at Tomb"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:110567> a stg:Object ;
+    stg:accessionyear 1929 ;
+    stg:attribution "Attributed to Leagros Group (Greek, Attic, active c. 520–500 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "Charles W. Harkness Endowment Fund" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -515 ;
+    stg:dated "c. 510–500 BCE" ;
+    stg:dateend -495 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Four men decorate the body of this sturdy oil vessel, perhaps in a scene of homecoming. Unlike on later, white-ground lekythoi, the painter has used white only as an accent—now faded—on the shield and the clothing and broad-brimmed hats of some of the men. The letters scattered across the background do not spell any recognizable Greek words, perhaps suggesting an illiterate painter and/or clientele." ;
+    stg:dimensions "Overall: 31.7 cm (12 1/2 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:110567/0>,
+        <https://aa.perseus.org/staging/image/cleveland:110567/1>,
+        <https://aa.perseus.org/staging/image/cleveland:110567/2> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:379256> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1929.134> ;
+    stg:objectid 110567 ;
+    stg:objectnumber "1929.134" ;
+    stg:provenance "Mr. Mario de Ciccio, Naples, Italy, sold to the Cleveland Museum of Art (?-1929); The Cleveland Museum of Art, Cleveland, OH (1929-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #760" ;
+    stg:title "Black-Figure Lekythos (Oil Vessel): Seated Men, Warriors and Horse"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:110568> a stg:Object ;
+    stg:accessionyear 1929 ;
+    stg:attribution "Attributed to Edinburgh Painter (Greek, Attic, active c. 505–485 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "The Charles W. Harkness Endowment Fund" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -505 ;
+    stg:dated "c. 500 BCE" ;
+    stg:dateend -495 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "Two armed warriors, each wearing a crested helmet and holding a spear and shield, flank a mounted horseman, who leads another horse. The warrior at right reaches up with one hand to the head of the second horse, raising the question of how he still holds his spear. Below, a dog twists to scratch itself and look back, its right hind foot apparently resting on one of the warrior’s." ;
+    stg:dimensions "Overall: 32.4 cm (12 3/4 in.)" ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:110568/0>,
+        <https://aa.perseus.org/staging/image/cleveland:110568/1>,
+        <https://aa.perseus.org/staging/image/cleveland:110568/2> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:379259> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1929.135> ;
+    stg:objectid 110568 ;
+    stg:objectnumber "1929.135" ;
+    stg:provenance "(Mr. Mario de Ciccio, Naples, Italy, sold to the Cleveland Museum of Art) (?-1929); The Cleveland Museum of Art, Cleveland, OH (1929-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #759" ;
+    stg:title "Black-Figure White-Ground Lekythos (Oil Vessel): Horseman, Horse between Warriors, Dog"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/o/cleveland:94977> a stg:Object ;
+    stg:accessionyear 1916 ;
+    stg:attribution "Attributed to Shuvalov Painter (Greek, Attic, active c. 440–410 BCE)" ;
+    stg:classification "Ceramic" ;
+    stg:collection "GR - Greek" ;
+    stg:creditline "Gift of the John Huntington Art and Polytechnic Trust" ;
+    stg:culture "Greek, Attic"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -430 ;
+    stg:dated "c. 425–420 BCE" ;
+    stg:dateend -415 ;
+    stg:department "Cleveland Museum of Art, Greek and Roman Art" ;
+    stg:description "The relatively large eyes and head of this seated woman are characteristic of figures painted by the Shuvalov Painter, a painter known to have painted numerous small vases during the mid- to late fifth century BC. Along with many mythological subjects, the Shuvalov Painter often showed women in domestic settings, as here; the box or chest she holds could be a bridal gift."@en ;
+    stg:dimensions "Overall: 0.4 cm (3/16 in.)" ;
+    stg:findspot "Orvieto"@en ;
+    stg:hasImage <https://aa.perseus.org/staging/image/cleveland:94977/0>,
+        <https://aa.perseus.org/staging/image/cleveland:94977/1>,
+        <https://aa.perseus.org/staging/image/cleveland:94977/2>,
+        <https://aa.perseus.org/staging/image/cleveland:94977/3> ;
+    stg:madeBy <https://aa.perseus.org/staging/person/cleveland:377502> ;
+    stg:material "ceramic"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300235507> ;
+    stg:objectIRI <https://clevelandart.org/art/1915.533.d> ;
+    stg:objectid 94977 ;
+    stg:objectnumber "1915.533.d" ;
+    stg:partOf <https://clevelandart.org/art/1915.533> ;
+    stg:provenance "Through Harold Woodbury Parsons, New York, NY, sold to the Cleveland Museum of Art (1915); The Cleveland Museum of Art, Cleveland, OH (1915-)"@en ;
+    stg:source "cleveland" ;
+    stg:standardreferencenumber "Beazley Archive Database #216536" ;
+    stg:title "Fragment from Red-Figure Oinochoe (Wine Jug) or Hydria (Water Jar): Woman Holding Box"@en ;
+    stg:typeLabel "Ceramic"@en .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/10> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt9_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 10 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/11> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt10_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 11 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/12> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt11_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 12 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/2> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt1_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/3> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt2_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 3 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/4> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt3_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 4 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/5> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt4_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 5 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/6> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt5_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 6 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/7> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt6_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 7 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/8> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt7_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 8 .
+
+<https://aa.perseus.org/staging/image/cleveland:106092/9> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt8_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 9 .
+
+<https://aa.perseus.org/staging/image/cleveland:106153/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.259/1924.259_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:106153/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.259/1924.259_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:106153/2> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.259/1924.259_alt1_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/cleveland:106153/3> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.259/1924.259_alt2_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 3 .
+
+<https://aa.perseus.org/staging/image/cleveland:106464/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.533/1924.533_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:106464/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.533/1924.533_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:106855/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.872/1924.872_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:106855/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1924.872/1924.872_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:108878/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1926.549/1926.549_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:108878/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1926.549/1926.549_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:109291/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1927.433/1927.433_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:109291/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1927.433/1927.433_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:109391/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1927.6/1927.6_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:109391/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1927.6/1927.6_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:110059/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1928.660/1928.660_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:110059/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1928.660/1928.660_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:110237/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1928.859/1928.859_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:110237/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1928.859/1928.859_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:110237/2> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1928.859/1928.859_alt1_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/cleveland:110567/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1929.134/1929.134_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:110567/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1929.134/1929.134_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:110567/2> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1929.134/1929.134_alt1_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/cleveland:110568/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1929.135/1929.135_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:110568/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1929.135/1929.135_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:110568/2> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1929.135/1929.135_alt1_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/cleveland:94977/0> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1915.533.d/1915.533.d_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 0 .
+
+<https://aa.perseus.org/staging/image/cleveland:94977/1> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1915.533.d/1915.533.d_alt0_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 1 .
+
+<https://aa.perseus.org/staging/image/cleveland:94977/2> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1915.533.d/1915.533.d_alt1_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 2 .
+
+<https://aa.perseus.org/staging/image/cleveland:94977/3> stg:baseImageURL <https://openaccess-cdn.clevelandart.org/1915.533.d/1915.533.d_alt2_print.jpg> ;
+    stg:copyright "CC0" ;
+    stg:displayOrder 3 .
+
+<https://aa.perseus.org/staging/person/cleveland:10987> a stg:Group ;
+    stg:personName "Workshop of Athens 894" .
+
+<https://aa.perseus.org/staging/person/cleveland:11009> a stg:Person ;
+    stg:personName "Oionokles Painter" .
+
+<https://aa.perseus.org/staging/person/cleveland:11012> a stg:Group ;
+    stg:personName "Group R" .
+
+<https://aa.perseus.org/staging/person/cleveland:359190> a stg:Person ;
+    stg:personName "Naples Painter" .
+
+<https://aa.perseus.org/staging/person/cleveland:377494> a stg:Person ;
+    stg:personName "Swan Painter" .
+
+<https://aa.perseus.org/staging/person/cleveland:377502> a stg:Person ;
+    stg:personName "Shuvalov Painter" .
+
+<https://aa.perseus.org/staging/person/cleveland:378718> a stg:Person ;
+    stg:personName "St. Louis Painter" .
+
+<https://aa.perseus.org/staging/person/cleveland:378972> a stg:Group ;
+    stg:personName "The Bateman Group" .
+
+<https://aa.perseus.org/staging/person/cleveland:379256> a stg:Group ;
+    stg:personName "Leagros Group" .
+
+<https://aa.perseus.org/staging/person/cleveland:379259> a stg:Person ;
+    stg:personName "Edinburgh Painter" .
+
+<https://aa.perseus.org/staging/person/cleveland:10960> a stg:Person ;
+    stg:personName "Pig Painter" .
+

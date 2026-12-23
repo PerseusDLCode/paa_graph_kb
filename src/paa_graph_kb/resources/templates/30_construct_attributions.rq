@@ -1,0 +1,50 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# ============================================================================
+# Template 30: attributions, as text and as links to the makers named
+# ============================================================================
+#
+# The museum's attribution is kept as text on the object, with its qualifier
+# ("Manner of Lysippides Painter (...)"). The production is linked to a maker
+# only where staging has stg:madeBy, that is where the museum names one without
+# a doubtful qualifier (forum, track-a/perseus-remodel-spec: direct attributions
+# only; groups, classes and workshops as crm:E74_Group).
+#
+# Used by Cleveland. Templates 16, 17, 26 and 27 serve HAM and Met and link every
+# qualifier alike; see track-a/attribution-qualifiers.
+#
+# Maker IRI: a hash of the maker's staging node, which carries the museum's name,
+# so that equal numbers at two museums are never one person.
+# ============================================================================
+
+CONSTRUCT {
+  ?obj crm:P67i_is_referred_to_by ?note .
+  ?note a crm:E33_Linguistic_Object ;
+        rdfs:label "Attribution"@en ;
+        crm:P190_has_symbolic_content ?text .
+
+  ?prod a crm:E12_Production ;
+        crm:P108_has_produced ?obj ;
+        crm:P14_carried_out_by ?maker .
+  ?maker a ?class ;
+         rdfs:label ?name ;
+         crm:P1_is_identified_by ?nameNode .
+  ?nameNode a crm:E33_E41_Linguistic_Appellation ;
+            rdfs:label "Primary name"@en ;
+            crm:P190_has_symbolic_content ?name .
+}
+WHERE {
+  ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid ; stg:objectIRI ?obj ; stg:attribution ?text .
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("attribution|", STR(?obj))))) AS ?note )
+
+  OPTIONAL {
+    ?s stg:madeBy ?m .
+    ?m a ?stagedClass ; stg:personName ?name .
+    BIND( IF(?stagedClass = stg:Group, crm:E74_Group, crm:E21_Person) AS ?class )
+    BIND( IRI(CONCAT("https://aa.perseus.org/id/", IF(?stagedClass = stg:Group, "group/", "person/"), SHA256(STR(?m)))) AS ?maker )
+    BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("maker|", STR(?m), "|", LCASE(STR(?name)))))) AS ?nameNode )
+  }
+  BIND( IF(BOUND(?m), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("prod|", ?src, ":", STR(?oid))))), ?unbound) AS ?prod )
+}
