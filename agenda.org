@@ -1787,6 +1787,9 @@ with the reason (86.204 was not found as 1986.204); object IRIs are the museum's
 addresses, with the pattern in one function and a test; output passes the shapes;
 Claude Chat Review recorded.
 
+[2026-12-23] Cliff: harvest all of Cleveland's Greek and Roman objects (688 in the API
+today), not only the Perseus ones.
+
 ** TODO Harvest Penn
 :PROPERTIES:
 :CUSTOM_ID: track-a/harvest-penn
