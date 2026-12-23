@@ -6,7 +6,7 @@
 -include .env
 export
 
-.PHONY: help setup setup-env setup-graphdb staging linkedart-local validate \
+.PHONY: help setup setup-env setup-graphdb ham-harvest staging linkedart-local validate \
 	graphdb-load-ham-staging graphdb-run-constructs graphdb-load-ontology local-all clean \
 	perseus-json perseus-greek-review perseus-staging-objects perseus-staging-images perseus-staging-all entity-resolution \
 	getty-bundle \
@@ -77,9 +77,8 @@ LOADER := $(PYTHON) -m paa_graph_kb.graphdb.loader
 STAGING_FILE := $(HAM_STAGING)
 LINKEDART_FILE := $(HAM_LINKEDART)
 
-# HAM API parameters (loaded from .env, or override with make staging HAM_APIKEY=your_key)
-HAM_PARAMS ?= culture=Greek hasimage=1
-HAM_LIMIT ?= 50
+# Where ham-harvest puts Harvard's ancient department. make staging reads OBJ_DIR (default data/ham/objects).
+HAM_HARVEST_DIR ?= $(DATA_DIR)/ham/objects_ancient
 
 # Default target - show help
 help:
@@ -92,7 +91,8 @@ help:
 	@echo "  make setup-graphdb       - Copy graphdb_env.example to graphdb_env"
 	@echo ""
 	@echo "Data Generation:"
-	@echo "  make staging             - Generate HAM staging from API"
+	@echo "  make ham-harvest         - Fetch Harvard's ancient department into HAM_HARVEST_DIR"
+	@echo "  make staging             - Generate HAM staging from the cached objects in OBJ_DIR"
 	@echo "  make perseus-json        - Regenerate Perseus JSON from the XML (needs PERSEUS_XML_DIR)"
 	@echo "  make perseus-greek-review - Greek conversion review workbook (needs PERSEUS_XML_DIR)"
 	@echo "  make perseus-staging-all - Generate Perseus staging (objects + images)"
@@ -132,15 +132,15 @@ setup-env:
 setup-graphdb:
 	@if [ -f "$(GRAPHDB_ENV)" ]; then echo "$(GRAPHDB_ENV) exists."; else cp src/paa_graph_kb/graphdb/graphdb_env.example $(GRAPHDB_ENV); echo "Created $(GRAPHDB_ENV)"; fi
 
-# HAM Staging
+# HAM: fetch the ancient department into HAM_HARVEST_DIR (needs HAM_APIKEY)
+ham-harvest:
+	$(PYTHON) -m paa_graph_kb.harvesters.ham_harvester --cache-dir $(HAM_HARVEST_DIR)
+
+# HAM Staging, from the cached objects in OBJ_DIR
 staging: $(HAM_STAGING)
 $(HAM_STAGING):
 	@mkdir -p $(STAGING_DIR)
-	$(PYTHON) -m paa_graph_kb.cli.staging_loader \
-		$(if $(HAM_APIKEY),--apikey $(HAM_APIKEY),) \
-		--params $(HAM_PARAMS) \
-		--limit $(HAM_LIMIT) \
-		--out $(HAM_STAGING)
+	$(PYTHON) -m paa_graph_kb.cli.staging_loader --out $(HAM_STAGING)
 
 # Perseus JSON, from the original XML (agenda: track-a/perseus-json-encoding)
 perseus-json:

@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import argparse
+import json
+import os
 from pathlib import Path
 from typing import Optional
 
@@ -417,99 +419,50 @@ def publication_to_staging(g: Graph, pub: HAMPublication, source: str = "ham") -
         g.add((pub_node, STG.publicationURL, URIRef(str(pub.url))))
 
 
+def cached_objects(cache_dir: Path) -> list[HAMObject]:
+    """Every distinct object in the cache, by id. A file is a page of a search or one object; of an object
+    cached several times, the version HAM updated last counts."""
+    objects: dict[int, HAMObject] = {}
+    for path in sorted(cache_dir.glob("*.json")):
+        data = json.loads(path.read_bytes())
+        for record in data["records"] if "records" in data else [data]:
+            obj = HAMObject.model_validate(record)
+            known = objects.get(obj.objectid)
+            if known is None or (obj.lastupdate and (not known.lastupdate or obj.lastupdate > known.lastupdate)):
+                objects[obj.objectid] = obj
+    return [objects[i] for i in sorted(objects)]
+
+
 def main() -> None:
-    import os
-
-    # Load .env file early
-    from dotenv import load_dotenv
-    load_dotenv()
-
     ap = argparse.ArgumentParser(
-        description="Load HAM objects via the Pydantic client and emit STAGING triples. "
-        "Reads HAM_APIKEY and HAM_API_BASE from .env file by default, "
-        "or override with --apikey and --base arguments. "
-        "Caches API responses by default to avoid repeated calls."
+        description="Make HAM staging triples from the cached objects. Nothing is fetched: "
+        "harvesters/ham_harvester.py fills the cache."
     )
-    ap.add_argument("--apikey", help="HAM API key (defaults to HAM_APIKEY from .env)")
-    ap.add_argument("--base", help="HAM API base URL (defaults to HAM_API_BASE from .env)")
-    ap.add_argument(
-        "--params",
-        nargs="*",
-        default=[],
-        help="key=value pairs, e.g., culture=Greek hasimage=1",
-    )
-    ap.add_argument("--size", type=int, default=100)
-    ap.add_argument("--limit", type=int, default=100)
+    ap.add_argument("--cache-dir", type=Path, default=Path(os.getenv("OBJ_DIR", "data/ham/objects")))
+    ap.add_argument("--limit", type=int, help="Stage only the first objects, for a trial")
     ap.add_argument("--out", type=Path, required=True)
-    ap.add_argument(
-        "--cache-dir",
-        type=Path,
-        help="Directory for caching API responses (defaults to OBJ_DIR from .env or data/ham/objects)",
-    )
-    ap.add_argument(
-        "--no-cache",
-        action="store_true",
-        help="Disable caching and always fetch fresh data from API",
-    )
     ap.add_argument(
         "--enrich-persons",
         action="store_true",
-        help="Fetch full person records and add authority IDs (VIAF, ULAN, Wikidata, etc.)",
+        help="Fetch full person records from the API and add authority IDs (VIAF, ULAN, Wikidata, etc.)",
     )
     args = ap.parse_args()
 
-    # Parse params
-    param_dict: dict[str, str] = {}
-    for p in args.params:
-        if "=" in p:
-            k, v = p.split("=", 1)
-            param_dict[k] = v
-        else:
-            param_dict[p] = "1"
-
-    # HAMClient reads from env vars, so set them if provided via args (overriding .env)
-    if args.apikey:
-        os.environ["HAM_APIKEY"] = args.apikey
-    if args.base:
-        os.environ["HAM_API_BASE"] = args.base
-
-    # Verify API key is available
-    if not os.environ.get("HAM_APIKEY"):
-        print("❌ Error: HAM_APIKEY not found.")
-        print("   Either set HAM_APIKEY in .env file (copy from dotenv template)")
-        print("   or provide --apikey argument")
-        exit(1)
-
-    # Initialize client with caching options
-    cache_dir_str = str(args.cache_dir) if args.cache_dir else None
-    use_cache = not args.no_cache
-
-    if use_cache:
-        cache_info = cache_dir_str or os.getenv("OBJ_DIR", "data/ham/objects")
-        print(f"📦 Caching enabled: {cache_info}")
-    else:
-        print("🔄 Caching disabled - fetching fresh data")
-
-    client = HAMClient(cache_dir=cache_dir_str, use_cache=use_cache)
+    objects = cached_objects(args.cache_dir)[:args.limit]
+    if not objects:
+        raise SystemExit(f"No cached objects in {args.cache_dir}")
     g = Graph()
     g.bind("stg", STG)
     g.bind("exs", EXS)
+    for obj in objects:
+        object_to_staging(g, obj, source="ham")
 
-    count = 0
-    print(f"🔍 Fetching objects with params: {param_dict}")
-    for rec in client.iter_objects(params=param_dict, size=args.size, limit=args.limit):
-        object_to_staging(g, rec, source="ham")
-        count += 1
-        if count % 10 == 0:
-            print(f"   Processed {count} objects...")
-
-    # Optionally enrich person records with authority identifiers
     if args.enrich_persons:
-        enriched = enrich_persons_with_authorities(g, client)
-        print(f"✅ Added authority links for {enriched} persons")
+        # not in the object cache, whose every record is read as an object
+        enrich_persons_with_authorities(g, HAMClient(cache_dir=str(args.cache_dir.parent / "persons")))
 
     g.serialize(destination=args.out, format="turtle")
-    print(f"✅ Wrote {count} objects and {len(g)} staging triples to {args.out}")
+    print(f"✅ Wrote {len(objects)} objects and {len(g)} staging triples to {args.out}")
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import os
 from typing import Any, Dict, Iterator, Optional, TypeVar
+from urllib.parse import parse_qsl, urlencode, urlsplit
 
 from dotenv import load_dotenv
 from pydantic import BaseModel
@@ -45,6 +46,16 @@ class HAMClient(Client):
             cache_dir=cache_dir,
             use_cache=use_cache,
         )
+
+    def _write_cache(self, cache_key: str, data: Dict[str, Any]) -> None:
+        """HAM repeats the request address, with our API key, in info.next and info.prev: keep the key out."""
+        info = dict(data.get("info") or {})
+        for link in ("next", "prev"):
+            if info.get(link):
+                url = urlsplit(info[link])
+                query = [(k, v) for k, v in parse_qsl(url.query, keep_blank_values=True) if k != "apikey"]
+                info[link] = url._replace(query=urlencode(query)).geturl()
+        super()._write_cache(cache_key, {**data, "info": info} if info else data)
 
     def iter_objects(
         self,

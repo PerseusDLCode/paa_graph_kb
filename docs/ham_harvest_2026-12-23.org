@@ -1,0 +1,138 @@
+#+TITLE: Harvard's ancient department: the harvest and its staging file
+#+DATE: [2026-12-23 Wed]
+#+AUTHOR: Claude Code
+
+For =track-a/harvest-ham-ancient=, Part 2. The scope and its counts are in
+[[file:ham_scope_2026-12-23.org]]. Nothing is loaded.
+
+* The cache
+=data/ham/objects_ancient=, made by =make ham-harvest= on 2026-12-23: 280 requests.
+- 27,963 distinct objects, the API's count at the start; 27,004 with a picture, 959 without;
+  18,655 coins.
+- Of the 8,836 objects in the old cache, all but 33 are in the new one. The 33 are exactly those
+  listed in the scope document, which Cliff decided to let go.
+- The API key is in none of the files.
+- 4.7 GB on disk. About nine tenths of a page is HAM's machine-search data (=_inference_fields=
+  and =embeddings=), of no use to us.
+
+* What changed at HAM
+- *=iiifbaseuri= and =idsid= are gone from every image*, in list pages with or without
+  =fields=*=, in the record of one object and in the image record. 8,826 objects in the old cache
+  have =iiifbaseuri=. Staging writes it as =stg:iiifBaseURI= and template 15 makes the IIIF image
+  service from it, so a graph built from the new cache has no image services. Each object with a
+  picture still has its IIIF manifest and image addresses. The old cache keeps the old values.
+- Eight coins now have Dewing numbers (1.1965.2938-2943, 2945, 2946) in place of numbers in
+  1976.79 and 1979.428. None is a match target.
+- Among the 8,803 shared objects, HAM has also edited provenance (44), descriptions (38), people
+  (59) and a few other fields.
+
+* =fields=*=
+Tested on 100 objects of the old cache, fetched with and without it on the same day: it loses
+nothing. What it adds, over all 27,963 objects:
+| Field | Objects | In staging |
+|---+---+---|
+| =titles= | 27,963 | yes, already; 443 objects have more than one title |
+| =terms= (culture, medium, century, place, topic, support), with HAM's term ids | 27,236 | no |
+| =places= (21,280 creation places, 254 find spots) | 21,360 | no |
+| =accessiondate= | 20,334 | no |
+| =publications= | 2,399 | no |
+| =groupings= | 1,905 | no |
+| =exhibitions= | 1,853 | no |
+| =related= | 1,801 | no |
+| =marks= (inscriptions and so on) | 1,401 | no |
+| =contextualtext= | 1,264 | no |
+| =gallery= | 400 | no |
+| =summaries=, =discoveryhooks= | 27,225, 27,003 | no |
+
+=summaries= and =discoveryhooks= are written by a language model for HAM. They must never enter
+the graph as the museum's own description.
+
+* The staging file
+=data/staging/ham_ancient_staging.ttl=, from the cache alone: 27,963 objects, the same ids as the
+cache; 1,708,137 triples; it parses. All 573 rows of the match table with a HAM target point to an
+object in it. No Linked Art was built and no shapes were run.
+
+: make staging OBJ_DIR=data/ham/objects_ancient HAM_STAGING=data/staging/ham_ancient_staging.ttl
+
+* Terms without an AAT concept
+All terms, with counts: [[file:ham_unmapped_terms_2026-12-23.csv]]. An empty =links_to= means no
+link. The others link because a shorter term is in the tables. Tables: =paa_vocabularies= ac36d0e.
+| Field | Objects with a term | No link | Linked by a shorter term |
+|---+---+---+---|
+| Culture | 26,027 | 7,098 | 3,902 |
+| Classification | 27,963 | 404 | 0 |
+| Medium | 26,203 | 1,708 | 2,051 |
+| Technique | 23,166 | 247 | 154 |
+| Work type (28,939 uses) | | 5,917 | 180 |
+
+- *Culture.* The largest gaps: Byzantine 4,522, Mycenaean 281, Iranian 160, Coptic 155, Italic 148,
+  Anatolian 143, Jewish 133, Syrian 128, Iberian 107, Minoan 98. "Unidentified culture" (163)
+  needs none.
+- *Medium.* Electrum 445, billon 307, stone 217, plaster 147, plaster cast 76, carnelian 71.
+- *Classification.* Material specimens 182, tokens 78, brick stamps 58, riding equipment 28,
+  rubbings 23.
+- *Technique.* Stamped 122, electrotype 41, impressed 24.
+- *Work type.* Sherd 1,962, seal 707, lighting device 378. Most of these objects still have a type
+  from their classification.
+
+*Links by a shorter term that look wrong:*
+| Term | Objects | Links to |
+|---+---+---|
+| South Italian | 56 | Italian (culture or style) |
+| Indo-Greek | 21 | Hellenic |
+| Graeco-Persian | 2 | Persian (ancient culture) |
+| Greek or Etruscan | 2 | Etruscan (culture or style) |
+| Late Roman or Byzantine | 3 | Roman (ancient Italian culture or period) |
+| Electrotype of gold original; repoussé | 21 | gold (metal) |
+
+"Roman Provincial", "Roman Imperial" and "Roman Republican" (3,630 together) link to Roman, which
+is right but loses the period. "Copper alloy" (355) links to copper. The Cleveland harvester
+already refuses "South Italian" and the like (=_NO_LINK=); the HAM loader does not.
+
+* Objects that are not ancient Mediterranean
+Kept in the cache and in staging. By HAM's culture; the choice of cultures is mine. Some are
+medieval, some are modern copies of ancient works.
+| Culture | Objects | Coins | What |
+|---+---+---+---|
+| British, English; British | 75 | 0 | the ones looked at are 19th-century copies of the Parthenon frieze |
+| European | 48 | 22 | |
+| Italian (all kinds) | 24 | 6 | medieval pieces, modern copies |
+| German; Germanic | 19 | 18 | |
+| Anglo-Saxon | 14 | 0 | jewelry |
+| Norman | 12 | 12 | |
+| Bulgarian | 10 | 10 | |
+| Crusader | 10 | 10 | |
+| Islamic | 7 | 1 | lamps |
+| Central Asian (with "?") | 6 | 0 | |
+| Pre-Columbian | 6 | 0 | |
+| Chinese (with "?") | 5 | 2 | |
+| East Asian | 4 | 0 | |
+| Indian | 4 | 4 | |
+| Ottoman; Turkish | 4 | 3 | |
+| American | 3 | 1 | |
+| Irish | 3 | 0 | prehistoric axe heads |
+| Swiss | 3 | 0 | watercolours after wall paintings |
+| Viking | 3 | 0 | |
+| Canadian | 2 | 0 | copies of mosaics |
+| Ethiopian, Frankish, French, Hungarian, Israeli, Japanese, Peruvian, Portuguese, Serbian, Sino-Scythian, Teotihuacan | 1 each | 6 | |
+
+* The match table against the new cache
+Built with the code and decisions of =feature/track-a/perseus-match-table= (36d1776) from the new
+HAM cache and the other three. The result is byte-identical to the committed table: 796 automatic,
+32 decided, none in review. No row changes, and no match has gained a candidate. A rebuild on the
+old caches gave the committed table too.
+
+* aa_3968: the bowl is HAM 1966.117
+Perseus calls it "Harvard 1966.119", which is a jug. [[https://hvrd.art/o/290372][HAM 1966.117]] (Redware Bowl, red polished
+ware, 9 x 17 cm) has the same decoration as Perseus 1990.01.2015 and .2016: a zigzag of hatched
+bands with circles between, and below it hatched triangles between large concentric circles. The
+handle has the same shape and place. No other Perseus record has it as a target. *Not changed in the decisions
+file: it needs Cliff's word.* The number 1966.119 would be a slip for 1966.117.
+
+The other Cypriot bowls that are red polished, or red ware with incisions:
+| HAM | Number | Title | Compared |
+|---+---+---+---|
+| [[https://hvrd.art/o/290343][290343]] | 1966.114 | Spouted Redware Bowl with Pierced Handle | no: bands of plain lines, a spout |
+| [[https://hvrd.art/o/215959][215959]] | 2023.456 | Bowl with Lug (red polished II) | no: undecorated |
+| [[https://hvrd.art/o/290411][290411]] | 1966.115 | Black-Topped Red Polished Bowl | ruled out before |
+| [[https://hvrd.art/o/290371][290371]] | 1966.116 | Redware Bowl | ruled out before |

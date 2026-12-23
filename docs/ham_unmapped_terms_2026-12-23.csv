@@ -1,0 +1,1034 @@
+field,term,objects,links_to
+culture,Byzantine,4522,
+culture,Mycenaean,281,
+culture,Unidentified culture,163,
+culture,Iranian,160,
+culture,Coptic,155,
+culture,Italic,148,
+culture,Anatolian,143,
+culture,Jewish,133,
+culture,Syrian,128,
+culture,Iberian,107,
+culture,Minoan,98,
+culture,Hellenistic,89,
+culture,Celtic,83,
+culture,Punic,82,
+culture,Near Eastern,62,
+culture,Avar,58,
+culture,European,48,
+culture,Cycladic,45,
+culture,Parthian,42,
+culture,Sasanian,39,
+culture,Syro-Hittite,32,
+culture,Hurrian,30,
+culture,Graeco-Bactrian,27,
+culture,Seleucid,27,
+culture,Siculo-Punic,23,
+culture,Achaemenid,22,
+culture,Sumerian,21,
+culture,Neo-Assyrian,19,
+culture,Assyrian,18,
+culture,Ostrogoth,17,
+culture,Helladic,15,
+culture,Anglo-Saxon,14,
+culture,Levantine,13,
+culture,Mauretanian,12,
+culture,Norman,12,
+culture,Berber,11,
+culture,Bulgarian,10,
+culture,Crusader,10,
+culture,Byzantine?,9,
+culture,Samarian,9,
+culture,Italo-Corinthian,8,
+culture,Neo-Babylonian,8,
+culture,Scythian,8,
+culture,Islamic,7,
+culture,Nabataean,6,
+culture,Pre-Columbian,6,
+culture,Hittite,5,
+culture,Indo-Scythian,5,
+culture,Philisto-Arabian,5,
+culture,Urartian,5,
+culture,Carthaginian,4,
+culture,Central Asian,4,
+culture,East Asian,4,
+culture,Lydian,4,
+culture,Neo-Sumerian,4,
+culture,Sabaean,4,
+culture,Vandalic,4,
+culture,Armenian,3,
+culture,Himyarite,3,
+culture,Irish,3,
+culture,Neo-Hittite,3,
+culture,Swiss,3,
+culture,Viking,3,
+culture,Akkadian,2,
+culture,Amlash,2,
+culture,Babylonian,2,
+culture,Canadian,2,
+culture,Central Asian?,2,
+culture,Graeco-Scythian,2,
+culture,Lycian,2,
+culture,Meroitic,2,
+culture,Neo-Hittite ?,2,
+culture,Ottoman,2,
+culture,Semitic,2,
+culture,Turkish,2,
+culture,Uruk,2,
+culture,Aksumite,1,
+culture,Arabo-Byzantine,1,
+culture,Celto-Iberian,1,
+culture,Coptic?,1,
+culture,Elamite,1,
+culture,Ethiopian,1,
+culture,Faliscan,1,
+culture,Frankish,1,
+culture,Germanic,1,
+culture,Hungarian,1,
+culture,Israeli,1,
+culture,Judaean,1,
+culture,Macedonian,1,
+culture,Mitannian,1,
+culture,Nuragic,1,
+culture,Oscan,1,
+culture,Peruvian,1,
+culture,Portuguese,1,
+culture,Sardinian,1,
+culture,Serbian,1,
+culture,Sino-Scythian,1,
+culture,South Arabian,1,
+culture,Teotihuacan,1,
+culture,Ubaid,1,
+culture,Urartian?,1,
+culture,Villanovan,1,
+culture,Roman Provincial,2325,Roman (ancient Italian culture or period)
+culture,Roman Imperial,778,Roman (ancient Italian culture or period)
+culture,Roman Republican,527,Roman (ancient Italian culture or period)
+culture,"British, English",74,British (modern)
+culture,Graeco-Roman,66,Roman (ancient Italian culture or period)
+culture,South Italian,56,Italian (culture or style)
+culture,Hellenistic or Early Roman,44,Roman (ancient Italian culture or period)
+culture,Indo-Greek,21,Hellenic
+culture,Late Roman or Byzantine,3,Roman (ancient Italian culture or period)
+culture,Graeco-Persian,2,Persian (ancient culture)
+culture,Greek or Etruscan,2,Etruscan (culture or style)
+culture,Gallo-Roman,1,Roman (ancient Italian culture or period)
+culture,"Italian, Lombard",1,Italian (culture or style)
+culture,"Italian, Northern Italian",1,Italian (culture or style)
+culture,Syro-Hittite or Phoenician,1,Phoenician (culture or style)
+classification,Material Specimens,182,
+classification,Tokens,78,
+classification,Brick Stamps,58,
+classification,Riding Equipment,28,
+classification,Rubbings,23,
+classification,Accessories (non-art),13,
+classification,Recreational Artifacts,12,
+classification,Unidentified,6,
+classification,(not assigned),1,
+classification,Boxes,1,
+classification,Casts,1,
+classification,Straus Materials,1,
+worktype,sherd,1962,
+worktype,seal,707,
+worktype,lighting device,378,
+worktype,architectural element,206,
+worktype,pin,192,
+worktype,gem,185,
+worktype,material specimen,182,
+worktype,fragment,179,
+worktype,fibula,149,
+worktype,head,148,
+worktype,amulet,115,
+worktype,weight,114,
+worktype,handle,113,
+worktype,token,78,
+worktype,pendant,72,
+worktype,mosaic,65,
+worktype,architectural fragment,63,
+worktype,implement,59,
+worktype,brick stamp,58,
+worktype,ring,53,
+worktype,inscription,51,
+worktype,bracelet,47,
+worktype,plaque,39,
+worktype,tablet,36,
+worktype,tool/equipment,36,
+worktype,loom weight,27,
+worktype,earring,26,
+worktype,mirror,26,
+worktype,medical instrument,25,
+worktype,tapestry,24,
+worktype,mold,23,
+worktype,rubbing,23,
+worktype,axe,22,
+worktype,medallion,21,
+worktype,armor,18,
+worktype,bullet,17,
+worktype,attachment,16,
+worktype,dagger,16,
+worktype,musical instrument,16,
+worktype,spoon,16,
+worktype,cover,15,
+worktype,accessory,13,
+worktype,arrowhead,13,
+worktype,fragments,13,
+worktype,mask,13,
+worktype,ornament,13,
+worktype,stand,12,
+worktype,game piece,11,
+worktype,key,11,
+worktype,stamp,10,
+worktype,lock,9,
+worktype,needle,9,
+worktype,spatula,9,
+worktype,strigil,9,
+worktype,cameo,8,
+worktype,spindle whorl,8,
+worktype,bit,6,
+worktype,instrument,6,
+worktype,unidentified item,6,
+worktype,cheekpiece,5,
+worktype,horse trapping,5,
+worktype,ladle,5,
+worktype,mace,5,
+worktype,razor,5,
+worktype,whetstone,5,
+worktype,foot,4,
+worktype,holder,4,
+worktype,leg,4,
+worktype,mirror cover,4,
+worktype,mirror handle,4,
+worktype,necklace,4,
+worktype,spearhead,4,
+worktype,stylus,4,
+worktype,fork,3,
+worktype,knife,3,
+worktype,spool,3,
+worktype,sword,3,
+worktype,tessera,3,
+worktype,tweezer,3,
+worktype,ammunition,2,
+worktype,artist's tool,2,
+worktype,bell,2,
+worktype,censer,2,
+worktype,photograph,2,
+worktype,ritual implement,2,
+worktype,scale,2,
+worktype,strainer,2,
+worktype,unidentified implement,2,
+worktype,weapon,2,
+worktype,box,1,
+worktype,bulloterion,1,
+worktype,cast,1,
+worktype,celt,1,
+worktype,comb,1,
+worktype,cymbal,1,
+worktype,disk,1,
+worktype,doll,1,
+worktype,experimental sample,1,
+worktype,inkwell,1,
+worktype,mirror case,1,
+worktype,pestle,1,
+worktype,pipe,1,
+worktype,pot,1,
+worktype,punch,1,
+worktype,reliquary,1,
+worktype,riding equipment,1,
+worktype,scabbard,1,
+worktype,shovel,1,
+worktype,spear foot,1,
+worktype,wall painting fragment(s),174,paintings (visual works)
+worktype,mural painting,2,paintings (visual works)
+worktype,neck amphora,2,amphorae (storage vessels)
+worktype,chou oinochoe,1,oinochoai
+worktype,funerary sculpture,1,sculpture (visual works)
+medium,Electrum,445,
+medium,Billon,308,
+medium,Stone,217,
+medium,Plaster,147,
+medium,Plaster cast,76,
+medium,Carnelian,73,
+medium,Steatite or chlorite,56,
+medium,Brass,28,
+medium,Stone tesserae,28,
+medium,Leaded brass,21,
+medium,Hematite,17,
+medium,Chalcedony,16,
+medium,Agate,12,
+medium,Serpentine,12,
+medium,Jasper,11,
+medium,Polychrome plaster,9,
+medium,billon,9,
+medium,Amethyst,8,
+medium,Banded agate,7,
+medium,Metal,7,
+medium,Pottery,7,
+medium,Quartz,6,
+medium,Steatite,6,
+medium,Obsidian,4,
+medium,Orichalcum,4,
+medium,stone tesserae mosaic,4,
+medium,Bilon,3,
+medium,Nicolo (type of agate),3,
+medium,"Plasma (green, faintly translucent quartz)",3,
+medium,Quartz crystal,3,
+medium,White stone,3,
+medium,Black stone,2,
+medium,Blackware,2,
+medium,Blue chalcedony,2,
+medium,Carnelian?,2,
+medium,Chert,2,
+medium,Composition,2,
+medium,Dark red jasper,2,
+medium,Electrum-plated,2,
+medium,Frit,2,
+medium,Garnet,2,
+medium,Green jasper,2,
+medium,Gypsum,2,
+medium,Orange sard,2,
+medium,Painted plaster,2,
+medium,Sard,2,
+medium,Sardonyx,2,
+medium,Steel,2,
+medium,Tufa,2,
+medium,Volcanic stone,2,
+medium,Volcanic tuff,2,
+medium,Acrylic on plaster cast,1,
+medium,Aspron,1,
+medium,"Banded agate, black with white streak",1,
+medium,"Banded agate, originally set in a ring",1,
+medium,Billion,1,
+medium,Black and red glaze,1,
+medium,Black hematite,1,
+medium,Black hematite or jet,1,
+medium,Black steatite,1,
+medium,Black steatite or schist,1,
+medium,Black steatite or serpentine,1,
+medium,"Black stone, much worn; wide hole",1,
+medium,Blue glazed pottery,1,
+medium,Bluish-white stone,1,
+medium,Bonze,1,
+medium,"Brass, gilded",1,
+medium,"Brass, silvered with traces of gilding",1,
+medium,Brown chalcedony,1,
+medium,Brown stone,1,
+medium,Bucchero,1,
+medium,Buff pottery,1,
+medium,Buff pottery with brown encrustation,1,
+medium,Buff pottery with whitish encrustation,1,
+medium,Butterscotch-colored chalcedony,1,
+medium,Carnelian or garnet,1,
+medium,"Carnelian, suface badly damaged",1,
+medium,Carved anhydrite,1,
+medium,Chalcedony with green edges,1,
+medium,Charcoal,1,
+medium,Clear gray chalcedony,1,
+medium,Composite,1,
+medium,Cup or skyphos,1,
+medium,Dark banded agate,1,
+medium,Dark brown-red on cream slip,1,
+medium,Dark green jasper,1,
+medium,Dark green jasper(?),1,
+medium,Dark green stone (metabasalt),1,
+medium,Dark green stone with perforation,1,
+medium,"Dark green stone, with perforation",1,
+medium,"Dark reddish-brown stone, perforated laterally",1,
+medium,Dark stone head glued onto chalcedony base,1,
+medium,Diorite,1,
+medium,Fiber,1,
+medium,Garnet crystal,1,
+medium,Glazed grayish-tan steatite,1,
+medium,Glazed steatite,1,
+medium,Granodiorite,1,
+medium,Gray chalcedony,1,
+medium,Gray chalcedony with one brown end,1,
+medium,Gray jasper,1,
+medium,"Gray stone, with perforations begun on each end but not bored through",1,
+medium,Gray-blue chalcedony,1,
+medium,Gray-green jasper,1,
+medium,Green jasper or heliotrope,1,
+medium,Green stone,1,
+medium,Green stone (?),1,
+medium,Greenish agate,1,
+medium,Greenish stone,1,
+medium,Lapis lazuli,1,
+medium,Lapis lazuli (?),1,
+medium,"Layered stone, probably carnelian",1,
+medium,Light gray stone with black accretions on surface,1,
+medium,Milky white and yellow chalcedony,1,
+medium,Mottled red jasper,1,
+medium,Mounted in wooden frame,1,
+medium,Nicolo,1,
+medium,Onyx,1,
+medium,Orange Carnelian,1,
+medium,Orichalcum Orichalcum,1,
+medium,Painted mud-plaster,1,
+medium,Painted plaster (original of stone),1,
+medium,Pale off-white agate,1,
+medium,"Pale, milky translucent chalcedony",1,
+medium,Plaster (?),1,
+medium,Plaster reproduction of stone original,1,
+medium,"Plaster,",1,
+medium,Potin (alloy),1,
+medium,Purple and white layered agate,1,
+medium,Purple blotched agate,1,
+medium,Quartzite,1,
+medium,"Quartzite, coarse, white, translucent",1,
+medium,Red and green jasper,1,
+medium,Red jasper,1,
+medium,Red porphyry,1,
+medium,Red quarzite,1,
+medium,Red steatite,1,
+medium,Red stone,1,
+medium,Rhodium,1,
+medium,Rock crystal,1,
+medium,Rust-colored chalcedony,1,
+medium,Serpentine; chip on lower edge,1,
+medium,Serpentine; large chip along lower edge,1,
+medium,Siltstone,1,
+medium,Sintered quartz,1,
+medium,Slate,1,
+medium,Smoky chalcedony,1,
+medium,Steatite or possibly chlorite,1,
+medium,Stone (?) glued onto clear chalcedony,1,
+medium,Stone set in plaster,1,
+medium,Stone?,1,
+medium,Terracota,1,
+medium,"Terracott, traces of white slip and paint",1,
+medium,Terracotts,1,
+medium,"Transferred from the Department of the Classics, Harvard University. Bequest of Henry W. Haynes, 1912.",1,
+medium,Translucent smoky chalcedony,1,
+medium,Travertine,1,
+medium,Veined gray chalcedony,1,
+medium,Volcanic stone (nenfro),1,
+medium,Yellowish-brown chalcedony,1,
+medium,"Yellowish-white stone, perforated",1,
+medium,Zinc,1,
+medium,panel,1,
+medium,red quartzite,1,
+medium,"steatite, glazed",1,
+medium,tapestry over two warps,1,
+medium,Copper alloy,355,copper (metal)
+medium,Leaded bronze,288,bronze (metal)
+medium,Pigment on Plaster,85,pigments
+medium,Pigment on plaster,72,pigments
+medium,Mixed copper alloy,70,copper (metal)
+medium,"Linen and wool, tapestry woven",28,linen (material)
+medium,Pale blue-green glass,24,glass (material)
+medium,Wool and linen,24,linen (material)
+medium,"Terracotta, traces of paint",22,terracotta (clay material)
+medium,Electrotype of gold original; repoussé,21,gold (metal)
+medium,Watercolor on paper,21,watercolor (paint)
+medium,Bronze (AE3),19,bronze (metal)
+medium,Pale blue glass,19,glass (material)
+medium,Pale green glass,19,glass (material)
+medium,Debased silver,16,silver (metal)
+medium,Pentelic marble,16,marble (rock)
+medium,Blue-green glass,15,glass (material)
+medium,Silver plate,15,silver (metal)
+medium,"Wool, tapestry woven",15,wool (textile)
+medium,"Terracotta, black ware",13,terracotta (clay material)
+medium,"Terracotta, traces of white slip",13,terracotta (clay material)
+medium,Arsenical copper,12,copper (metal)
+medium,"Terracotta, mold-made",12,terracotta (clay material)
+medium,"Wool and linen, tapestry weave",12,linen (material)
+medium,Bronze (AE4),11,bronze (metal)
+medium,"Terracotta, bucchero",11,terracotta (clay material)
+medium,"Wool and linen, tapestry woven",11,linen (material)
+medium,Clay with paint,10,clay
+medium,Green glass,10,glass (material)
+medium,"Terracotta, remains of white slip",10,terracotta (clay material)
+medium,"Terracotta, remains of white slip, traces of paint",9,terracotta (clay material)
+medium,Colorless glass,8,glass (material)
+medium,Copper-tin-antimony alloy,8,copper (metal)
+medium,Leaded copper,8,copper (metal)
+medium,"Terracotta, mold made",7,terracotta (clay material)
+medium,Blue faience,6,faience (composite material)
+medium,Gilt copper alloy,6,copper (metal)
+medium,Linen and wool,6,linen (material)
+medium,Traces of pigment on plaster,6,pigments
+medium,Buff clay with dark brown painted decoration,5,clay
+medium,Light brown glass,5,glass (material)
+medium,Luna marble,5,marble (rock)
+medium,Pale olive-green glass,5,glass (material)
+medium,"Terracotta, brown-gray ware",5,terracotta (clay material)
+medium,Yellow-green glass,5,glass (material)
+medium,Arsenical bronze,4,bronze (metal)
+medium,Bronze or silver,4,bronze (metal)
+medium,Greek island marble,4,marble (rock)
+medium,Olive-green glass,4,glass (material)
+medium,Painted terracotta,4,terracotta (clay material)
+medium,Pale yellow glass,4,glass (material)
+medium,Pale yellow-green glass,4,glass (material)
+medium,Terracotta with black paint,4,terracotta (clay material)
+medium,Terracotta with glossy black paint,4,terracotta (clay material)
+medium,"Terracotta, black glaze",4,terracotta (clay material)
+medium,"Terracotta, gray ware",4,terracotta (clay material)
+medium,"Terracotta, gray-brown ware",4,terracotta (clay material)
+medium,"Terracotta, white ground",4,terracotta (clay material)
+medium,Wool on linen,4,linen (material)
+medium,Yellow-brown glass,4,glass (material)
+medium,leaded bronze,4,bronze (metal)
+medium,Blue glass,3,glass (material)
+medium,Brass and glass,3,glass (material)
+medium,Carnelian set in gold,3,gold (metal)
+medium,Glass paste,3,glass (material)
+medium,Glazed terracotta,3,terracotta (clay material)
+medium,Lead or Pewter,3,lead (metal)
+medium,Leaded copper-tin-antimony alloy,3,copper (metal)
+medium,Marble from Greek island,3,marble (rock)
+medium,Opaque blue glass with yellow decoration,3,glass (material)
+medium,Parian marble,3,marble (rock)
+medium,Polychromed terracotta,3,terracotta (clay material)
+medium,Tempera on relief plaster,3,tempera
+medium,Terracotta with red slip,3,terracotta (clay material)
+medium,"Terracotta, polished black ware",3,terracotta (clay material)
+medium,"Terracotta, traces of white slip and paint",3,terracotta (clay material)
+medium,Terracotta; buff clay,3,terracotta (clay material)
+medium,"Terracotta; buff clay, brown glaze",3,terracotta (clay material)
+medium,Terracotta; pale yellow clay with slip,3,terracotta (clay material)
+medium,Base gold,2,gold (metal)
+medium,Blue-green glazed faience,2,faience (composite material)
+medium,"Bronze, silver inlay",2,bronze (metal)
+medium,Dolomitic marble,2,marble (rock)
+medium,Electrotype of bronze original with gold and silver; inlaid,2,bronze (metal)
+medium,Electrotype of bronze original with gold and silver; inlaid; repoussé,2,bronze (metal)
+medium,Electrotype of gold original; intaglio,2,gold (metal)
+medium,Gilt copper-alloy electrotype,2,copper (metal)
+medium,Gold-plated bronze,2,bronze (metal)
+medium,Greek mainland marble,2,marble (rock)
+medium,Greek marble,2,marble (rock)
+medium,Hand- and mold-made terracotta,2,terracotta (clay material)
+medium,Leaded arsenical bronze,2,bronze (metal)
+medium,"Leaded bronze, mercury gilded",2,bronze (metal)
+medium,"Leaded bronze, silver and copper inlays",2,bronze (metal)
+medium,"Leaded bronze, traces of gilding",2,bronze (metal)
+medium,Marble from Greek islands,2,marble (rock)
+medium,Marble from Western Asia Minor,2,marble (rock)
+medium,Marble from western Asia Minor,2,marble (rock)
+medium,Marble or marble paste,2,marble (rock)
+medium,Opaque black glass,2,glass (material)
+medium,Opaque blue-green glass,2,glass (material)
+medium,Pale green-brown glass,2,glass (material)
+medium,Plaster reproduction of faience original,2,faience (composite material)
+medium,"Plaster, terracotta",2,terracotta (clay material)
+medium,Probably shell,2,shell (animal material)
+medium,Proconnesian marble,2,marble (rock)
+medium,"Purple and buff wool on undyed linen, tapestry woven",2,linen (material)
+medium,Silver (with traces of gilding),2,silver (metal)
+medium,Silver-plate,2,silver (metal)
+medium,Silver-washed,2,silver (metal)
+medium,Silver/Billon,2,silver (metal)
+medium,Terracotta with polychrome decoration,2,terracotta (clay material)
+medium,"Terracotta, black gloss",2,terracotta (clay material)
+medium,"Terracotta, brown to black ware",2,terracotta (clay material)
+medium,"Terracotta, brown ware",2,terracotta (clay material)
+medium,"Terracotta, handmade",2,terracotta (clay material)
+medium,"Terracotta, wheel-made",2,terracotta (clay material)
+medium,"Terracotta; buff clay, red glaze",2,terracotta (clay material)
+medium,"Terracotta; buff slip, brown glaze",2,terracotta (clay material)
+medium,Terracotta; reddish clay with red slip and white decoration in incisions,2,terracotta (clay material)
+medium,Thasian marble,2,marble (rock)
+medium,Unglazed terracotta,2,terracotta (clay material)
+medium,Very pale blue glass,2,glass (material)
+medium,Volcanic stone or alabaster,2,alabaster (mineral)
+medium,"Wool and linen, tapestry and plain weave",2,linen (material)
+medium,"Wool and linen, tapestry weave set into fabric of linen loops",2,linen (material)
+medium,Yellow glass,2,glass (material)
+medium,"limestone, paint",2,limestone
+medium,1964.12.32.A: Leaded Bronze; 1964.12.32.B: Leaded Copper,1,bronze (metal)
+medium,"1977.216.3183.1: Copper-Iron Alloy; 1977.216.3183.2: Copper-Antimony-Arsenic Alloy; 1977.216.3183.3, 4, and 7: Copper; 1977.216.3183.5: Leaded Copper-Antimony-Arsenic Alloy; 1977.216.3183.6: Leaded Bronze; 1977.216.3183.8 and 9: Leaded Copper",1,bronze (metal)
+medium,Alabaster-like marble,1,alabaster (mineral)
+medium,Amber glass,1,glass (material)
+medium,Animal bone,1,bone (material)
+medium,Aquamarine glass,1,glass (material)
+medium,Asia Minor marble,1,marble (rock)
+medium,Attic Hymettan marble,1,marble (rock)
+medium,Banded agate and iron,1,iron (metal)
+medium,Banded agate seal with braided gold wire bezel,1,gold (metal)
+medium,Banded agate set in remnant of iron ring,1,iron (metal)
+medium,"Banded agate, gold",1,gold (metal)
+medium,Bead: Bronze; Pin: Copper or low-tin bronze,1,bronze (metal)
+medium,Beige terracotta,1,terracotta (clay material)
+medium,"Binder: Animal glue Pigments: Bassanite, anhydrite, alunite, red and yellow ochres, bone black, carbon black, madder lake, red lead Support: Native Egyptian sycomore fig (Ficus sycomorus)",1,pigments
+medium,"Binder: Beeswax Pigments: Lead white, red and yellow ochres, carbon black, indigo, madder lake, green earth (celadonite), natrojarosite Support: Native Egyptian sycomore fig (Ficus sycomorus)",1,pigments
+medium,Bit: Iron; Relief: Brass,1,iron (metal)
+medium,Black glass,1,glass (material)
+medium,Black granite,1,granite (rock)
+medium,Black granite(?),1,granite (rock)
+medium,Black hematite with gold ring,1,gold (metal)
+medium,Black terracotta,1,terracotta (clay material)
+medium,Blue and buff wool with linen threads on wool warps,1,linen (material)
+medium,Blue glass with white decoration,1,glass (material)
+medium,Blue glass?,1,glass (material)
+medium,Blue glazed faience,1,faience (composite material)
+medium,"Blue, Green, and Colorless Glass",1,glass (material)
+medium,Body: Mixed copper alloy; Pin: Bronze,1,bronze (metal)
+medium,Bone or ivory,1,ivory (material)
+medium,"Brass, blue paste, and gold",1,gold (metal)
+medium,"Brass, gilt silver wire and silver inlays",1,silver (metal)
+medium,"Brass, gold eye",1,gold (metal)
+medium,Bronze (AE20),1,bronze (metal)
+medium,Bronze (AE25),1,bronze (metal)
+medium,Bronze and abraded stone,1,bronze (metal)
+medium,Bronze and electrum,1,bronze (metal)
+medium,Bronze handle holding iron blade,1,bronze (metal)
+medium,"Bronze, lead deposit on back",1,bronze (metal)
+medium,"Bronze, lead on eyes",1,bronze (metal)
+medium,"Bronze, leaded bronze handle",1,bronze (metal)
+medium,"Bronze, one side with traces of gilding",1,bronze (metal)
+medium,"Bronze, silver rivets",1,bronze (metal)
+medium,"Bronze, traces of iron rod in base",1,bronze (metal)
+medium,"Bronze, traces of silvering and possible gilding",1,bronze (metal)
+medium,"Bronze, with iron pin and recessed cells for enamel",1,bronze (metal)
+medium,Bronze/silver,1,bronze (metal)
+medium,"Bronze; copper, silver, and bronze inlays",1,bronze (metal)
+medium,Brown glass,1,glass (material)
+medium,Carnelian gem in gold setting,1,gold (metal)
+medium,Carnelian in corroded iron ring,1,iron (metal)
+medium,Carnelian set in gold ring,1,gold (metal)
+medium,Chalcedony seal with traces of iron pendant,1,iron (metal)
+medium,Coarse Greek island marble,1,marble (rock)
+medium,Coarse clay,1,clay
+medium,Coarse red terracotta,1,terracotta (clay material)
+medium,Copper alloy and iron,1,copper (metal)
+medium,"Copper alloy, gilded",1,copper (metal)
+medium,"Copper alloy, glass or amber inlays",1,copper (metal)
+medium,"Copper, traces of gilding",1,copper (metal)
+medium,Copper-lead-arsenic alloy,1,copper (metal)
+medium,"Copper-silver alloy, gilded tip",1,copper (metal)
+medium,Copper-tin-antimony-arsenic alloy,1,copper (metal)
+medium,"Coptic limestone or fine sandstone, dark pinkish-orange",1,limestone
+medium,"Cotton, Z spun, plain weave, resist-dyed in indigo and red pigment",1,pigments
+medium,"Cotton, indigo and red pigment, plain weave, Z spun",1,pigments
+medium,Crossbar: Bronze; Rivet: Copper,1,bronze (metal)
+medium,"Crystalline Greek marble, perhaps from Naxos",1,marble (rock)
+medium,"Crystalline Greek marble, probably from Thasos",1,marble (rock)
+medium,"Crystalline Greek marble, probably from the Greek islands",1,marble (rock)
+medium,Crystalline Parian marble,1,marble (rock)
+medium,Crystalline marble,1,marble (rock)
+medium,Crystalline marble from Asia Minor,1,marble (rock)
+medium,Cyrstalline Greek island marble (perhaps from Thasos),1,marble (rock)
+medium,Dark blue glass,1,glass (material)
+medium,Dark blue glass paste,1,glass (material)
+medium,"Dark blue glass paste, pitted and corroded, in fragment of corroded iron ring",1,glass (material)
+medium,Dark limestone,1,limestone
+medium,Dark orange soft terracotta,1,terracotta (clay material)
+medium,Dark red glass,1,glass (material)
+medium,Dark yellow glass,1,glass (material)
+medium,"Dolomitic marble, probably from Thasos",1,marble (rock)
+medium,Egyptian blue pigment applied to mud plaster,1,pigments
+medium,Electrotype of a gold original; repoussé,1,gold (metal)
+medium,"Electrotype of bronze original with gold and silver; inlaid, repoussé",1,bronze (metal)
+medium,Electrotype of bronze original with gold; engraved,1,bronze (metal)
+medium,Electrotype of gold original,1,gold (metal)
+medium,Electrotype of gold original; hammered,1,gold (metal)
+medium,Electrotype of gold original; hammered; repoussé,1,gold (metal)
+medium,Electrotype of gold-plated silver original; intaglio,1,silver (metal)
+medium,Electrotype of gold; intaglio,1,gold (metal)
+medium,Electrotype of original bronze blade with wood and agate; incised,1,bronze (metal)
+medium,Electrotype reproduction of silver original with small amounts of gold; inlaid,1,silver (metal)
+medium,Electroype of gold original; intaglio,1,gold (metal)
+medium,Encaustic on imported European lime wood (Tilia europaea).,1,wood (plant material)
+medium,Faience with black bitumen inlay,1,faience (composite material)
+medium,Faience with glazed exterior surfaces,1,faience (composite material)
+medium,"Faience, blue-green glaze",1,faience (composite material)
+medium,"Faience, fritware, stone, copper alloy, etc.",1,faience (composite material)
+medium,"Faience, with turquoise and yellow glaze",1,faience (composite material)
+medium,Ferruginous Limestone,1,limestone
+medium,Fibula: Bronze; Pin: Iron,1,bronze (metal)
+medium,Fibula: leaded bronze or leaded copper; Pin: Copper,1,bronze (metal)
+medium,Fibula: leaded bronze; Pin: Mixed copper alloy,1,bronze (metal)
+medium,Fine-grained white marble,1,marble (rock)
+medium,Garnet in original iron ring mount,1,iron (metal)
+medium,Giallo Antico marble from North Africa,1,marble (rock)
+medium,"Gilded wood, with bronze crown",1,bronze (metal)
+medium,Glass (with modern gilded cardboard frame),1,glass (material)
+medium,Glass and mosaic fragments,1,glass (material)
+medium,Glass tesserae,1,glass (material)
+medium,Glass with vitreous inset,1,glass (material)
+medium,Gold and glass paste,1,glass (material)
+medium,Gold and stone,1,gold (metal)
+medium,Gold plated,1,gold (metal)
+medium,Gold-plated silver,1,silver (metal)
+medium,Gold-plated silver?,1,silver (metal)
+medium,Grayish marble with crystals,1,marble (rock)
+medium,Greek island (Naxian?) marble,1,marble (rock)
+medium,"Greek mainland marble, probably Pentelic",1,marble (rock)
+medium,"Greek marble, from Thasos or northwest Asia Minor",1,marble (rock)
+medium,"Greek marble, probably from the Aegean islands",1,marble (rock)
+medium,Green glass paste set in gold,1,glass (material)
+medium,"Green glaze, gold neck and handle (neck possibly modern)",1,gold (metal)
+medium,Green-brown glass,1,glass (material)
+medium,Grey marble,1,marble (rock)
+medium,"Gritty, semi-translucent brown glass",1,glass (material)
+medium,Hammered Gold,1,gold (metal)
+medium,Hammered Silver,1,silver (metal)
+medium,Hammered gold,1,gold (metal)
+medium,Hammered gold ring with carnelian cameo,1,gold (metal)
+medium,Hammered silver,1,silver (metal)
+medium,Hard limestone,1,limestone
+medium,Hymettan marble,1,marble (rock)
+medium,Ink on even weave tabby linen,1,linen (material)
+medium,Ink on sheepskin vellum,1,ink
+medium,Italian marble (?),1,marble (rock)
+medium,Ivory or bone,1,ivory (material)
+medium,"Ivory, ebonized",1,ivory (material)
+medium,Leaded arsenical copper,1,copper (metal)
+medium,"Leaded brass, lead-tin alloy inlays",1,lead (metal)
+medium,"Leaded brass, silver inlay",1,silver (metal)
+medium,Leaded brass; Mixed copper alloy,1,copper (metal)
+medium,Leaded bronze (lead-filled in antiquity),1,bronze (metal)
+medium,Leaded bronze and iron,1,bronze (metal)
+medium,Leaded bronze on stone base,1,bronze (metal)
+medium,"Leaded bronze, gilded",1,bronze (metal)
+medium,"Leaded bronze, gold and electrum inlays",1,bronze (metal)
+medium,"Leaded bronze, gold inlay",1,bronze (metal)
+medium,"Leaded bronze, gold-alloy inlay around eye",1,bronze (metal)
+medium,"Leaded bronze, mixed copper-alloy inlay",1,bronze (metal)
+medium,"Leaded bronze, silver inlay",1,bronze (metal)
+medium,"Leaded bronze, silver inlay eyes",1,bronze (metal)
+medium,"Leaded bronze, traces of red ochre",1,bronze (metal)
+medium,Light blue glass,1,glass (material)
+medium,Light gray lead,1,lead (metal)
+medium,Light gray sandstone (?),1,sandstone
+medium,Light green glass,1,glass (material)
+medium,"Light reddish-brown, micaceous terracotta with red painted decoration",1,terracotta (clay material)
+medium,"Light reddish-brown, slightly micaceous terracotta with brownish-black painted decoration",1,terracotta (clay material)
+medium,Light-colored terracotta with brownish-black painted decoration,1,terracotta (clay material)
+medium,Limestone relief,1,limestone
+medium,"Limestone with polychrome on the head, face, neck and eyes",1,limestone
+medium,Limestone with traces of paint,1,limestone
+medium,"Limestone, of type found on Cyprus",1,limestone
+medium,"Limestone, remains of pigment",1,limestone
+medium,"Limestone, traces of blue, green, and red paint",1,limestone
+medium,"Limestone, traces of modern paint",1,limestone
+medium,"Limestone, traces of paint",1,limestone
+medium,"Limestone, with plaster repairs (ancient)",1,limestone
+medium,"Limestone, with red ocher, charcoal black, and Egyptian blue on chalk",1,limestone
+medium,Limestone; blue-green pigment,1,limestone
+medium,"Linen and wool, tapestry and plain weave",1,linen (material)
+medium,"Linen and wool, tapestry woven with plain woven ground",1,linen (material)
+medium,Linen tapestry over one wool warp,1,linen (material)
+medium,"Linen, tapestry woven",1,linen (material)
+medium,Lock: Leaded copper; Key: Leaded bronze,1,bronze (metal)
+medium,Looped wool pile on linen ground,1,linen (material)
+medium,Low-grade Attic marble,1,marble (rock)
+medium,"Low-grade crystalline marble, perhaps from western Asia Minor",1,marble (rock)
+medium,"Low-grade marble from northwest Asia Minor or Propontis, with streaks of grey",1,marble (rock)
+medium,Main metal: Bronze; Ring loop: Mixed copper alloy,1,bronze (metal)
+medium,Marble from Asia Minor (?),1,marble (rock)
+medium,"Marble from Attica, seemingly Pentelic",1,marble (rock)
+medium,Marble from Greek islands (?),1,marble (rock)
+medium,"Marble from Greek islands, Paros or Naxos",1,marble (rock)
+medium,Marble from Greek mainland,1,marble (rock)
+medium,Marble from Greek mainland (Hymettan?),1,marble (rock)
+medium,"Marble from Naxos, the Roman Imperial quarries",1,marble (rock)
+medium,Marble from mainland Greece (?),1,marble (rock)
+medium,"Marble from mainland Greece, Pentelic (?)",1,marble (rock)
+medium,Marble from northwest (?) Asia Minor,1,marble (rock)
+medium,Marble from the Greek islands,1,marble (rock)
+medium,Marble from the Greek islands or Western Asia Minor,1,marble (rock)
+medium,Marble from the Greek mainland,1,marble (rock)
+medium,"Marble from the northern Aegean, probably Thasos",1,marble (rock)
+medium,Marble or gypsum,1,marble (rock)
+medium,Marble seemingly from western Asia Minor,1,marble (rock)
+medium,"Marble, cinnabar",1,marble (rock)
+medium,"Marble, from Artena, near Rome",1,marble (rock)
+medium,"Marble, from Italy or North Africa",1,marble (rock)
+medium,"Marble, from western Asia Minor",1,marble (rock)
+medium,"Marble, hematite",1,marble (rock)
+medium,"Marble, pigment",1,pigments
+medium,"Marble, probably Hymettan",1,marble (rock)
+medium,"Marble, probably from Sounion",1,marble (rock)
+medium,"Marble, seemingly Pentelic",1,marble (rock)
+medium,"Marble, seemingly from Asia Minor",1,marble (rock)
+medium,"Marble, seemingly from mainland Greece",1,marble (rock)
+medium,"Marble, seemingly from mainland Greece, possibly Pentelic, with slight crystals",1,marble (rock)
+medium,"Marble, seemingly from the Greek islands",1,marble (rock)
+medium,"Marble, seemingly from western Asia Minor",1,marble (rock)
+medium,Marble; mended break,1,marble (rock)
+medium,"Mirror side: Leaded bronze; Decorated side: Mixed copper alloy, gilded",1,bronze (metal)
+medium,Mirror: High tin bronze; Back of mirror: Mixed copper alloy,1,bronze (metal)
+medium,Mixed copper alloy and gold,1,copper (metal)
+medium,Mixed copper alloy or leaded bronze,1,bronze (metal)
+medium,"Mixed copper alloy, lid possibly tinned",1,copper (metal)
+medium,"Mixed copper alloy, malachite inlays",1,copper (metal)
+medium,"Mixed copper alloy, silver inlay",1,copper (metal)
+medium,"Mixed copper alloy, silver inlay and traces of gilding",1,copper (metal)
+medium,"Mixed copper alloy, silver inlays",1,copper (metal)
+medium,Mixed copper alloy; gold leaf,1,copper (metal)
+medium,Mixed copper alloy; lead and iron fill in bust,1,copper (metal)
+medium,Mold-made terracotta,1,terracotta (clay material)
+medium,Mosaic on plaster with iron?,1,iron (metal)
+medium,Mottled red jasper in a silver ring,1,silver (metal)
+medium,"Nine electrotypes of gold originals, one stone reproduction; intaglio",1,gold (metal)
+medium,Nummulitic limestone,1,limestone
+medium,Opaque blue glass,1,glass (material)
+medium,Opaque blue glass with yellow and white decoration,1,glass (material)
+medium,"Opaque glass: white base layer with blue, white, and dark brown layers.",1,glass (material)
+medium,Opaque light brown glass with dark brown decoration,1,glass (material)
+medium,Opaque pale blue-green glass,1,glass (material)
+medium,Opaque pale blue-green glass or faience,1,faience (composite material)
+medium,Opaque pale olive-green glass,1,glass (material)
+medium,Orange clay,1,clay
+medium,PIgment on plaster,1,pigments
+medium,Painted limestone,1,limestone
+medium,Painted linen,1,linen (material)
+medium,Painted mud-plaster embedded in modern concrete and wood frame,1,wood (plant material)
+medium,Painted wood,1,wood (plant material)
+medium,Pale blue glazed faience,1,faience (composite material)
+medium,Pale brown glass,1,glass (material)
+medium,Pale green glass with yellow decoration,1,glass (material)
+medium,"Pale yellow clay, black paint",1,clay
+medium,Pale yellow-brown glass,1,glass (material)
+medium,Parian marble; left shoulder and hair at back restored in Carrara marble,1,marble (rock)
+medium,Pentelic (?) marble,1,marble (rock)
+medium,Pentelic marble with modern restorations,1,marble (rock)
+medium,Pentelic marble; modern beard repaired with carrara marble,1,marble (rock)
+medium,"Pigment, plaster, and slate",1,pigments
+medium,Plaster on wood,1,wood (plant material)
+medium,Plaster painted grayish brown to imitate bronze,1,bronze (metal)
+medium,Plaster reproduction of original fresco; tempera on relief plaster,1,tempera
+medium,Plaster with remains of paint and glass inlays,1,glass (material)
+medium,Possibly sandstone,1,sandstone
+medium,Purple and buff colored wool,1,wool (textile)
+medium,"Purple and buff wool on linen, tapestry woven",1,linen (material)
+medium,"Purple and buff wool, tapestry woven",1,wool (textile)
+medium,Purple wool and undyed linen,1,linen (material)
+medium,"Purple wool and undyed linen, tapestry woven",1,linen (material)
+medium,Purple wool on undyed linen thread,1,linen (material)
+medium,Red granite,1,granite (rock)
+medium,"Red terracotta, white ground, lustrous black glaze",1,terracotta (clay material)
+medium,"Reddish clay, black paint",1,clay
+medium,"Reddish, micaceous terracotta with a red slip",1,terracotta (clay material)
+medium,Reddish-buff clay with dark brown painted decoration,1,clay
+medium,Rose granite,1,granite (rock)
+medium,Sardonyx set in gold,1,gold (metal)
+medium,Silver Silver,1,silver (metal)
+medium,Silver coin set in gold-plated(?) spoon,1,silver (metal)
+medium,Silver or billon,1,silver (metal)
+medium,Silver plated,1,silver (metal)
+medium,"Silver, 11.80 gr.",1,silver (metal)
+medium,"Silver, 14.07 gr.",1,silver (metal)
+medium,"Silver, set as a pendant",1,silver (metal)
+medium,Silver-plated?,1,silver (metal)
+medium,Silvered bronze?,1,bronze (metal)
+medium,Soft limestone,1,limestone
+medium,Stone and glass tesserae embedded in mortar,1,glass (material)
+medium,Stone and glass tesserae mosaic,1,glass (material)
+medium,"Stone, fine grained marble",1,marble (rock)
+medium,"Support: Imported European lime wood (Tilia europaea) Binder: Beeswax Pigments: Lead white, chalk, gypsum, carbon black, red and yellow ochres, natrojarosite Egyptian blue, gold",1,pigments
+medium,"Support: Imported European lime wood (Tilia europaea) Binder: Beeswax Pigments: Lead white, red and yellow ochres, carbon black, natrojarosite, Egyptian blue",1,pigments
+medium,Tapestry woven in colored wools (chiefly blue) and undyed linen thread. Loop pile of linen thread.,1,linen (material)
+medium,"Tapestry, linen and wool",1,linen (material)
+medium,Tempera on plaster,1,tempera
+medium,Terracotta black-glaze fragment,1,terracotta (clay material)
+medium,Terracotta covered in a burnished brown slip,1,terracotta (clay material)
+medium,Terracotta painted in brown over a cream slip,1,terracotta (clay material)
+medium,"Terracotta with added red and white, and metallic glaze",1,terracotta (clay material)
+medium,"Terracotta with bands of black, red and white pigment",1,terracotta (clay material)
+medium,Terracotta with black glaze,1,terracotta (clay material)
+medium,Terracotta with black gloss,1,terracotta (clay material)
+medium,Terracotta with black paint and traces of white painted spiral decoration,1,terracotta (clay material)
+medium,Terracotta with brown lustrous paint,1,terracotta (clay material)
+medium,Terracotta with brownish-black painted decoration,1,terracotta (clay material)
+medium,Terracotta with copper alkaline glaze,1,terracotta (clay material)
+medium,Terracotta with dark brown paint around rim and streak across middle,1,terracotta (clay material)
+medium,"Terracotta with dark brown slip used for decoration and for interior of cup, handle",1,terracotta (clay material)
+medium,Terracotta with decoration in red paint,1,terracotta (clay material)
+medium,Terracotta with dull black paint,1,terracotta (clay material)
+medium,Terracotta with green-blue glaze,1,terracotta (clay material)
+medium,Terracotta with greenish glaze on exterior,1,terracotta (clay material)
+medium,Terracotta with heavy white slip,1,terracotta (clay material)
+medium,Terracotta with lustrous black paint,1,terracotta (clay material)
+medium,Terracotta with matte brown paint,1,terracotta (clay material)
+medium,Terracotta with molded decoration,1,terracotta (clay material)
+medium,Terracotta with overall white slip and painted details,1,terracotta (clay material)
+medium,Terracotta with pigment,1,terracotta (clay material)
+medium,Terracotta with red and cream painted decoration,1,terracotta (clay material)
+medium,Terracotta with red glaze,1,terracotta (clay material)
+medium,Terracotta with remains of white slip,1,terracotta (clay material)
+medium,"Terracotta with shell temper, hand made",1,terracotta (clay material)
+medium,Terracotta with slip and pigment,1,terracotta (clay material)
+medium,Terracotta with traces of matte black paint,1,terracotta (clay material)
+medium,Terracotta with traces of paint,1,terracotta (clay material)
+medium,Terracotta with traces of pigment,1,terracotta (clay material)
+medium,Terracotta with traces of red pigment in hair,1,terracotta (clay material)
+medium,"Terracotta with traces of red, blue, and white paint",1,terracotta (clay material)
+medium,Terracotta with traces of white decoration on black paint,1,terracotta (clay material)
+medium,Terracotta with traces of white pigment in hair,1,terracotta (clay material)
+medium,Terracotta with white and black paint,1,terracotta (clay material)
+medium,Terracotta with white slip,1,terracotta (clay material)
+medium,"Terracotta, Bucchero",1,terracotta (clay material)
+medium,"Terracotta, bichrome brown and light brown on white buff",1,terracotta (clay material)
+medium,"Terracotta, black glaze with added red",1,terracotta (clay material)
+medium,"Terracotta, black glaze, decorated with grooves",1,terracotta (clay material)
+medium,"Terracotta, black to brown buff-ware",1,terracotta (clay material)
+medium,"Terracotta, black to gray ware",1,terracotta (clay material)
+medium,"Terracotta, black-glazed",1,terracotta (clay material)
+medium,"Terracotta, brown to gray ware",1,terracotta (clay material)
+medium,"Terracotta, brownwere",1,terracotta (clay material)
+medium,"Terracotta, bucchero sottile",1,terracotta (clay material)
+medium,"Terracotta, burnished black ware",1,terracotta (clay material)
+medium,"Terracotta, burnished gray ware",1,terracotta (clay material)
+medium,"Terracotta, cream-colored clay decorated in black shading to brown",1,terracotta (clay material)
+medium,"Terracotta, fired red",1,terracotta (clay material)
+medium,"Terracotta, hand made",1,terracotta (clay material)
+medium,"Terracotta, hand-made",1,terracotta (clay material)
+medium,"Terracotta, heavily encrusted, from a very worn mold",1,terracotta (clay material)
+medium,"Terracotta, impasto",1,terracotta (clay material)
+medium,"Terracotta, lead glaze",1,terracotta (clay material)
+medium,"Terracotta, low-fired clay",1,terracotta (clay material)
+medium,"Terracotta, painted",1,terracotta (clay material)
+medium,"Terracotta, painted black",1,terracotta (clay material)
+medium,"Terracotta, polished brown and black ware",1,terracotta (clay material)
+medium,"Terracotta, red polish ware with incisions",1,terracotta (clay material)
+medium,"Terracotta, red slip, polished",1,terracotta (clay material)
+medium,"Terracotta, reddish clay, black glaze",1,terracotta (clay material)
+medium,"Terracotta, remains of heavy white slip",1,terracotta (clay material)
+medium,"Terracotta, remains of heavy white slip and traces of paint",1,terracotta (clay material)
+medium,"Terracotta, remains of heavy white slip, traces of paint",1,terracotta (clay material)
+medium,"Terracotta, remains of whie slip, traces of paint",1,terracotta (clay material)
+medium,"Terracotta, remains of white slip and paint",1,terracotta (clay material)
+medium,"Terracotta, remains of white slip.",1,terracotta (clay material)
+medium,"Terracotta, steely black glaze",1,terracotta (clay material)
+medium,"Terracotta, tan porous clay with large particles of brick-red grog",1,terracotta (clay material)
+medium,"Terracotta, traces of gilding",1,terracotta (clay material)
+medium,"Terracotta, traces of paint.",1,terracotta (clay material)
+medium,"Terracotta, traces of white slip.",1,terracotta (clay material)
+medium,"Terracotta, unglazed",1,terracotta (clay material)
+medium,"Terracotta, white slip on body",1,terracotta (clay material)
+medium,"Terracotta, with blackened rim, and dark streak across middle",1,terracotta (clay material)
+medium,"Terracotta, with bronze attachment",1,terracotta (clay material)
+medium,"Terracotta, with dark red stripe across diameter",1,terracotta (clay material)
+medium,"Terracotta, with streaked red paint",1,terracotta (clay material)
+medium,"Terracotta; Six's technique, white on black glaze; red ground",1,terracotta (clay material)
+medium,Terracotta; black and red glaze,1,terracotta (clay material)
+medium,Terracotta; black gloss,1,terracotta (clay material)
+medium,Terracotta; black gloss and added red paint,1,terracotta (clay material)
+medium,Terracotta; brown clay with lustrous brown slip,1,terracotta (clay material)
+medium,Terracotta; buff clay and traces of purple and black glaze,1,terracotta (clay material)
+medium,"Terracotta; buff clay, black glaze, red and white paints",1,terracotta (clay material)
+medium,"Terracotta; buff clay, brown and reddish glaze",1,terracotta (clay material)
+medium,"Terracotta; buff clay, brown glaze, incised white",1,terracotta (clay material)
+medium,"Terracotta; buff clay, red and black glaze",1,terracotta (clay material)
+medium,"Terracotta; buff clay, reddish and black glaze",1,terracotta (clay material)
+medium,"Terracotta; buff clay, traces of white slip; pink, blue, and red paint",1,terracotta (clay material)
+medium,"Terracotta; buff clay, white slip with red and black decoration",1,terracotta (clay material)
+medium,"Terracotta; buff slip, black and purple glaze",1,terracotta (clay material)
+medium,"Terracotta; buff slip, black and red paint",1,terracotta (clay material)
+medium,"Terracotta; buff slip, black glaze",1,terracotta (clay material)
+medium,"Terracotta; buff slip, brown and red glaze",1,terracotta (clay material)
+medium,"Terracotta; buff slip, brown glaze.",1,terracotta (clay material)
+medium,Terracotta; dark tan clay,1,terracotta (clay material)
+medium,Terracotta; dull red slip with black decoration,1,terracotta (clay material)
+medium,Terracotta; fine reddish clay with greenish-black paint,1,terracotta (clay material)
+medium,"Terracotta; fine reddish clay, black paint",1,terracotta (clay material)
+medium,Terracotta; fine reddish yellow clay with pale red slip,1,terracotta (clay material)
+medium,"Terracotta; fine, pale reddish clay with slip",1,terracotta (clay material)
+medium,Terracotta; glazed,1,terracotta (clay material)
+medium,"Terracotta; grayish buff clay, brown glaze",1,terracotta (clay material)
+medium,Terracotta; grayish white clay with no slip,1,terracotta (clay material)
+medium,"Terracotta; greenish clay, black glaze and red paint",1,terracotta (clay material)
+medium,"Terracotta; greenish clay, brown glaze",1,terracotta (clay material)
+medium,Terracotta; light brown clay with traces of white and red paint,1,terracotta (clay material)
+medium,"Terracotta; light buff slip, crimson on body and rosette",1,terracotta (clay material)
+medium,Terracotta; light buff to purple clay; matt reddish glaze,1,terracotta (clay material)
+medium,Terracotta; orange yellow clay,1,terracotta (clay material)
+medium,Terracotta; pale orange clay with thick red slip,1,terracotta (clay material)
+medium,Terracotta; pale reddish clay painted inside and out,1,terracotta (clay material)
+medium,Terracotta; pale reddish clay with slip,1,terracotta (clay material)
+medium,"Terracotta; pale reddish clay with slip, black paint",1,terracotta (clay material)
+medium,"Terracotta; pale reddish clay with slip, brownish black glaze",1,terracotta (clay material)
+medium,"Terracotta; pale reddish clay, black paint",1,terracotta (clay material)
+medium,"Terracotta; pale reddish clay, black paint fired reddish-brown",1,terracotta (clay material)
+medium,"Terracotta; pale reddish clay, partially painted",1,terracotta (clay material)
+medium,Terracotta; pale reddish yellow clay with slip,1,terracotta (clay material)
+medium,Terracotta; pale yellow clay and slip with light brown paint and applied purple,1,terracotta (clay material)
+medium,Terracotta; pale yellow clay with slip and applied purple,1,terracotta (clay material)
+medium,"Terracotta; pale yellow clay with slip, applied purple for details",1,terracotta (clay material)
+medium,"Terracotta; pale yellow clay with slip, blackish-brown paint and applied purple",1,terracotta (clay material)
+medium,"Terracotta; pinkish-buff clay, apparently unpainted",1,terracotta (clay material)
+medium,Terracotta; red clay with white slip and buff paint,1,terracotta (clay material)
+medium,"Terracotta; red clay, buff slip, traces of white, red and blue paint",1,terracotta (clay material)
+medium,"Terracotta; red clay, buff slip, white paint",1,terracotta (clay material)
+medium,"Terracotta; red clay, white slip, traces of pink paint",1,terracotta (clay material)
+medium,"Terracotta; red clay, white slip; buff incrustation",1,terracotta (clay material)
+medium,Terracotta; red slip with black decoration,1,terracotta (clay material)
+medium,"Terracotta; red slip, black glaze",1,terracotta (clay material)
+medium,"Terracotta; reddish buff clay, brown glaze",1,terracotta (clay material)
+medium,Terracotta; reddish clay,1,terracotta (clay material)
+medium,Terracotta; reddish clay with black paint,1,terracotta (clay material)
+medium,Terracotta; reddish clay with fine black glaze,1,terracotta (clay material)
+medium,Terracotta; reddish clay with fine lustrous black glaze,1,terracotta (clay material)
+medium,Terracotta; reddish clay with red polish and white incisions,1,terracotta (clay material)
+medium,Terracotta; reddish clay with red polish and white incisions.,1,terracotta (clay material)
+medium,"Terracotta; reddish clay, black paint",1,terracotta (clay material)
+medium,Terracotta; reddish yellow clay with slip,1,terracotta (clay material)
+medium,"Terracotta; reddish yellow clay with slip, decoration in dark brown glaze",1,terracotta (clay material)
+medium,"Terracotta; reddish yellow clay, black glaze",1,terracotta (clay material)
+medium,"Terracotta; tan slip, traces of white on surface",1,terracotta (clay material)
+medium,Terracotta; traces of pigment,1,terracotta (clay material)
+medium,Terracotta; white slip with designs in brown,1,terracotta (clay material)
+medium,Terracotta; white slip with red and black decoration,1,terracotta (clay material)
+medium,Terracotta? Earthenware?,1,earthenware
+medium,Textile fibers,1,textiles (visual works)
+medium,Thasian (?) marble,1,marble (rock)
+medium,"Three layers of glass, one white between two dark red",1,glass (material)
+medium,Tin-washed billon,1,tin (metal)
+medium,Tin-washed bronze,1,bronze (metal)
+medium,Tongue: Mixed copper alloy; Buckle: Leaded bronze,1,bronze (metal)
+medium,Veined translucent brown alabaster,1,alabaster (mineral)
+medium,"Very fine-grain limestone, yellow",1,limestone
+medium,Very light green glass,1,glass (material)
+medium,Very pale blue-green glass,1,glass (material)
+medium,Very pale brown glass,1,glass (material)
+medium,Watercolor on paper (fresco reproduction),1,watercolor (paint)
+medium,Watercolor on paper (reproduction of fresco),1,watercolor (paint)
+medium,White marble or alabaster,1,alabaster (mineral)
+medium,White marble with blue mottling,1,marble (rock)
+medium,White marble with buff skin (or soiling),1,marble (rock)
+medium,White-silpped terracotta with traces of paint,1,terracotta (clay material)
+medium,Wood with traces of polychromy,1,wood (plant material)
+medium,"Wood, traces of paint",1,wood (plant material)
+medium,"Wool and linen, tapestry woven and plain woven",1,linen (material)
+medium,Wool on undyed linen,1,linen (material)
+medium,Wool with linen threads on wool warps. Tapestry woven,1,linen (material)
+medium,Yellow glass paste,1,glass (material)
+medium,Yellow glass paste with iridescent surface,1,glass (material)
+medium,Yellow marble (giallo antico),1,marble (rock)
+medium,"Yellowish clay with slip, brown glaze",1,clay
+medium,debased silver,1,silver (metal)
+medium,gold (plated),1,gold (metal)
+medium,limestone with polychrome,1,limestone
+medium,"limestone, traces of paint",1,limestone
+medium,silver (plated),1,silver (metal)
+medium,silver plate,1,silver (metal)
+medium,stone and glass tesserae,1,glass (material)
+medium,white marble,1,marble (rock)
+medium,wool and undyed linen brocaded tabby,1,linen (material)
+technique,Stamped,122,
+technique,Electrotype,41,
+technique,Impressed,24,
+technique,Mold-blown glass,14,
+technique,Unglazed,11,
+technique,Woven,7,
+technique,Engraved,6,
+technique,Incised,4,
+technique,Cut,3,
+technique,Barbotine,2,
+technique,Filigree,2,
+technique,Resist dyed,2,
+technique,Roulette,2,
+technique,Tabby (textile),2,
+technique,Woven with pile,2,
+technique,Brocade,1,
+technique,Sgraffito,1,
+technique,Underglazed,1,
+technique,Fresco painting,65,fresco painting (technique)
+technique,"Woven, tapestry weave",58,tapestries
+technique,"Woven, mixed technique",28,mixed technique
+technique,"Cast, sand",1,casting (process)
+technique,Relief metal cut,1,reliefs (sculptures)
+technique,"Underglazed, painted",1,painting (image-making)

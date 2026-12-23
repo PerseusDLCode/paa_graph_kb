@@ -213,6 +213,14 @@ removed, the guard from =process/graphdb-guard-unsafe-targets= lifted.
 its Make target (=graphdb-run-constructs=). Cliff can then drop the =LINKEDART_GRAPH=
 line from his =graphdb_env=: nothing else reads it.
 
+[2026-12-23] Staging is now made from the cached objects alone (=make staging=, which reads
+=OBJ_DIR=). After the Review of =track-a/harvest-ham-ancient=, set =OBJ_DIR= in =.env= to
+=data/ham/objects_ancient= and delete =data/staging/ham_staging.ttl= so that it is rebuilt.
+- *Check: every HAM object the match table points to must be in the HAM graph* (573 rows now).
+- HAM no longer gives =iiifbaseuri=, so template 15 makes no IIIF image services from the new
+  cache. Decide whether to do without, or to carry the old values over for the 8,826 objects
+  that have them in the old cache.
+
 ** TODO Reproducible repository: config in git, full rebuild target
 :PROPERTIES:
 :CUSTOM_ID: process/repository-rebuild
@@ -2046,6 +2054,25 @@ Counts: [[file:docs/ham_scope_2026-12-23.org]]. The department has 27,963 object
 them coins; 959 have no picture. Recommended: all of it, with and without pictures, in
 280 requests with =fields=*=. A harvest by department loses 33 cached objects, none of
 them a match target. Waiting for Cliff.
+
+[2026-12-23] Scope, decided by Cliff: the whole department, with and without pictures; the 33
+objects are let go.
+
+*** Analysis: harvest and staging (2026-12-23)
+On =feature/track-a/harvest-ham-ancient=; waiting for the Claude Chat Review. Not loaded. Results,
+gaps in the AAT tables and lists: [[file:docs/ham_harvest_2026-12-23.org]].
+
+- =make ham-harvest= (=harvesters/ham_harvester.py=) fills =data/ham/objects_ancient=: 27,963
+  objects, the API's own count. The client no longer writes our API key into any cache file.
+- =make staging= now reads the cache in =OBJ_DIR=: every distinct object once, no request, no
+  limit. =HAM_PARAMS= and =HAM_LIMIT= are gone, and so is =utils/ham_staging_from_cache.py=, which
+  did the same less strictly. =data/staging/ham_ancient_staging.ttl= has all 27,963 objects.
+- The match table built against the new cache is identical to the committed one.
+- *HAM no longer gives =iiifbaseuri=*, so the new staging has no IIIF image services. Noted in
+  =process/rebuild-ham-graph=.
+- *aa_3968 is HAM 1966.117*, by its pictures. For Cliff to decide, on
+  =feature/track-a/perseus-match-table=.
+- For Cliff to decide at the graph: the objects that are not ancient Mediterranean.
 
 * Track B — Annotation / Curation
 
