@@ -1501,6 +1501,41 @@ template, staging file or graph changed.
   needed if Cliff says yes to Kansas City 31.80 and Munich 2412.
 - 386 tests, lint and typecheck pass.
 
+*** Review (2026-12-23, Claude Chat)
+Approved, 2026-12-23, subject to the changes below. Checked by Claude Chat:
+- a rebuild from the same inputs gives a byte-identical table; 386 tests pass;
+- 5,859 records, one target each, no target shared;
+- 299 of the 300 old =sameAs= links agree. The other is aa_3968, taken out on purpose, and
+  rightly.
+The files stay in =matches/=, and the "review" value in the decisions file is accepted.
+
+The changes: Cliff's decisions on the 28 cases and aa_2470 (rows in
+=matches/perseus_decisions.csv=), two records allowed to share a PAAP object, and nine
+single records added to the caches.
+
+*** Decisions applied (2026-12-23)
+- *Totals.* As expected in the task, with no difference: 810 museum records, 4,427 PAAP
+  objects with a holder, 120 without, 424 buildings, 78 sites; 5,859. Status: 796
+  automatic, 32 decided, 5,031 without a candidate, none in review. Two targets are
+  shared, each by two records (aa_4074 with aa_5824, aa_4294 with aa_5754).
+- *Two records, one PAAP object.* The gap noted above is closed. A =paap-id= row may
+  give as its target the other record's =aa_= number (not its IRI, so that it holds if
+  the series changes). The build stops unless that record's own target is its own PAAP
+  object, and unless both rows give the same =object_status=. No object is then made at
+  =/id/object/= for the number of aa_4074 or aa_5754.
+- *Caches* (local, not in git), single records only: HAM 188236, 170161, 170164,
+  170162, 188279, 188025 (Dewing 2710, 2714, 2716, 2719, 977, 987); Getty 88.AE.105,
+  86.AD.681, 73.AA.139.
+- *The Getty staging must be rebuilt* to include the three new objects. =make
+  getty-bundle= does nothing while =data/staging/getty_bundle.json= exists, so delete
+  that file first. Nothing was rebuilt or loaded.
+- *The HAM staging does not yet include the six coins.* =ham_staging_loader= asks the
+  API for =culture=Greek= and does not read the cache directory, so the wider harvest has
+  to include them. Until then the table points at six objects that no graph describes.
+- *A limit not recorded above:* many Cleveland pictures on the Perseus site no longer
+  load, so some automatic Cleveland matches rest on number and shape.
+- The nine earlier Cleveland decisions still name Claude Chat.
+
 ** TODO Convert Perseus commentary to TEI P5
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-tei
@@ -2029,6 +2064,13 @@ Cleveland 1984.52.
 
 Completion criterion: 84.52 is matched or listed as unmatched in
 =docs/cleveland_perseus_matches_2026-12-23.csv=.
+
+[2026-12-23] aa_5753 is decided in =matches/perseus_decisions.csv= (Claude Chat, agreed
+with Cliff): a PAAP object, not Cleveland 1984.52. No picture could be compared.
+1990.18.0090, .0091 and .0092 all give 404 from =iiif.perseus.tufts.edu= (info.json
+too for .0090; another picture, 1990.01.2015, loads), and their thumbnails on
+=images.perseus.tufts.edu= give 404 as well. The row for aa_5753 in the CSV still says
+that the pictures have to be compared.
 
 ** DONE Use https in graph names :trackA:
 :PROPERTIES:

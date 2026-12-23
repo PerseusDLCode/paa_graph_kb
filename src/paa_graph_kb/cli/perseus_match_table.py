@@ -9,7 +9,8 @@ to review; a Dewing coin's weight does the same. A record in review keeps a PAAP
 that its commentary is not held back.
 
 Decisions made by hand are in matches/perseus_decisions.csv, which is read here and never written. A row there
-with the id_case "review" decides nothing: it stops a match that the rules make and the evidence denies. The table,
+with the id_case "review" decides nothing: it stops a match that the rules make and the evidence denies. Where two
+records describe one object, a "paap-id" row may give the other record's aa_ number as its target. The table,
 matches/perseus_matches.csv, is generated: edit the decisions and run this again. Same inputs, same file.
 Decisions go by the old aa_ number, so that they still hold if the series of the ids changes.
 """
@@ -246,6 +247,7 @@ def build_rows(register: list[dict[str, str]], records: list[dict[str, Any]], mu
     if unknown:
         raise ValueError(f"Decisions for records that do not exist: {sorted(unknown)}")
 
+    entries = {e["old_id"]: e for e in register}
     matches = {e["old_id"]: match(records_by_id[e["old_id"]], museums) for e in register}
     pair_notes = flag_shared_beazley_numbers(records, matches)
     rows = []
@@ -276,8 +278,9 @@ def build_rows(register: list[dict[str, str]], records: list[dict[str, Any]], mu
         if pair_note.startswith("Perhaps the same object"):
             row["match_status"] = "review"
         if entry["old_id"] in decisions:
-            row |= decided(decisions[entry["old_id"]], entry, museums, found)
+            row |= decided(decisions[entry["old_id"]], entry, entries, museums, found)
         rows.append(row)
+    check_shared_objects(rows, decisions, entries)
     say_shared_targets(rows)
     return rows
 
@@ -306,8 +309,8 @@ def list_candidates(found: Optional[Match]) -> str:
     return " | ".join(f"{o.number} {o.iri}" for o in found.candidates) if found else ""
 
 
-def decided(decision: dict[str, str], entry: dict[str, str], museums: dict[str, Museum],
-            found: Optional[Match]) -> dict[str, str]:
+def decided(decision: dict[str, str], entry: dict[str, str], entries: dict[str, dict[str, str]],
+            museums: dict[str, Museum], found: Optional[Match]) -> dict[str, str]:
     """The columns a decision sets. It overrides whatever the rules found."""
     where = f"Decision for {entry['old_id']}"
     if decision["name"] != entry["name"]:
@@ -323,10 +326,15 @@ def decided(decision: dict[str, str], entry: dict[str, str], museums: dict[str, 
                 "object_number": "", "match_status": "review", "candidates": list_candidates(found), "note": note}
     if case not in ID_CASES:
         raise ValueError(f"{where}: id_case must be one of {', '.join((*ID_CASES, REVIEW))}")
-    if (case == "paap-id") == bool(target):
-        raise ValueError(f"{where}: give a target for a museum's object, and none for a PAAP object")
+    if case != "paap-id" and not target:
+        raise ValueError(f"{where}: give a target for a museum's object")
+    other = entries.get(target) if case == "paap-id" else None
+    if case == "paap-id" and target and (other is None or target == entry["old_id"]):
+        raise ValueError(f"{where}: a PAAP object's target is empty, or the old_id of another record")
     if (case == "paap-id") != (decision["object_status"] in ("provisional", "permanent")):
         raise ValueError(f"{where}: object_status is provisional or permanent for a PAAP object, else empty")
+    if other:
+        target = paap_iri(other["id"], other["type"])
     harvested = next((m.iris[target] for m in museums.values() if target in m.iris), None)
     if (case == "museum-record") != (harvested is not None):
         raise ValueError(f"{where}: {target or 'the target'} is {'' if harvested else 'not '}a harvested object")
@@ -336,6 +344,21 @@ def decided(decision: dict[str, str], entry: dict[str, str], museums: dict[str, 
         "basis": "decision", "beazley_check": "", "match_status": "decided", "candidates": "",
         "note": note,
     }
+
+
+def check_shared_objects(rows: list[dict[str, str]], decisions: dict[str, dict[str, str]],
+                         entries: dict[str, dict[str, str]]) -> None:
+    """A record may share only a PAAP object that the other record itself targets: no chains, nothing undescribed."""
+    by_old = {e["old_id"]: row for e, row in zip(entries.values(), rows)}
+    for old_id, decision in decisions.items():
+        other = decision["target"]
+        if decision["id_case"] != "paap-id" or not other:
+            continue
+        row, theirs, entry = by_old[old_id], by_old[other], entries[other]
+        if theirs["target"] != paap_iri(entry["id"], entry["type"]):
+            raise ValueError(f"Decision for {old_id}: {other} does not have its own PAAP object as its target")
+        if theirs["object_status"] != row["object_status"]:
+            raise ValueError(f"Decision for {old_id}: one object, but {other} is {theirs['object_status']}")
 
 
 def say_shared_targets(rows: list[dict[str, str]]) -> None:

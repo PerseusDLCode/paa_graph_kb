@@ -101,6 +101,12 @@ case 3 until harvested. That includes Boston 99.538, the worked example, whose p
 is =https://collections.mfa.org/objects/153401=. Sources: the holders table
 (https://github.com/PerseusDLCode/paa_project/pull/16).
 
+*Two records, one object* (2026-12-23). Where two records describe one object,
+a =paap-id= decision names the other record, and both rows get that record's PAAP
+object as their target. So the templates must take an object's IRI from the =target=
+column, never make it from the record's own id, and two entries then describe one
+object. So far: aa_4074 with aa_5824, and aa_5754 with aa_4294.
+
 * Worked examples
 | Record       | Was     | Case                                                  | Turtle | TEI |
 |--------------+---------+-------------------------------------------------------+--------+-----|

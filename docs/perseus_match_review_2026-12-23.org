@@ -2,6 +2,10 @@
 #+DATE: [2026-12-23 Wed]
 #+AUTHOR: Claude Code, for Cliff
 
+*Answered [2026-12-23 Wed].* The decisions, with their reasons, are in
+[[file:../matches/perseus_decisions.csv]]. Group B needed no decision: the six coins are
+cached and the rule matches them. The text below is as it was asked.
+
 For =track-a/perseus-match-table=. The rules matched 790 records to a museum's object
 and left these 28 for a person. Until you answer, each keeps an object that PAAP names, so
 none of its commentary is held back.

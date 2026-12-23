@@ -200,6 +200,39 @@ def test_two_records_with_one_target_both_say_so():
     assert "Same target as aa_2" in a["note"] and "Same target as aa_1" in b["note"]
 
 
+KANSAS = ({"name": "Nelson Atkins Mus. 31.80"}, {"name": "Kansas City 31.80"}, {"name": "Harvard 1925.30.129",
+          "collection": HARVARD})
+
+
+def shared(*targets: tuple[str, str, str]) -> dict[str, dict[str, str]]:
+    """paap-id decisions, as (old_id, target, object_status)."""
+    names = {f"aa_{n}": r["name"] for n, r in enumerate(KANSAS, start=1)}
+    return {o: decision(old_id=o, name=names[o], id_case="paap-id", target=t, object_status=s)[o]
+            for o, t, s in targets}
+
+
+@pytest.mark.parametrize("series", ["2026.01", "2027.02"])
+def test_two_records_can_share_one_paap_object(series):
+    a, b, _ = rows(*KANSAS, series=series, decisions=shared(("aa_1", "aa_2", "provisional"),
+                                                            ("aa_2", "", "provisional")))
+    assert a["target"] == b["target"] == f"https://aa.perseus.org/id/object/{series}.0002"
+    assert (a["id_case"], a["match_status"]) == ("paap-id", "decided")
+    assert "Same target as aa_2" in a["note"] and "Same target as aa_1" in b["note"]
+
+
+@pytest.mark.parametrize("wrong", [
+    [("aa_1", "aa_1", "provisional")],                                        # itself
+    [("aa_1", "aa_9999", "provisional")],                                     # no such record
+    [("aa_1", "https://aa.perseus.org/id/object/2026.01.0002", "provisional")],  # an address, not a record
+    [("aa_1", "aa_3", "provisional")],                                        # its target is a museum's object
+    [("aa_1", "aa_2", "provisional"), ("aa_2", "aa_1", "provisional")],       # each names the other
+    [("aa_1", "aa_2", "permanent")],                                          # one object, two statuses
+])
+def test_a_shared_object_must_be_the_other_records_own(wrong):
+    with pytest.raises(ValueError):
+        rows(*KANSAS, decisions=shared(*wrong))
+
+
 # --- the committed table --------------------------------------------------------------------------------
 
 @pytest.fixture(scope="module")
@@ -219,6 +252,11 @@ def test_table_shares_no_target_silently(table):
     for sharing in by_target.values():
         for r in sharing:
             assert all(o["old_id"] in r["note"] for o in sharing if o is not r)
+
+
+def test_every_paap_target_is_the_object_of_one_of_its_records(table):
+    own = {r["target"] for r in table if r["target"].endswith("/" + r["id"].removeprefix("Perseus:artifact:"))}
+    assert {r["target"] for r in table if r["id_case"] == "paap-id"} <= own
 
 
 def test_table_columns_agree_with_each_other(table):
