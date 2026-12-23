@@ -33,10 +33,11 @@ def test_repository_manifest_is_valid() -> None:
     specs = load_manifest()
     assert "perseus-staging" in specs
     for spec in specs.values():
-        if spec.iri.startswith("http://aa.perseus.org/graph/"):
+        assert not spec.iri.startswith("http://aa.perseus.org"), spec.iri  # ours are https
+        if spec.iri.startswith("https://aa.perseus.org/graph/"):
             # graph/{layer}/{source}, or the one equivalences graph
             assert re.fullmatch(
-                r"http://aa\.perseus\.org/graph/(?:(?:staging|linkedart)/[A-Za-z-]+|equivalences)",
+                r"https://aa\.perseus\.org/graph/(?:(?:staging|linkedart)/[A-Za-z-]+|equivalences)",
                 spec.iri,
             ), spec.iri
     # nothing points at the old name of the Perseus image staging graph
@@ -140,7 +141,7 @@ CONN = Connection("http://graphdb", "demo")
 def _spec(tmp_path: Path, ttl: str = TTL, **kw: Any) -> GraphSpec:
     (tmp_path / "data").mkdir(exist_ok=True)
     (tmp_path / "data" / "x.ttl").write_text(ttl, encoding="utf-8")
-    return GraphSpec(name="x", iri="http://aa.perseus.org/graph/staging/X", file=Path("data/x.ttl"),
+    return GraphSpec(name="x", iri="https://aa.perseus.org/graph/staging/X", file=Path("data/x.ttl"),
                      build="x", layer="staging", source="X", description="x", **kw)
 
 
@@ -149,7 +150,7 @@ def test_load_replaces_verifies_and_logs(tmp_path: Path) -> None:
     entry = load_graph(_spec(tmp_path), db, CONN, tmp_path, log)
     url, kwargs = db.puts[0]
     assert url == "http://graphdb/repositories/demo/rdf-graphs/service"
-    assert kwargs["params"] == {"graph": "http://aa.perseus.org/graph/staging/X"}
+    assert kwargs["params"] == {"graph": "https://aa.perseus.org/graph/staging/X"}
     assert kwargs["headers"]["Content-Type"] == "application/n-triples"
     assert entry["triples"] == 2
     assert json.loads(log.read_text().splitlines()[0])["sha256"] == entry["sha256"]

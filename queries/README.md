@@ -184,16 +184,16 @@ Data is organized into named graphs:
 
 ```
 HAM Data:
-  http://aa.perseus.org/graph/staging/HAM         - HAM staging data
-  http://aa.perseus.org/graph/linkedart/HAM       - HAM CRM (Linked Art)
+  https://aa.perseus.org/graph/staging/HAM         - HAM staging data
+  https://aa.perseus.org/graph/linkedart/HAM       - HAM CRM (Linked Art)
 
 Perseus Data:
-  http://aa.perseus.org/graph/staging/Perseus     - Perseus staging objects
-  http://aa.perseus.org/graph/staging/Perseus-images - Perseus staging images
-  http://aa.perseus.org/graph/linkedart/Perseus   - Perseus CRM (Linked Art)
+  https://aa.perseus.org/graph/staging/Perseus     - Perseus staging objects
+  https://aa.perseus.org/graph/staging/Perseus-images - Perseus staging images
+  https://aa.perseus.org/graph/linkedart/Perseus   - Perseus CRM (Linked Art)
 
 Entity Resolution:
-  http://aa.perseus.org/graph/equivalences        - owl:sameAs statements
+  https://aa.perseus.org/graph/equivalences        - owl:sameAs statements
 ```
 
 ## Customizing Queries

@@ -244,7 +244,7 @@ PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
 
 # Query using inverse properties even though templates use forward direction
 SELECT ?obj ?person WHERE {
-  GRAPH <http://aa.perseus.org/graph/linkedart/HAM> {
+  GRAPH <https://aa.perseus.org/graph/linkedart/HAM> {
     ?obj crm:P108i_was_produced_by ?prod .
     ?prod crm:P14_carried_out_by ?person .
   }

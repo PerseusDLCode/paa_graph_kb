@@ -39,7 +39,7 @@ python -m paa_graph_kb.graphdb.manifest list
 python -m paa_graph_kb.graphdb.manifest iri perseus-staging    # one graph's IRI
 ```
 
-Graph IRIs follow `http://aa.perseus.org/graph/{layer}/{source}`: `staging/HAM`,
+Graph IRIs follow `https://aa.perseus.org/graph/{layer}/{source}`: `staging/HAM`,
 `staging/Perseus`, `staging/Perseus-images`, `staging/Met`, `linkedart/HAM`,
 `linkedart/Perseus`, `linkedart/Met`, plus `graph/equivalences` (identity links
 between collections), `urn:graph:getty` (Getty Linked Art) and the ontology graph
@@ -87,7 +87,7 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
 
 SELECT ?perseus ?ham
 WHERE {
-  GRAPH <http://aa.perseus.org/graph/equivalences> {
+  GRAPH <https://aa.perseus.org/graph/equivalences> {
     ?perseus owl:sameAs ?ham .
     FILTER(CONTAINS(STR(?perseus), "perseus"))
   }
@@ -104,7 +104,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 SELECT ?obj ?label ?source ?graph
 WHERE {
   # Find equivalence
-  GRAPH <http://aa.perseus.org/graph/equivalences> {
+  GRAPH <https://aa.perseus.org/graph/equivalences> {
     ?perseus_obj owl:sameAs ?ham_obj .
   }
 

@@ -19,7 +19,7 @@ WHERE {
   # Find objects that have owl:sameAs equivalences (matched objects)
   {
     SELECT DISTINCT ?object WHERE {
-      GRAPH <http://aa.perseus.org/graph/equivalences> {
+      GRAPH <https://aa.perseus.org/graph/equivalences> {
         ?object owl:sameAs ?other .
       }
     }

@@ -6,7 +6,7 @@
 # which replaces the graph's contents with the file's (never appends).
 #
 # Per graph:
-#   iri          graph name; graph/{layer}/{source} under http://aa.perseus.org/
+#   iri          graph name; graph/{layer}/{source} under https://aa.perseus.org/
 #   file         the one source file, relative to the repository root
 #   build        the Make target that builds the file
 #   layer        staging | linkedart | equivalences | ontology
@@ -17,7 +17,7 @@
 #   locked       optional: why the graph must not be loaded from its file yet
 
 [graphs.ham-staging]
-iri = "http://aa.perseus.org/graph/staging/HAM"
+iri = "https://aa.perseus.org/graph/staging/HAM"
 file = "data/staging/ham_staging.ttl"
 build = "staging"
 layer = "staging"
@@ -25,7 +25,7 @@ source = "HAM"
 description = "Harvard Art Museums records, staged"
 
 [graphs.ham-linkedart]
-iri = "http://aa.perseus.org/graph/linkedart/HAM"
+iri = "https://aa.perseus.org/graph/linkedart/HAM"
 file = "data/linkedart/ham_linkedart.ttl"
 build = "data/linkedart/ham_linkedart.ttl"
 layer = "linkedart"
@@ -38,7 +38,7 @@ Loading it from its file would delete them. Unlock in process/rebuild-ham-graph,
 after process/perseus-images-graph."""
 
 [graphs.perseus-staging]
-iri = "http://aa.perseus.org/graph/staging/Perseus"
+iri = "https://aa.perseus.org/graph/staging/Perseus"
 file = "data/staging/perseus_objects.ttl"
 build = "perseus-staging-objects"
 layer = "staging"
@@ -46,7 +46,7 @@ source = "Perseus"
 description = "Perseus A&A artifact records, staged"
 
 [graphs.perseus-images-staging]
-iri = "http://aa.perseus.org/graph/staging/Perseus-images"
+iri = "https://aa.perseus.org/graph/staging/Perseus-images"
 file = "data/staging/perseus_images.ttl"
 build = "perseus-staging-images"
 layer = "staging"
@@ -54,7 +54,7 @@ source = "Perseus"
 description = "Perseus A&A image records, staged (was graph/images/Perseus)"
 
 [graphs.perseus-linkedart]
-iri = "http://aa.perseus.org/graph/linkedart/Perseus"
+iri = "https://aa.perseus.org/graph/linkedart/Perseus"
 file = "data/linkedart/perseus_linkedart.ttl"
 build = "data/linkedart/perseus_linkedart.ttl"
 layer = "linkedart"
@@ -67,7 +67,7 @@ shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
 shacl_enforce = false
 
 [graphs.met-staging]
-iri = "http://aa.perseus.org/graph/staging/Met"
+iri = "https://aa.perseus.org/graph/staging/Met"
 file = "data/staging/met_staging.ttl"
 build = "met-staging"
 layer = "staging"
@@ -75,7 +75,7 @@ source = "Met"
 description = "Metropolitan Museum Greek and Roman Art records, staged from the API cache"
 
 [graphs.met-linkedart]
-iri = "http://aa.perseus.org/graph/linkedart/Met"
+iri = "https://aa.perseus.org/graph/linkedart/Met"
 file = "data/linkedart/met_linkedart.ttl"
 build = "data/linkedart/met_linkedart.ttl"
 layer = "linkedart"
@@ -84,7 +84,7 @@ description = "Metropolitan Museum Greek and Roman Art records as Linked Art"
 shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
 
 [graphs.cleveland-staging]
-iri = "http://aa.perseus.org/graph/staging/Cleveland"
+iri = "https://aa.perseus.org/graph/staging/Cleveland"
 file = "data/staging/cleveland_staging.ttl"
 build = "cleveland-staging"
 layer = "staging"
@@ -92,7 +92,7 @@ source = "Cleveland"
 description = "Cleveland Museum of Art Greek and Roman Art records, staged from the API cache"
 
 [graphs.cleveland-linkedart]
-iri = "http://aa.perseus.org/graph/linkedart/Cleveland"
+iri = "https://aa.perseus.org/graph/linkedart/Cleveland"
 file = "data/linkedart/cleveland_linkedart.ttl"
 build = "data/linkedart/cleveland_linkedart.ttl"
 layer = "linkedart"
@@ -109,7 +109,7 @@ source = "Getty"
 description = "Getty Museum Linked Art, as published (JSON-LD bundle)"
 
 [graphs.equivalences]
-iri = "http://aa.perseus.org/graph/equivalences"
+iri = "https://aa.perseus.org/graph/equivalences"
 file = "data/reconciliation/equivalences.ttl"
 build = "equivalences"
 layer = "equivalences"

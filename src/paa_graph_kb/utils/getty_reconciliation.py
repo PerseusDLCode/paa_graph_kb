@@ -118,7 +118,7 @@ def generate_reconciliation_graph(
     # OR we can just link the staging URI?
     #
     # The current HAM reconciliation script links:
-    #   <http://aa.perseus.org/id/thing/{hash}> owl:sameAs <http://aa.perseus.org/id/thing/{hash}>
+    #   <https://aa.perseus.org/id/thing/{hash}> owl:sameAs <https://aa.perseus.org/id/thing/{hash}>
     #   Wait, the HAM script calculates the hash for *both* and links them.
     #   
     #   Ideally, we want to link the Perseus Entity (UUID-based) to the Getty Entity (URI).
