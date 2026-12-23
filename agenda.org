@@ -1790,6 +1790,25 @@ Claude Chat Review recorded.
 [2026-12-23] Cliff: harvest all of Cleveland's Greek and Roman objects (688 in the API
 today), not only the Perseus ones.
 
+*** Analysis (2026-12-23)
+Built on =feature/track-a/harvest-cleveland=; waiting for the Claude Chat Review. Not
+loaded into GraphDB.
+
+- 688 objects, 38,237 triples, shapes pass. Every object IRI is the address the API
+  gives (=cleveland_object_iri= in =vocabularies/external_iris.py=, tested).
+- The 58 Perseus records: 48 matched, 28 of them confirmed by the Beazley number and
+  none contradicted; 8 returned to Italy in 2008-2009, 86.204 among them; 84.52 is in
+  another department; 17.145 not found. List:
+  [[file:docs/cleveland_perseus_matches_2026-12-23.csv]].
+- Shared templates 01-03, 06-12 and 14 use =stg:objectIRI= when staging has it. HAM,
+  Met and Perseus golden files are unchanged. Template 28 also serves Cleveland; 30
+  (attributions) and 31 (parts) are new.
+- Attributions: 58 objects keep the museum's text; 43 also link to makers, only where
+  the museum names one directly. "Manner of", "near", "circle of" and "or" do not link.
+- AAT: "South Italian", electrum and "Greco-Roman" get no link, because the tables hold
+  only a shorter term and would link them to Italian, silver and Roman. "Greece" and
+  "Ceramic" (as an object type) have no row. Rows are needed in =paa_vocabularies=.
+
 ** TODO Harvest Penn
 :PROPERTIES:
 :CUSTOM_ID: track-a/harvest-penn
