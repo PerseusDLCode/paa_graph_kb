@@ -7,7 +7,7 @@ ids, museum addresses as object IRIs, =summary= and attributions kept, counts
 corrected. The first version is in git (=dd70e4a=).
 
 Supports the forum entry [[file:../forum.org::#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]], which has the design and the
-open points for Cliff. Design only: no template, converter or graph was
+decisions. Design only: no template, converter or graph was
 changed. Counts were made on 2026-12-22 with throwaway scripts over
 =data/perseus/objects.json= (5,859 records) and the cached harvests; the
 rules are stated so they can be repeated.
@@ -15,11 +15,14 @@ rules are stated so they can be repeated.
 * Ids
 - *Records.* =Perseus:artifact:2026.01.NNNN=, NNNN being the old =aa_= number in
   four digits. IRIs use the number: =/id/entry/2026.01.4361=,
-  =/id/provisional/2026.01.4365=, =/id/place/...=, =/id/building/...=,
+  =/id/object/2026.01.4365=, =/id/place/...=, =/id/building/...=,
   =/id/match/...=. The register is =artifact_ids.csv= in =paa_xml=
   (https://github.com/PerseusDLCode/paa_xml/pull/3, not to be merged until Lisa
   confirms series 2026.01). No code generates an id. The =aa_= numbers below
   are the =old_id= column.
+- *Objects PAAP names.* Every one is =https://aa.perseus.org/id/object/2026.01.NNNN=,
+  whether provisional or permanent. The status is a type on the object (see
+  Status of PAAP objects), never part of the IRI.
 - *Museum objects.* The address the museum publishes, and no PAAP address:
   | Holder | Object IRI                                                  | Checked |
   |--------+-------------------------------------------------------------+---------|
@@ -36,11 +39,33 @@ rules are stated so they can be repeated.
 - A matched record has two ids and that is right: the entry's own, and the
   museum object it is about.
 
+* Status of PAAP objects
+Status can change and an opaque id should not have to, so it is one of two
+types on the object, correctable at any time:
+| Type IRI                                              | Label                   | For |
+|-------------------------------------------------------+-------------------------+-----|
+| =https://aa.perseus.org/id/type/provisional-object=   | PAAP provisional object | a museum could hold it, and a harvest may replace it |
+| =https://aa.perseus.org/id/type/permanent-object=     | PAAP permanent object   | no museum could ever hold it (lost originals, types, dispersed wholes) |
+
+Each object has exactly one. Places and buildings are not objects in this sense
+and keep =/id/place/= and =/id/building/=. No worked example is permanent.
+
+*Retirement* is unchanged: the IRI is never reused and keeps one triple,
+=dcterms:isReplacedBy= the museum's object.
+
+*Graphs (recommended, for Cliff).* PAAP objects no longer need a graph for being
+provisional, but they should still have one of their own, holding every object
+PAAP names, whatever its status (places and buildings too), with the retirement
+triples: for example =graph/linkedart/Perseus-objects= (https, as decided). It keeps
+Perseus's transcription apart from what museums say, and it can be rebuilt from
+the match table and reloaded by itself. A graph per status would move triples
+between graphs whenever a type is corrected.
+
 * Worked examples
 | Record       | Was     | Case                                                  | Turtle | TEI |
 |--------------+---------+-------------------------------------------------------+--------+-----|
 | 2026.01.4361 | aa_4361 | Harvard 1925.30.129, matched to HAM 292377            | [[file:2026.01.4361.ttl]] | [[file:2026.01.4361.xml]] |
-| 2026.01.4365 | aa_4365 | Boston 99.538, MFA not harvested: provisional         | [[file:2026.01.4365.ttl]] | [[file:2026.01.4365.xml]] |
+| 2026.01.4365 | aa_4365 | Boston 99.538, MFA not harvested: PAAP, provisional   | [[file:2026.01.4365.ttl]] | [[file:2026.01.4365.xml]] |
 | 2026.01.1875 | aa_1875 | Mantinea statue base: no holder, and a whole with parts | [[file:2026.01.1875.ttl]] | [[file:2026.01.1875.xml]] |
 
 Checked: the Turtle parses, every CIDOC-CRM term is in the ontology files
@@ -123,20 +148,22 @@ other's images. Joining on name alone must stop for these four records.
 | Records | Target of the entry                                                  |
 |---------+----------------------------------------------------------------------|
 |     750 | harvested object (300 exact, 4 part letters, 446 Dewing, of which 7 coins to review) |
-|   4,486 | provisional object, holder named (9 at a harvested museum and 6 Dewing coins go to review) |
-|     121 | provisional object, no holder named (118 sculptures, 3 vases)        |
+|   4,486 | PAAP object, holder named (9 at a harvested museum and 6 Dewing coins go to review) |
+|     121 | PAAP object, no holder named (118 sculptures, 3 vases)               |
 |     424 | building                                                             |
 |      78 | site                                                                 |
 
 ** The 118 sculptures without a holder
-[[file:sculptures_without_holder.csv]] proposes a category for each, with the reason.
-| Category                        | Records | Proposed                         |
+[[file:sculptures_without_holder.csv]] gives a category for each, with the reason. Cliff
+accepted it as a working list on 2026-12-23: status is only a type, so it can be
+corrected later and nothing waits for a check.
+| Category                        | Records | Status                           |
 |---------------------------------+---------+----------------------------------|
 | lost original or type           |      70 | permanent                        |
-| dispersed whole                 |      10 | permanent; 1 to check (aa_1876)  |
+| dispersed whole                 |      10 | permanent (with aa_1876)         |
 | whole, parts in one museum      |      11 | provisional                      |
 | surviving piece, holder missing |      26 | provisional                      |
-| group, parts unknown            |       1 | provisional; to check (aa_2481)  |
+| group, parts unknown            |       1 | provisional (aa_2481)            |
 
 A whole counts as dispersed when its parts have records at more than one
 holder. The Mantinea base does not: its slabs are aa_1963, aa_1964 and aa_1878
@@ -162,21 +189,27 @@ field is worth keeping.
 
 * Attributions
 Perseus's attribution is kept in every entry, matched or not, as text with its
-modifier ("Attributed to a follower of" + "Douris"). On provisional objects a
+modifier ("Attributed to a follower of" + "Douris"). On PAAP objects a
 /direct/ attribution also links the production to the person.
+
+*Who made the attribution* (=attributed_by=, 304 vases, Beazley in 204) is added to
+the entry's text. It is not a link: it does not make that scholar a maker or an
+author of the entry.
 
 ** Painters (1,420 records)
 Direct: *1,250* ("Attributed to the" 853, "Attributed to" 214, "Name vase of the"
 86, none 52, "Signed by" 44, "Signed by the" 1). The other *170* stay text until
-=track-a/attribution-qualifiers=. 1,107 of the direct ones are on provisional
+=track-a/attribution-qualifiers=. 1,107 of the direct ones are on PAAP
 objects; the rest are at harvested museums, whose own attribution applies.
 
 Not every direct value names one person:
 - *157* name a group, class or workshop ("Leagros Group" 16, "Group E" 15); 143
-  on provisional objects.
+  on PAAP objects. Each is linked as a Group
+  (=crm:E74_Group=), not a Person.
 - *22* combine names or groups ("Andokides Painter and Lysippides Painter" 4, "Bonn
-  Painter or Colmar Painter"); 19 on provisional objects. Boston 99.538 is one.
-  Today each is a single person with the combined name.
+  Painter or Colmar Painter"); 19 on PAAP objects. Boston 99.538 is one.
+  Today each is a single person with the combined name. A hand-made list decides
+  them: "X and Y" links to both, "X or Y" stays text.
 
 ** Potters (117)
 Direct: *115* ("Signed by" 82, "Attributed to" 29, none 3, "Attributed to the"
@@ -188,7 +221,7 @@ Where a vase has both, the production needs a part for each, so that Python does
 not become a second painter.
 
 ** Sculptors (301)
-| Modifier                     | Records | Original | Lost, copy or unsure | Recommended |
+| Modifier                     | Records | Original | Lost, copy or unsure | Treatment   |
 |------------------------------+---------+----------+----------------------+-------------|
 | Literary attestation (to)    |     136 |      104 |                   32 | text        |
 | Suggested attribution to     |      57 |       40 |                   17 | text        |
@@ -203,7 +236,7 @@ not become a second painter.
 104 originals are "Pheidias", and the 32 others are about a lost work or a
 copy. A direct link would give Pheidias 77 works. The rule recommended links 30
 records, but 15 of those say "Timotheos and others" and 2 "Various", so *13* name
-one sculptor. "Suggested attribution to" is the closest call.
+one sculptor. Decided: links for those 13 records only.
 
 * Keywords
 =AAKeywords.xml= identifies an artifact by type and name. The pair is unique for
@@ -216,7 +249,8 @@ goes on the target's visual content. Entities in the names must be resolved firs
 * TEI
 ** Fields converted
 - Description: summary.
-- Attribution: painter, potter, sculptor, each with its modifier.
+- Attribution: painter, potter, sculptor, each with its modifier, and
+  attributed_by (=<p>Attribution by <name>J.D. Beazley</name></p>=).
 - Commentary: decoration_description, subject_description,
   form_style_description, technique_description, other_notes,
   date_description, commentary, history, plan, architect_evidence,
@@ -372,13 +406,13 @@ Files are the record, so every step rebuilds files and loads them into
 | new converter | JSON to TEI, reusing the entity and Beta Code output |
 | new matcher | writes the match table; replaces the three scripts below |
 | =cli/entity_resolution.py=, =utils/met_entity_resolution.py=, =utils/getty_reconciliation.py= | retired; the Getty query moves to the matcher and keeps every candidate |
-| =cli/perseus_staging_loader.py= | adds the target IRI and the entry fields; more transcription fields for provisional objects |
-| =templates/19=, =21=, =22= | describe the provisional object, only where there is no match |
+| =cli/perseus_staging_loader.py= | adds the target IRI and the entry fields; more transcription fields for PAAP objects |
+| =templates/19=, =21=, =22= | describe the PAAP object, only where there is no match |
 | =templates/20=, =23= | replaced by one entry template |
 | =templates/24= | no change of meaning; see =track-a/linked-art-namespaces= |
 | =templates/25= | =P138_represents= from the image to the target. Today it puts =la:digitally_shown_by= between object and visual item, which Linked Art uses between a visual item and a digital object |
 | new template | links to published catalogue entries |
-| =graphdb/graphs.toml= | new: entries, provisional, images. Removed: =linkedart/Perseus=, =equivalences= |
+| =graphdb/graphs.toml= | new: entries, objects, images. Removed: =linkedart/Perseus=, =equivalences= |
 | =shapes/linkedart.ttl= | an entry must be about exactly one thing |
 | =queries/demos/02=, =04=, =queries/research/01=, =04=, =05= and the READMEs | rewritten: they start from Perseus objects or =sameAs= |
 | =Makefile= | targets for the above |

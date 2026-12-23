@@ -6,11 +6,11 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix entry: <https://aa.perseus.org/id/entry/> .
-@prefix prov: <https://aa.perseus.org/id/provisional/> .
+@prefix obj: <https://aa.perseus.org/id/object/> .
 @prefix match: <https://aa.perseus.org/id/match/> .
 @prefix ptype: <https://aa.perseus.org/id/type/> .
 
-# 2026.01.4361 (was aa_4361), Harvard 1925.30.129: matched, so no provisional object.
+# 2026.01.4361 (was aa_4361), Harvard 1925.30.129: matched, so PAAP names no object.
 # The object has the address HAM publishes for record 292377. The HAM graph describes it,
 # and stores its object number, 1925.30.129; nothing below changes that description.
 

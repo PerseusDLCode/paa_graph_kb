@@ -2,7 +2,7 @@ id,old_id,name,original_or_copy,category,proposed,reason
 2026.01.1873,aa_1873,Diadoumenos,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.1874,aa_1874,Apollo Lykeios,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.1875,aa_1875,Mantinea statue base,Original,"whole, parts in one museum",provisional,"3 part records, all in Athens, National Archaeological Museum: the museum could describe the whole"
-2026.01.1876,aa_1876,Ionic Frieze from Assos,Original,dispersed whole,permanent?,"both parts with records are in Boston, but other parts of the frieze may have no record: check"
+2026.01.1876,aa_1876,Ionic Frieze from Assos,Original,dispersed whole,permanent,"both parts with records are in Boston, but other parts of the frieze may have no record. Permanent (Cliff, 2026-12-23). Unverified: parts may be in the Louvre as well as Boston (the record cites Hamiaux 1992)"
 2026.01.1905,aa_1905,Athena Parthenos,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.1957,aa_1957,Artemis at Aulis,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.1960,aa_1960,Aphrodite in the Gardens,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
@@ -22,7 +22,7 @@ id,old_id,name,original_or_copy,category,proposed,reason
 2026.01.2473,aa_2473,Fleeing Female Niobid,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.2475,aa_2475,Dresden Zeus type,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.2476,aa_2476,Type of Munich King,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
-2026.01.2481,aa_2481,Seated women from Miletus,Original,"group, parts unknown",provisional,surviving statues; the record names no parts and no holder: check
+2026.01.2481,aa_2481,Seated women from Miletus,Original,"group, parts unknown",provisional,surviving statues; the record names no parts and no holder. Provisional (Cliff, 2026-12-23)
 2026.01.2483,aa_2483,Ares Borghese type,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.2484,aa_2484,Eirene and Ploutos type,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"
 2026.01.2494,aa_2494,Asklepios Giustini type,Original (lost),lost original or type,permanent,"""Original (lost)"" in the record: no museum can hold it"

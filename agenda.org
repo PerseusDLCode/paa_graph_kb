@@ -1381,6 +1381,8 @@ are in the forum entry.
 Done [2026-12-23]: approved with four changes; the spec is revised. Six smaller
 open points for Cliff are at the end of the forum entry.
 
+[2026-12-23] Cliff answered all six; see the forum entry.
+
 ** TODO Merge the artifact id register
 :PROPERTIES:
 :CUSTOM_ID: track-a/artifact-id-register
@@ -1390,6 +1392,9 @@ open points for Cliff are at the end of the forum entry.
 https://github.com/PerseusDLCode/paa_xml/pull/3. *Not to be merged until Lisa
 confirms that series 2026.01 is free.* Everything below that writes an entry,
 provisional, place or building IRI waits for it.
+
+[2026-12-23] Provisional objects are now =/id/object/= IRIs; this task's wait
+covers them.
 
 Completion criterion: Lisa's answer is noted in the forum entry
 =track-a/perseus-remodel-spec=; the PR is merged.
@@ -1444,6 +1449,12 @@ be merged first), not from a list of =aa_= numbers. HAM and Met targets are the
 museums' addresses. Cliff's check of =sculptures_without_holder.csv= decides which
 targets are permanent.
 
+[2026-12-23] Replaces the last sentence above: the list is a working list and
+nothing waits for a check. A target PAAP names is =/id/object/2026.01.NNNN=, with
+status (provisional or permanent) as a column of the table, not part of the IRI.
+The hand-made list for combined attribution names is needed here or in the
+templates task.
+
 ** TODO Convert Perseus commentary to TEI P5
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-tei
@@ -1486,6 +1497,11 @@ golden files reviewed; Claude Chat Review recorded.
 [2026-12-23] Also depends on =track-a/museum-object-iris=. Direct attributions on
 provisional objects link the production to the person; the rest stay text.
 =track-a/perseus-wares-aat= stays on hold until these templates are written.
+
+[2026-12-23] "Provisional objects" now means all PAAP-named objects
+(=/id/object/=), each typed provisional or permanent. Combined names: "X and Y"
+links to both, "X or Y" stays text. Groups, classes and workshops link as Groups.
+Sculptor links for the 13 records only. =attributed_by= goes in the entry's text.
 
 ** TODO Load the Perseus remodel into paa_dev
 :PROPERTIES:

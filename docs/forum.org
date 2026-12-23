@@ -2061,6 +2061,7 @@ Each has a recommendation; none is settled.
 wrong.
 1. *Keep =summary=.* 4,166 records have one. 147 mention maenads, and for 36 of
    those no other converted text does. Convert it to TEI.
+   [2026-12-23: the count is 68, not 36; see Analysis (update).]
 2. *Keep painters as links on provisional objects.* Text alone would lose
    "vases by Douris". Where the attribution is direct (1,250 of 1,420 records:
    "attributed to (the)", "name vase of the", "signed by (the)", no modifier),
@@ -2148,6 +2149,31 @@ are in the [[file:perseus_remodel_spec/README.org][README]].
 6. *The 118 sculptures.* Please check
    [[file:perseus_remodel_spec/sculptures_without_holder.csv][the list]]: 80 permanent, 38 provisional. Two need a closer look (aa_1876,
    aa_2481).
+
+**** Decision: the six open points
+[2026-12-23] Cliff.
+1. Combined names: as recommended. A hand-made list; "X and Y" links to both,
+   "X or Y" stays text.
+2. Groups, classes and workshops: as recommended, linked as a Group.
+3. Sculptors: as recommended, links for the 13 records only.
+4. =attributed_by=: as recommended, added to the entry's text.
+5. IRIs: wider than recommended. Status is taken out of the IRI altogether.
+   Every object PAAP has to name is
+   =https://aa.perseus.org/id/object/2026.01.NNNN=, provisional or permanent,
+   because status can change and an opaque id should not have to.
+   - "Provisional" and "permanent" are two PAAP types on the object, which can be
+     corrected at any time without touching the IRI.
+   - This replaces =/id/provisional/= in the Decisions of 2026-12-22 and 23.
+   - =/id/place/= and =/id/building/= stay, since they say what the thing is.
+   - Retirement as agreed: =dcterms:isReplacedBy= the museum's object.
+   - Whether these objects still need a graph of their own was to be
+     reconsidered. The spec recommends one graph for all of them, whatever their
+     status (Status of PAAP objects); not yet decided.
+6. The 118 sculptures: the list is accepted as a working list. Status is now
+   only a type, so work goes on without a check by Cliff. aa_1876 (Assos
+   frieze) is permanent; aa_2481 is provisional. Unverified: Claude Chat
+   recalls that parts of the frieze are in the Louvre as well as Boston, and the
+   record cites a Louvre catalogue (Hamiaux 1992).
 
 **** Decision: the licence (question 3)
 [2026-12-23] Cliff. CC BY-SA 4.0, with clear credit to Perseus, as Lisa asked in
