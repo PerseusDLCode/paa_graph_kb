@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc><titleStmt><title>Perseus Art &amp; Archaeology Catalogue: Mantinea statue base</title><respStmt><resp>record entered by</resp><name>Amy C. Smith</name></respStmt></titleStmt><publicationStmt><publisher>Perseus Digital Library</publisher><idno type="perseus">Perseus:artifact:2026.01.1875</idno><availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/"><p>CC BY-SA 4.0</p></licence></availability></publicationStmt><sourceDesc><p>SculptureArtifact.xml, PerseusDLCode/paa_xml, original/</p></sourceDesc></fileDesc>
+</teiHeader>
+<text>
+<body>
+<div type="entry" xml:id="entry"><head>Mantinea statue base</head>
+<div type="field" subtype="summary" xml:id="summary"><p>Mantinea statue base for statues of Leto, Apollo, and Artemis</p>
+</div>
+<div type="field" subtype="sculptor" xml:id="sculptor"><p><seg type="modifier">Attributed to the workshop of</seg> <name>Praxiteles</name></p>
+</div>
+<div type="field" subtype="subject_description" xml:id="subject_description"><p>Pausanias (<bibl n="Paus. 8.9.1">Paus. 8.9.1</bibl>) noted that images of the Muses and Marsyas playing the flutes decorated the base of the (cult) statue group of Leto, Apollo, and Artemis.  Three reliefs found at Mantinea have thus been taken to be those mentioned by Pausanias.</p>
+</div>
+<div type="field" subtype="form_style_description" xml:id="form_style_description"><p>While Pausanias noted that the cult statues in one cella of the two-part temple at Mantinea were created by Praxiteles, he does not mention the artist(s) who created the reliefs on the statues' base: while the style and date are certainly related/contemporary to Praxiteles' work, the carving is not thought to have been of the highest quality, so that most scholars are inclined to interpret the base reliefs as products of lesser artisans in Praxiteles' workshop.</p>
+</div>
+<div type="field" subtype="condition_description" xml:id="condition_description"><p>Three of four large plaques are largely preserved.</p>
+</div>
+<div type="field" subtype="sources_used" xml:id="sources_used"><p>A. Ajootian in <bibl>Palagia &amp; Pollitt 1996, 122-24</bibl>; <bibl>Stewart 1990, 177, 279, figs. 492-94</bibl></p>
+</div>
+<div type="field" subtype="other_bibliography" xml:id="other_bibliography"><p><bibl>Flashar 1992, 115, n. 12</bibl>; <bibl>Ridgway 1990a, 253-54</bibl>; <bibl>Linfert-Reich 1971</bibl>; F. Brommer, JdI 3 (1950) 95-98; W. Amelung, Die Basis des Praxiteles aus Mantinea (Munich 1895); C. Waldstein, AJA 7 (1891) 1-18; J. Overbeck, Die in Mantinea gefundenen Relief mit Apollo, Marsyas und Musen (Munich 1888); G. Fougères, BCH 12 (1888) 105-28</p>
+</div>
+<div type="field" subtype="documentary_references" xml:id="documentary_references"><p><bibl n="Paus. 8.9.1">Paus. 8.9.1</bibl></p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

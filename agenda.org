@@ -205,6 +205,10 @@ Completion criterion: HAM graph rebuilt from its file, difference
 report in =docs/= with a pointer in the forum, =run_constructs.sh=
 removed, the guard from =process/graphdb-guard-unsafe-targets= lifted.
 
+[2026-12-23] Run after =track-a/museum-object-iris=: every HAM object gets its
+=https://hvrd.art/o/OBJECTID= address, so compare with the current graph by
+=objectid=, not by IRI. The cache has 8,830 objects and the July file 8,806.
+
 ** TODO Reproducible repository: config in git, full rebuild target
 :PROPERTIES:
 :CUSTOM_ID: process/repository-rebuild
@@ -1361,7 +1365,7 @@ Completion criterion: every one of the 54 Ψ spans and 14 mixed-case
 spans has a reviewer's answer applied or an explained exception; the
 12 conventions are answered; tests pass; object IRIs unchanged.
 
-** TODO Review and approve the Perseus remodel spec
+** DONE Review and approve the Perseus remodel spec
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-remodel-spec
 :ASSIGNEES: Claude Chat, Cliff
@@ -1373,6 +1377,50 @@ on hold until then.
 
 Completion criterion: a Review and a dated Decision answering the questions
 are in the forum entry.
+
+Done [2026-12-23]: approved with four changes; the spec is revised. Six smaller
+open points for Cliff are at the end of the forum entry.
+
+** TODO Merge the artifact id register
+:PROPERTIES:
+:CUSTOM_ID: track-a/artifact-id-register
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-23
+:END:
+https://github.com/PerseusDLCode/paa_xml/pull/3. *Not to be merged until Lisa
+confirms that series 2026.01 is free.* Everything below that writes an entry,
+provisional, place or building IRI waits for it.
+
+Completion criterion: Lisa's answer is noted in the forum entry
+=track-a/perseus-remodel-spec=; the PR is merged.
+
+** TODO Use the museums' own addresses as object IRIs (HAM, Met)
+:PROPERTIES:
+:CUSTOM_ID: track-a/museum-object-iris
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-23
+:DEPENDS: process/perseus-images-graph
+:END:
+Decision on question 13 of =track-a/perseus-remodel-spec=. The files are listed in
+=docs/perseus_remodel_spec/README.org= (Files for the museum addresses). One
+function per museum holds the pattern. The Met graph is rebuilt here; HAM is
+rebuilt in =process/rebuild-ham-graph=. URI-scheme change, so review-gated.
+
+Completion criterion: no HAM or Met =/id/thing/= IRI in the templates' output;
+33,629 Met objects, each with its object number; golden files reviewed; a test
+for each pattern; no statement about a web page uses an object's IRI.
+
+** TODO Consider a TEI schema for modern commentary
+:PROPERTIES:
+:CUSTOM_ID: track-a/commentary-schema
+:ASSIGNEES: Cliff, Claude Chat
+:SOURCE: chat/2026-12-23
+:END:
+=perseus_prose= is made for historical prose. It accepts the Perseus entries and is
+used for now (question 5 of =track-a/perseus-remodel-spec=).
+
+Completion criterion: a dated Decision in the forum: keep =perseus_prose=, or
+make a schema and say what it must cover.
 
 ** TODO Perseus match table
 :PROPERTIES:
@@ -1391,6 +1439,11 @@ row; totals agree with =docs/perseus_remodel_spec/README.org= or the
 difference is explained; tests cover part letters, several candidates and a
 contradicting Beazley number.
 
+[2026-12-23] Ids come from the register (=track-a/artifact-id-register=, which must
+be merged first), not from a list of =aa_= numbers. HAM and Met targets are the
+museums' addresses. Cliff's check of =sculptures_without_holder.csv= decides which
+targets are permanent.
+
 ** TODO Convert Perseus commentary to TEI P5
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-tei
@@ -1407,6 +1460,11 @@ Completion criterion: one file per record that has a converted field; all
 valid against the schema chosen in the spec; a test shows no text is lost;
 every repair to broken markup is listed.
 
+[2026-12-23] The fields now include =summary= and painter, potter and sculptor with
+their modifiers: 5,562 files. Files go in =paa_xml/tei/=, named by the register's
+ids. Say in =paa_xml='s README that =tei/= is CC BY-SA and the rest MIT; Cliff has
+still to confirm version 4.0.
+
 ** TODO Perseus templates for entries and provisional objects
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-remodel-templates
@@ -1422,6 +1480,10 @@ hold. Review-gated.
 Completion criterion: the three worked examples come out of the templates;
 golden files reviewed; Claude Chat Review recorded.
 
+[2026-12-23] Also depends on =track-a/museum-object-iris=. Direct attributions on
+provisional objects link the production to the person; the rest stay text.
+=track-a/perseus-wares-aat= stays on hold until these templates are written.
+
 ** TODO Load the Perseus remodel into paa_dev
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-remodel-load
@@ -1435,6 +1497,9 @@ section. Do not touch =demo=, and do not create =paa= (Cliff decides).
 Completion criterion: all the checks pass; no =owl:sameAs= and no Perseus
 =/id/thing/= IRI remains in =paa_dev=; demo queries rewritten and run; a count
 report is in =docs/=.
+
+[2026-12-23] 5,562 entries are expected. No =/id/thing/= IRI of any source should
+remain, since HAM and Met objects now have their museums' addresses.
 
 ** TODO Normalize whitespace in text-keyed IRI hashes
 :PROPERTIES:
@@ -1515,6 +1580,10 @@ assess (Giulia's suggestion, forum
 point 3): figures and themes named in titles ("Pompe with Eros and
 Dionysos"), matched to Getty vocabularies or Wikidata with review.
 Include them in the coverage comparison and the target queries.
+
+[2026-12-23] Joining: type and name together are unique, and give the id in
+the register; the match table gives the target. With entities resolved, all
+22,489 keywords find a record (=docs/perseus_remodel_spec/README.org=, Keywords).
 
 ** TODO Use Linked Art's own IRIs for represents, DigitalObject, conforms_to
 :PROPERTIES:

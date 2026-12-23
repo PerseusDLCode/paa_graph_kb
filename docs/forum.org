@@ -1897,7 +1897,7 @@ The spec is in [[#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]].
 :CUSTOM_ID: track-a/perseus-remodel-spec
 :ASSIGNEES: Claude Chat, Cliff
 :SOURCE: chat/2026-12-22
-:STATUS: awaiting review
+:STATUS: accepted
 :END:
 How to build what [[#track-a/perseus-as-description][track-a/perseus-as-description]] decided. Design only, and
 review-gated: Claude Chat Review, then Cliff. Nothing is implemented before
@@ -2054,6 +2054,100 @@ Each has a recommendation; none is settled.
     [2026-12-22 Tue] Decision: the aa_NNNN ids came from a quick
     enumeration of a listing of the XML records. Let's come up with a
     better scheme.
+
+**** Review
+[2026-12-22] Claude Chat. Approved with four changes, which Cliff accepted on
+2026-12-23. The correction about HAM 1960.314 is right; the task's evidence was
+wrong.
+1. *Keep =summary=.* 4,166 records have one. 147 mention maenads, and for 36 of
+   those no other converted text does. Convert it to TEI.
+2. *Keep painters as links on provisional objects.* Text alone would lose
+   "vases by Douris". Where the attribution is direct (1,250 of 1,420 records:
+   "attributed to (the)", "name vase of the", "signed by (the)", no modifier),
+   the production is =carried_out_by= the person. The other 170 stay text until
+   [[#track-a/attribution-qualifiers][track-a/attribution-qualifiers]]. The same rule holds for potters (117) and
+   sculptors (301), after a look at the sculptor modifiers.
+3. *Keep Perseus's attribution in the entry*, matched or not, as text: #13 says
+   Perseus and a museum may disagree. Example: Met 07.286.51, "Attributed to a
+   follower of Douris". No E13, and no judgement between the two.
+4. *One entry count.* 5,562 entries and 5,562 files, and 297 records with
+   neither.
+
+**** Decision: museum objects keep their museum's address (question 13)
+[2026-12-23] Cliff. Replaces the recommendation in question 13.
+A museum's object has the address its museum publishes; PAAP does not mint a
+second one. The object number is always stored with it as an identifier, and
+is the way back if an address changes.
+| Holder | Object IRI                                                       | From        |
+|--------+------------------------------------------------------------------+-------------|
+| Getty  | =https://data.getty.edu/museum/collection/object/UUID=           | as now      |
+| HAM    | =https://hvrd.art/o/OBJECTID= ("Persistent Link" on HAM's pages) | =objectid=  |
+| Met    | =https://www.metmuseum.org/art/collection/search/OBJECTID=       | =objectURL= |
+- PAAP still mints IRIs for what museums do not identify: productions,
+  time-spans, texts, provisional objects.
+- HAM's and the Met's addresses are also web pages. Accepted, on condition that
+  the graph never uses that IRI to say anything about the page.
+- Cliff may ask Jeff Steward (HAM) and Giulia (Met) to confirm the forms, so
+  each pattern is kept in one place in the code.
+
+**** Decision: archive numbers for artifacts (question 14)
+[2026-12-23] Cliff. The series is subject to Lisa's confirmation.
+Images and texts have always had Perseus archive numbers
+(=Perseus:image:1990.01.2216=); artifacts never did, and were joined to images
+and keywords by name. Artifacts now get =Perseus:artifact:2026.01.NNNN=, NNNN
+being the =aa_= number in four digits: aa_4361 is 2026.01.4361.
+- IRIs: =https://aa.perseus.org/id/entry/2026.01.4361=,
+  =.../id/provisional/2026.01.4365=, likewise =/id/place/= and =/id/building/=.
+  This replaces =provisional/aa_NNNN= in the earlier Decision.
+- Ids are opaque, never changed and never reused. A new record takes the next
+  number. The converter reads ids from the register and never generates them.
+
+**** Notes on the other answers
+[2026-12-23] Claude Chat.
+- 3: Claude Chat suggests CC BY-SA 4.0, for Cliff to confirm. =paa_xml='s own
+  LICENSE is MIT, so its README must say which files the CC licence covers.
+- 5: =perseus_prose= for now; a schema for modern commentary is on the agenda
+  ([[file:../agenda.org::#track-a/commentary-schema][track-a/commentary-schema]]).
+- 6: a category is proposed for each of the 118 sculptures, with the reason, so
+  that Cliff only checks a list.
+
+**** Analysis (update)
+[2026-12-23] Claude Code. The spec is revised and every count above was made
+again. All agree except one: *68* of the 147 maenad summaries have no other
+converted text with the word, not 36. It is 36 if essays are counted, but
+essays are not converted. The case for =summary= is stronger, not weaker.
+
+- /Trial repeated with the added fields./ 5,217 of 5,562 records convert and all
+  are valid. The same 345 have broken markup.
+- /Register./ https://github.com/PerseusDLCode/paa_xml/pull/3, a draft, not to
+  be merged until Lisa confirms the series. Its check fails on a duplicated,
+  changed or removed id.
+- /Keywords./ Type and name together are unique, so the register gives each
+  keyword its id and the match table its target. All 22,489 find a record.
+- /Museum addresses./ This reaches 19 templates and 32 golden files, and
+  rebuilds the Met graph as well as HAM.
+- /Sculptors./ "Literary attestation" does not say that the sculptor made the
+  piece: as links it would give Pheidias 77 works.
+
+**** Open points for Cliff
+[2026-12-23] Claude Code. Each has a recommendation; none is settled. Counts
+are in the [[file:perseus_remodel_spec/README.org][README]].
+1. *Attributions that combine names* (22, e.g. "Andokides Painter and Lysippides
+   Painter"; one is a worked example). Recommend a hand-made list: "X and Y"
+   links to both, "X or Y" stays text.
+2. *Groups, classes and workshops* (157, e.g. "Leagros Group"). The Review says
+   Person. Recommend linking them as a Group instead.
+3. *Sculptors.* Recommend links only for "Signed by", "Epigraphic attribution
+   to" and no modifier, on originals, where one sculptor is named: 13 records.
+   "Suggested attribution to" (57) is the closest call.
+4. *Who made the attribution.* 304 vases name the scholar (=attributed_by=,
+   Beazley in 204). The Review does not mention the field. Recommend adding it
+   to the entry's text.
+5. *IRIs for objects no museum can hold.* Question 6 made them permanent, so
+   =/id/provisional/= is wrong for them. Recommend =/id/object/2026.01.NNNN=.
+6. *The 118 sculptures.* Please check
+   [[file:perseus_remodel_spec/sculptures_without_holder.csv][the list]]: 80 permanent, 38 provisional. Two need a closer look (aa_1876,
+   aa_2481).
 
 ** Process: moving and retiring the perseus-aa repositories
 :PROPERTIES:

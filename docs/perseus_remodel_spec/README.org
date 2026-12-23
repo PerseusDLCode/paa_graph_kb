@@ -2,23 +2,50 @@
 #+DATE: [2026-12-22 Tue]
 #+AUTHOR: Claude Code
 
+Revised [2026-12-23 Wed] after the Review and Cliff's decisions: archive-number
+ids, museum addresses as object IRIs, =summary= and attributions kept, counts
+corrected. The first version is in git (=dd70e4a=).
+
 Supports the forum entry [[file:../forum.org::#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]], which has the design and the
-questions for Cliff. Design only: no template, converter or graph was
+open points for Cliff. Design only: no template, converter or graph was
 changed. Counts were made on 2026-12-22 with throwaway scripts over
 =data/perseus/objects.json= (5,859 records) and the cached harvests; the
-rules are stated so they can be repeated. Everything here assumes the
-recommended answers.
+rules are stated so they can be repeated.
+
+* Ids
+- *Records.* =Perseus:artifact:2026.01.NNNN=, NNNN being the old =aa_= number in
+  four digits. IRIs use the number: =/id/entry/2026.01.4361=,
+  =/id/provisional/2026.01.4365=, =/id/place/...=, =/id/building/...=,
+  =/id/match/...=. The register is =artifact_ids.csv= in =paa_xml=
+  (https://github.com/PerseusDLCode/paa_xml/pull/3, not to be merged until Lisa
+  confirms series 2026.01). No code generates an id. The =aa_= numbers below
+  are the =old_id= column.
+- *Museum objects.* The address the museum publishes, and no PAAP address:
+  | Holder | Object IRI                                                  | Checked |
+  |--------+-------------------------------------------------------------+---------|
+  | Getty  | =https://data.getty.edu/museum/collection/object/UUID=      | already used |
+  | HAM    | =https://hvrd.art/o/OBJECTID=                               | HAM's page for 292377 gives this form as its "Persistent Link"; it redirects to that page |
+  | Met    | =https://www.metmuseum.org/art/collection/search/OBJECTID=  | =objectURL= has exactly this form for all 33,629 cached objects. The site refused my request (429), so I did not see a page load |
+- *Object numbers.* Present and unique within the museum for all 33,629 Met, 8,830
+  HAM and 124 Getty objects. In =paa_dev= every Met object already carries its
+  number as an identifier.
+- *One IRI, one meaning.* The HAM and Met addresses are web pages too. Here they
+  name the object, so nothing may be said with them about a page (format, date
+  viewed, licence of the page). No Linked Art file does so today: neither form
+  occurs in them.
+- A matched record has two ids and that is right: the entry's own, and the
+  museum object it is about.
 
 * Worked examples
-| Record  | Case                                                  | Turtle      | TEI         |
-|---------+-------------------------------------------------------+-------------+-------------|
-| aa_4361 | Harvard 1925.30.129, matched to HAM 292377            | [[file:aa_4361.ttl]] | [[file:aa_4361.xml]] |
-| aa_4365 | Boston 99.538, MFA not harvested: provisional          | [[file:aa_4365.ttl]] | [[file:aa_4365.xml]] |
-| aa_1875 | Mantinea statue base: no holder, and a whole with parts | [[file:aa_1875.ttl]] | [[file:aa_1875.xml]] |
+| Record       | Was     | Case                                                  | Turtle | TEI |
+|--------------+---------+-------------------------------------------------------+--------+-----|
+| 2026.01.4361 | aa_4361 | Harvard 1925.30.129, matched to HAM 292377            | [[file:2026.01.4361.ttl]] | [[file:2026.01.4361.xml]] |
+| 2026.01.4365 | aa_4365 | Boston 99.538, MFA not harvested: provisional         | [[file:2026.01.4365.ttl]] | [[file:2026.01.4365.xml]] |
+| 2026.01.1875 | aa_1875 | Mantinea statue base: no holder, and a whole with parts | [[file:2026.01.1875.ttl]] | [[file:2026.01.1875.xml]] |
 
 Checked: the Turtle parses, every CIDOC-CRM term is in the ontology files
-and every =la:= term in the Linked Art context we ship. aa_4361 and aa_4365
-pass =shapes/linkedart.ttl=. aa_1875 fails only on its three slabs, shown as
+and every =la:= term in the Linked Art context we ship. 4361 and 4365
+pass =shapes/linkedart.ttl=. 1875 fails only on its three slabs, shown as
 stubs without the production that their own records would supply. The TEI is
 valid against =tei_all= and against =perseus_base= and =perseus_prose=
 (=PerseusDLCode/perseus-schemas=).
@@ -101,21 +128,95 @@ other's images. Joining on name alone must stop for these four records.
 |     424 | building                                                             |
 |      78 | site                                                                 |
 
-The 118 sculptures are mixed: 69 are "Original (lost)" (known through copies,
-e.g. "Diadoumenos", or from texts), others are groups or wholes whose parts
-have their own records and holders. 23 of them are named in =in_whole= or
-=in_group= by other records. The Mantinea base is one: its slabs are aa_1963,
-aa_1964 and aa_1878 (Athens, NM 215, 216, 217).
+** The 118 sculptures without a holder
+[[file:sculptures_without_holder.csv]] proposes a category for each, with the reason.
+| Category                        | Records | Proposed                         |
+|---------------------------------+---------+----------------------------------|
+| lost original or type           |      70 | permanent                        |
+| dispersed whole                 |      10 | permanent; 1 to check (aa_1876)  |
+| whole, parts in one museum      |      11 | provisional                      |
+| surviving piece, holder missing |      26 | provisional                      |
+| group, parts unknown            |       1 | provisional; to check (aa_2481)  |
+
+A whole counts as dispersed when its parts have records at more than one
+holder. The Mantinea base does not: its slabs are aa_1963, aa_1964 and aa_1878
+(Athens, NM 215, 216, 217). Two "holder missing" pieces may be at harvested
+museums, by their names: aa_2470 (Malibu) and aa_2552 (New York).
 
 * Entries
-5,260 records have commentary or citations of their own and get an entry.
-556 have neither, and 43 have only an essay: those need no entry, only the
-object and, for the 43, the link to the published catalogue entry. Records
-with prose have one prose field in 2,336 cases, two in 1,314, three or more
-in 600.
+*5,562 records* have something to convert and get an entry and a TEI file.
+*297* have nothing and get only their object. All 471 records with an essay are
+among the 5,562.
+
+| Fields counted                                   | Records |
+|--------------------------------------------------+---------|
+| commentary and citations                         |   5,260 |
+| and collection_history, condition_description    |   5,401 |
+| and summary                                      |   5,540 |
+| and painter, potter, sculptor, with modifiers    |   5,562 |
+
+=summary= is in 4,166 records; 147 mention maenads. For *68* of those no other
+converted field does. The Review has 36, which is the number if the essays
+are counted, but essays are linked and not converted. Either way the
+field is worth keeping.
+
+* Attributions
+Perseus's attribution is kept in every entry, matched or not, as text with its
+modifier ("Attributed to a follower of" + "Douris"). On provisional objects a
+/direct/ attribution also links the production to the person.
+
+** Painters (1,420 records)
+Direct: *1,250* ("Attributed to the" 853, "Attributed to" 214, "Name vase of the"
+86, none 52, "Signed by" 44, "Signed by the" 1). The other *170* stay text until
+=track-a/attribution-qualifiers=. 1,107 of the direct ones are on provisional
+objects; the rest are at harvested museums, whose own attribution applies.
+
+Not every direct value names one person:
+- *157* name a group, class or workshop ("Leagros Group" 16, "Group E" 15); 143
+  on provisional objects.
+- *22* combine names or groups ("Andokides Painter and Lysippides Painter" 4, "Bonn
+  Painter or Colmar Painter"); 19 on provisional objects. Boston 99.538 is one.
+  Today each is a single person with the combined name.
+
+** Potters (117)
+Direct: *115* ("Signed by" 82, "Attributed to" 29, none 3, "Attributed to the"
+1). Text: aa_5261 "possibly by (Bloesch)" and aa_5091, whose modifier is "Signed by
+Hieron" and only needs a repair. Two more records have a modifier and no
+potter (aa_4248 "Pamphaios", aa_4457 "Signed by Euergides"). "Glaukytes and
+Archikles" and "Workshop of Nikosthenes" have the painters' problem.
+Where a vase has both, the production needs a part for each, so that Python does
+not become a second painter.
+
+** Sculptors (301)
+| Modifier                     | Records | Original | Lost, copy or unsure | Recommended |
+|------------------------------+---------+----------+----------------------+-------------|
+| Literary attestation (to)    |     136 |      104 |                   32 | text        |
+| Suggested attribution to     |      57 |       40 |                   17 | text        |
+| Attributed to the workshop of |     53 |       52 |                    1 | text        |
+| Epigraphic attribution to    |      15 |       15 |                    0 | link        |
+| Signed by                    |      14 |       11 |                    3 | link if original |
+| In the style of              |      13 |        6 |                    7 | text        |
+| none                         |       4 |        4 |                    0 | link, except "Various" |
+| the rest (school of, influence of, copy after, named piece of) | 9 | 8 | 1 | text |
+
+"Literary attestation" does not say that the sculptor made this piece. 77 of the
+104 originals are "Pheidias", and the 32 others are about a lost work or a
+copy. A direct link would give Pheidias 77 works. The rule recommended links 30
+records, but 15 of those say "Timotheos and others" and 2 "Various", so *13* name
+one sculptor. "Suggested attribution to" is the closest call.
+
+* Keywords
+=AAKeywords.xml= identifies an artifact by type and name. The pair is unique for
+all 5,859 records (the name alone is not). So: type and name find the id in the
+register, the id finds the target in the match table, and the keyword's subject
+goes on the target's visual content. Entities in the names must be resolved first
+(=W&uuml;rzburg=): then *all 22,489 keywords find a record*. Without that, 529
+(33 names) do not.
 
 * TEI
 ** Fields converted
+- Description: summary.
+- Attribution: painter, potter, sculptor, each with its modifier.
 - Commentary: decoration_description, subject_description,
   form_style_description, technique_description, other_notes,
   date_description, commentary, history, plan, architect_evidence,
@@ -123,15 +224,21 @@ in 600.
   graffiti, relief.
 - Citations: sources_used, other_bibliography, primary_citation,
   documentary_references, inscription_bibliography.
-- Mixed (question 4): collection_history (1,580 records),
+- Mixed: collection_history (1,580 records),
   condition_description (1,431).
 - Not converted: =essay_text=, and the transcription and scaffolding fields.
 
 One file per record: a small header, then =<div type="entry">= holding one
-=<div type="field" subtype="FIELD" xml:id="aa_N.FIELD">= per field, so that a
-passage can be cited or linked by its id.
+=<div type="field" subtype="FIELD" xml:id="FIELD">= per field, so that a passage
+can be linked as =2026.01.4361.xml#decoration_description=. (The record's number
+cannot be part of the =xml:id=, which may not begin with a digit.) Files are named by
+number, =tei/2026.01.4361.xml=. A modifier is =<seg type="modifier">=, the name
+=<name>=. The header carries =entered_by= ("record entered by") and the CC BY-SA
+licence; the examples say 4.0, which Cliff has still to confirm. =paa_xml='s own
+LICENSE is MIT, so its README must say that =tei/= is CC BY-SA when the files are
+added.
 
-** Legacy elements in those fields
+** Legacy elements in the commentary and citation fields
 | Element              | Commentary | Citations | Becomes |
 |----------------------+------------+-----------+---------|
 | P                    |      6,477 |     2,207 | =<p>=; loose text is wrapped in =<p>= |
@@ -147,6 +254,7 @@ passage can be cited or linked by its id.
 | title                |          2 |        11 | =<title>= |
 | PBibRef              |          0 |         8 | =<bibl>= |
 
+- =summary= adds =lb= (522), =BR= (15, also a line break) and =P= (2).
 - =VaseRef=, =Note=, =OBibRef=, =CITN=, =Head= and the other essay elements
   occur only in =essay_text=, so they need no mapping.
 - *Not markup:* =<N>=, =<MNHM>=, =<NT>=, =<t>=, =<s>= and the like (in aa_342
@@ -156,11 +264,10 @@ passage can be cited or linked by its id.
   the Greek converter does not look at.
 
 ** Trial conversion
-Over commentary, citations and the two mixed fields, 5,401 records have
-something to convert. A throwaway converter handled *5,056; 345 are not
-well-formed* (mostly unclosed =<P>=, some =<bibl>= opened twice) and need a
-tolerant parser or listed repairs. All 5,056 are valid against =tei_all=,
-=perseus_base= and =perseus_prose=. A file with a deliberate error was
+Run again on 2026-12-23 over all the fields above: *5,217 of 5,562 records
+converted; 345 are not well-formed* (mostly unclosed =<P>=, some =<bibl>= opened
+twice) and need a tolerant parser or listed repairs. All 5,217 are valid
+against =tei_all=, =perseus_base= and =perseus_prose=. A file with a deliberate error was
 rejected by all three, so the check does work. Use =jing=: =xmllint= did not
 finish on =perseus_base.rng= within four minutes.
 
@@ -198,6 +305,7 @@ Files are the record, so every step rebuilds files and loads them into
 =paa_dev=. =demo= is not touched.
 
 ** Order of work
+0. *Id register merged* (=paa_xml= PR 3), after Lisa confirms the series.
 1. *Graph names to https* (=process/https-graph-names=). Verify: that task's own
    count check.
 2. *Perseus images in their own graph* (=process/perseus-images-graph=), from
@@ -205,20 +313,24 @@ Files are the record, so every step rebuilds files and loads them into
    graph today.
 3. *Match table* (=track-a/perseus-match-table=). Verify: the totals above; no
    record with two targets; every review case listed.
-4. *TEI* (=track-a/perseus-tei=). Verify: every record with a converted field
-   has a file; all valid; text equal to the source once markup is removed.
-5. *Templates* (=track-a/perseus-remodel-templates=). Verify: golden files; the
+4. *TEI* (=track-a/perseus-tei=). Verify: 5,562 files; all valid; text equal to
+   the source once markup is removed.
+5. *Museum addresses* (=track-a/museum-object-iris=), HAM and Met. Verify: no
+   object IRI changes except to its new form; every object keeps its number.
+6. *Templates* (=track-a/perseus-remodel-templates=). Verify: golden files; the
    three examples reproduced.
-6. *HAM graph rebuilt* from HAM staging alone (=process/rebuild-ham-graph=),
-   then everything loaded (=track-a/perseus-remodel-load=). Verify: no
-   =/id/thing/= IRI hashed from =perseus:=; no =owl:sameAs=; 5,260 entries, each
-   about exactly one thing; no Perseus statement on a harvested object
-   except through an entry, image or match.
+7. *HAM graph rebuilt* from HAM staging alone (=process/rebuild-ham-graph=) and
+   *Met graph rebuilt* from its cache, both with the new object IRIs; then
+   everything loaded (=track-a/perseus-remodel-load=). Verify: no
+   =/id/thing/= IRI at all; no =owl:sameAs=; 5,562 entries, each about exactly
+   one thing; 33,629 Met objects; 8,830 HAM objects (the file from July has
+   8,806: 24 objects now in the cache are not in it); no Perseus statement on a
+   harvested object except through an entry, image or match.
 
 ** Files
 | File | Change |
 |------+--------|
-| =cli/perseus_xml_to_json.py= | none; still assigns =aa_N= |
+| =cli/perseus_xml_to_json.py= | reads ids from the register instead of counting |
 | new converter | JSON to TEI, reusing the entity and Beta Code output |
 | new matcher | writes the match table; replaces the three scripts below |
 | =cli/entity_resolution.py=, =utils/met_entity_resolution.py=, =utils/getty_reconciliation.py= | retired; the Getty query moves to the matcher and keeps every candidate |
@@ -234,6 +346,24 @@ Files are the record, so every step rebuilds files and loads them into
 | =Makefile= | targets for the above |
 | =tests/fixtures/templates/perseus/= | regenerated |
 | =docs/GRAPHDB_INFERENCING.md=, =PROJECT_CONTEXT.md= | updated |
+
+** Files for the museum addresses
+Every HAM and Met object gets a new IRI, so this is wider than Perseus.
+| File | Change |
+|------+--------|
+| =cli/staging_loader.py= (HAM), =harvesters/met_harvester.py= | write the object's IRI into staging as one new property; each museum's pattern is in one function, next to =canonical_iri= in =vocabularies/external_iris.py= |
+| =vocabularies/stg_vocab.ttl= | the new property |
+| =templates/01= to =15=, =17= (HAM and Met), =27=, =28=, =29= (Met) | 19 templates: read the IRI from staging instead of hashing =source:objectid= |
+| =templates/08= | its text IRIs hash the object's IRI, so they change too |
+| =tests/fixtures/templates/ham=, =met= | staging fixtures get the property; 32 golden files (16 each) regenerated |
+| =tests/test_met_templates.py=, =tests/test_graphdb_loader.py= | contain =/id/thing/= |
+| =tests/test_external_iris.py= | a test per museum pattern |
+| =HAM and Met staging and Linked Art files= | rebuilt from the caches; nothing is harvested again |
+| queries | none contains =/id/thing/=; those joining on =sameAs= are in the list above |
+
+=stg:catalogPage= already holds the Met's address. HAM's holds the long form
+(=www.harvardartmuseums.org/collections/object/N=), not the persistent one, so
+the HAM IRI is built from =objectid=.
 
 Template 20's three AAT types are wrong concepts (AAT audit, 2026-12-06:
 /biographies/, /dimensions description/, /materials description/). Replacing

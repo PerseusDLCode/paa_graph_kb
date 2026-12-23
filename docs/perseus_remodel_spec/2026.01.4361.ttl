@@ -10,26 +10,27 @@
 @prefix match: <https://aa.perseus.org/id/match/> .
 @prefix ptype: <https://aa.perseus.org/id/type/> .
 
-# aa_4361, Harvard 1925.30.129: matched, so no provisional object.
-# The object is the node already built from HAM record 292377; nothing below changes it.
+# 2026.01.4361 (was aa_4361), Harvard 1925.30.129: matched, so no provisional object.
+# The object has the address HAM publishes for record 292377. The HAM graph describes it,
+# and stores its object number, 1925.30.129; nothing below changes that description.
 
 # The entry: one text per record. crm:P129i_is_subject_of on the object is inferred.
-entry:aa_4361 a crm:E33_Linguistic_Object ;
+entry:2026.01.4361 a crm:E33_Linguistic_Object ;
     rdfs:label "Perseus catalogue entry: Harvard 1925.30.129"@en ;
     crm:P2_has_type aat:300026098 ;               # commentaries
-    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/e6a25af0f2cd905e82e6ef61182751c75f56b26c75efe6c7afff5e69dcee2348> ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/b9624af2c9359aa4a431b5f0e333794c0ca637708549d245d057306a2d95d708> ;
     crm:P106i_forms_part_of <https://aa.perseus.org/id/text/perseus-catalogue> ;
-    crm:P129_is_about <https://aa.perseus.org/id/thing/69c7457ffc77700752704ceeaeb6dfe4ba67c7cb285819a0c675e2b071aa2c8e> ;
-    crm:P190_has_symbolic_content """Side A: Dionysos with two pairs of satyrs and maenads. [...]"""@en ;   # plain text of the TEI, abridged here
-    la:digitally_carried_by <https://aa.perseus.org/id/entry/aa_4361/tei> .
+    crm:P129_is_about <https://hvrd.art/o/292377> ;
+    crm:P190_has_symbolic_content """Attributed to Douris. Potter: attributed to Python. Side A: Dionysos with two pairs of satyrs and maenads. [...]"""@en ;   # plain text of the TEI, abridged here
+    la:digitally_carried_by <https://aa.perseus.org/id/entry/2026.01.4361/tei> .
 
-<https://aa.perseus.org/id/identifier/e6a25af0f2cd905e82e6ef61182751c75f56b26c75efe6c7afff5e69dcee2348> a crm:E42_Identifier ;
+<https://aa.perseus.org/id/identifier/b9624af2c9359aa4a431b5f0e333794c0ca637708549d245d057306a2d95d708> a crm:E42_Identifier ;
     rdfs:label "Perseus ID"@en ;
-    crm:P190_has_symbolic_content "aa_4361" .
+    crm:P190_has_symbolic_content "Perseus:artifact:2026.01.4361" .
 
-<https://aa.perseus.org/id/entry/aa_4361/tei> a dig:D1_Digital_Object ;
+<https://aa.perseus.org/id/entry/2026.01.4361/tei> a dig:D1_Digital_Object ;
     dc:format "application/tei+xml" ;
-    la:access_point <https://raw.githubusercontent.com/PerseusDLCode/paa_xml/main/tei/aa_4361.xml> .
+    la:access_point <https://raw.githubusercontent.com/PerseusDLCode/paa_xml/main/tei/2026.01.4361.xml> .
 
 <https://aa.perseus.org/id/text/perseus-catalogue> a crm:E33_Linguistic_Object ;
     rdfs:label "Perseus Art & Archaeology Catalogue"@en .
@@ -38,16 +39,16 @@ entry:aa_4361 a crm:E33_Linguistic_Object ;
 <https://aa.perseus.org/id/text/viaf17286815.viaf002/53> a crm:E33_Linguistic_Object ;
     rdfs:label "Buitron-Oliver, Attic Vase Painting in New England Collections, no. 53"@en ;
     crm:P106i_forms_part_of <https://aa.perseus.org/id/text/viaf17286815.viaf002> ;
-    crm:P129_is_about <https://aa.perseus.org/id/thing/69c7457ffc77700752704ceeaeb6dfe4ba67c7cb285819a0c675e2b071aa2c8e> .
+    crm:P129_is_about <https://hvrd.art/o/292377> .
     # When the work is converted, a CTS URN is added here as a crm:E42_Identifier.
 
 # What the link was based on.
-entry:aa_4361 crm:P140i_was_attributed_by match:aa_4361 .
-match:aa_4361 a crm:E13_Attribute_Assignment ;
+entry:2026.01.4361 crm:P140i_was_attributed_by match:2026.01.4361 .
+match:2026.01.4361 a crm:E13_Attribute_Assignment ;
     rdfs:label "Match by holder and accession number; confirmed by Beazley Archive number"@en ;
     crm:P177_assigned_property_of_type crm:P129_is_about ;
-    crm:P141_assigned <https://aa.perseus.org/id/thing/69c7457ffc77700752704ceeaeb6dfe4ba67c7cb285819a0c675e2b071aa2c8e> .
+    crm:P141_assigned <https://hvrd.art/o/292377> .
 
 # One of the record's 70 images.
 <https://aa.perseus.org/id/visual/775d07d9b665dcec98bea3d9c589dd8335f21ba2234e5cb1dce8002f4131e8c4> a crm:E36_Visual_Item ;
-    crm:P138_represents <https://aa.perseus.org/id/thing/69c7457ffc77700752704ceeaeb6dfe4ba67c7cb285819a0c675e2b071aa2c8e> .
+    crm:P138_represents <https://hvrd.art/o/292377> .
