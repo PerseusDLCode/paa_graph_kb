@@ -13,7 +13,7 @@ export
 	graphdb-load-perseus-staging graphdb-load-perseus-linkedart graphdb-load-links \
 	graphdb-load-getty \
 	graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-all graphdb-guard \
-	met-staging met-entity-resolution equivalences ontology \
+	met-staging met-entity-resolution equivalences ontology perseus-match-table \
 	graphdb-load graphdb-load-met graphdb-check cleveland-staging graphdb-load-cleveland
 
 # Configuration
@@ -42,6 +42,8 @@ HAM_LINKEDART := $(LINKEDART_DIR)/ham_linkedart.ttl
 # objects.json the regenerated ids must match (see perseus_xml_to_json.py).
 PERSEUS_XML_DIR ?=
 PERSEUS_OLD_OBJECTS ?=
+# The register of artifact ids, in the same clone of paa_xml
+ARTIFACT_IDS ?= $(if $(PERSEUS_XML_DIR),$(PERSEUS_XML_DIR)/../artifact_ids.csv)
 PERSEUS_OBJECTS_JSON ?= $(DATA_DIR)/perseus/objects.json
 PERSEUS_IMAGES_JSON ?= $(DATA_DIR)/perseus/images.json
 PERSEUS_OBJECTS_TTL := $(STAGING_DIR)/perseus_objects.ttl
@@ -94,6 +96,7 @@ help:
 	@echo "Data Generation:"
 	@echo "  make staging             - Generate HAM staging from API"
 	@echo "  make perseus-json        - Regenerate Perseus JSON from the XML (needs PERSEUS_XML_DIR)"
+	@echo "  make perseus-match-table - Rebuild matches/perseus_matches.csv (needs ARTIFACT_IDS or PERSEUS_XML_DIR)"
 	@echo "  make perseus-greek-review - Greek conversion review workbook (needs PERSEUS_XML_DIR)"
 	@echo "  make perseus-staging-all - Generate Perseus staging (objects + images)"
 	@echo "  make linkedart-local     - Transform all staging to Linked Art (rdflib)"
@@ -159,6 +162,11 @@ perseus-greek-review:
 	$(PYTHON) -m paa_graph_kb.utils.perseus_greek_review \
 		--xml-dir $(PERSEUS_XML_DIR) --psi-only \
 		--out $(DATA_DIR)/reports/perseus_greek_review_psi.xlsx
+
+# One target object for each Perseus record (agenda: track-a/perseus-match-table)
+perseus-match-table:
+	@test -n "$(ARTIFACT_IDS)" || { echo "❌ Set ARTIFACT_IDS to artifact_ids.csv in a clone of PerseusDLCode/paa_xml" >&2; exit 1; }
+	$(PYTHON) -m paa_graph_kb.cli.perseus_match_table --register $(ARTIFACT_IDS) --records $(PERSEUS_OBJECTS_JSON)
 
 # Perseus Staging
 perseus-staging-objects: $(PERSEUS_OBJECTS_JSON)

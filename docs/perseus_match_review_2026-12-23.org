@@ -1,0 +1,98 @@
+#+TITLE: Perseus match table: 28 records to decide
+#+DATE: [2026-12-23 Wed]
+#+AUTHOR: Claude Code, for Cliff
+
+For =track-a/perseus-match-table=. The rules matched 790 records to a museum's object
+and left these 28 for a person. Until you answer, each keeps an object that PAAP names, so
+none of its commentary is held back.
+
+*How to answer:* "yes to A, B and C" is enough where you agree. Each answer becomes a
+row in =matches/perseus_decisions.csv= under your name.
+
+"Same picture" means that I compared the Perseus photograph with the museum's.
+
+* A. Harvard coins whose weight disagrees (7)
+*Is each the HAM coin with the same Dewing number? I recommend yes to all seven.* The other
+439 coins under the same numbering agree in weight, and here the rest of the evidence agrees.
+
+| Record | Coin | Perseus | HAM | Why yes |
+|--------+------+---------+-----+---------|
+| aa_434 | Dewing 1068, Neapolis | 1.62 g | [[https://hvrd.art/o/186908][HAM 1.94 g]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.26.0809][Perseus picture]] |
+| aa_605 | Dewing 1826, Phlius | 5.12 g | [[https://hvrd.art/o/170661][HAM 5.78 g]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.26.0355][Perseus picture]] |
+| aa_609 | Dewing 1839, Pellene | 1.69 g | [[https://hvrd.art/o/170759][HAM 2.69 g]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.26.0361][Perseus picture]]; same sale cited. One digit differs |
+| aa_725 | Dewing 2384, Karpathos | 13.9 g | [[https://hvrd.art/o/170341][HAM 13 g]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.26.0562][Perseus picture]] |
+| aa_868 | Dewing 89, Hyria | 7.36 g | [[https://hvrd.art/o/197526][HAM 7.18 g]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.26.0663][Perseus picture]]; both cite Rutter 87 |
+| aa_948 | Dewing 1644, Athens | none | [[https://hvrd.art/o/171027][HAM 15.81 g]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.26.0111][Perseus picture]] |
+| aa_949 | Dewing 878 | none | [[https://hvrd.art/o/187772][HAM 42.49 g]] | the number only: the Perseus record is empty and has no picture |
+
+* B. Harvard coins missing from our harvest (6)
+*May I add these six HAM records to our cache? I recommend yes.* The spec says that HAM has
+no such numbers. It has all six, with exactly the weight Perseus gives. Our harvest asked
+only for objects whose culture is "Greek", and these are Persian, Punic and Bactrian. Once
+cached, the rule matches them and no decision is needed.
+
+| Record | Coin | Weight in both | HAM |
+|--------+------+----------------+-----|
+| aa_777 | Dewing 2710, daric | 8.39 g | [[https://hvrd.art/o/188236][HAM 1.1965.2710]] |
+| aa_778 | Dewing 2714, siglos | 5.39 g | [[https://hvrd.art/o/170161][HAM 1.1965.2714]] |
+| aa_780 | Dewing 2716, Eucratides | 17.37 g | [[https://hvrd.art/o/170164][HAM 1.1965.2716]] |
+| aa_781 | Dewing 2719, Apollodotus | 2.43 g | [[https://hvrd.art/o/170162][HAM 1.1965.2719]] |
+| aa_874 | Dewing 977, Carthage | 16.9 g | [[https://hvrd.art/o/188279][HAM 1.1965.977]] |
+| aa_875 | Dewing 987, Carthage | 0.9 g | [[https://hvrd.art/o/188025][HAM 1.1965.987]] |
+
+* C. The number in Perseus is mistyped or written differently (5)
+*Is each the museum object named here? I recommend yes to all five.*
+
+| Record | Perseus | Museum object | Why yes |
+|--------+---------+---------------+---------|
+| aa_2309 | New York 29.97.14, torso of Eros | [[https://www.metmuseum.org/art/collection/search/251475][Met 24.97.14]], Marble torso of Eros | height 77.8 cm in both; Perseus says acquired in 1924 |
+| aa_5099 | Malibu 88.AA.105, Corinthian pyxis | [[https://www.getty.edu/art/collection/object/103WGK][Getty 88.AE.105]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.05.0085][Perseus picture]] |
+| aa_5110 | Malibu 86.AE.681, incense burner with Nike | [[https://www.getty.edu/art/collection/object/103WEF][Getty 86.AD.681]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.05.0117][Perseus picture]]; 44.6 cm in both |
+| aa_5318 | Harvard 1960.321 and 1958.19 | [[https://hvrd.art/o/289147][HAM 1960.321]] | same picture: [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.01.2025][Perseus picture]]; 1958.19 is a fragment since joined to it |
+| aa_5741 | New York 1983.101.2-3 | [[https://www.metmuseum.org/art/collection/search/255776][Met 1983.101.2, .3]], Kylix fragments | the same two fragments, written differently |
+
+The two Getty records have to be added to our cache first, as in B.
+
+* D. One Perseus record, several museum records (2)
+1. *aa_2286, New York 11.185, the grave stele of a youth and a girl.* The Met has three
+   records: [[https://www.metmuseum.org/art/collection/search/248500][Met the stele]], [[https://www.metmuseum.org/art/collection/search/248501][Met the sphinx and capital]] and
+   [[https://www.metmuseum.org/art/collection/search/256974][Met the whole]]. *I recommend the whole:* Perseus describes and measures the
+   sphinx, capital, shaft and base.
+2. *aa_5687, Malibu 86.AE.156, a Siana cup in two fragments* ([[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.05.0349][Perseus picture]]). The
+   Getty has a record for each, [[https://www.getty.edu/art/collection/object/103W37][Getty 86.AE.156.1]] and
+   [[https://www.getty.edu/art/collection/object/103W2W][Getty 86.AE.156.2]], and none for the cup. The measurements agree. *I recommend
+   keeping PAAP's object for the cup,* with a note naming the two fragments.
+
+* E. Two Perseus records for one vase? (2 pairs, 4 records)
+*Is each pair one vase? I recommend yes to both.*
+1. *Kansas City 31.80:* aa_4074 (as "Nelson Atkins Mus. 31.80") and aa_5824. Same number,
+   museum, painter (Eretria Painter) and Beazley number. aa_4074 has almost no text.
+2. *Munich 2412* (aa_4294, [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.34.0546][Perseus picture]]) *and Munich J 386* (aa_5754). Same shape,
+   scenes, painter (Hector Painter), findspot (Vulci), ARV2 1036.5 and Beazley number;
+   heights 44 and 44.5 cm. J 386 looks like the number in Jahn's old catalogue; I have not checked that.
+
+If yes, both entries should point at one object. The table cannot say that yet; it is
+a small change, to be made with your answer.
+
+* F. The number leads to the wrong object (1)
+*aa_3968, Harvard 1966.119.* The rule matched it, and it is wrong. The [[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.01.2015][Perseus picture]]
+is a bowl; [[https://hvrd.art/o/290414][HAM 1966.119]] is a jug. I took the match out. [[https://hvrd.art/o/290411][HAM 1966.115]],
+"Black-Topped Red Polished Bowl with Incised Decoration", sounds right, but I could not load
+its picture. *Is it the same bowl? If not, I recommend keeping PAAP's object.*
+
+* G. Nothing found (3)
+*Keep PAAP's object for these? I recommend yes.*
+| Record | Perseus | What I found |
+|--------+---------+--------------|
+| aa_4341 | Harvard 9.1988 ([[http://www.perseus.tufts.edu/hopper/image?img=Perseus:image:1990.01.1975][Perseus picture]]) | an anonymous loan; HAM's data has no such number |
+| aa_2477 | Malibu Ares Ludovisi Bust | no number in Perseus. The Getty head of this type that I found, 78.AA.54, does not cite the publications Perseus cites |
+| aa_5753 | Cleveland 84.52 | [[https://clevelandart.org/art/1984.52][Cleveland 1984.52]] is a gold bull's head, 3.8 cm long. The Perseus record is only a name and the type "Vase", and its three pictures no longer load. Do you have them elsewhere? |
+
+* Also for you
+1. *aa_2470, "Malibu Ares Ludovisi Herm", is not one of the 28* because its record names no
+   holder. It is [[https://www.getty.edu/art/collection/object/105XKR][Getty 73.AA.139]]: the Getty cites the same page, number and plate
+   (Lattimore 1979, 73 no. 15, pl. 8.20-23). *Match it? I recommend yes.*
+2. *Objects the Getty has given up.* 16 matched Getty objects are marked as deaccessioned. The
+   Getty keeps their records and addresses, so they point there, with a note. The eight that
+   Cleveland returned point to PAAP objects, because Cleveland has no record of them. *Is that
+   difference acceptable? I recommend yes.*

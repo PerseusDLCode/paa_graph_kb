@@ -1,6 +1,11 @@
 import pytest
 
-from paa_graph_kb.vocabularies.external_iris import canonical_iri
+from paa_graph_kb.vocabularies.external_iris import (
+    canonical_iri,
+    getty_object_iri,
+    ham_object_iri,
+    met_object_iri,
+)
 
 
 @pytest.mark.parametrize(
@@ -35,3 +40,11 @@ from paa_graph_kb.vocabularies.external_iris import canonical_iri
 )
 def test_canonical_iri(given, expected):
     assert canonical_iri(given) == expected
+
+
+def test_museum_object_iris():
+    # "Persistent Link" on HAM's page for 292377; objectURL in the Met's API; the id of a Getty record
+    assert ham_object_iri(292377) == "https://hvrd.art/o/292377"
+    assert met_object_iri(252879) == "https://www.metmuseum.org/art/collection/search/252879"
+    assert (getty_object_iri("2bf3260c-4060-4e28-9d6d-1fcdf28fe842")
+            == "https://data.getty.edu/museum/collection/object/2bf3260c-4060-4e28-9d6d-1fcdf28fe842")

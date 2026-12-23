@@ -152,6 +152,8 @@ weights agree within 0.03 g. Control: with N shifted by one, 48 of 445 agree.
   denomination; the mints agree or are plausibly the same place), and aa_948,
   aa_949 (Perseus weight 0, i.e. missing).
 - No HAM number: Dewing 977, 987, 2710, 2714, 2716, 2719.
+  [2026-12-23: wrong. HAM has all six, with the same weights. They are missing from our
+  cache, which holds only objects whose culture is "Greek".]
 
 Matchable in all: *750* (304 + 446), against 300 linked today.
 

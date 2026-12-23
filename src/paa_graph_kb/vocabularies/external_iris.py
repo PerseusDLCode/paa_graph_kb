@@ -44,3 +44,18 @@ def canonical_iri(url: str) -> str:
 def cleveland_object_iri(accession_number: str) -> str:
     """The address the Cleveland Museum of Art publishes for an object, used as the object's IRI."""
     return f"https://clevelandart.org/art/{quote(accession_number)}"
+
+
+def ham_object_iri(objectid: int) -> str:
+    """The "Persistent Link" on the Harvard Art Museums' page for an object, used as the object's IRI."""
+    return f"https://hvrd.art/o/{objectid}"
+
+
+def met_object_iri(object_id: int) -> str:
+    """The Met's address for an object, exactly as the API gives it in objectURL, used as the object's IRI."""
+    return f"https://www.metmuseum.org/art/collection/search/{object_id}"
+
+
+def getty_object_iri(uuid: str) -> str:
+    """The IRI the Getty Museum gives an object in its own linked data."""
+    return f"https://data.getty.edu/museum/collection/object/{uuid}"

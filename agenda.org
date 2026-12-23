@@ -1464,6 +1464,43 @@ templates task.
 object never presents Perseus's transcription as the museum's statement. Both are in
 the spec (When PAAP names an object).
 
+*** Analysis (2026-12-23)
+On =feature/track-a/perseus-match-table=; waiting for the Claude Chat Review. Not to be
+merged before the register (=track-a/artifact-id-register=). Nothing is loaded, and no
+template, staging file or graph changed.
+
+- =make perseus-match-table= (=cli/perseus_match_table.py=) builds
+  =matches/perseus_matches.csv= from the register, the Perseus records, the four museum
+  caches and =matches/perseus_decisions.csv=. Decisions go by the old =aa_= number, so if
+  the series changes, a rebuild is all it takes (tested).
+- The files are here and not in =paa_vocabularies=: the table is built and tested by this
+  code from caches that exist only here, and is not a vocabulary.
+- *Totals.* The rules give exactly the totals expected in the task (791, 4,445, 121, 424,
+  78; 5,859). The table has 790 and 4,446, because one automatic match was false and is
+  now in review: aa_3968, Harvard 1966.119, is a bowl in the Perseus pictures and a jug at
+  HAM. The number rule cannot see this. A decision row with the =id_case= "review" stops
+  such a match.
+- *Status.* 790 automatic, 9 decided (Cleveland), 28 in review, 5,032 without a candidate.
+  "No candidate" means that there was nowhere to look. No number found at a harvested
+  museum is "review", as the spec has it.
+- *How the other automatic matches were checked.* Of the 352 outside the Dewing coins, 270
+  agree in a measurement or the Beazley number. I read the text of the other 82, and
+  compared pictures for the vaguest of them where Perseus still serves one. The 439 Dewing
+  matches rest on number and weight.
+- *Correction to the spec.* HAM does have the six Dewing coins listed as having no number,
+  with the same weights. Our HAM cache was harvested with =culture=Greek= and =hasimage=1=, so
+  it lacks them, and perhaps other objects that are wanted.
+- No two records share a target. The only shared Beazley numbers are the five pairs in the
+  spec. Two pairs are in review; the other three say that they are different objects.
+- Cleveland: the rules reproduce all 48 matches of
+  =docs/cleveland_perseus_matches_2026-12-23.csv=, with the same Beazley checks. Decisions:
+  the eight returned objects and 17.145. 84.52 is in review.
+- The 28 review cases, with recommendations for Cliff:
+  [[file:docs/perseus_match_review_2026-12-23.org]].
+- Still to do: two records for one object cannot yet be given one PAAP target. That is
+  needed if Cliff says yes to Kansas City 31.80 and Munich 2412.
+- 386 tests, lint and typecheck pass.
+
 ** TODO Convert Perseus commentary to TEI P5
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-tei
