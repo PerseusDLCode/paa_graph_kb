@@ -1809,6 +1809,66 @@ loaded into GraphDB.
   only a shorter term and would link them to Italian, silver and Roman. "Greece" and
   "Ceramic" (as an object type) have no row. Rows are needed in =paa_vocabularies=.
 
+*** Review (Claude Chat, 2026-12-23)
+Approved for merge once the changes below are done. Checked independently, at 1846b11:
+- 688 objects, all from the one department, ids unique; every object IRI equals the
+  =url= the API gives; no =/id/thing/= left; all 187 part links point to harvested
+  objects; no date problems.
+- 48 of the 58 matched, 28 agreeing on the Beazley number, none contradicted. The
+  eight returned objects are all in the source cited (fourteen objects,
+  19 November 2008).
+- Attributions behave as decided ("or", "manner of" and the like do not link).
+- =test_cleveland_harvester.py= and =test_template_golden.py=: 141 pass.
+The design is right: =stg:objectIRI= with =COALESCE=, hashed IRIs for what the museum
+does not name, makers keyed per museum.
+
+/The finding./ The museum's wording for culture and medium is not on the object.
+Templates 01 and 03 write it as =rdfs:label= on the shared AAT concept, so 56 labels
+sit on 300386130 and nothing says which vase is "East Greek, probably Milesian". It
+affects every museum. My count of objects whose staged text appears nowhere on the
+object or its own nodes:
+| Museum    | Culture          | Medium          |
+|-----------+------------------+-----------------|
+| Cleveland | 636 of 688       | 609 of 688      |
+| HAM       | 5,946 of 8,806   | 8,531 of 8,594  |
+| Met       | 26,634 of 32,400 | 5,163 of 33,612 |
+These are lower bounds: a word that happens to be in the title counts as present. HAM's
+Linked Art file is the one of July 2026. Please verify.
+
+/Changes before the merge./
+1. Store culture and medium as the museum words them, as statements on the object
+   (=P67i_is_referred_to_by= an E33 with its text), for every source that stages them.
+   Additions only: no existing triple changes. Linked Art gives aat:300435429 for a
+   material statement (https://linked.art/model/object/physical/); look up the
+   culture one, and check both with =tools/aat_check.py=. Follow template 06 or 08,
+   whichever fits; a node per object, not one shared by equal text, unless the
+   existing notes do otherwise, in which case say why.
+   Regenerate golden files; expect additions only for HAM and the Met too. Do not
+   rebuild or load the HAM and Met graphs here.
+2. No culture link for forgeries and "style of" objects: 1966.131 ("Italy, Roman,
+   style of 2nd Century (forgery)") and 1924.356 ("Italy, Roman style") link to
+   Roman now. The text statement keeps the wording.
+3. Rerun my check for Cleveland: no staged culture or medium text missing from its
+   object. Make it a test.
+
+*** Analysis (2026-12-23, after the Review)
+The three changes are made on this branch.
+
+- The finding is confirmed. The totals and the Cleveland and Met culture counts agree
+  exactly; HAM culture is 5,944 to 5,975 and the medium counts move with which linked
+  nodes count as the object's own (Met 4,839 to 7,216; HAM 8,479 to 8,503; Cleveland
+  481 to 601).
+- Template 32: two nodes per object, as template 08. Culture is aat:300435431 "culture
+  note" (Linked Art names no culture statement), medium aat:300435429
+  "materials/technique description"; both labels read from Getty with =aat_check=.
+  Perseus stages neither.
+- HAM and Met golden files: one new file each, no existing file changed. Their graphs
+  were not rebuilt.
+- Forgeries (by type) and "style of" or "forgery" cultures get no culture link:
+  1966.131, 1924.356, 1925.736. The rule is Cleveland's only.
+- Cleveland: no staged culture or medium text is missing from its object (test added);
+  45,113 triples, shapes pass, 346 tests pass.
+
 ** TODO Harvest Penn
 :PROPERTIES:
 :CUSTOM_ID: track-a/harvest-penn
