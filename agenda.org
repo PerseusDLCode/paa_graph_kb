@@ -209,6 +209,10 @@ removed, the guard from =process/graphdb-guard-unsafe-targets= lifted.
 =https://hvrd.art/o/OBJECTID= address, so compare with the current graph by
 =objectid=, not by IRI. The cache has 8,830 objects and the July file 8,806.
 
+[2026-12-23] When this is done, delete =src/paa_graph_kb/graphdb/run_constructs.sh= and
+its Make target (=graphdb-run-constructs=). Cliff can then drop the =LINKEDART_GRAPH=
+line from his =graphdb_env=: nothing else reads it.
+
 ** TODO Reproducible repository: config in git, full rebuild target
 :PROPERTIES:
 :CUSTOM_ID: process/repository-rebuild
@@ -1769,7 +1773,7 @@ Completion criterion: both letters sent, with the dates noted here; each answer,
 its absence after a reminder, recorded in the forum entry with what it means for
 harvesting.
 
-** TODO Harvest Cleveland
+** DONE Harvest Cleveland
 :PROPERTIES:
 :CUSTOM_ID: track-a/harvest-cleveland
 :ASSIGNEES: Claude Code
@@ -1868,6 +1872,10 @@ The three changes are made on this branch.
   1966.131, 1924.356, 1925.736. The rule is Cleveland's only.
 - Cleveland: no staged culture or medium text is missing from its object (test added);
   45,113 triples, shapes pass, 346 tests pass.
+
+*** Review (Claude Chat, 2026-12-23, after the merge)
+Approved. 346 tests pass; no Cleveland object lacks its culture or medium text; no http
+graph name in live code. Merged to =dev= [2026-12-23].
 
 ** TODO Harvest Penn
 :PROPERTIES:
@@ -1985,7 +1993,7 @@ Cleveland 1984.52.
 Completion criterion: 84.52 is matched or listed as unmatched in
 =docs/cleveland_perseus_matches_2026-12-23.csv=.
 
-** TODO Use https in graph names :trackA:
+** DONE Use https in graph names :trackA:
 :PROPERTIES:
 :CUSTOM_ID: process/https-graph-names
 :ASSIGNEES: Claude Code, Claude Chat, Cliff
@@ -2009,6 +2017,10 @@ On =feature/process/https-graph-names=, branched from =feature/track-a/harvest-c
   45,113 equal the files. The four demo queries and research query 04 return the same
   rows before and after.
 - =demo= not touched. 346 tests, lint and typecheck pass.
+
+*** Review (Claude Chat, 2026-12-23, after the merge)
+Approved. 346 tests pass; no Cleveland object lacks its culture or medium text; no http
+graph name in live code. Merged to =dev= [2026-12-23].
 
 * Track B — Annotation / Curation
 
