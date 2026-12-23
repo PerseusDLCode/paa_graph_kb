@@ -254,6 +254,17 @@ def test_table_shares_no_target_silently(table):
             assert all(o["old_id"] in r["note"] for o in sharing if o is not r)
 
 
+def test_table_shares_exactly_these_targets(table):
+    by_target = defaultdict(set)
+    for r in table:
+        by_target[r["target"]].add(r["old_id"])
+    assert sorted(sorted(ids) for ids in by_target.values() if len(ids) > 1) == [
+        ["aa_2297", "aa_2309"],  # Met 24.97.14, one torso
+        ["aa_4074", "aa_5824"],  # Kansas City 31.80
+        ["aa_4294", "aa_5754"],  # Munich 2412 = J 386
+    ]
+
+
 def test_every_paap_target_is_the_object_of_one_of_its_records(table):
     own = {r["target"] for r in table if r["target"].endswith("/" + r["id"].removeprefix("Perseus:artifact:"))}
     assert {r["target"] for r in table if r["id_case"] == "paap-id"} <= own

@@ -1516,8 +1516,9 @@ single records added to the caches.
 *** Decisions applied (2026-12-23)
 - *Totals.* As expected in the task, with no difference: 810 museum records, 4,427 PAAP
   objects with a holder, 120 without, 424 buildings, 78 sites; 5,859. Status: 796
-  automatic, 32 decided, 5,031 without a candidate, none in review. Two targets are
-  shared, each by two records (aa_4074 with aa_5824, aa_4294 with aa_5754).
+  automatic, 32 decided, 5,031 without a candidate, none in review. Three targets are
+  shared, each by two records (aa_4074 with aa_5824, aa_4294 with aa_5754, and aa_2297 with
+  aa_2309, which share the Met's 24.97.14). [Corrected 2026-12-23: this said two.]
 - *Two records, one PAAP object.* The gap noted above is closed. A =paap-id= row may
   give as its target the other record's =aa_= number (not its IRI, so that it holds if
   the series changes). The build stops unless that record's own target is its own PAAP
@@ -1535,6 +1536,16 @@ single records added to the caches.
 - *A limit not recorded above:* many Cleveland pictures on the Perseus site no longer
   load, so some automatic Cleveland matches rest on number and shape.
 - The nine earlier Cleveland decisions still name Claude Chat.
+
+*** Second Review (2026-12-23, Claude Chat)
+Approved, 2026-12-23. A rebuild gives a byte-identical table; totals as reported; 395 tests pass;
+30 rows changed, each as decided. The three choices in the report (naming the other record by its
+=aa_= number, requiring the same =object_status=, rows for all four records of group E) are accepted.
+
+One correction, missed in the task: three targets are shared, not two. The third is Met 24.97.14:
+aa_2297 (New York 24.97.14, automatic) and aa_2309 (New York 29.97.14, decided). The table is
+right and already notes it. They are two records of one torso: both cite Richter 1954, 68 no. 107,
+pl. 86; both say Fletcher Fund, 1924; heights 0.78 and 0.778 m. The number 29.97.14 is a slip.
 
 ** TODO Convert Perseus commentary to TEI P5
 :PROPERTIES:
@@ -2053,7 +2064,7 @@ museums, in =paa_vocabularies=. To discuss with Giulia first.
 Completion criterion: the discussion is recorded, with the table task or the reason
 against it.
 
-** TODO Cleveland: the unmatched Perseus records :trackA:
+** DONE Cleveland: the unmatched Perseus records :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/cleveland-unmatched
 :ASSIGNEES: Cliff
@@ -2071,6 +2082,9 @@ with Cliff): a PAAP object, not Cleveland 1984.52. No picture could be compared.
 too for .0090; another picture, 1990.01.2015, loads), and their thumbnails on
 =images.perseus.tufts.edu= give 404 as well. The row for aa_5753 in the CSV still says
 that the pictures have to be compared.
+
+[2026-12-23] Closed. The CSV row for aa_5753 now says it was decided without a picture:
+unmatched, a PAAP object. 17.145 stays unmatched.
 
 ** DONE Use https in graph names :trackA:
 :PROPERTIES:

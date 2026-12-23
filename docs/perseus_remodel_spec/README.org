@@ -107,6 +107,10 @@ object as their target. So the templates must take an object's IRI from the =tar
 column, never make it from the record's own id, and two entries then describe one
 object. So far: aa_4074 with aa_5824, and aa_5754 with aa_4294.
 
+Two records can also share a museum's object: aa_2297 (New York 24.97.14) and aa_2309 (New York
+29.97.14, a slip for the same number) are both the Met's torso of Eros. Two entries then describe
+one object there too, and the templates and checks must allow it.
+
 * Worked examples
 | Record       | Was     | Case                                                  | Turtle | TEI |
 |--------------+---------+-------------------------------------------------------+--------+-----|
