@@ -1985,6 +1985,31 @@ Cleveland 1984.52.
 Completion criterion: 84.52 is matched or listed as unmatched in
 =docs/cleveland_perseus_matches_2026-12-23.csv=.
 
+** TODO Use https in graph names :trackA:
+:PROPERTIES:
+:CUSTOM_ID: process/https-graph-names
+:ASSIGNEES: Claude Code, Claude Chat, Cliff
+:SOURCE: chat/2026-12-22
+:END:
+Cliff's decision: named graphs become =https://aa.perseus.org/graph/...=, like the entity
+IRIs, before =paa= is created. =demo= keeps the http names.
+
+Completion criterion: merged after the Claude Chat Review.
+
+*** Analysis (2026-12-23)
+On =feature/process/https-graph-names=, branched from =feature/track-a/harvest-cleveland=
+(not yet merged), so merging this merges that too.
+
+- Replaced in the manifest, one query, the loader test and the current docs. The two
+  =http://aa.perseus.org/id= uses were in one comment in =getty_reconciliation.py=; the
+  code already writes https.
+- =paa_dev=: seven graphs renamed with =MOVE=, Cleveland loaded. The eight earlier
+  =aa.perseus.org=, ontology and Getty counts equal the parity table in
+  =docs/GRAPHDB_INFERENCING.md=; =staging/Cleveland= 25,868 and =linkedart/Cleveland=
+  45,113 equal the files. The four demo queries and research query 04 return the same
+  rows before and after.
+- =demo= not touched. 346 tests, lint and typecheck pass.
+
 * Track B — Annotation / Curation
 
 ** DONE Pilot citation-resolution cascade against real Perseus bibliography data
