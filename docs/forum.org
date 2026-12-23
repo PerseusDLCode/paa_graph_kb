@@ -2149,6 +2149,15 @@ are in the [[file:perseus_remodel_spec/README.org][README]].
    [[file:perseus_remodel_spec/sculptures_without_holder.csv][the list]]: 80 permanent, 38 provisional. Two need a closer look (aa_1876,
    aa_2481).
 
+**** Decision: the licence (question 3)
+[2026-12-23] Cliff. CC BY-SA 4.0, with clear credit to Perseus, as Lisa asked in
+https://github.com/PerseusDLCode/paa_xml/issues/2. It covers all the data in
+=paa_xml=, not only =tei/=: the records and image descriptions, not the images.
+Rights in the published catalogue text quoted in =essay_text= are a separate
+question. This replaces the note that only some files would be CC BY-SA. The
+change is https://github.com/PerseusDLCode/paa_xml/pull/4; how the graph states
+the licence is recommended in the spec, not yet decided.
+
 ** Process: moving and retiring the perseus-aa repositories
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-aa-migration

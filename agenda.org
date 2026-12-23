@@ -1462,8 +1462,11 @@ every repair to broken markup is listed.
 
 [2026-12-23] The fields now include =summary= and painter, potter and sculptor with
 their modifiers: 5,562 files. Files go in =paa_xml/tei/=, named by the register's
-ids. Say in =paa_xml='s README that =tei/= is CC BY-SA and the rest MIT; Cliff has
-still to confirm version 4.0.
+ids. Version 4.0 is confirmed, and the licence covers all the data in =paa_xml=,
+not only =tei/= (https://github.com/PerseusDLCode/paa_xml/pull/4).
+
+[2026-12-23] Added to the completion criterion: every file carries the licence and
+credit block given in the spec (Licence and credit), checked by a test.
 
 ** TODO Perseus templates for entries and provisional objects
 :PROPERTIES:

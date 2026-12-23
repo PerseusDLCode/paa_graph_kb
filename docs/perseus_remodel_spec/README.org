@@ -233,10 +233,48 @@ One file per record: a small header, then =<div type="entry">= holding one
 can be linked as =2026.01.4361.xml#decoration_description=. (The record's number
 cannot be part of the =xml:id=, which may not begin with a digit.) Files are named by
 number, =tei/2026.01.4361.xml=. A modifier is =<seg type="modifier">=, the name
-=<name>=. The header carries =entered_by= ("record entered by") and the CC BY-SA
-licence; the examples say 4.0, which Cliff has still to confirm. =paa_xml='s own
-LICENSE is MIT, so its README must say that =tei/= is CC BY-SA when the files are
-added.
+=<name>=. The header carries =entered_by= ("record entered by") and the licence
+and credit below.
+
+** Licence and credit
+All the data in =paa_xml= is CC BY-SA 4.0
+(https://github.com/PerseusDLCode/paa_xml/pull/4, for Cliff to merge), so =tei/=
+needs no rule of its own. Every TEI file carries this block, so that a file
+copied out of the repository still says how to cite it. Only the record's id
+changes; the wording is that of the =paa_xml= README.
+
+#+begin_src xml
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/"><p>CC BY-SA 4.0.
+Reuse must credit the <ref target="http://www.perseus.tufts.edu/">Perseus Digital Library</ref> in a standard bibliographic format, including a link to http://www.perseus.tufts.edu/.
+Each record reused should be individually identified and linked to its repository, either in its citation or in an accompanying source list: this record is <idno type="perseus">Perseus:artifact:2026.01.NNNN</idno>, in <ref target="https://github.com/PerseusDLCode/paa_xml">https://github.com/PerseusDLCode/paa_xml</ref>.
+All corrections must be offered to the Perseus Digital Library.</p></licence></availability>
+#+end_src
+
+** The licence in the graph
+The commentary text is also in the graph (=P190_has_symbolic_content=), so the
+licence must travel with it. *Recommended, for Cliff:* a Right and a credit
+statement on *each entry*, following Linked Art. Its rights pages attach a Right
+to the work, not to the object, as tied to that one thing, and none says that
+parts inherit it, so a Right on the catalogue alone would not reach an entry
+that is queried or exported by itself.
+
+#+begin_src turtle
+entry:2026.01.4361
+    crm:P104_is_subject_to <https://aa.perseus.org/id/entry/2026.01.4361/right> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/entry/2026.01.4361/credit> .
+<https://aa.perseus.org/id/entry/2026.01.4361/right> a crm:E30_Right ;
+    rdfs:label "CC BY-SA 4.0" ;
+    crm:P2_has_type <https://creativecommons.org/licenses/by-sa/4.0/> .
+<https://aa.perseus.org/id/entry/2026.01.4361/credit> a crm:E33_Linguistic_Object ;
+    crm:P2_has_type aat:300026687 ;   # acknowledgments (Linked Art: "Credit Statement")
+    crm:P190_has_symbolic_content "Perseus Digital Library, http://www.perseus.tufts.edu/. Perseus:artifact:2026.01.4361, https://github.com/PerseusDLCode/paa_xml. CC BY-SA 4.0."@en .
+#+end_src
+
+Linked Art's examples use CC BY and CC0; using the CC BY-SA address the same way
+is our extension. The examples in this directory do not yet carry these triples.
+Essays are linked and not stored, so the licence says nothing about them.
+(https://linked.art/model/object/rights/, https://linked.art/api/1.0/shared/right/,
+read 2026-12-23.)
 
 ** Legacy elements in the commentary and citation fields
 | Element              | Commentary | Citations | Becomes |
