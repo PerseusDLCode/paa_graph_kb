@@ -1954,54 +1954,106 @@ Each has a recommendation; none is settled.
 1. *One text per record, or one per field?* Recommend one per record. Fields
    stay addressable inside the TEI, and a field can become a part of the entry
    later if scene descriptions need their own links.
+
+   [2026-12-22 Tue] Decision: One per record.
+
 2. *Where does =entered_by= go?* Recommend the TEI header only, as "record
    entered by". It is not evidence of authorship, so the graph should not
    present it as such. #13 asks Greg and Alison who wrote the commentary.
+
+   [2026-12-22 Tue] Decision: Record in the TEI header.
+
+
 3. *Where do the TEI files live, and what does the graph hold?* Recommend
    =paa_xml/tei/=, next to the source, and in the graph both the plain text (for
    search) and a pointer to the file. The licence in the header needs your
    wording.
+
+   [2026-12-22 Tue] Decision: =paa_xml/tei= is a good place. Use
+   Perseus's usual CC BY-SA license.
+
+   
 4. *Are =collection_history= and =condition_description= commentary?* They mix
    museum data with Perseus's remarks. Recommend converting both, so that no
    prose is lost.
+
+   [2026-12-22 Tue] Decision: convert both.
+
+
 5. *Which schema?* Recommend =perseus_prose= from =perseus-schemas=, which already
    accepts the trial files, with =tei_all= as a second check.
+
+   [2026-12-22 Tue] Decision: Use perseus_prose for now. NB: perseus_prose
+   is a schema for encoding historical prose texts, however. We may wish
+   to develop one for modern commentary.
+
 6. *What are lost originals, copy types and dispersed wholes?* Recommend a
    hand review of the 118, and a permanent PAAP IRI for those no museum could
    ever hold. "Provisional" stays for the rest. Until the review, all 118 are
    provisional.
+
+   [2026-12-22 Tue] Decision: Agree.
+
 7. *Buildings and sites.* #13 sets them aside. Recommend permanent PAAP IRIs,
    =https://aa.perseus.org/id/place/aa_NNNN= for sites and =.../id/building/aa_NNNN=
    for buildings, not "provisional". Sites get an =equivalent= link to Pleiades
    after a hand check (65 of 78 have candidates). Pleiades does not cover the
    buildings well enough.
+
+   [2026-12-22 Tue] Decision: Agree.
+
 8. *Two records, one object?* Recommend one provisional object per record, with
    suspected pairs sent to review. Only two of the five shared Beazley numbers
    look like one object (Kansas City 31.80; Munich 2412 / J 386). The other
    three, and both shared names, are different objects.
+
+   [2026-12-22 Tue] Decision: Agreed.
+   
 9. *How is a provisional object marked, and what happens to its IRI?* Recommend
    a PAAP type "provisional object" and a graph of its own. On retirement the
    IRI is never reused: it keeps one triple, =dcterms:isReplacedBy= the museum's
    object, and later a web redirect.
+
+   [2026-12-22 Tue] Decision: Agreed.
+
 10. *The old =/id/thing/<hash>= IRIs of the 5,859 records?* Recommend dropping
     them without redirects: =paa= does not exist yet and they can be recomputed
     from the =aa_= number. This assumes nobody outside the project cites them.
+
+    [2026-12-22 Tue] Agreed.
+
+
 11. *How is the basis of a match recorded?* Recommend the table, plus one
     attribute assignment on the entry saying what was compared. The Decision
     rules out E13 for transcribed metadata; this is a different use, but
     please confirm it.
+
+    [2026-12-22 Tue] Decision: Agree.
+
 12. *Do part-letter and Dewing matches link automatically?* Recommend yes
     when there is a single candidate and nothing contradicts it: the 4
     part-letter matches and the 439 coins whose weight agrees. The 7 coins
     without a matching weight go to review.
+
+    [2026-12-22 Tue] Decision: Agree.
+
 13. *Which IRI is canonical for HAM and Met objects?* #13 speaks of the
     institutions' own identities. The Getty's are used, but HAM and Met objects
     have PAAP IRIs, and the graph does not link them to the museum's page.
     Recommend keeping those IRIs and adding the page as a =subject_of= web page,
     as Linked Art advises (a page may not be an =equivalent=).
+
+    [2026-12-22 Tue] Decision: Isn't this one of the major reasons
+    motivating this work: to retire PAAP ids that duplicate canonical
+    ids minted by holding institutions?  Needs more discussion.
+    
 14. *Freezing =aa_NNNN=.* The numbers are not in the XML: the converter counts
     records in file order. They are about to become public IRIs, so recommend
     committing the list of numbers and names to =paa_xml=.
+
+    [2026-12-22 Tue] Decision: the aa_NNNN ids came from a quick
+    enumeration of a listing of the XML records. Let's come up with a
+    better scheme.
 
 ** Process: moving and retiring the perseus-aa repositories
 :PROPERTIES:
