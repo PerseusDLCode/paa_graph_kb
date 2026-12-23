@@ -22,11 +22,21 @@ entry:2026.01.4361 a crm:E33_Linguistic_Object ;
     crm:P106i_forms_part_of <https://aa.perseus.org/id/text/perseus-catalogue> ;
     crm:P129_is_about <https://hvrd.art/o/292377> ;
     crm:P190_has_symbolic_content """Attributed to Douris. Potter: attributed to Python. Side A: Dionysos with two pairs of satyrs and maenads. [...]"""@en ;   # plain text of the TEI, abridged here
+    crm:P104_is_subject_to <https://aa.perseus.org/id/entry/2026.01.4361/right> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/entry/2026.01.4361/credit> ;
     la:digitally_carried_by <https://aa.perseus.org/id/entry/2026.01.4361/tei> .
 
 <https://aa.perseus.org/id/identifier/b9624af2c9359aa4a431b5f0e333794c0ca637708549d245d057306a2d95d708> a crm:E42_Identifier ;
     rdfs:label "Perseus ID"@en ;
     crm:P190_has_symbolic_content "Perseus:artifact:2026.01.4361" .
+
+# Licence and credit, on every entry, because entries will be copied out one at a time.
+<https://aa.perseus.org/id/entry/2026.01.4361/right> a crm:E30_Right ;
+    rdfs:label "CC BY-SA 4.0" ;
+    crm:P2_has_type <https://creativecommons.org/licenses/by-sa/4.0/> .
+<https://aa.perseus.org/id/entry/2026.01.4361/credit> a crm:E33_Linguistic_Object ;
+    crm:P2_has_type aat:300026687 ;               # acknowledgments (Linked Art: "Credit Statement")
+    crm:P190_has_symbolic_content "Perseus Digital Library, http://www.perseus.tufts.edu/. Perseus:artifact:2026.01.4361, https://github.com/PerseusDLCode/paa_xml. CC BY-SA 4.0."@en .
 
 <https://aa.perseus.org/id/entry/2026.01.4361/tei> a dig:D1_Digital_Object ;
     dc:format "application/tei+xml" ;

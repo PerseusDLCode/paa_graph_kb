@@ -21,11 +21,21 @@ entry:2026.01.1875 a crm:E33_Linguistic_Object ;
     crm:P106i_forms_part_of <https://aa.perseus.org/id/text/perseus-catalogue> ;
     crm:P129_is_about obj:2026.01.1875 ;
     crm:P190_has_symbolic_content """Mantinea statue base for statues of Leto, Apollo, and Artemis. Attributed to the workshop of Praxiteles. Pausanias (Paus. 8.9.1) noted that images of the Muses and Marsyas playing the flutes decorated the base of the (cult) statue group of Leto, Apollo, and Artemis. [...]"""@en ;   # plain text of the TEI, abridged here
+    crm:P104_is_subject_to <https://aa.perseus.org/id/entry/2026.01.1875/right> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/entry/2026.01.1875/credit> ;
     la:digitally_carried_by <https://aa.perseus.org/id/entry/2026.01.1875/tei> .
 
 <https://aa.perseus.org/id/identifier/460b6cdb778944ce79da41afa3673c5cc6c282cd82e2b961cfca589eab2e4736> a crm:E42_Identifier ;
     rdfs:label "Perseus ID"@en ;
     crm:P190_has_symbolic_content "Perseus:artifact:2026.01.1875" .
+
+# Licence and credit, on every entry, because entries will be copied out one at a time.
+<https://aa.perseus.org/id/entry/2026.01.1875/right> a crm:E30_Right ;
+    rdfs:label "CC BY-SA 4.0" ;
+    crm:P2_has_type <https://creativecommons.org/licenses/by-sa/4.0/> .
+<https://aa.perseus.org/id/entry/2026.01.1875/credit> a crm:E33_Linguistic_Object ;
+    crm:P2_has_type aat:300026687 ;               # acknowledgments (Linked Art: "Credit Statement")
+    crm:P190_has_symbolic_content "Perseus Digital Library, http://www.perseus.tufts.edu/. Perseus:artifact:2026.01.1875, https://github.com/PerseusDLCode/paa_xml. CC BY-SA 4.0."@en .
 
 <https://aa.perseus.org/id/entry/2026.01.1875/tei> a dig:D1_Digital_Object ;
     dc:format "application/tei+xml" ;

@@ -1455,6 +1455,11 @@ status (provisional or permanent) as a column of the table, not part of the IRI.
 The hand-made list for combined attribution names is needed here or in the
 templates task.
 
+[2026-12-23] A PAAP id is now the last of three cases. The table needs a column
+=id_case= (=museum-record=, =museum-id=, =paap-id=), and the check that a =museum-id=
+object never presents Perseus's transcription as the museum's statement. Both are in
+the spec (When PAAP names an object).
+
 ** TODO Convert Perseus commentary to TEI P5
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-tei
@@ -1502,6 +1507,10 @@ provisional objects link the production to the person; the rest stay text.
 (=/id/object/=), each typed provisional or permanent. Combined names: "X and Y"
 links to both, "X or Y" stays text. Groups, classes and workshops link as Groups.
 Sculptor links for the 13 records only. =attributed_by= goes in the entry's text.
+
+[2026-12-23] The transcription also describes objects that have a museum's id but no
+harvested record (=museum-id= in the match table), in the same graph as the objects
+PAAP names. Every entry carries its own CC BY-SA 4.0 Right and credit statement.
 
 ** TODO Load the Perseus remodel into paa_dev
 :PROPERTIES:
@@ -1735,6 +1744,13 @@ Completion criterion: confirmed API status (or lack thereof) for
 British Museum, Louvre, Berlin Antikensammlungen, and MFA Boston;
 Decision recorded in the linked forum entry on which 2-3 come after
 Met.
+
+[2026-12-23] The ranking above is out of date. The British Museum's SPARQL service
+no longer answers, and the Dewing coins are already in the Harvard harvest. API
+status is now checked for the twelve largest holders
+(https://github.com/PerseusDLCode/paa_project/pull/16). Recommended: ask the MFA for
+data now, and harvest Cleveland, Penn, the Louvre and Berlin in that order; reasons
+in the forum entry. Still open: Cliff's Decision.
 
 * Track B — Annotation / Curation
 

@@ -89,6 +89,31 @@ British Museum is the strongest technical candidate found so far.
 Berlin Antikensammlungen, and MFA Boston (see
 [[file:../agenda.org::#track-a/next-harvester-priority][agenda.org]]).
 
+**** Correction and new recommendation
+[2026-12-23] Claude Code. The Research above ranks the British Museum first for its
+SPARQL service. That no longer holds: =collection.britishmuseum.org= accepted no
+connection today, over http or https, and no other API was found. Its licence is
+also non-commercial (CC BY-NC-SA 4.0), and most Perseus names for its objects are
+catalogue numbers ("London B 436"), not the museum's registration numbers. The
+Dewing coins, set aside above, are at Harvard and already harvested.
+
+The evidence, with a source for each claim, is in the holders table:
+https://github.com/PerseusDLCode/paa_project/pull/16.
+
+Recommended order, objects gained against effort; not decided:
+| Order | Museum | Objects | Why |
+|-------+--------+---------+-----|
+| now, alongside | MFA Boston: ask for data | 1,588 | Over a third of the 4,471 objects not yet harvested, for the cost of a letter. No API, bulk data or open licence found, and its robots.txt disallows searching by script |
+| 1 | Cleveland | 58 | Least effort: open API and bulk files, CC0, exact lookup by accession number |
+| 2 | Penn | 87 | One CSV file, CC BY 4.0. The site refuses scripts, so a person downloads it. Its columns are not yet seen |
+| 3 | Louvre | 182 | JSON for each record, open licence, permanent ids. More work: each number must first be matched to its ARK, and the site has robot checks |
+| 4 | Berlin | 130 | Permanent ids and a working search by number, but no public API found. 55 of the 130 names lack the prefix the search needs |
+| ask | British Museum | 279 | Ask for data and about the licence |
+
+The first four give 457 objects; with the MFA, 2,045 of the 4,471. For Athens
+National (569), the Acropolis (188), Munich (189 in two museums), Bowdoin (93) and
+Tampa (81) no data was found: they keep PAAP ids unless a museum answers a letter.
+
 ** Track B: citation-resolution approach — lessons from NVS's cascade
 :PROPERTIES:
 :CUSTOM_ID: track-b/citation-resolution-approach
@@ -2183,6 +2208,37 @@ Rights in the published catalogue text quoted in =essay_text= are a separate
 question. This replaces the note that only some files would be CC BY-SA. The
 change is https://github.com/PerseusDLCode/paa_xml/pull/4; how the graph states
 the licence is recommended in the spec, not yet decided.
+
+**** Decision: one graph, when PAAP names an object, and the licence in the graph
+[2026-12-23] Cliff.
+1. *One graph for the objects PAAP names,* whatever their status, places and
+   buildings included, as recommended.
+2. *When PAAP names an object.* The test is whether we have the museum's id for it
+   today, not whether the museum will ever publish data:
+   - museum record harvested: the museum's id and the museum's metadata;
+   - not harvested, but the museum publishes a permanent id that we can look up by
+     accession number: use that id now, and do not mint one. Perseus's transcription
+     describes the object, in the objects graph, until the museum's record is
+     harvested;
+   - otherwise: =/id/object/2026.01.NNNN=.
+   When a museum is harvested later, the row in the match table changes, the entries
+   and images are rebuilt to point at the museum's object, the transcription leaves
+   the graph, and a PAAP id, if there was one, keeps only =dcterms:isReplacedBy=.
+   The match table has a column for which case applies, and a check makes sure that
+   the second case never presents Perseus's transcription as the museum's own
+   statement.
+3. *The licence in the graph* (question 3, last part). Every Perseus entry carries
+   its own CC BY-SA 4.0 Right and credit statement, as recommended, because entries
+   will be copied out one at a time. =paa_xml= PR 4 is merged.
+
+**** Open point: how strict is "permanent"?
+[2026-12-23] Claude Code. Of the twelve largest holders not harvested, only the
+Louvre and Berlin were found to say that their ids are permanent (312 objects). The
+MFA, British Museum, Penn, Bowdoin and Cleveland have an address for each object but
+no such promise was found (2,105 objects). The spec reads the rule strictly, so
+those get PAAP ids until harvested. Recommend keeping it strict: the British Museum's
+earlier addresses, also said to be permanent, stopped working in 2018. The museum's
+page can still be recorded as a web page about the object.
 
 ** Process: moving and retiring the perseus-aa repositories
 :PROPERTIES:

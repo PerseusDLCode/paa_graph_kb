@@ -4,7 +4,9 @@
 
 Revised [2026-12-23 Wed] after the Review and Cliff's decisions: archive-number
 ids, museum addresses as object IRIs, =summary= and attributions kept, counts
-corrected. The first version is in git (=dd70e4a=).
+corrected. The first version is in git (=dd70e4a=). Revised again the same day after
+three more decisions: one graph for the objects PAAP names, when PAAP names an
+object, and the licence in the graph.
 
 Supports the forum entry [[file:../forum.org::#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]], which has the design and the
 decisions. Design only: no template, converter or graph was
@@ -20,7 +22,7 @@ rules are stated so they can be repeated.
   (https://github.com/PerseusDLCode/paa_xml/pull/3, not to be merged until Lisa
   confirms series 2026.01). No code generates an id. The =aa_= numbers below
   are the =old_id= column.
-- *Objects PAAP names.* Every one is =https://aa.perseus.org/id/object/2026.01.NNNN=,
+- *Objects PAAP names.* These are case 3 of "When PAAP names an object". Every one is =https://aa.perseus.org/id/object/2026.01.NNNN=,
   whether provisional or permanent. The status is a type on the object (see
   Status of PAAP objects), never part of the IRI.
 - *Museum objects.* The address the museum publishes, and no PAAP address:
@@ -53,19 +55,56 @@ and keep =/id/place/= and =/id/building/=. No worked example is permanent.
 *Retirement* is unchanged: the IRI is never reused and keeps one triple,
 =dcterms:isReplacedBy= the museum's object.
 
-*Graphs (recommended, for Cliff).* PAAP objects no longer need a graph for being
-provisional, but they should still have one of their own, holding every object
+*One graph (decided 2026-12-23).* PAAP objects no longer need a graph for being
+provisional, but they still have one of their own, holding every object
 PAAP names, whatever its status (places and buildings too), with the retirement
 triples: for example =graph/linkedart/Perseus-objects= (https, as decided). It keeps
 Perseus's transcription apart from what museums say, and it can be rebuilt from
 the match table and reloaded by itself. A graph per status would move triples
-between graphs whenever a type is corrected.
+between graphs whenever a type is corrected. The same graph holds Perseus's
+transcription of objects in case 2 below.
+
+* When PAAP names an object
+Decided by Cliff, 2026-12-23. The test is whether we have the museum's id for the
+object today, not whether the museum will ever publish data.
+| Case | =id_case= in the match table | When | Object IRI | Described by |
+|------+------------------------------+------+------------+--------------|
+| 1 | =museum-record= | the museum's record is harvested | the museum's | the museum's metadata, in the museum's graph |
+| 2 | =museum-id= | not harvested, but the museum publishes a permanent id that we can look up by accession number | the museum's | Perseus's transcription, in the objects graph |
+| 3 | =paap-id= | otherwise | =/id/object/2026.01.NNNN= | Perseus's transcription, in the objects graph |
+
+*When a museum is harvested later,* the row in the match table changes and the
+entries and images are rebuilt to point at the museum's object. The transcription
+leaves the graph. From case 2 the IRI does not change; from case 3 the PAAP id keeps
+only =dcterms:isReplacedBy=.
+
+*Case 2 must never look like the museum speaking.* The IRI is the museum's and the
+words are Perseus's. Proposed check, run on the built files and again after loading:
+1. Every statement about a =museum-id= object is in the objects graph, or comes from
+   an entry, image or match. None is in a museum's graph.
+2. No object is described in both the objects graph and a museum's graph. This also
+   catches a transcription left behind after a harvest.
+3. Each =museum-id= object has a statement (=P67i_is_referred_to_by=) reading
+   "Described from the Perseus catalogue, not from the museum's record", so that a
+   query that ignores graphs, or one object copied out, still says whose words they
+   are.
+
+*Status types.* Provisional and permanent are for objects PAAP names (case 3). An
+object in case 2 has neither.
+
+*Which holders can be in case 2.* Of the twelve largest not harvested, only the
+Louvre (182 objects) and Berlin (130) were found to say that their ids are
+permanent. The MFA, the British Museum, Penn, Bowdoin and Cleveland have an address
+for each object, but no such promise was found, so as the rule is worded they are in
+case 3 until harvested. That includes Boston 99.538, the worked example, whose page
+is =https://collections.mfa.org/objects/153401=. Sources: the holders table
+(https://github.com/PerseusDLCode/paa_project/pull/16).
 
 * Worked examples
 | Record       | Was     | Case                                                  | Turtle | TEI |
 |--------------+---------+-------------------------------------------------------+--------+-----|
 | 2026.01.4361 | aa_4361 | Harvard 1925.30.129, matched to HAM 292377            | [[file:2026.01.4361.ttl]] | [[file:2026.01.4361.xml]] |
-| 2026.01.4365 | aa_4365 | Boston 99.538, MFA not harvested: PAAP, provisional   | [[file:2026.01.4365.ttl]] | [[file:2026.01.4365.xml]] |
+| 2026.01.4365 | aa_4365 | Boston 99.538, MFA not harvested: case 3, provisional | [[file:2026.01.4365.ttl]] | [[file:2026.01.4365.xml]] |
 | 2026.01.1875 | aa_1875 | Mantinea statue base: no holder, and a whole with parts | [[file:2026.01.1875.ttl]] | [[file:2026.01.1875.xml]] |
 
 Checked: the Turtle parses, every CIDOC-CRM term is in the ontology files
@@ -145,6 +184,10 @@ Images join to records by name, so today the last two pairs share each
 other's images. Joining on name alone must stop for these four records.
 
 * What the 5,859 records become
+Counted before the rule on naming objects. Objects in case 2 will come out of the
+4,486: at most 312 at the twelve largest holders (Louvre and Berlin), depending on how
+many numbers can be found. Smaller holders were not researched.
+
 | Records | Target of the entry                                                  |
 |---------+----------------------------------------------------------------------|
 |     750 | harvested object (300 exact, 4 part letters, 446 Dewing, of which 7 coins to review) |
@@ -272,7 +315,7 @@ and credit below.
 
 ** Licence and credit
 All the data in =paa_xml= is CC BY-SA 4.0
-(https://github.com/PerseusDLCode/paa_xml/pull/4, for Cliff to merge), so =tei/=
+(https://github.com/PerseusDLCode/paa_xml/pull/4, merged 2026-12-23), so =tei/=
 needs no rule of its own. Every TEI file carries this block, so that a file
 copied out of the repository still says how to cite it. Only the record's id
 changes; the wording is that of the =paa_xml= README.
@@ -286,8 +329,9 @@ All corrections must be offered to the Perseus Digital Library.</p></licence></a
 
 ** The licence in the graph
 The commentary text is also in the graph (=P190_has_symbolic_content=), so the
-licence must travel with it. *Recommended, for Cliff:* a Right and a credit
-statement on *each entry*, following Linked Art. Its rights pages attach a Right
+licence must travel with it. *Decided 2026-12-23:* a Right and a credit
+statement on *each entry*, following Linked Art, because entries will be copied out
+one at a time. Its rights pages attach a Right
 to the work, not to the object, as tied to that one thing, and none says that
 parts inherit it, so a Right on the catalogue alone would not reach an entry
 that is queried or exported by itself.
@@ -305,7 +349,7 @@ entry:2026.01.4361
 #+end_src
 
 Linked Art's examples use CC BY and CC0; using the CC BY-SA address the same way
-is our extension. The examples in this directory do not yet carry these triples.
+is our extension. All three examples in this directory carry these triples.
 Essays are linked and not stored, so the licence says nothing about them.
 (https://linked.art/model/object/rights/, https://linked.art/api/1.0/shared/right/,
 read 2026-12-23.)
@@ -407,7 +451,7 @@ Files are the record, so every step rebuilds files and loads them into
 | new matcher | writes the match table; replaces the three scripts below |
 | =cli/entity_resolution.py=, =utils/met_entity_resolution.py=, =utils/getty_reconciliation.py= | retired; the Getty query moves to the matcher and keeps every candidate |
 | =cli/perseus_staging_loader.py= | adds the target IRI and the entry fields; more transcription fields for PAAP objects |
-| =templates/19=, =21=, =22= | describe the PAAP object, only where there is no match |
+| =templates/19=, =21=, =22= | describe the object from the transcription, in cases 2 and 3 only |
 | =templates/20=, =23= | replaced by one entry template |
 | =templates/24= | no change of meaning; see =track-a/linked-art-namespaces= |
 | =templates/25= | =P138_represents= from the image to the target. Today it puts =la:digitally_shown_by= between object and visual item, which Linked Art uses between a visual item and a digital object |

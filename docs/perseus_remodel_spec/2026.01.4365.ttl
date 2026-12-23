@@ -21,11 +21,21 @@ entry:2026.01.4365 a crm:E33_Linguistic_Object ;
     crm:P106i_forms_part_of <https://aa.perseus.org/id/text/perseus-catalogue> ;
     crm:P129_is_about obj:2026.01.4365 ;
     crm:P190_has_symbolic_content """Sides A and B: Herakles and the Cretan bull. Attributed to the Andokides Painter and Lysippides Painter. On sides A and B, nearly identical scenes of Herakles driving the Cretan Bull, that on side A in black figure, on side B in red figure. [...]"""@en ;   # plain text of the TEI, abridged here
+    crm:P104_is_subject_to <https://aa.perseus.org/id/entry/2026.01.4365/right> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/entry/2026.01.4365/credit> ;
     la:digitally_carried_by <https://aa.perseus.org/id/entry/2026.01.4365/tei> .
 
 <https://aa.perseus.org/id/identifier/37a7ed0ecdb2c8ec8cb035c83c4c77c321d88f0f2a11f9a798f372ca4c54b7d8> a crm:E42_Identifier ;
     rdfs:label "Perseus ID"@en ;
     crm:P190_has_symbolic_content "Perseus:artifact:2026.01.4365" .
+
+# Licence and credit, on every entry, because entries will be copied out one at a time.
+<https://aa.perseus.org/id/entry/2026.01.4365/right> a crm:E30_Right ;
+    rdfs:label "CC BY-SA 4.0" ;
+    crm:P2_has_type <https://creativecommons.org/licenses/by-sa/4.0/> .
+<https://aa.perseus.org/id/entry/2026.01.4365/credit> a crm:E33_Linguistic_Object ;
+    crm:P2_has_type aat:300026687 ;               # acknowledgments (Linked Art: "Credit Statement")
+    crm:P190_has_symbolic_content "Perseus Digital Library, http://www.perseus.tufts.edu/. Perseus:artifact:2026.01.4365, https://github.com/PerseusDLCode/paa_xml. CC BY-SA 4.0."@en .
 
 <https://aa.perseus.org/id/entry/2026.01.4365/tei> a dig:D1_Digital_Object ;
     dc:format "application/tei+xml" ;
