@@ -7,20 +7,20 @@ specialist would read differently.
 
 Counts are attributions in the Met, Harvard, Cleveland, the Getty and Perseus together.
 
-| Wording | Count | Is the named artist the maker? | In the graph | AAT |
-|---+---+---+---+---|
-| no qualifier, "by", "signed by", "name vase of" | 590 | yes | linked as maker | |
-| "attributed to" | 3,061 | yes | linked as maker | 300404269 |
-| "possibly by", "probably by", "attributed to X ?", "X or Y" | 140 | perhaps | a separate statement marked "possibly" or "probably" | 300435722, 300435721 |
-| "manner of", "style of", "influenced by" | 180 | no | made under the artist's influence | 300404288, 300404285 |
-| "copy of", "after" | 128 | no | made under the artist's influence | 300404286 |
-| "workshop of" | 68 | no | made by a group: the workshop | 300404274 |
-| "follower of" | 21 | no | made by a group: the followers | 300404282 |
-| "school of" | 21 | no | made by a group: the school | 300404284 |
-| "circle of" | 17 | no | made by a group: the circle | 300404283 |
-| "a painter of Group E" | 17 | the group is | the group linked as maker | |
-| "near" | 88 | *?* | *question 1* | none |
-| "related to", "close to", "recalls", "connected with", "kinship with" | 68 | *?* | *question 2* | none |
+| Wording                                                               | Count | Is the named artist the maker? | In the graph                                         |                  AAT |
+|-----------------------------------------------------------------------+-------+--------------------------------+------------------------------------------------------+----------------------|
+| no qualifier, "by", "signed by", "name vase of"                       |   590 | yes                            | linked as maker                                      |                      |
+| "attributed to"                                                       | 3,061 | yes                            | linked as maker                                      |            300404269 |
+| "possibly by", "probably by", "attributed to X ?", "X or Y"           |   140 | perhaps                        | a separate statement marked "possibly" or "probably" | 300435722, 300435721 |
+| "manner of", "style of", "influenced by"                              |   180 | no                             | made under the artist's influence                    | 300404288, 300404285 |
+| "copy of", "after"                                                    |   128 | no                             | made under the artist's influence                    |            300404286 |
+| "workshop of"                                                         |    68 | no                             | made by a group: the workshop                        |            300404274 |
+| "follower of"                                                         |    21 | no                             | made by a group: the followers                       |            300404282 |
+| "school of"                                                           |    21 | no                             | made by a group: the school                          |            300404284 |
+| "circle of"                                                           |    17 | no                             | made by a group: the circle                          |            300404283 |
+| "a painter of Group E"                                                |    17 | the group is                   | the group linked as maker                            |                      |
+| "near"                                                                |    88 | *?*                              | *question 1*                                           |                 none |
+| "related to", "close to", "recalls", "connected with", "kinship with" |    68 | *?*                              | *question 2*                                           |                 none |
 
 Questions:
 1. "Near the Berlin Painter": should this be recorded like "manner of", or is it a different claim? AAT has no
