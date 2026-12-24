@@ -1,0 +1,14 @@
+# Roman objects, certain and possible, with the difference shown
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX aat: <http://vocab.getty.edu/aat/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?object ?certainty ?words WHERE {
+  { ?object crm:P2_has_type aat:300020533 . BIND("certain" AS ?certainty) }
+  UNION
+  { ?object crm:P140i_was_attributed_by ?assignment .
+    ?assignment crm:P177_assigned_property_of_type crm:P2_has_type ;
+                crm:P141_assigned aat:300020533 ;
+                crm:P2_has_type ?grade ;
+                rdfs:label ?words .
+    VALUES (?grade ?certainty) { (aat:300435722 "possible") (aat:300435721 "probable") } }
+}

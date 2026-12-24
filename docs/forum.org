@@ -412,6 +412,83 @@ templates. Task at
 [[file:../agenda.org::#track-a/attribution-qualifiers][agenda.org]].
 Review-gated.
 
+[2026-12-24] The design continues in [[#track-a/uncertain-assertions][track-a/uncertain-assertions]], which asks Cliff to change this
+Decision for "attributed to" and for "manner of" and the like.
+
+** Track A: statements that a museum is not sure of
+:PROPERTIES:
+:CUSTOM_ID: track-a/uncertain-assertions
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-24
+:STATUS: open
+:END:
+"Roman?", "Greek or Etruscan", "possibly by Makron": how to record that a museum says something, and how sure it
+is. This takes in the open design of [[#track-a/attribution-qualifiers][track-a/attribution-qualifiers]]. Design only; counts, patterns and checks are in
+[[file:uncertain_assertions/README.org][docs/uncertain_assertions/]]. Task: [[file:../agenda.org::#track-a/uncertain-assertions][agenda]].
+
+**** Decisions for Cliff
+[2026-12-24] Claude Code. Each has a recommendation; none is settled.
+1. *Is "attributed to" a doubt?* Recommend no, for every source: link the painter as the maker, and keep the
+   words as text. Only "possibly", "probably", "?" and "or" count as doubt. This replaces the decision of 2026-12-02 for this
+   one wording.
+2. *What about "manner of", "workshop of" and the like?* They are not doubts either: they say that someone else made
+   it. Recommend Linked Art's present form: "manner of", "style of", "after" as made under the artist's influence;
+   "workshop", "school", "circle", "follower" as made by a group. "Near" and "related to" stay text until
+   Giulia has answered.
+3. *Which form for a doubtful maker?* Recommend the short one, the same as for culture and material: "possibly: made by
+   Makron". Linked Art's own example is longer, and is only needed when place and date are in doubt with the maker.
+4. *Use both "possibly" and "probably"?* Recommend yes. The museums use both, and AAT has a general concept for each.
+   "?", "perhaps" and a bare "or" become "possibly".
+5. *"Greek or Etruscan".* Recommend one statement for each, both labelled with the museum's words, so that
+   nobody reads them as two separate possibilities.
+6. *"Greek, Attic?" and "Marble, Pentelic ?".* Recommend the plain link to Greek and to marble, with the doubt left in the text, as
+   you proposed. This gives HAM back 23 right material links.
+7. *Apply this to the Met too?* Recommend yes, by this rule and not by the one HAM and Cleveland now share. The Met has
+   804 wrong plain links from doubtful wordings: 330 cultures, 34 materials and 440 object types ("Kylix fragment?").
+   The present shared rule would also remove more than 800 right ones.
+8. *Name the museum in each statement?* Recommend no. The graph that holds the statement already says whose it is.
+9. *When does Giulia get [[file:uncertain_assertions/qualifiers_draft.org][the draft table]]?* It has five questions for her. Points 1 and 2 should wait for her answers before
+   they are built; the rest need not.
+
+**** Research
+[2026-12-24] Claude Chat, in brief. Decided by Cliff the same day: a doubtful statement is reified in Linked Art's
+way, as an attribute assignment, and never gets the plain link; the museum's text stays. Three kinds of doubt were proposed: the
+statement itself ("Roman?"), a choice ("Greek or Etruscan"), and only a detail ("Marble, Pentelic ?"). Three earlier decisions
+disagree on "attributed to": reified (2026-12-02), linked directly for Perseus ([[#track-a/perseus-remodel-spec][track-a/perseus-remodel-spec]]), and linked
+directly for Cleveland.
+
+**** Analysis
+[2026-12-24] Claude Code. The numbers follow the questions in the task.
+1. *What is there.* Doubt is common at the Met, in cultures, object types, periods and dates, and rarer
+   elsewhere. No technique is doubted. "Uncertain Mint" at HAM is not a doubt: the museum says that it does not know.
+2. *The Met.* Decision 7. The present rule fails there because it reads the whole wording: "Roman, probably Italian" would link to
+   Italian. The certain and the doubtful part have to be separated first, for all museums.
+3. *The patterns.* One form serves culture, material, object type and maker. Linked Art allows any property to be assigned this way,
+   but has no example for classification, so culture and object type are our reading of it. Its page no longer has the "Style Of" section that the
+   Research of 2026-12-02 cites. The context we ship spells one property in an old way; use the current one.
+4. *A choice.* Two statements do lose that only one is meant. The shared label keeps it for a reader, not for a
+   query. That is enough: nobody has asked to search for choices.
+5. *Dates.* No reified dates. Periods need none either: "Classical or Hellenistic" is a period node with that name, which claims
+   nothing false. HAM's missing dates are a separate fault, below.
+6. *Makers.* The case for the direct link: "attributed to" is five of every six attributions, and without it a search
+   for the Berlin Painter finds 3 works instead of 51. The Getty links it directly. The Met adds "?" when it does doubt. The case against:
+   AAT describes "attributed to" as minor to moderate uncertainty. The text keeps the wording, so the
+   choice can be reversed by a rebuild.
+7. *Who says so.* Decision 8. Perseus sometimes names a scholar ("according to Richter"); that stays in the entry's text.
+8. *Finding things.* A search for certain things does not change. One that includes possible things is longer but
+   quick, and shows which are which. A shortcut property would not break the "no link" rule if it had its own name and no
+   parent property, but a saved query does the same without a second thing to keep in step.
+9. *Inference.* No reified statement turns into the plain one. This was tested outside GraphDB, with the same ontology;
+   to be repeated in =paa_dev=.
+10. *Cost.* About 1,400 statements and 8,500 triples, makers included.
+11. *Alternatives.* RDF-star is shorter, but Linked Art and our JSON-LD do not use it. A named graph for each statement
+    would break the rule of one graph per source. CRMinf models the reasoning behind a belief, and museums do not give us that. Think
+    again if we record arguments between scholars, or if Linked Art changes. All our assignments have one regular form,
+    so one query can convert them.
+
+/Found on the way:/ 9,782 HAM objects have no date range, but staging gives them the year 0. Noted in
+[[file:../agenda.org::#process/rebuild-ham-graph][process/rebuild-ham-graph]].
+
 ** Track A: external IRI canonicalization and owl:sameAs
 :PROPERTIES:
 :CUSTOM_ID: track-a/external-iri-canonicalization

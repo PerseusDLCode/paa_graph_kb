@@ -220,6 +220,9 @@ old one is =data/ham/objects_2026-07=.] Delete =data/staging/ham_staging.ttl= so
 - [Corrected 2026-12-24] HAM no longer gives =iiifbaseuri=, but nothing is lost: the image address is now
   the IIIF service, and staging uses it. The services get new addresses, and so new IRIs in our graph.
 
+[2026-12-24] *Fix before the rebuild: dates.* HAM gives 0 and 0 when an object has no date range (9,782 objects, 4,201
+of them with a date in words). Staging writes this as the year 0. It should write no range.
+
 ** TODO Reproducible repository: config in git, full rebuild target
 :PROPERTIES:
 :CUSTOM_ID: process/repository-rebuild
@@ -1052,6 +1055,24 @@ Giulia's metadata audit has a ready attribution-level table (attributed
 1,874; near 93; manner of 69; by 52; signed 42; workshop/circle 19;
 copy 16; follower/school 14; 86 distinct prefix wordings), useful for
 step 1.
+
+[2026-12-24] Step 1 is done in [[#track-a/uncertain-assertions][track-a/uncertain-assertions]]: the wordings are counted for all five sources, and each AAT id
+was checked at Getty. Steps 2 to 5 wait for Cliff's answers there, which may change step 3.
+
+** TODO Design: statements that a museum is not sure of :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/uncertain-assertions
+:ASSIGNEES: Cliff, Claude Code
+:SOURCE: chat/2026-12-24
+:END:
+How to record "Roman?", "Greek or Etruscan" and "possibly by Makron", with one rule for every source. Design only. It takes
+in step 1 of [[#track-a/attribution-qualifiers][track-a/attribution-qualifiers]]. Forum: [[file:docs/forum.org::#track-a/uncertain-assertions][track-a/uncertain-assertions]].
+
+Completion criterion: Claude Chat's Review and Cliff's answers to the nine questions are in the forum
+entry, and the tasks to build it exist.
+
+[2026-12-24] The design is written, on =feature/track-a/uncertain-assertions-design=. Waiting for the Review
+and for Cliff. The table for Giulia is a draft and has not been sent.
 
 ** DONE Canonicalize external IRIs; propose equivalence property
 :PROPERTIES:

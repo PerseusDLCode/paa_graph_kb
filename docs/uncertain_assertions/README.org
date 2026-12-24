@@ -1,0 +1,202 @@
+#+TITLE: Statements that a museum is not sure of: counts, patterns, checks
+#+DATE: [2026-12-24 Thu]
+#+AUTHOR: Claude Code
+
+The detail behind [[file:../forum.org::#track-a/uncertain-assertions][track-a/uncertain-assertions]]. Design only: nothing here is implemented or loaded.
+
+| File | What |
+|---+---|
+| [[file:doubtful_values.csv]] | every doubtful wording: source, field, objects, kind, the certain and the doubtful part, AAT ids |
+| [[file:maker_qualifiers.csv]] | every wording around a maker's name, with its class |
+| [[file:qualifiers_draft.org]] | draft table for Giulia; not sent |
+| [[file:examples.ttl]] | the patterns on twelve real objects |
+| [[file:certain.rq]], [[file:certain_and_possible.rq]] | the two searches |
+| [[file:count_values.py]], [[file:effect.py]] | the scripts that made the counts; analysis only |
+
+Sources: the caches in =data/= on 2026-12-24, and the AAT tables of =paa_vocabularies= ac36d0e.
+
+* What is there
+Objects with a doubtful value, by kind. "Unknown" ("Uncertain Mint") is not a doubt: the museum says that it does
+not know.
+| Source | Field | Statement | Choice | Detail | Unknown |
+|---+---+---+---+---+---|
+| HAM | culture | 69 | 50 | | |
+| | material | 29 | 86 | 40 | |
+| | place of creation | 45 | 10 | | 241 |
+| | date | 278 | 95 | | 2 |
+| Met | culture | 68 | 289 | 217 | |
+| | material | 30 | 30 | 36 | |
+| | object type | 542 | 411 | 158 | |
+| | period | 94 | 845 | 63 | |
+| | date | 146 | 285 | | |
+| Cleveland | culture | 20 | 9 | 56 | |
+| | material | 3 | | | |
+| | date | 8 | 9 | | |
+| Getty | culture | | | 1 | |
+| | place of creation | | 1 | 2 | |
+| Perseus | material | 42 | | | |
+| | object type | 92 | 1 | 2 | |
+| | period | 16 | 1 | | |
+| | place | 365 | 26 | 79 | 40 |
+| | date | 56 | 37 | | 1 |
+
+- No technique is in doubt anywhere, and no object type at HAM, Cleveland or the Getty. The Met gives no place.
+- Sorted by rule. Every culture and material was then read, and 56 wordings corrected by hand (=sorted_by=).
+  The other fields were sorted by rule only.
+- One reading to confirm: "Greek, Eastern Mediterranean or Italian" (24 Met objects, with "or possibly Italian")
+  is counted as a detail: Greek, made in one place or the other.
+- "ca." is not counted as doubt. Nor is "said to be from", which reports someone else's word.
+- "Probably" and "possibly" are both in use: 24 and 434 values at HAM, 113 and 1,176 at the Met, 33 and 51 at
+  Cleveland, 270 and 381 in Perseus. "?" and "perhaps" are counted as "possibly".
+
+* What the rules do to today's links
+"Wrong" is a plain link to something that the museum only thinks possible.
+| | Linked today | Of these, wrong | Three kinds: objects with a plain link | Reified statements |
+|---+---+---+---+---|
+| Met culture | 544 | 330 | 214 | 484 |
+| Met material | 77 | 34 | 44 | 64 |
+| Met object type | 523 | 440 | 83 | 450 |
+| HAM culture | 0 | 0 | 0 | 106 |
+| HAM material | 22 | 2 | 43 | 56 |
+| Cleveland culture | 23 | 0 | 34 | 12 |
+| Cleveland material | 0 | 0 | 0 | 3 |
+
+- *The Met.* Claude Chat's 470 and 72 are confirmed in the staging file. They use "?", "or" and "possibly"; with "probably",
+  "perhaps" and the like, the cultures are 544.
+- *The shared rule (=linkable=) must not be copied to the Met as it is.* It looks at the whole wording, so there it
+  would remove the 330 wrong cultures, but also:
+  - 681 right links without any doubt, nearly all "Greek, South Italian, Apulian" and the like;
+  - 141 right links where only a detail is in doubt ("Greek, Attic?");
+  - and it would make 30 new wrong ones: "Roman, probably Italian" would link to modern Italian.
+- *=linkable= lets "probably" and "perhaps" through.* "Probably Etruscan" would be linked. At HAM this affects two objects
+  today ("Probably shell").
+- *HAM's lost material links.* Kind 3 restores 23 of about 26. The rest are electrotypes and electrum, not doubts.
+- *Doubtful values with no concept yet* (for example "Byzantine?", "chlorite") get no reified statement until the
+  AAT tables have one: =track-a/aat-gaps-ham=, =track-a/met-object-types=.
+
+* The patterns
+All in [[file:examples.ttl]], which passes our shapes. One doubtful statement:
+#+begin_src turtle
+<https://hvrd.art/o/288267> crm:P140i_was_attributed_by <…/id/assignment/b562…> .
+<…/id/assignment/b562…> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Roman?"@en ;                      # the museum's words
+    crm:P2_has_type aat:300435722 ;                        # possibly
+    crm:P177_assigned_property_of_type crm:P2_has_type ;   # Linked Art: classified_as
+    crm:P141_assigned aat:300020533 .                      # Roman
+#+end_src
+The address is a hash of the subject, the property and the value, so a rebuild gives the same one.
+
+| Field | Subject | Linked Art =assigned_property= | In RDF |
+|---+---+---+---|
+| culture, object type | the object | =classified_as= | =crm:P2_has_type= |
+| material | the object | =made_of= | =crm:P45_consists_of= |
+| maker | the production | =carried_out_by= | =crm:P14_carried_out_by= |
+
+** Linked Art, read at the source on 2026-12-24
+- https://linked.art/model/assertion/ says that an assignment "can be used to assign any property or
+  relationship on any entity". Culture is therefore allowed, but *no example uses =classified_as=, so using it for
+  culture and object type is our reading*. It also names the assignment of an Actor to a Production with
+  =carried_out_by=, and a Material to an object with =made_of=.
+- Its example of doubt (Salomon Corrodi) is as Claude Chat described: =part= is =crm:P9_consists_of= inside a Production.
+  It assigns a whole second Production, which can also carry a doubtful place and date.
+- *The "Style Of" section on which the Research of 2026-12-02 rests is no longer there.* The production page
+  (https://linked.art/model/object/production/) now covers these qualifiers, without an assignment:
+  - "after", "in the style of", "in the manner of": the production is =influenced_by= the artist;
+  - workshop, studio, pupils, followers: a Group carried out the production, and the forming of the Group was
+    =influenced_by= the artist.
+- *The property has two spellings.* The context we ship (Getty's copy, v1.1.0) says =crm:P177_assigned_property_type=. Linked
+  Art's current context and the CIDOC-CRM ontology that we load say =crm:P177_assigned_property_of_type=. Use the second. The
+  Getty's own data uses the first.
+
+** AAT, each record read at Getty on 2026-12-24
+| Id | Label | Scope note, in part |
+|---+---+---|
+| 300435722 | possibly | "In cataloging and similar contexts … less than certain, but … within the range of possibility" |
+| 300435721 | probably | "… less than certain, but recognized as likely to be true" |
+| 300404272 | possibly by (attribution qualifier) | "significant uncertainty regarding attribution" |
+| 300404271 | probably by (attribution qualifier) | "a slightly stronger probability than 'attributed to'" |
+| 300404269 | attributed to (attribution qualifier) | "minor to moderate uncertainty" |
+
+The first two are under "qualifiers (general concept)" and fit any field, makers included.
+
+* Makers
+Attributions by class. Coin rulers and moneyers at HAM are left out; so are the second makers of 54 Met objects.
+| Class | Cleveland | Getty | HAM | Met | Perseus | All |
+|---+---+---+---+---+---+---|
+| the maker: attributed to | 49 | 64 | 44 | 1,794 | 1,110 | 3,061 |
+| the maker: signed, name vase, no qualifier | 4 | 40 | 183 | 75 | 288 | 590 |
+| in doubt | 7 | 4 | 57 | 59 | 13 | 140 |
+| manner or style | 4 | 1 | 10 | 82 | 83 | 180 |
+| copy of, after | | | 110 | 16 | 2 | 128 |
+| near | 2 | 3 | 10 | 29 | 44 | 88 |
+| related to, close to, recalls | 1 | 1 | 1 | 39 | 26 | 68 |
+| workshop | | 1 | 6 | 7 | 54 | 68 |
+| follower | | | | 7 | 14 | 21 |
+| school | | | 8 | 7 | 6 | 21 |
+| circle | 1 | 1 | 2 | 7 | 6 | 17 |
+| a member of a group | | | 2 | 15 | | 17 |
+| literary evidence, "suggested" | | | | | 192 | 192 |
+
+One more at HAM is a former attribution, and one at the Met a restorer.
+
+Effect on a search for one painter's works, in all five sources:
+| | Attributed | Signed or plain | In doubt | Another hand |
+|---+---+---+---+---|
+| Berlin Painter | 48 | 3 | 0 | 2 |
+| Makron | 215 | 10 | 5 | 17 |
+| Douris | 69 | 24 | 4 | 17 |
+| Kleophrades Painter | 32 | 1 | 0 | 3 |
+| Achilles Painter | 34 | 1 | 2 | 8 |
+| Exekias | 7 | 2 | 0 | 7 |
+| Lysippides Painter | 7 | 0 | 0 | 13 |
+
+- With "attributed to" linked directly, the plain search finds the first two columns. If it is reified, the plain
+  search finds only the second: 3 of the Berlin Painter's 51.
+- *Today the HAM, Met and Perseus templates link all four columns.* HAM's 108 objects "After Phidias" are
+  among them, as works by Phidias.
+- *How others treat "attributed to".* The Getty's own Linked Art links it directly. The Met adds "?" where it doubts
+  an attribution ("Attributed to Makron ? [DvB]", 40 objects), so its "attributed to" alone is not a doubt.
+  Against this: AAT's note calls it "minor to moderate uncertainty".
+
+For whoever implements this:
+- The Met wording for one object is on its =…-artist= staging node. The node with the Met's constituent id is shared by
+  all of an artist's objects and holds every wording at once, so it cannot be used for this.
+- Templates 17 and 27 link both nodes, so a Met production with a maker has the same artist twice, under two addresses.
+- Cleveland's harvester does not count "assigned to" (2) as naming the maker.
+
+* Finding things
+Both queries return what they should on =examples.ttl=. On the cultures of HAM, the Met and Cleveland built this way (53,047 triples,
+rdflib): certain Roman objects 14,047 in 0.1 s; certain and possible 14,266 in 0.2 s, 219 of them marked "possible".
+The second query is a UNION of ten lines instead of one.
+
+* Inference
+Not tried in GraphDB, since nothing was to be loaded. Checked instead with a small program that applies the RDFS-Plus rules
+(subclass, sub-property, domain, range, inverse, symmetric, transitive) to =examples.ttl= with the ontology file we load. The
+axioms of P140, P141 and P177 were also read, without writing, from =paa_dev=.
+- *No reified statement became a plain link,* in either direction or spelling. A control with a planted inverse was caught.
+- P140 and P141 have no super-property, and their domains and ranges only say E13 and E1.
+- P177 is a sub-property of P2. So the /assignment/ gets the property itself as a type (=crm:P2_has_type
+  crm:P2_has_type=). It does not touch the object.
+- Confirm in =paa_dev= when it is implemented, with the same check.
+- In Linked Art's own form for makers, the second Production has a plain =carried_out_by=. No object hangs on it, but a query
+  that starts from the painter would count it. The short form avoids that.
+
+* Cost
+Six triples for each statement.
+| | Statements | Triples |
+|---+---+---|
+| Met | 998 | 5,988 |
+| HAM | 162 | 972 |
+| Perseus | 89 | 534 |
+| Cleveland | 15 | 90 |
+| *All* | *1,264* | *7,584* |
+
+Doubtful makers add about 140 statements. The Met's Linked Art has 1.2 million triples, so this is about half of one percent.
+
+* Dates
+A range already covers "?" and most uses of "or". Two cases it cannot show, where the text is enough:
+- two separate ranges: "3rd–1st century BCE or 4th century CE" is one range at the Met, -299 to 399;
+- "6th century BCE or modern" at HAM: the range leaves out "modern".
+
+*Found on the way: 9,782 HAM objects have the range 0 to 0,* which is HAM's way of giving none. Staging writes it as the year 0, and template 10
+would make a time-span of it. 4,201 of them have a date in words. Noted in =process/rebuild-ham-graph=.
