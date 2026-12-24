@@ -273,3 +273,13 @@ objects were not examined.
 | ubaid | 1 | 0 | 0 |
 | urartian? | 1 | 0 | 0 |
 | villanovan | 1 | 0 | 0 |
+
+* Why the whole department
+Reasons given for the recommendation, which Cliff accepted on 2026-12-23.
+- /Byzantine, Egyptian, Near Eastern:/ leaving out Byzantine would save about 45 requests, and would need
+  a line drawn by culture, which HAM does not give for 1,936 objects (1,558 of them not coins). That is
+  the kind of filter that lost the six Dewing coins.
+- /Roman coins:/ 6,882, not a very large number; coins are two thirds of the department either way.
+- /No picture:/ 959 objects, 10 more requests.
+- /Cost:/ the HAM graph grows to about three times its objects, and some that are not ancient
+  Mediterranean come in.
