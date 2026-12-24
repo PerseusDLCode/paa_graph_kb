@@ -2033,7 +2033,7 @@ On =feature/process/https-graph-names=, branched from =feature/track-a/harvest-c
 Approved. 346 tests pass; no Cleveland object lacks its culture or medium text; no http
 graph name in live code. Merged to =dev= [2026-12-23].
 
-** TODO Harvest all of Harvard's ancient Mediterranean art :trackA:
+** DONE Harvest all of Harvard's ancient Mediterranean art :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/harvest-ham-ancient
 :ASSIGNEES: Cliff, Claude Code
@@ -2094,6 +2094,14 @@ not ancient Mediterranean. Details in [[file:docs/ham_harvest_2026-12-23.org]].
   setting changed is identical to the committed one. =data/staging/ham_ancient_staging.ttl= is rebuilt:
   27,963 objects, 1,743,314 triples.
 - The AAT gaps are a task of their own: =track-a/aat-gaps-ham=.
+
+*** Second Review (2026-12-24, Claude Chat)
+Approved, 2026-12-24. Checked by Claude Chat: 27,963 distinct objects in the cache and the same number
+in staging; no API key or machine-search data in the cache; an IIIF address for all 35,529 images;
+367 tests pass. On the match-table branch (8021802) a rebuild gives a byte-identical table with
+aa_3968 as HAM 1966.117; 396 tests pass. That branch still waits for =paa_xml= PR 3.
+
+Merged to =dev= by Cliff [2026-12-24].
 
 ** TODO AAT concepts for the terms of Harvard's ancient department :trackA:
 :PROPERTIES:
