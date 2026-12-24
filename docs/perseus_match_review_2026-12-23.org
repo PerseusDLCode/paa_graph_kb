@@ -84,6 +84,8 @@ is a bowl; [[https://hvrd.art/o/290414][HAM 1966.119]] is a jug. I took the matc
 "Black-Topped Red Polished Bowl with Incised Decoration", sounds right, but I could not load
 its picture. *Is it the same bowl? If not, I recommend keeping PAAP's object.*
 
+[2026-12-24] Solved: it is [[https://hvrd.art/o/290372][HAM 1966.117]], the same bowl in the pictures; 1966.119 is a slip (Cliff's decision).
+
 * G. Nothing found (3)
 *Keep PAAP's object for these? I recommend yes.*
 | Record | Perseus | What I found |

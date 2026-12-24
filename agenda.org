@@ -1547,6 +1547,15 @@ aa_2297 (New York 24.97.14, automatic) and aa_2309 (New York 29.97.14, decided).
 right and already notes it. They are two records of one torso: both cite Richter 1954, 68 no. 107,
 pl. 86; both say Fletcher Fund, 1924; heights 0.78 and 0.778 m. The number 29.97.14 is a slip.
 
+*** aa_3968 decided (2026-12-24)
+aa_3968 (Harvard 1966.119) is HAM 1966.117, https://hvrd.art/o/290372: the same bowl in the pictures, and
+1966.119 is a slip. Decided by Cliff; Claude Chat compared the pictures too. HAM 1966.117 came in with
+the wider harvest (=track-a/harvest-ham-ancient=), so a rebuild needs the new HAM cache.
+- *Totals now:* 811 museum records, 4,426 PAAP objects with a holder, 120 without, 424 buildings, 78 sites;
+  5,859. Status unchanged: 796 automatic, 32 decided, 5,031 without a candidate, none in review. The same
+  three targets are shared.
+- The six Dewing coins are in the new HAM staging, so the limit noted above is gone.
+
 ** TODO Convert Perseus commentary to TEI P5
 :PROPERTIES:
 :CUSTOM_ID: track-a/perseus-tei
