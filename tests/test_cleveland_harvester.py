@@ -9,9 +9,10 @@ from rdflib import Graph, Namespace, URIRef
 from rdflib.namespace import RDF
 
 from paa_graph_kb.clients.cleveland_client import ClevelandClient
-from paa_graph_kb.harvesters.cleveland_harvester import artwork_to_staging, is_group, linkable
+from paa_graph_kb.harvesters.cleveland_harvester import artwork_to_staging, is_group
 from paa_graph_kb.harvesters.met_harvester import STG
 from paa_graph_kb.models.cleveland.models import ClevelandArtwork
+from paa_graph_kb.vocabularies.aat_mappings import linkable
 from paa_graph_kb.vocabularies.external_iris import cleveland_object_iri
 
 TEMPLATES = Path(__file__).parent.parent / "src/paa_graph_kb/resources/templates"

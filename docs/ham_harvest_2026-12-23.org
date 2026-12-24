@@ -6,21 +6,27 @@ For =track-a/harvest-ham-ancient=, Part 2. The scope and its counts are in
 [[file:ham_scope_2026-12-23.org]]. Nothing is loaded.
 
 * The cache
-=data/ham/objects_ancient=, made by =make ham-harvest= on 2026-12-23: 280 requests.
+=data/ham/objects=, made by =make ham-harvest= on 2026-12-23: 280 requests. The old cache, of July
+2026, is =data/ham/objects_2026-07=; it holds the old =idsid= values.
 - 27,963 distinct objects, the API's count at the start; 27,004 with a picture, 959 without;
   18,655 coins.
 - Of the 8,836 objects in the old cache, all but 33 are in the new one. The 33 are exactly those
   listed in the scope document, which Cliff decided to let go.
 - The API key is in none of the files.
-- 4.7 GB on disk. About nine tenths of a page is HAM's machine-search data (=_inference_fields=
-  and =embeddings=), of no use to us.
+- 291 MB. HAM's machine-search data (=_inference_fields= and =embeddings=, nine tenths of every page)
+  was stripped on 2026-12-24 (Cliff's decision), and the client leaves it out from now on. Every other
+  field of every object is unchanged.
 
 * What changed at HAM
 - *=iiifbaseuri= and =idsid= are gone from every image*, in list pages with or without
-  =fields=*=, in the record of one object and in the image record. 8,826 objects in the old cache
-  have =iiifbaseuri=. Staging writes it as =stg:iiifBaseURI= and template 15 makes the IIIF image
-  service from it, so a graph built from the new cache has no image services. Each object with a
-  picture still has its IIIF manifest and image addresses. The old cache keeps the old values.
+  =fields=*=, in the record of one object and in the image record.
+  [Corrected 2026-12-24: the IIIF services are not lost, as this document first said.] The image address
+  (=baseimageurl=) is now the IIIF service itself, and staging writes it as =stg:iiifBaseURI= where
+  =iiifbaseuri= is absent: 35,529 images, all that HAM lists. Tested on 27 images, with every spelling
+  HAM uses (=urn-3:=, =URN-3:=, =Urn-3:=; =HUAM:=, =huam:=; names, numbers; with =_dynmc=, =_prdwork= and
+  without): all answer as IIIF Image API 2, level 2, in the size HAM gives, and all return a picture 300 px
+  wide. The three whose old =idsid= we have are the same image. Template 15 needs no change: the image and
+  its service are two nodes that give the same address.
 - Eight coins now have Dewing numbers (1.1965.2938-2943, 2945, 2946) in place of numbers in
   1976.79 and 1979.428. None is a match target.
 - Among the 8,803 shared objects, HAM has also edited provenance (44), descriptions (38), people
@@ -49,19 +55,19 @@ the graph as the museum's own description.
 
 * The staging file
 =data/staging/ham_ancient_staging.ttl=, from the cache alone: 27,963 objects, the same ids as the
-cache; 1,708,137 triples; it parses. All 573 rows of the match table with a HAM target point to an
+cache; 1,743,314 triples; it parses. All 573 rows of the match table with a HAM target point to an
 object in it. No Linked Art was built and no shapes were run.
 
-: make staging OBJ_DIR=data/ham/objects_ancient HAM_STAGING=data/staging/ham_ancient_staging.ttl
+: make staging HAM_STAGING=data/staging/ham_ancient_staging.ttl
 
 * Terms without an AAT concept
 All terms, with counts: [[file:ham_unmapped_terms_2026-12-23.csv]]. An empty =links_to= means no
 link. The others link because a shorter term is in the tables. Tables: =paa_vocabularies= ac36d0e.
 | Field | Objects with a term | No link | Linked by a shorter term |
 |---+---+---+---|
-| Culture | 26,027 | 7,098 | 3,902 |
+| Culture | 26,027 | 7,347 | 3,707 |
 | Classification | 27,963 | 404 | 0 |
-| Medium | 26,203 | 1,708 | 2,051 |
+| Medium | 26,203 | 1,811 | 1,958 |
 | Technique | 23,166 | 247 | 154 |
 | Work type (28,939 uses) | | 5,917 | 180 |
 
@@ -75,22 +81,29 @@ link. The others link because a shorter term is in the tables. Tables: =paa_voca
 - *Work type.* Sherd 1,962, seal 707, lighting device 378. Most of these objects still have a type
   from their classification.
 
-*Links by a shorter term that look wrong:*
-| Term | Objects | Links to |
-|---+---+---|
-| South Italian | 56 | Italian (culture or style) |
-| Indo-Greek | 21 | Hellenic |
-| Graeco-Persian | 2 | Persian (ancient culture) |
-| Greek or Etruscan | 2 | Etruscan (culture or style) |
-| Late Roman or Byzantine | 3 | Roman (ancient Italian culture or period) |
-| Electrotype of gold original; repoussé | 21 | gold (metal) |
+*Links refused since 2026-12-24.* The HAM loader and the Cleveland harvester now share one rule
+(=linkable= in =vocabularies/aat_mappings.py=): no link for a doubtful term ("?", "or", "possibly"), nor for
+South Italian, Graeco- anything, Indo-Greek, electrum and electrotypes. The text stays. Cleveland's staging
+is unchanged.
+| | Linked before | After | Refused |
+|---+---+---+---|
+| Culture | 18,929 | 18,680 | 249 |
+| Medium | 24,495 | 24,392 | 103 |
+| Classification, work type, technique | | | 0 |
+
+- /Culture:/ Graeco-Roman 66, South Italian 56, Hellenistic or Early Roman 44, Indo-Greek 21, other
+  "X or Y" 6, Graeco-Persian 2, and 54 with a question mark (Roman? 21, Cypriot? 19, Greek? 7).
+- /Medium:/ 40 electrotypes, which were linked to the metal of the original; 63 with a doubt.
+- /Right links lost:/ about 26 of the 103 media. In 17 the material is marble and only its source is in
+  doubt ("Marble from Asia Minor (?)"); in 7 the doubt or the electrum is about a detail ("Mixed copper
+  alloy, lid possibly tinned"); 2 are "Gilt copper-alloy electrotype". Whether a "Roman?" object should link
+  to Roman is a matter of policy; Cleveland's do not.
 
 "Roman Provincial", "Roman Imperial" and "Roman Republican" (3,630 together) link to Roman, which
-is right but loses the period. "Copper alloy" (355) links to copper. The Cleveland harvester
-already refuses "South Italian" and the like (=_NO_LINK=); the HAM loader does not.
+is right but loses the period. "Copper alloy" (355) links to copper.
 
 * Objects that are not ancient Mediterranean
-Kept in the cache and in staging. By HAM's culture; the choice of cultures is mine. Some are
+Kept, in the graph too (Cliff, 2026-12-24). By HAM's culture; the choice of cultures is mine. Some are
 medieval, some are modern copies of ancient works.
 | Culture | Objects | Coins | What |
 |---+---+---+---|
@@ -126,8 +139,8 @@ old caches gave the committed table too.
 Perseus calls it "Harvard 1966.119", which is a jug. [[https://hvrd.art/o/290372][HAM 1966.117]] (Redware Bowl, red polished
 ware, 9 x 17 cm) has the same decoration as Perseus 1990.01.2015 and .2016: a zigzag of hatched
 bands with circles between, and below it hatched triangles between large concentric circles. The
-handle has the same shape and place. No other Perseus record has it as a target. *Not changed in the decisions
-file: it needs Cliff's word.* The number 1966.119 would be a slip for 1966.117.
+handle has the same shape and place. No other Perseus record has it as a target. *Decided by Cliff,
+2026-12-24*; the row is on =feature/track-a/perseus-match-table=. The number 1966.119 would be a slip for 1966.117.
 
 The other Cypriot bowls that are red polished, or red ware with incisions:
 | HAM | Number | Title | Compared |

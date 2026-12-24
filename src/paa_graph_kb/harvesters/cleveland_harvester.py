@@ -25,6 +25,7 @@ from paa_graph_kb.clients.cleveland_client import GREEK_AND_ROMAN_ART, Cleveland
 from paa_graph_kb.harvesters import Harvester
 from paa_graph_kb.harvesters.met_harvester import EXS, STG, _aat, _iri, _lit
 from paa_graph_kb.models.cleveland.models import ClevelandArtwork, Creator
+from paa_graph_kb.vocabularies.aat_mappings import linkable
 from paa_graph_kb.vocabularies.external_iris import cleveland_object_iri
 
 SOURCE = "cleveland"
@@ -34,9 +35,6 @@ MUSEUM = "Cleveland Museum of Art"
 # track-a/attribution-qualifiers. "and" marks the second of two makers.
 DIRECT = {None, "attributed to", "signed by", "and"}
 _GROUP = re.compile(r"\b(group|class|workshop)\b", re.I)
-# No AAT link for doubtful terms, nor for three that the tables would link wrongly because only a shorter
-# term is in them: "South Italian" (to modern Italian), electrum (to silver), "Greco-Roman" (to Roman).
-_NO_LINK = re.compile(r"\?|\bor\b|\bpossibly\b|south italian|electrum|greco-roman", re.I)
 # A forgery, or a work "in the style of" a culture, is not of that culture. The statement keeps the wording.
 _NOT_OF = re.compile(r"forgery|\bstyle\b", re.I)
 _BAPD = re.compile(r"\bBAPD\s*#?\s*(\d+)")
@@ -45,10 +43,6 @@ _BAPD = re.compile(r"\bBAPD\s*#?\s*(\d+)")
 def plain(text: str) -> str:
     """Museum HTML ("<em>komasts</em>") as plain text."""
     return html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
-
-
-def linkable(term: Optional[str]) -> str:
-    return "" if not term or _NO_LINK.search(term) else term
 
 
 def is_group(name: str) -> bool:

@@ -27,6 +27,9 @@ PageT = TypeVar("PageT", bound=BaseModel)
 
 load_dotenv()
 
+# HAM's vectors for its own search engine: nine tenths of a record, and of no use to us
+MACHINE_SEARCH = ("_inference_fields", "embeddings")
+
 
 class HAMClient(Client):
     """Harvard Art Museums API client with optional caching."""
@@ -48,14 +51,22 @@ class HAMClient(Client):
         )
 
     def _write_cache(self, cache_key: str, data: Dict[str, Any]) -> None:
-        """HAM repeats the request address, with our API key, in info.next and info.prev: keep the key out."""
+        """Keep out our API key, which HAM repeats in info.next and info.prev, and the machine-search vectors."""
+        def slim(record: Dict[str, Any]) -> Dict[str, Any]:
+            return {k: v for k, v in record.items() if k not in MACHINE_SEARCH}
+
+        data = slim(data)
+        if "records" in data:
+            data["records"] = [slim(r) for r in data["records"]]
         info = dict(data.get("info") or {})
         for link in ("next", "prev"):
             if info.get(link):
                 url = urlsplit(info[link])
                 query = [(k, v) for k, v in parse_qsl(url.query, keep_blank_values=True) if k != "apikey"]
                 info[link] = url._replace(query=urlencode(query)).geturl()
-        super()._write_cache(cache_key, {**data, "info": info} if info else data)
+        if info:
+            data["info"] = info
+        super()._write_cache(cache_key, data)
 
     def iter_objects(
         self,

@@ -13,10 +13,13 @@ culture,Minoan,98,
 culture,Hellenistic,89,
 culture,Celtic,83,
 culture,Punic,82,
+culture,Graeco-Roman,66,
 culture,Near Eastern,62,
 culture,Avar,58,
+culture,South Italian,56,
 culture,European,48,
 culture,Cycladic,45,
+culture,Hellenistic or Early Roman,44,
 culture,Parthian,42,
 culture,Sasanian,39,
 culture,Syro-Hittite,32,
@@ -25,7 +28,10 @@ culture,Graeco-Bactrian,27,
 culture,Seleucid,27,
 culture,Siculo-Punic,23,
 culture,Achaemenid,22,
+culture,Indo-Greek,21,
+culture,Roman?,21,
 culture,Sumerian,21,
+culture,Cypriot?,19,
 culture,Neo-Assyrian,19,
 culture,Assyrian,18,
 culture,Ostrogoth,17,
@@ -42,6 +48,7 @@ culture,Samarian,9,
 culture,Italo-Corinthian,8,
 culture,Neo-Babylonian,8,
 culture,Scythian,8,
+culture,Greek?,7,
 culture,Islamic,7,
 culture,Nabataean,6,
 culture,Pre-Columbian,6,
@@ -59,6 +66,7 @@ culture,Vandalic,4,
 culture,Armenian,3,
 culture,Himyarite,3,
 culture,Irish,3,
+culture,Late Roman or Byzantine,3,
 culture,Neo-Hittite,3,
 culture,Swiss,3,
 culture,Viking,3,
@@ -67,7 +75,12 @@ culture,Amlash,2,
 culture,Babylonian,2,
 culture,Canadian,2,
 culture,Central Asian?,2,
+culture,Chinese?,2,
+culture,Etruscan (?),2,
+culture,Graeco-Persian,2,
 culture,Graeco-Scythian,2,
+culture,Greek or Etruscan,2,
+culture,Italian?,2,
 culture,Lycian,2,
 culture,Meroitic,2,
 culture,Neo-Hittite ?,2,
@@ -79,6 +92,7 @@ culture,Aksumite,1,
 culture,Arabo-Byzantine,1,
 culture,Celto-Iberian,1,
 culture,Coptic?,1,
+culture,Egyptian?,1,
 culture,Elamite,1,
 culture,Ethiopian,1,
 culture,Faliscan,1,
@@ -97,6 +111,7 @@ culture,Sardinian,1,
 culture,Serbian,1,
 culture,Sino-Scythian,1,
 culture,South Arabian,1,
+culture,Syro-Hittite or Phoenician,1,
 culture,Teotihuacan,1,
 culture,Ubaid,1,
 culture,Urartian?,1,
@@ -105,17 +120,9 @@ culture,Roman Provincial,2325,Roman (ancient Italian culture or period)
 culture,Roman Imperial,778,Roman (ancient Italian culture or period)
 culture,Roman Republican,527,Roman (ancient Italian culture or period)
 culture,"British, English",74,British (modern)
-culture,Graeco-Roman,66,Roman (ancient Italian culture or period)
-culture,South Italian,56,Italian (culture or style)
-culture,Hellenistic or Early Roman,44,Roman (ancient Italian culture or period)
-culture,Indo-Greek,21,Hellenic
-culture,Late Roman or Byzantine,3,Roman (ancient Italian culture or period)
-culture,Graeco-Persian,2,Persian (ancient culture)
-culture,Greek or Etruscan,2,Etruscan (culture or style)
 culture,Gallo-Roman,1,Roman (ancient Italian culture or period)
 culture,"Italian, Lombard",1,Italian (culture or style)
 culture,"Italian, Northern Italian",1,Italian (culture or style)
-culture,Syro-Hittite or Phoenician,1,Phoenician (culture or style)
 classification,Material Specimens,182,
 classification,Tokens,78,
 classification,Brick Stamps,58,
@@ -251,6 +258,7 @@ medium,Carnelian,73,
 medium,Steatite or chlorite,56,
 medium,Brass,28,
 medium,Stone tesserae,28,
+medium,Electrotype of gold original; repoussé,21,
 medium,Leaded brass,21,
 medium,Hematite,17,
 medium,Chalcedony,16,
@@ -265,10 +273,13 @@ medium,Metal,7,
 medium,Pottery,7,
 medium,Quartz,6,
 medium,Steatite,6,
+medium,Bronze or silver,4,
 medium,Obsidian,4,
 medium,Orichalcum,4,
+medium,Silver?,4,
 medium,stone tesserae mosaic,4,
 medium,Bilon,3,
+medium,Lead or Pewter,3,
 medium,Nicolo (type of agate),3,
 medium,"Plasma (green, faintly translucent quartz)",3,
 medium,Quartz crystal,3,
@@ -276,15 +287,22 @@ medium,White stone,3,
 medium,Black stone,2,
 medium,Blackware,2,
 medium,Blue chalcedony,2,
+medium,Bronze?,2,
 medium,Carnelian?,2,
 medium,Chert,2,
 medium,Composition,2,
+medium,Copper?,2,
 medium,Dark red jasper,2,
+medium,Electrotype of bronze original with gold and silver; inlaid,2,
+medium,Electrotype of bronze original with gold and silver; inlaid; repoussé,2,
+medium,Electrotype of gold original; intaglio,2,
 medium,Electrum-plated,2,
 medium,Frit,2,
 medium,Garnet,2,
+medium,Gilt copper-alloy electrotype,2,
 medium,Green jasper,2,
 medium,Gypsum,2,
+medium,Marble or marble paste,2,
 medium,Orange sard,2,
 medium,Painted plaster,2,
 medium,Sard,2,
@@ -292,24 +310,30 @@ medium,Sardonyx,2,
 medium,Steel,2,
 medium,Tufa,2,
 medium,Volcanic stone,2,
+medium,Volcanic stone or alabaster,2,
 medium,Volcanic tuff,2,
 medium,Acrylic on plaster cast,1,
 medium,Aspron,1,
 medium,"Banded agate, black with white streak",1,
 medium,"Banded agate, originally set in a ring",1,
+medium,Bead: Bronze; Pin: Copper or low-tin bronze,1,
 medium,Billion,1,
 medium,Black and red glaze,1,
+medium,Black granite(?),1,
 medium,Black hematite,1,
 medium,Black hematite or jet,1,
 medium,Black steatite,1,
 medium,Black steatite or schist,1,
 medium,Black steatite or serpentine,1,
 medium,"Black stone, much worn; wide hole",1,
+medium,Blue glass?,1,
 medium,Blue glazed pottery,1,
 medium,Bluish-white stone,1,
+medium,Bone or ivory,1,
 medium,Bonze,1,
 medium,"Brass, gilded",1,
 medium,"Brass, silvered with traces of gilding",1,
+medium,Bronze and electrum,1,
 medium,Brown chalcedony,1,
 medium,Brown stone,1,
 medium,Bucchero,1,
@@ -324,6 +348,8 @@ medium,Chalcedony with green edges,1,
 medium,Charcoal,1,
 medium,Clear gray chalcedony,1,
 medium,Composite,1,
+medium,"Copper alloy, glass or amber inlays",1,
+medium,"Coptic limestone or fine sandstone, dark pinkish-orange",1,
 medium,Cup or skyphos,1,
 medium,Dark banded agate,1,
 medium,Dark brown-red on cream slip,1,
@@ -335,10 +361,22 @@ medium,"Dark green stone, with perforation",1,
 medium,"Dark reddish-brown stone, perforated laterally",1,
 medium,Dark stone head glued onto chalcedony base,1,
 medium,Diorite,1,
+medium,Electrotype of a gold original; repoussé,1,
+medium,"Electrotype of bronze original with gold and silver; inlaid, repoussé",1,
+medium,Electrotype of bronze original with gold; engraved,1,
+medium,Electrotype of gold original,1,
+medium,Electrotype of gold original; hammered,1,
+medium,Electrotype of gold original; hammered; repoussé,1,
+medium,Electrotype of gold-plated silver original; intaglio,1,
+medium,Electrotype of gold; intaglio,1,
+medium,Electrotype of original bronze blade with wood and agate; incised,1,
+medium,Electrotype reproduction of silver original with small amounts of gold; inlaid,1,
 medium,Fiber,1,
+medium,Fibula: leaded bronze or leaded copper; Pin: Copper,1,
 medium,Garnet crystal,1,
 medium,Glazed grayish-tan steatite,1,
 medium,Glazed steatite,1,
+medium,Gold-plated silver?,1,
 medium,Granodiorite,1,
 medium,Gray chalcedony,1,
 medium,Gray chalcedony with one brown end,1,
@@ -346,29 +384,55 @@ medium,Gray jasper,1,
 medium,"Gray stone, with perforations begun on each end but not bored through",1,
 medium,Gray-blue chalcedony,1,
 medium,Gray-green jasper,1,
+medium,Greek island (Naxian?) marble,1,
+medium,"Greek marble, from Thasos or northwest Asia Minor",1,
+medium,"Green glaze, gold neck and handle (neck possibly modern)",1,
 medium,Green jasper or heliotrope,1,
 medium,Green stone,1,
 medium,Green stone (?),1,
 medium,Greenish agate,1,
 medium,Greenish stone,1,
+medium,Italian marble (?),1,
+medium,Ivory or bone,1,
 medium,Lapis lazuli,1,
 medium,Lapis lazuli (?),1,
 medium,"Layered stone, probably carnelian",1,
+medium,"Leaded bronze, gold and electrum inlays",1,
+medium,Light gray sandstone (?),1,
 medium,Light gray stone with black accretions on surface,1,
+medium,"Low-grade marble from northwest Asia Minor or Propontis, with streaks of grey",1,
+medium,Marble from Asia Minor (?),1,
+medium,Marble from Greek islands (?),1,
+medium,"Marble from Greek islands, Paros or Naxos",1,
+medium,Marble from Greek mainland (Hymettan?),1,
+medium,Marble from mainland Greece (?),1,
+medium,"Marble from mainland Greece, Pentelic (?)",1,
+medium,Marble from northwest (?) Asia Minor,1,
+medium,Marble from the Greek islands or Western Asia Minor,1,
+medium,Marble or gypsum,1,
+medium,"Marble, from Italy or North Africa",1,
+medium,"Marble, seemingly from mainland Greece, possibly Pentelic, with slight crystals",1,
 medium,Milky white and yellow chalcedony,1,
+medium,Mixed copper alloy or leaded bronze,1,
+medium,"Mixed copper alloy, lid possibly tinned",1,
+medium,Mosaic on plaster with iron?,1,
 medium,Mottled red jasper,1,
 medium,Mounted in wooden frame,1,
 medium,Nicolo,1,
+medium,"Nine electrotypes of gold originals, one stone reproduction; intaglio",1,
 medium,Onyx,1,
+medium,Opaque pale blue-green glass or faience,1,
 medium,Orange Carnelian,1,
 medium,Orichalcum Orichalcum,1,
 medium,Painted mud-plaster,1,
 medium,Painted plaster (original of stone),1,
 medium,Pale off-white agate,1,
 medium,"Pale, milky translucent chalcedony",1,
+medium,Pentelic (?) marble,1,
 medium,Plaster (?),1,
 medium,Plaster reproduction of stone original,1,
 medium,"Plaster,",1,
+medium,Possibly sandstone,1,
 medium,Potin (alloy),1,
 medium,Purple and white layered agate,1,
 medium,Purple blotched agate,1,
@@ -386,6 +450,11 @@ medium,Rust-colored chalcedony,1,
 medium,Serpentine; chip on lower edge,1,
 medium,Serpentine; large chip along lower edge,1,
 medium,Siltstone,1,
+medium,Silver (?),1,
+medium,Silver coin set in gold-plated(?) spoon,1,
+medium,Silver or billon,1,
+medium,Silver-plated?,1,
+medium,Silvered bronze?,1,
 medium,Sintered quartz,1,
 medium,Slate,1,
 medium,Smoky chalcedony,1,
@@ -395,15 +464,20 @@ medium,Stone set in plaster,1,
 medium,Stone?,1,
 medium,Terracota,1,
 medium,"Terracott, traces of white slip and paint",1,
+medium,Terracotta? Earthenware?,1,
 medium,Terracotts,1,
+medium,Thasian (?) marble,1,
 medium,"Transferred from the Department of the Classics, Harvard University. Bequest of Henry W. Haynes, 1912.",1,
 medium,Translucent smoky chalcedony,1,
 medium,Travertine,1,
 medium,Veined gray chalcedony,1,
 medium,Volcanic stone (nenfro),1,
+medium,White marble or alabaster,1,
+medium,White marble with buff skin (or soiling),1,
 medium,Yellowish-brown chalcedony,1,
 medium,"Yellowish-white stone, perforated",1,
 medium,Zinc,1,
+medium,gold(?),1,
 medium,panel,1,
 medium,red quartzite,1,
 medium,"steatite, glazed",1,
@@ -417,7 +491,6 @@ medium,"Linen and wool, tapestry woven",28,linen (material)
 medium,Pale blue-green glass,24,glass (material)
 medium,Wool and linen,24,linen (material)
 medium,"Terracotta, traces of paint",22,terracotta (clay material)
-medium,Electrotype of gold original; repoussé,21,gold (metal)
 medium,Watercolor on paper,21,watercolor (paint)
 medium,Bronze (AE3),19,bronze (metal)
 medium,Pale blue glass,19,glass (material)
@@ -454,7 +527,6 @@ medium,Pale olive-green glass,5,glass (material)
 medium,"Terracotta, brown-gray ware",5,terracotta (clay material)
 medium,Yellow-green glass,5,glass (material)
 medium,Arsenical bronze,4,bronze (metal)
-medium,Bronze or silver,4,bronze (metal)
 medium,Greek island marble,4,marble (rock)
 medium,Olive-green glass,4,glass (material)
 medium,Painted terracotta,4,terracotta (clay material)
@@ -474,7 +546,6 @@ medium,Brass and glass,3,glass (material)
 medium,Carnelian set in gold,3,gold (metal)
 medium,Glass paste,3,glass (material)
 medium,Glazed terracotta,3,terracotta (clay material)
-medium,Lead or Pewter,3,lead (metal)
 medium,Leaded copper-tin-antimony alloy,3,copper (metal)
 medium,Marble from Greek island,3,marble (rock)
 medium,Opaque blue glass with yellow decoration,3,glass (material)
@@ -491,10 +562,6 @@ medium,Base gold,2,gold (metal)
 medium,Blue-green glazed faience,2,faience (composite material)
 medium,"Bronze, silver inlay",2,bronze (metal)
 medium,Dolomitic marble,2,marble (rock)
-medium,Electrotype of bronze original with gold and silver; inlaid,2,bronze (metal)
-medium,Electrotype of bronze original with gold and silver; inlaid; repoussé,2,bronze (metal)
-medium,Electrotype of gold original; intaglio,2,gold (metal)
-medium,Gilt copper-alloy electrotype,2,copper (metal)
 medium,Gold-plated bronze,2,bronze (metal)
 medium,Greek mainland marble,2,marble (rock)
 medium,Greek marble,2,marble (rock)
@@ -506,7 +573,6 @@ medium,"Leaded bronze, traces of gilding",2,bronze (metal)
 medium,Marble from Greek islands,2,marble (rock)
 medium,Marble from Western Asia Minor,2,marble (rock)
 medium,Marble from western Asia Minor,2,marble (rock)
-medium,Marble or marble paste,2,marble (rock)
 medium,Opaque black glass,2,glass (material)
 medium,Opaque blue-green glass,2,glass (material)
 medium,Pale green-brown glass,2,glass (material)
@@ -531,7 +597,6 @@ medium,Terracotta; reddish clay with red slip and white decoration in incisions,
 medium,Thasian marble,2,marble (rock)
 medium,Unglazed terracotta,2,terracotta (clay material)
 medium,Very pale blue glass,2,glass (material)
-medium,Volcanic stone or alabaster,2,alabaster (mineral)
 medium,"Wool and linen, tapestry and plain weave",2,linen (material)
 medium,"Wool and linen, tapestry weave set into fabric of linen loops",2,linen (material)
 medium,Yellow glass,2,glass (material)
@@ -548,30 +613,25 @@ medium,Banded agate and iron,1,iron (metal)
 medium,Banded agate seal with braided gold wire bezel,1,gold (metal)
 medium,Banded agate set in remnant of iron ring,1,iron (metal)
 medium,"Banded agate, gold",1,gold (metal)
-medium,Bead: Bronze; Pin: Copper or low-tin bronze,1,bronze (metal)
 medium,Beige terracotta,1,terracotta (clay material)
 medium,"Binder: Animal glue Pigments: Bassanite, anhydrite, alunite, red and yellow ochres, bone black, carbon black, madder lake, red lead Support: Native Egyptian sycomore fig (Ficus sycomorus)",1,pigments
 medium,"Binder: Beeswax Pigments: Lead white, red and yellow ochres, carbon black, indigo, madder lake, green earth (celadonite), natrojarosite Support: Native Egyptian sycomore fig (Ficus sycomorus)",1,pigments
 medium,Bit: Iron; Relief: Brass,1,iron (metal)
 medium,Black glass,1,glass (material)
 medium,Black granite,1,granite (rock)
-medium,Black granite(?),1,granite (rock)
 medium,Black hematite with gold ring,1,gold (metal)
 medium,Black terracotta,1,terracotta (clay material)
 medium,Blue and buff wool with linen threads on wool warps,1,linen (material)
 medium,Blue glass with white decoration,1,glass (material)
-medium,Blue glass?,1,glass (material)
 medium,Blue glazed faience,1,faience (composite material)
 medium,"Blue, Green, and Colorless Glass",1,glass (material)
 medium,Body: Mixed copper alloy; Pin: Bronze,1,bronze (metal)
-medium,Bone or ivory,1,ivory (material)
 medium,"Brass, blue paste, and gold",1,gold (metal)
 medium,"Brass, gilt silver wire and silver inlays",1,silver (metal)
 medium,"Brass, gold eye",1,gold (metal)
 medium,Bronze (AE20),1,bronze (metal)
 medium,Bronze (AE25),1,bronze (metal)
 medium,Bronze and abraded stone,1,bronze (metal)
-medium,Bronze and electrum,1,bronze (metal)
 medium,Bronze handle holding iron blade,1,bronze (metal)
 medium,"Bronze, lead deposit on back",1,bronze (metal)
 medium,"Bronze, lead on eyes",1,bronze (metal)
@@ -593,12 +653,10 @@ medium,Coarse clay,1,clay
 medium,Coarse red terracotta,1,terracotta (clay material)
 medium,Copper alloy and iron,1,copper (metal)
 medium,"Copper alloy, gilded",1,copper (metal)
-medium,"Copper alloy, glass or amber inlays",1,copper (metal)
 medium,"Copper, traces of gilding",1,copper (metal)
 medium,Copper-lead-arsenic alloy,1,copper (metal)
 medium,"Copper-silver alloy, gilded tip",1,copper (metal)
 medium,Copper-tin-antimony-arsenic alloy,1,copper (metal)
-medium,"Coptic limestone or fine sandstone, dark pinkish-orange",1,limestone
 medium,"Cotton, Z spun, plain weave, resist-dyed in indigo and red pigment",1,pigments
 medium,"Cotton, indigo and red pigment, plain weave, Z spun",1,pigments
 medium,Crossbar: Bronze; Rivet: Copper,1,bronze (metal)
@@ -618,16 +676,6 @@ medium,Dark red glass,1,glass (material)
 medium,Dark yellow glass,1,glass (material)
 medium,"Dolomitic marble, probably from Thasos",1,marble (rock)
 medium,Egyptian blue pigment applied to mud plaster,1,pigments
-medium,Electrotype of a gold original; repoussé,1,gold (metal)
-medium,"Electrotype of bronze original with gold and silver; inlaid, repoussé",1,bronze (metal)
-medium,Electrotype of bronze original with gold; engraved,1,bronze (metal)
-medium,Electrotype of gold original,1,gold (metal)
-medium,Electrotype of gold original; hammered,1,gold (metal)
-medium,Electrotype of gold original; hammered; repoussé,1,gold (metal)
-medium,Electrotype of gold-plated silver original; intaglio,1,silver (metal)
-medium,Electrotype of gold; intaglio,1,gold (metal)
-medium,Electrotype of original bronze blade with wood and agate; incised,1,bronze (metal)
-medium,Electrotype reproduction of silver original with small amounts of gold; inlaid,1,silver (metal)
 medium,Electroype of gold original; intaglio,1,gold (metal)
 medium,Encaustic on imported European lime wood (Tilia europaea).,1,wood (plant material)
 medium,Faience with black bitumen inlay,1,faience (composite material)
@@ -637,7 +685,6 @@ medium,"Faience, fritware, stone, copper alloy, etc.",1,faience (composite mater
 medium,"Faience, with turquoise and yellow glaze",1,faience (composite material)
 medium,Ferruginous Limestone,1,limestone
 medium,Fibula: Bronze; Pin: Iron,1,bronze (metal)
-medium,Fibula: leaded bronze or leaded copper; Pin: Copper,1,bronze (metal)
 medium,Fibula: leaded bronze; Pin: Mixed copper alloy,1,bronze (metal)
 medium,Fine-grained white marble,1,marble (rock)
 medium,Garnet in original iron ring mount,1,iron (metal)
@@ -651,14 +698,10 @@ medium,Gold and glass paste,1,glass (material)
 medium,Gold and stone,1,gold (metal)
 medium,Gold plated,1,gold (metal)
 medium,Gold-plated silver,1,silver (metal)
-medium,Gold-plated silver?,1,silver (metal)
 medium,Grayish marble with crystals,1,marble (rock)
-medium,Greek island (Naxian?) marble,1,marble (rock)
 medium,"Greek mainland marble, probably Pentelic",1,marble (rock)
-medium,"Greek marble, from Thasos or northwest Asia Minor",1,marble (rock)
 medium,"Greek marble, probably from the Aegean islands",1,marble (rock)
 medium,Green glass paste set in gold,1,glass (material)
-medium,"Green glaze, gold neck and handle (neck possibly modern)",1,gold (metal)
 medium,Green-brown glass,1,glass (material)
 medium,Grey marble,1,marble (rock)
 medium,"Gritty, semi-translucent brown glass",1,glass (material)
@@ -671,8 +714,6 @@ medium,Hard limestone,1,limestone
 medium,Hymettan marble,1,marble (rock)
 medium,Ink on even weave tabby linen,1,linen (material)
 medium,Ink on sheepskin vellum,1,ink
-medium,Italian marble (?),1,marble (rock)
-medium,Ivory or bone,1,ivory (material)
 medium,"Ivory, ebonized",1,ivory (material)
 medium,Leaded arsenical copper,1,copper (metal)
 medium,"Leaded brass, lead-tin alloy inlays",1,lead (metal)
@@ -682,7 +723,6 @@ medium,Leaded bronze (lead-filled in antiquity),1,bronze (metal)
 medium,Leaded bronze and iron,1,bronze (metal)
 medium,Leaded bronze on stone base,1,bronze (metal)
 medium,"Leaded bronze, gilded",1,bronze (metal)
-medium,"Leaded bronze, gold and electrum inlays",1,bronze (metal)
 medium,"Leaded bronze, gold inlay",1,bronze (metal)
 medium,"Leaded bronze, gold-alloy inlay around eye",1,bronze (metal)
 medium,"Leaded bronze, mixed copper-alloy inlay",1,bronze (metal)
@@ -691,7 +731,6 @@ medium,"Leaded bronze, silver inlay eyes",1,bronze (metal)
 medium,"Leaded bronze, traces of red ochre",1,bronze (metal)
 medium,Light blue glass,1,glass (material)
 medium,Light gray lead,1,lead (metal)
-medium,Light gray sandstone (?),1,sandstone
 medium,Light green glass,1,glass (material)
 medium,"Light reddish-brown, micaceous terracotta with red painted decoration",1,terracotta (clay material)
 medium,"Light reddish-brown, slightly micaceous terracotta with brownish-black painted decoration",1,terracotta (clay material)
@@ -715,27 +754,16 @@ medium,Lock: Leaded copper; Key: Leaded bronze,1,bronze (metal)
 medium,Looped wool pile on linen ground,1,linen (material)
 medium,Low-grade Attic marble,1,marble (rock)
 medium,"Low-grade crystalline marble, perhaps from western Asia Minor",1,marble (rock)
-medium,"Low-grade marble from northwest Asia Minor or Propontis, with streaks of grey",1,marble (rock)
 medium,Main metal: Bronze; Ring loop: Mixed copper alloy,1,bronze (metal)
-medium,Marble from Asia Minor (?),1,marble (rock)
 medium,"Marble from Attica, seemingly Pentelic",1,marble (rock)
-medium,Marble from Greek islands (?),1,marble (rock)
-medium,"Marble from Greek islands, Paros or Naxos",1,marble (rock)
 medium,Marble from Greek mainland,1,marble (rock)
-medium,Marble from Greek mainland (Hymettan?),1,marble (rock)
 medium,"Marble from Naxos, the Roman Imperial quarries",1,marble (rock)
-medium,Marble from mainland Greece (?),1,marble (rock)
-medium,"Marble from mainland Greece, Pentelic (?)",1,marble (rock)
-medium,Marble from northwest (?) Asia Minor,1,marble (rock)
 medium,Marble from the Greek islands,1,marble (rock)
-medium,Marble from the Greek islands or Western Asia Minor,1,marble (rock)
 medium,Marble from the Greek mainland,1,marble (rock)
 medium,"Marble from the northern Aegean, probably Thasos",1,marble (rock)
-medium,Marble or gypsum,1,marble (rock)
 medium,Marble seemingly from western Asia Minor,1,marble (rock)
 medium,"Marble, cinnabar",1,marble (rock)
 medium,"Marble, from Artena, near Rome",1,marble (rock)
-medium,"Marble, from Italy or North Africa",1,marble (rock)
 medium,"Marble, from western Asia Minor",1,marble (rock)
 medium,"Marble, hematite",1,marble (rock)
 medium,"Marble, pigment",1,pigments
@@ -744,15 +772,12 @@ medium,"Marble, probably from Sounion",1,marble (rock)
 medium,"Marble, seemingly Pentelic",1,marble (rock)
 medium,"Marble, seemingly from Asia Minor",1,marble (rock)
 medium,"Marble, seemingly from mainland Greece",1,marble (rock)
-medium,"Marble, seemingly from mainland Greece, possibly Pentelic, with slight crystals",1,marble (rock)
 medium,"Marble, seemingly from the Greek islands",1,marble (rock)
 medium,"Marble, seemingly from western Asia Minor",1,marble (rock)
 medium,Marble; mended break,1,marble (rock)
 medium,"Mirror side: Leaded bronze; Decorated side: Mixed copper alloy, gilded",1,bronze (metal)
 medium,Mirror: High tin bronze; Back of mirror: Mixed copper alloy,1,bronze (metal)
 medium,Mixed copper alloy and gold,1,copper (metal)
-medium,Mixed copper alloy or leaded bronze,1,bronze (metal)
-medium,"Mixed copper alloy, lid possibly tinned",1,copper (metal)
 medium,"Mixed copper alloy, malachite inlays",1,copper (metal)
 medium,"Mixed copper alloy, silver inlay",1,copper (metal)
 medium,"Mixed copper alloy, silver inlay and traces of gilding",1,copper (metal)
@@ -760,16 +785,13 @@ medium,"Mixed copper alloy, silver inlays",1,copper (metal)
 medium,Mixed copper alloy; gold leaf,1,copper (metal)
 medium,Mixed copper alloy; lead and iron fill in bust,1,copper (metal)
 medium,Mold-made terracotta,1,terracotta (clay material)
-medium,Mosaic on plaster with iron?,1,iron (metal)
 medium,Mottled red jasper in a silver ring,1,silver (metal)
-medium,"Nine electrotypes of gold originals, one stone reproduction; intaglio",1,gold (metal)
 medium,Nummulitic limestone,1,limestone
 medium,Opaque blue glass,1,glass (material)
 medium,Opaque blue glass with yellow and white decoration,1,glass (material)
 medium,"Opaque glass: white base layer with blue, white, and dark brown layers.",1,glass (material)
 medium,Opaque light brown glass with dark brown decoration,1,glass (material)
 medium,Opaque pale blue-green glass,1,glass (material)
-medium,Opaque pale blue-green glass or faience,1,faience (composite material)
 medium,Opaque pale olive-green glass,1,glass (material)
 medium,Orange clay,1,clay
 medium,PIgment on plaster,1,pigments
@@ -783,7 +805,6 @@ medium,Pale green glass with yellow decoration,1,glass (material)
 medium,"Pale yellow clay, black paint",1,clay
 medium,Pale yellow-brown glass,1,glass (material)
 medium,Parian marble; left shoulder and hair at back restored in Carrara marble,1,marble (rock)
-medium,Pentelic (?) marble,1,marble (rock)
 medium,Pentelic marble with modern restorations,1,marble (rock)
 medium,Pentelic marble; modern beard repaired with carrara marble,1,marble (rock)
 medium,"Pigment, plaster, and slate",1,pigments
@@ -791,7 +812,6 @@ medium,Plaster on wood,1,wood (plant material)
 medium,Plaster painted grayish brown to imitate bronze,1,bronze (metal)
 medium,Plaster reproduction of original fresco; tempera on relief plaster,1,tempera
 medium,Plaster with remains of paint and glass inlays,1,glass (material)
-medium,Possibly sandstone,1,sandstone
 medium,Purple and buff colored wool,1,wool (textile)
 medium,"Purple and buff wool on linen, tapestry woven",1,linen (material)
 medium,"Purple and buff wool, tapestry woven",1,wool (textile)
@@ -806,14 +826,10 @@ medium,Reddish-buff clay with dark brown painted decoration,1,clay
 medium,Rose granite,1,granite (rock)
 medium,Sardonyx set in gold,1,gold (metal)
 medium,Silver Silver,1,silver (metal)
-medium,Silver coin set in gold-plated(?) spoon,1,silver (metal)
-medium,Silver or billon,1,silver (metal)
 medium,Silver plated,1,silver (metal)
 medium,"Silver, 11.80 gr.",1,silver (metal)
 medium,"Silver, 14.07 gr.",1,silver (metal)
 medium,"Silver, set as a pendant",1,silver (metal)
-medium,Silver-plated?,1,silver (metal)
-medium,Silvered bronze?,1,bronze (metal)
 medium,Soft limestone,1,limestone
 medium,Stone and glass tesserae embedded in mortar,1,glass (material)
 medium,Stone and glass tesserae mosaic,1,glass (material)
@@ -972,9 +988,7 @@ medium,"Terracotta; tan slip, traces of white on surface",1,terracotta (clay mat
 medium,Terracotta; traces of pigment,1,terracotta (clay material)
 medium,Terracotta; white slip with designs in brown,1,terracotta (clay material)
 medium,Terracotta; white slip with red and black decoration,1,terracotta (clay material)
-medium,Terracotta? Earthenware?,1,earthenware
 medium,Textile fibers,1,textiles (visual works)
-medium,Thasian (?) marble,1,marble (rock)
 medium,"Three layers of glass, one white between two dark red",1,glass (material)
 medium,Tin-washed billon,1,tin (metal)
 medium,Tin-washed bronze,1,bronze (metal)
@@ -986,9 +1000,7 @@ medium,Very pale blue-green glass,1,glass (material)
 medium,Very pale brown glass,1,glass (material)
 medium,Watercolor on paper (fresco reproduction),1,watercolor (paint)
 medium,Watercolor on paper (reproduction of fresco),1,watercolor (paint)
-medium,White marble or alabaster,1,alabaster (mineral)
 medium,White marble with blue mottling,1,marble (rock)
-medium,White marble with buff skin (or soiling),1,marble (rock)
 medium,White-silpped terracotta with traces of paint,1,terracotta (clay material)
 medium,Wood with traces of polychromy,1,wood (plant material)
 medium,"Wood, traces of paint",1,wood (plant material)

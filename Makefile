@@ -77,8 +77,9 @@ LOADER := $(PYTHON) -m paa_graph_kb.graphdb.loader
 STAGING_FILE := $(HAM_STAGING)
 LINKEDART_FILE := $(HAM_LINKEDART)
 
-# Where ham-harvest puts Harvard's ancient department. make staging reads OBJ_DIR (default data/ham/objects).
-HAM_HARVEST_DIR ?= $(DATA_DIR)/ham/objects_ancient
+# Where ham-harvest puts Harvard's ancient department. make staging reads OBJ_DIR (default data/ham/objects):
+# once a new harvest is checked, move it there.
+HAM_HARVEST_DIR ?= $(DATA_DIR)/ham/objects_new
 
 # Default target - show help
 help:

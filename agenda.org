@@ -214,12 +214,11 @@ its Make target (=graphdb-run-constructs=). Cliff can then drop the =LINKEDART_G
 line from his =graphdb_env=: nothing else reads it.
 
 [2026-12-23] Staging is now made from the cached objects alone (=make staging=, which reads
-=OBJ_DIR=). After the Review of =track-a/harvest-ham-ancient=, set =OBJ_DIR= in =.env= to
-=data/ham/objects_ancient= and delete =data/staging/ham_staging.ttl= so that it is rebuilt.
+=OBJ_DIR=). [Corrected 2026-12-24: =OBJ_DIR= stays =data/ham/objects=, which is now the new cache; the
+old one is =data/ham/objects_2026-07=.] Delete =data/staging/ham_staging.ttl= so that it is rebuilt.
 - *Check: every HAM object the match table points to must be in the HAM graph* (573 rows now).
-- HAM no longer gives =iiifbaseuri=, so template 15 makes no IIIF image services from the new
-  cache. Decide whether to do without, or to carry the old values over for the 8,826 objects
-  that have them in the old cache.
+- [Corrected 2026-12-24] HAM no longer gives =iiifbaseuri=, but nothing is lost: the image address is now
+  the IIIF service, and staging uses it. The services get new addresses, and so new IRIs in our graph.
 
 ** TODO Reproducible repository: config in git, full rebuild target
 :PROPERTIES:
@@ -2062,17 +2061,54 @@ objects are let go.
 On =feature/track-a/harvest-ham-ancient=; waiting for the Claude Chat Review. Not loaded. Results,
 gaps in the AAT tables and lists: [[file:docs/ham_harvest_2026-12-23.org]].
 
-- =make ham-harvest= (=harvesters/ham_harvester.py=) fills =data/ham/objects_ancient=: 27,963
+- =make ham-harvest= (=harvesters/ham_harvester.py=) fills =data/ham/objects_ancient= (now =data/ham/objects=): 27,963
   objects, the API's own count. The client no longer writes our API key into any cache file.
 - =make staging= now reads the cache in =OBJ_DIR=: every distinct object once, no request, no
   limit. =HAM_PARAMS= and =HAM_LIMIT= are gone, and so is =utils/ham_staging_from_cache.py=, which
   did the same less strictly. =data/staging/ham_ancient_staging.ttl= has all 27,963 objects.
 - The match table built against the new cache is identical to the committed one.
 - *HAM no longer gives =iiifbaseuri=*, so the new staging has no IIIF image services. Noted in
-  =process/rebuild-ham-graph=.
+  =process/rebuild-ham-graph=. [Corrected 2026-12-24: see below.]
 - *aa_3968 is HAM 1966.117*, by its pictures. For Cliff to decide, on
   =feature/track-a/perseus-match-table=.
 - For Cliff to decide at the graph: the objects that are not ancient Mediterranean.
+
+*** Review (2026-12-24, Claude Chat)
+Approved, 2026-12-24, subject to Part 1. Checked by Claude Chat, independently of the harvest code:
+27,963 distinct objects in the cache, none repeated; 33 old objects missing, as listed; no API key in
+the cache or the staging file; the same 27,963 objects in staging; 354 tests pass. The match-table
+result on the new cache rests on Claude Code's report. The correction on the match-table branch
+(36d1776) is approved too.
+
+*** After the Review (Part 1, 2026-12-24)
+Cliff's decisions: aa_3968 is HAM 1966.117; strip the machine-search fields; keep the objects that are
+not ancient Mediterranean. Details in [[file:docs/ham_harvest_2026-12-23.org]].
+
+- *IIIF is not lost.* HAM's image address is now the IIIF service; 27 of 27 tested work. All 35,529 images
+  have one in staging. Template 15 is unchanged.
+- The machine-search fields are out of the cache (4.7 GB to 291 MB) and of later harvests. A test checks that
+  HAM's =summaries= and =discoveryhooks=, written by a language model, never reach staging.
+- HAM and Cleveland share one rule for terms that get no AAT link. HAM loses 249 culture and 103 medium
+  links; about 26 of the media were right. Cleveland's staging is unchanged.
+- The new cache is =data/ham/objects=, the old one =data/ham/objects_2026-07=. The match table built with no
+  setting changed is identical to the committed one. =data/staging/ham_ancient_staging.ttl= is rebuilt:
+  27,963 objects, 1,743,314 triples.
+- The AAT gaps are a task of their own: =track-a/aat-gaps-ham=.
+
+** TODO AAT concepts for the terms of Harvard's ancient department :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/aat-gaps-ham
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-24
+:DEPENDS: track-a/harvest-ham-ancient
+:END:
+Many terms of the wider harvest have no concept in the AAT tables. Work in =paa_vocabularies=.
+Byzantine first (4,522 objects), then the other cultures, the media and the work types, by the number
+of objects, from [[file:docs/ham_unmapped_terms_2026-12-23.csv]]. Review-gated.
+
+Completion criterion: every culture there with ten objects or more, and the media and work types agreed
+with Cliff, have a proposed row or a row saying that no concept was found; =tools/aat_check.py= passes;
+Claude Chat Review recorded.
 
 * Track B — Annotation / Curation
 

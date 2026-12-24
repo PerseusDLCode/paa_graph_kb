@@ -1,7 +1,7 @@
 """
 Fetch every object of Harvard's ancient department, with and without pictures (track-a/harvest-ham-ancient).
 
-    python -m paa_graph_kb.harvesters.ham_harvester --cache-dir data/ham/objects_ancient
+    python -m paa_graph_kb.harvesters.ham_harvester --cache-dir data/ham/objects_new
 
 This only fills the cache; cli/staging_loader.py makes staging from it. Give each harvest a directory of its
 own: pages of two searches must not be mixed. A page already in the directory is not asked for again, so an
