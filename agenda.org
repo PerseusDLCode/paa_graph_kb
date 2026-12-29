@@ -284,6 +284,10 @@ build is dated by its push, so an old build pushed late still becomes =LATEST=.
 Merging with =feature/track-a/perseus-match-table= conflicts only in the =Makefile='s =.PHONY= list: keep
 =perseus-match-table= and =snapshot-push snapshot-pull=.
 
+[2026-12-29] Claude Code, after Claude Chat's review of 663629b: both open points above are closed. A pull never
+compares or overwrites a local load log, even with =FORCE=1=. A build is dated by its newest built file, not counting
+the log, and =LATEST= does not move back to an older build.
+
 ** TODO Move the live perseus-aa repositories to PerseusDLCode
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-aa-migration

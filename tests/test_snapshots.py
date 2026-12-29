@@ -3,7 +3,6 @@
 import json
 import os
 import shutil
-from datetime import date
 
 import pytest
 
@@ -121,18 +120,54 @@ def test_shows_what_rclone_said(tmp_path):
         snapshots.rclone("cat", str(tmp_path / "nothing"))
 
 
-def test_an_unchanged_build_is_not_uploaded_again(tmp_path, monkeypatch):
+def test_an_unchanged_build_is_not_uploaded_again(tmp_path):
     here, remote = tmp_path / "here", tmp_path / "remote"
-    put(here, "data/staging/ham_staging.ttl", "# ham\n")
+    built = put(here, "data/staging/ham_staging.ttl", "# ham\n")
+    os.utime(built, (1_700_000_000, 1_700_000_000))
     snapshots.push(str(remote), here)
     first = latest(remote)["build"]
-
-    class Tomorrow(date):
-        @classmethod
-        def today(cls):
-            return date.fromordinal(date.today().toordinal() + 1)
-
-    monkeypatch.setattr(snapshots, "date", Tomorrow)
+    os.utime(built, (1_800_000_000, 1_800_000_000))  # rebuilt later, with the same content
     snapshots.push(str(remote), here)
     assert latest(remote)["build"] == first
     assert len(list((remote / "builds").iterdir())) == 1
+
+
+@pytest.mark.parametrize("force", [False, True])
+def test_pull_leaves_the_local_load_log_alone(tmp_path, force):
+    here, there, remote = tmp_path / "here", tmp_path / "there", tmp_path / "remote"
+    put(here, "data/staging/ham_staging.ttl", "# ham\n")
+    put(here, snapshots.LOAD_LOG, "theirs\n")
+    snapshots.push(str(remote), here)
+    mine = put(there, snapshots.LOAD_LOG, "mine\n")
+    snapshots.pull(str(remote), there, force=force)
+    assert mine.read_text() == "mine\n"
+    assert (there / "data/staging/ham_staging.ttl").exists()
+    snapshots.pull(str(remote), tmp_path / "fresh")
+    assert (tmp_path / "fresh" / snapshots.LOAD_LOG).read_text() == "theirs\n"
+
+
+def test_an_old_build_does_not_become_latest(tmp_path):
+    remote = tmp_path / "remote"
+    newer = put(tmp_path / "new", "data/staging/ham_staging.ttl", "# new\n")
+    older = put(tmp_path / "old", "data/staging/ham_staging.ttl", "# old\n")
+    log = put(tmp_path / "old", snapshots.LOAD_LOG, "loaded yesterday\n")
+    os.utime(newer, (1_750_000_000, 1_750_000_000))
+    os.utime(older, (1_700_000_000, 1_700_000_000))
+    os.utime(log, (1_800_000_000, 1_800_000_000))  # a late load does not make the build newer
+    snapshots.push(str(remote), tmp_path / "new")
+    first = latest(remote)["build"]
+    snapshots.push(str(remote), tmp_path / "old")
+    assert latest(remote)["build"] == first
+    assert len(list((remote / "builds").iterdir())) == 2
+
+
+def test_pushing_an_earlier_build_of_the_same_day_again_keeps_latest(tmp_path):
+    here, remote = tmp_path / "here", tmp_path / "remote"
+    built = put(here, "data/staging/ham_staging.ttl", "# one\n")
+    snapshots.push(str(remote), here)
+    built.write_text("# two\n")
+    snapshots.push(str(remote), here)
+    second = latest(remote)["build"]
+    built.write_text("# one\n")
+    snapshots.push(str(remote), here)
+    assert latest(remote)["build"] == second

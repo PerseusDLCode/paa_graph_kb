@@ -11,9 +11,11 @@ On the remote, each snapshot is a folder holding one archive, its SHA-256 and th
     LATEST.json                                            the newest of each
 
 A folder is never overwritten: different content under the same name gets a suffix (-2, -3, ...).
-LATEST.json only moves forward: to a later date, or a later suffix of the same date.
+LATEST.json only moves forward: to a later date, or to a new upload of the same date. A cache is dated by
+its newest file; a build by its newest built file, not counting the load log.
 A pull checks every folder before it writes anything. It refuses if a local file differs, or if a
 harvest cache holds a file the snapshot lacks; --force overwrites the one and removes the other.
+The load log travels with a build, but a pull only writes it where there is none, even with --force.
 Hidden files are ignored.
 Nothing is uploaded if a file holds an API key or other secret from the environment.
 """
@@ -122,11 +124,13 @@ def gather(root: Path) -> dict[str, tuple[str, list[Path]]]:
             found[source] = (f"snapshots/{source}/{day}", files)
     names = [spec.file for spec in load_manifest().values()] + [Path(LOAD_LOG)]
     built = [root / name for name in names if (root / name).is_file()]
-    if built:
+    dated = [p for p in built if p != root / LOAD_LOG]
+    if dated:
+        day = date.fromtimestamp(max(p.stat().st_mtime for p in dated)).isoformat()
         git = subprocess.run(["git", "-C", str(root), "describe", "--always", "--dirty"],
                              check=False, capture_output=True, text=True)
         commit = git.stdout.strip() or "unknown"
-        found["build"] = (f"builds/{date.today().isoformat()}-{commit}", built)
+        found["build"] = (f"builds/{day}-{commit}", built)
     return found
 
 
@@ -154,7 +158,7 @@ def push(remote: str, root: Path) -> None:
         if newest and holds(remote, newest, contents):
             print(f"{key}: already at {newest}")
             continue
-        target, n = folder, 1
+        target, n, uploaded = folder, 1, False
         while listing(f"{remote}/{target}") is not None:
             if holds(remote, target, contents):
                 print(f"{key}: already at {target}")
@@ -163,9 +167,11 @@ def push(remote: str, root: Path) -> None:
             target = f"{folder}-{n}"
         else:
             upload(remote, target, root, files, contents)
+            uploaded = True
             print(f"{key}: {len(files)} file(s) to {target}")
-        if newest and age(target) < age(newest):
-            print(f"{key}: LATEST stays at {newest}, which is newer than {target}")
+        # Content that was already there is not news: it moves LATEST only to a later date or suffix
+        if newest and (age(target) < age(newest) or (not uploaded and age(target) == age(newest))):
+            print(f"{key}: LATEST stays at {newest}, not {target}")
         else:
             latest[key] = target
     with tempfile.TemporaryDirectory() as tmp:
@@ -204,6 +210,8 @@ def pull(remote: str, root: Path, snapshot: str | None = None, force: bool = Fal
             work.mkdir()
             out = fetch(remote, folder, work)
             files = [p for p in out.rglob("*") if p.is_file()]
+            if (root / LOAD_LOG).exists():  # this machine's own record: never compared, never overwritten
+                files = [p for p in files if p.relative_to(out).as_posix() != LOAD_LOG]
             differ = [str(p.relative_to(out)) for p in files
                       if (there := root / p.relative_to(out)).is_file() and sha256(there) != sha256(p)]
             extra = extra_files(folder, out, root)
