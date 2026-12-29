@@ -1,7 +1,9 @@
 """Shared snapshots (process/harvest-snapshots), with a local directory standing in for the remote."""
 
 import json
+import os
 import shutil
+from datetime import date
 
 import pytest
 
@@ -64,3 +66,73 @@ def test_refuses_secrets(tmp_path, monkeypatch, text):
     with pytest.raises(SystemExit, match="secret"):
         snapshots.push(str(tmp_path / "remote"), tmp_path / "here")
     assert not (tmp_path / "remote").exists()
+
+
+def test_pull_makes_a_cache_match_the_snapshot_only_if_forced(tmp_path):
+    here, remote = tmp_path / "here", tmp_path / "remote"
+    put(here, "data/ham/objects/1.json", "{}")
+    put(here, "data/staging/ham_staging.ttl", "# ham\n")
+    snapshots.push(str(remote), here)
+    extra = put(here, "data/ham/objects/2.json", "{}")
+    other = put(here, "data/staging/mine.ttl", "# not in the build\n")
+    hidden = put(here, "data/ham/objects/.DS_Store", "x")
+    with pytest.raises(SystemExit, match="2.json"):
+        snapshots.pull(str(remote), here)
+    assert extra.exists()
+    snapshots.pull(str(remote), here, force=True)
+    assert not extra.exists()
+    assert other.exists() and hidden.exists()
+
+
+def test_an_older_cache_does_not_become_latest(tmp_path, capsys):
+    remote = tmp_path / "remote"
+    newer = put(tmp_path / "new", "data/met/objects/1.json", '{"v": 2}')
+    older = put(tmp_path / "old", "data/met/objects/1.json", '{"v": 1}')
+    os.utime(newer, (1_800_000_000, 1_800_000_000))
+    os.utime(older, (1_700_000_000, 1_700_000_000))
+    snapshots.push(str(remote), tmp_path / "new")
+    first = latest(remote)["met"]
+    snapshots.push(str(remote), tmp_path / "old")
+    assert latest(remote)["met"] == first
+    assert len(list((remote / "snapshots/met").iterdir())) == 2
+    assert f"LATEST stays at {first}" in capsys.readouterr().out
+
+
+def test_a_refused_pull_writes_nothing(tmp_path):
+    here, there, remote = tmp_path / "here", tmp_path / "there", tmp_path / "remote"
+    put(here, "data/ham/objects/1.json", "{}")
+    put(here, "data/staging/ham_staging.ttl", "# ham\n")
+    snapshots.push(str(remote), here)
+    put(there, "data/staging/ham_staging.ttl", "# local\n")  # in the build, checked after the cache
+    with pytest.raises(SystemExit, match="differ"):
+        snapshots.pull(str(remote), there)
+    assert not (there / "data/ham").exists()
+
+
+@pytest.mark.parametrize("text", ['{"apikey": "0123456789ab"}', '{"next": "https://x?apikey%3D0123456789ab"}'])
+def test_refuses_other_forms_of_key(tmp_path, text):
+    put(tmp_path / "here", "data/ham/objects/1.json", text)
+    with pytest.raises(SystemExit, match="secret"):
+        snapshots.push(str(tmp_path / "remote"), tmp_path / "here")
+
+
+def test_shows_what_rclone_said(tmp_path):
+    with pytest.raises(SystemExit, match="rclone cat failed:(.|\n)*not found"):
+        snapshots.rclone("cat", str(tmp_path / "nothing"))
+
+
+def test_an_unchanged_build_is_not_uploaded_again(tmp_path, monkeypatch):
+    here, remote = tmp_path / "here", tmp_path / "remote"
+    put(here, "data/staging/ham_staging.ttl", "# ham\n")
+    snapshots.push(str(remote), here)
+    first = latest(remote)["build"]
+
+    class Tomorrow(date):
+        @classmethod
+        def today(cls):
+            return date.fromordinal(date.today().toordinal() + 1)
+
+    monkeypatch.setattr(snapshots, "date", Tomorrow)
+    snapshots.push(str(remote), here)
+    assert latest(remote)["build"] == first
+    assert len(list((remote / "builds").iterdir())) == 1

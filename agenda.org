@@ -276,6 +276,14 @@ The API key was stripped from 89 files in =data/ham/objects_2026-07= (that cache
 Still open: the load log does not yet record the snapshot a build used.
 The build now reads the links between collections from =paa_vocabularies=; =data/reconciliation= is gone.
 
+[2026-12-29] Claude Code, after Claude Chat's review of 528e16a: a pull now checks every folder before writing,
+and refuses local cache files that the snapshot lacks (=FORCE=1= removes them); =LATEST.json= does not move back to
+an older cache; an unchanged build is not uploaded again; the key check and =rclone= error messages are fixed.
+Open: a local =data/graphdb_load_log.jsonl= that differs from the one in the latest build stops the whole pull; and a
+build is dated by its push, so an old build pushed late still becomes =LATEST=.
+Merging with =feature/track-a/perseus-match-table= conflicts only in the =Makefile='s =.PHONY= list: keep
+=perseus-match-table= and =snapshot-push snapshot-pull=.
+
 ** TODO Move the live perseus-aa repositories to PerseusDLCode
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-aa-migration
