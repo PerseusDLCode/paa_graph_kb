@@ -4,12 +4,12 @@ List every AAT ID the project emits or looks up, and where it is used.
     python -m paa_graph_kb.utils.aat_inventory [--root .] [--out inventory.tsv]
 
 Scans the Python source, the AAT tables (vocabularies/aat/*.csv, the aat_id
-column only), the SPARQL templates and demo queries, the tests and the
-hand-made mapping files in data/reconciliation/ for 9-digit AAT IDs. One
+column only), the SPARQL templates and demo queries and the tests for
+9-digit AAT IDs. One
 row per occurrence: id, kind, term (when the line pairs the ID with one),
 file, line, and the line's own comment. ``kind`` says how the ID is used:
 a row of an AAT table (``table:<name>``), a term table or role cascade in a
-template, a hand-made mapping file, or ``other``.
+template, or ``other``.
 Part of track-a/aat-audit (docs/forum.org, track-a/aat-vocabulary-tables).
 """
 
@@ -27,9 +27,8 @@ from pathlib import Path
 ID = re.compile(r"(?<![0-9])(3[0-9]{8})(?![0-9])")
 TEMPLATE_TERM = re.compile(r'\(\s*"([^"]+)"\s+aat:(3[0-9]{8})\s*\)')
 ROLE_TERM = re.compile(r'CONTAINS\(\?\w+,\s*"([^"]+)"\)\s*,\s*aat:(3[0-9]{8})')
-MANUAL_TERM = re.compile(r"^([^#:]+):\s*aat:(3[0-9]{8})")
 
-SCAN = ("src", "tests", "queries", "data/reconciliation")
+SCAN = ("src", "tests", "queries")
 SUFFIXES = {".py", ".rq", ".txt", ".sh", ".toml", ".csv"}
 SKIP_PARTS = {"contexts", "__pycache__"}
 
@@ -54,8 +53,6 @@ def scan_file(path: Path, rel: str) -> Iterator[Use]:
             term, kind = m.group(1), f"template-table:{path.name}"
         elif (m := ROLE_TERM.search(text)):
             term, kind = m.group(1), f"template-role:{path.name}"
-        elif path.parent.name == "reconciliation" and (m := MANUAL_TERM.match(text)):
-            term, kind = m.group(1).strip(), f"manual:{path.name}"
         elif path.parent.name == "templates":
             kind = f"template:{path.name}"
         elif rel.startswith("tests/"):

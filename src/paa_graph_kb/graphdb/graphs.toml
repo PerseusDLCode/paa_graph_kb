@@ -110,7 +110,7 @@ description = "Getty Museum Linked Art, as published (JSON-LD bundle)"
 
 [graphs.equivalences]
 iri = "https://aa.perseus.org/graph/equivalences"
-file = "data/reconciliation/equivalences.ttl"
+file = "data/equivalences/equivalences.ttl"
 build = "equivalences"
 layer = "equivalences"
 source = "all"

@@ -30,7 +30,10 @@ CIDOC_CRM_SUPP_FILE := $(ONTOLOGIES_DIR)/CIDOC_CRM_v7.1.3_Supplement.rdf
 DATA_DIR := data
 STAGING_DIR := $(DATA_DIR)/staging
 LINKEDART_DIR := $(DATA_DIR)/linkedart
-RECONCILIATION_DIR := $(DATA_DIR)/reconciliation
+EQUIVALENCES_DIR := $(DATA_DIR)/equivalences
+
+# A checkout of https://github.com/PerseusDLCode/paa_vocabularies: the AAT tables and the links between collections
+PAA_VOCABULARIES ?= ../paa_vocabularies
 
 # HAM data files
 HAM_STAGING := $(STAGING_DIR)/ham_staging.ttl
@@ -61,11 +64,12 @@ MET_LINKEDART := $(LINKEDART_DIR)/met_linkedart.ttl
 CLEVELAND_STAGING := $(STAGING_DIR)/cleveland_staging.ttl
 CLEVELAND_LINKEDART := $(LINKEDART_DIR)/cleveland_linkedart.ttl
 
-# Reconciliation Links
-PERSEUS_HAM_LINKS := $(RECONCILIATION_DIR)/perseus_ham_links.ttl
-PERSEUS_GETTY_LINKS := $(RECONCILIATION_DIR)/perseus_getty_links.ttl
-PERSEUS_MET_LINKS := $(RECONCILIATION_DIR)/perseus_met_links.ttl
-EQUIVALENCES := $(RECONCILIATION_DIR)/equivalences.ttl
+# Links between collections: sources, reviewed in paa_vocabularies. No build rewrites them;
+# entity-resolution and met-entity-resolution do, when run by name.
+PERSEUS_HAM_LINKS := $(PAA_VOCABULARIES)/perseus_ham_links.ttl
+PERSEUS_GETTY_LINKS := $(PAA_VOCABULARIES)/perseus_getty_links.ttl
+PERSEUS_MET_LINKS := $(PAA_VOCABULARIES)/perseus_met_links.ttl
+EQUIVALENCES := $(EQUIVALENCES_DIR)/equivalences.ttl
 
 # The ontology graph's one file (CIDOC-CRM and companions, merged)
 ONTOLOGY_TTL := $(DATA_DIR)/ontology/cidoc_crm.ttl
@@ -212,18 +216,18 @@ $(CLEVELAND_LINKEDART): $(CLEVELAND_STAGING)
 		--out $(CLEVELAND_LINKEDART)
 
 # Entity Resolution (Perseus <-> Met)
-met-entity-resolution: $(PERSEUS_MET_LINKS)
-$(PERSEUS_MET_LINKS): $(PERSEUS_OBJECTS_TTL) $(MET_STAGING)
-	@mkdir -p $(RECONCILIATION_DIR)
+# Rewrites the links in the paa_vocabularies checkout; review the diff there
+met-entity-resolution: $(PERSEUS_OBJECTS_TTL) $(MET_STAGING)
 	$(PYTHON) -m paa_graph_kb.utils.met_entity_resolution \
 		--perseus-staging $(PERSEUS_OBJECTS_TTL) \
 		--met-staging $(MET_STAGING) \
 		--out $(PERSEUS_MET_LINKS) \
-		--unmatched $(RECONCILIATION_DIR)/perseus_met_unmatched.txt
+		--unmatched $(PAA_VOCABULARIES)/perseus_met_unmatched.txt
 
 # The equivalences graph's one file: every links file, merged
 equivalences: $(EQUIVALENCES)
 $(EQUIVALENCES): $(PERSEUS_HAM_LINKS) $(PERSEUS_GETTY_LINKS) $(PERSEUS_MET_LINKS)
+	@mkdir -p $(EQUIVALENCES_DIR)
 	$(PYTHON) -m paa_graph_kb.utils.merge_rdf --out $@ $^
 
 # The ontology graph's one file
@@ -232,9 +236,7 @@ $(ONTOLOGY_TTL): $(CIDOC_CRM_FILE) $(CIDOC_CRM_PC_FILE) $(CIDOC_CRM_SUPP_FILE)
 	$(PYTHON) -m paa_graph_kb.utils.merge_rdf --out $@ $^
 
 # Entity Resolution (Perseus <-> HAM)
-entity-resolution: $(PERSEUS_HAM_LINKS)
-$(PERSEUS_HAM_LINKS): $(PERSEUS_OBJECTS_TTL) $(HAM_STAGING)
-	@mkdir -p $(RECONCILIATION_DIR)
+entity-resolution: $(PERSEUS_OBJECTS_TTL) $(HAM_STAGING)
 	$(PYTHON) -m paa_graph_kb.cli.entity_resolution \
 		--perseus-staging $(PERSEUS_OBJECTS_TTL) \
 		--ham-staging $(HAM_STAGING) \
@@ -321,4 +323,6 @@ graphdb-all: $(GRAPHDB_ENV)
 	$(LOADER) load --all
 
 clean:
-	rm -rf $(STAGING_DIR) $(LINKEDART_DIR) $(RECONCILIATION_DIR)
+	rm -rf $(STAGING_DIR) $(LINKEDART_DIR)
+	rm -f $(EQUIVALENCES)
+

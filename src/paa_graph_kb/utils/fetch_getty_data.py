@@ -9,6 +9,7 @@ Process:
 
 import argparse
 import logging
+import os
 from pathlib import Path
 from typing import Set
 
@@ -71,7 +72,7 @@ def main():
     parser.add_argument(
         "--links", 
         type=Path, 
-        default=Path("data/reconciliation/perseus_getty_links.ttl"),
+        default=Path(os.getenv("PAA_VOCABULARIES", "../paa_vocabularies")) / "perseus_getty_links.ttl",
         help="Path to reconciliation TTL file"
     )
     parser.add_argument(

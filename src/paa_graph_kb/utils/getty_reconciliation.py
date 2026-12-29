@@ -11,6 +11,7 @@ Process:
 
 import argparse
 import logging
+import os
 import sys
 from pathlib import Path
 from typing import Any, Dict, List, cast
@@ -163,7 +164,7 @@ def main():
     parser.add_argument(
         "--output", 
         type=Path, 
-        default=Path("data/reconciliation/perseus_getty_links.ttl"),
+        default=Path(os.getenv("PAA_VOCABULARIES", "../paa_vocabularies")) / "perseus_getty_links.ttl",
         help="Output path for reconciliation graph"
     )
     

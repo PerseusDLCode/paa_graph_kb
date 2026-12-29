@@ -44,8 +44,8 @@ stating here explicitly for a new contributor:
   SHACL-validate → GraphDB pipeline documented in
   =PROJECT_CONTEXT.md=, not a one-off transformation path.
 - AAT is the reconciliation vocabulary for techniques, materials,
-  classifications, and roles. Check =data/reconciliation/= for
-  existing manual mappings before adding new ones or re-deriving
+  classifications, and roles. Check the tables in
+  =paa_vocabularies= for existing mappings before adding new ones or re-deriving
   from scratch.
 
 * Documentation

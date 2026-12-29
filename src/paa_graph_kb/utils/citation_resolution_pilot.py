@@ -14,6 +14,7 @@ import argparse
 import csv
 import json
 import logging
+import os
 import re
 from collections import Counter
 from pathlib import Path
@@ -195,7 +196,7 @@ def main() -> None:
     parser.add_argument(
         "--abbreviations",
         type=Path,
-        default=Path("data/reconciliation/bibliography_abbreviations_manual.txt"),
+        default=Path(os.getenv("PAA_VOCABULARIES", "../paa_vocabularies")) / "bibliography_abbreviations_manual.txt",
     )
     parser.add_argument("--out", type=Path, default=Path("data/reports/citation-resolution"))
     args = parser.parse_args()
