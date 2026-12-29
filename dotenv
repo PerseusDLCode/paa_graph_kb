@@ -6,3 +6,5 @@ OBJ_DIR = data/ham/objects
 PERSEUS_XML_DIR=/path/to/paa_xml/original
 # A checkout of https://github.com/PerseusDLCode/paa_vocabularies (default: ../paa_vocabularies)
 PAA_VOCABULARIES=../paa_vocabularies
+# Shared snapshots (make snapshot-push / snapshot-pull): an rclone remote and folder
+SNAPSHOT_REMOTE=paabox:paa_data

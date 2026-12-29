@@ -269,6 +269,13 @@ snapshots may also be published openly (CC0). Do not start until those settle.
 Plan on using rclone to tufts.box.com, pending confirmation that Giulia
 will be able to access tufts box.
 
+[2026-12-29] Claude Code, on =feature/process/harvest-snapshots=, at Cliff's direction: =make snapshot-push= and
+=make snapshot-pull= (=src/paa_graph_kb/snapshots.py=), laid out as in =paa_project= issue #7 but with =.tar.gz=.
+Tried with a local folder as the remote; nothing has been pushed to Box, which needs an rclone remote =paabox=.
+The API key was stripped from 89 files in =data/ham/objects_2026-07= (that cache is not among those pushed).
+Still open: the load log does not yet record the snapshot a build used.
+The build now reads the links between collections from =paa_vocabularies=; =data/reconciliation= is gone.
+
 ** TODO Move the live perseus-aa repositories to PerseusDLCode
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-aa-migration

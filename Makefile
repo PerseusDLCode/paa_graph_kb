@@ -14,7 +14,8 @@ export
 	graphdb-load-getty \
 	graphdb-ham-all graphdb-perseus-all graphdb-getty-all graphdb-all graphdb-guard \
 	met-staging met-entity-resolution equivalences ontology \
-	graphdb-load graphdb-load-met graphdb-check cleveland-staging graphdb-load-cleveland
+	graphdb-load graphdb-load-met graphdb-check cleveland-staging graphdb-load-cleveland \
+	snapshot-push snapshot-pull
 
 # Configuration
 PYTHON := python
@@ -34,6 +35,8 @@ EQUIVALENCES_DIR := $(DATA_DIR)/equivalences
 
 # A checkout of https://github.com/PerseusDLCode/paa_vocabularies: the AAT tables and the links between collections
 PAA_VOCABULARIES ?= ../paa_vocabularies
+# Where harvest caches and builds are shared (an rclone remote or a local directory)
+SNAPSHOT_REMOTE ?= paabox:paa_data
 
 # HAM data files
 HAM_STAGING := $(STAGING_DIR)/ham_staging.ttl
@@ -107,6 +110,8 @@ help:
 	@echo "  make met-staging         - Stage the Met API cache"
 	@echo "  make cleveland-staging   - Harvest Cleveland's Greek and Roman art and stage it"
 	@echo "  make equivalences        - Merge the Perseus-HAM, -Getty and -Met links into one file"
+	@echo "  make snapshot-push       - Share harvest caches and built graphs (SNAPSHOT_REMOTE)"
+	@echo "  make snapshot-pull       - Fetch them (SNAPSHOT=..., FORCE=1)"
 	@echo "  make ontology            - Merge CIDOC-CRM and companions into one file"
 	@echo ""
 	@echo "GraphDB Loading (each replaces a graph with its file; see src/paa_graph_kb/graphdb/graphs.toml):"
@@ -326,3 +331,11 @@ clean:
 	rm -rf $(STAGING_DIR) $(LINKEDART_DIR)
 	rm -f $(EQUIVALENCES)
 
+# Shared snapshots: dated, never overwritten (process/harvest-snapshots)
+snapshot-push:
+	$(PYTHON) -m paa_graph_kb.snapshots push --remote $(SNAPSHOT_REMOTE)
+
+# Latest of everything, or SNAPSHOT=builds/2026-12-29-abc1234; FORCE=1 to overwrite local files that differ
+snapshot-pull:
+	$(PYTHON) -m paa_graph_kb.snapshots pull --remote $(SNAPSHOT_REMOTE) \
+		$(if $(SNAPSHOT),--snapshot $(SNAPSHOT)) $(if $(FORCE),--force)
