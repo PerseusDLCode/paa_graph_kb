@@ -15,6 +15,7 @@
 #   shacl        optional: SHACL shapes the file must conform to before loading
 #   shacl_enforce  optional, default true; false: report violations, load anyway
 #   locked       optional: why the graph must not be loaded from its file yet
+#   locked_in    optional: the repositories the lock applies to; without it, every one
 
 [graphs.ham-staging]
 iri = "https://aa.perseus.org/graph/staging/HAM"
@@ -32,10 +33,10 @@ layer = "linkedart"
 source = "HAM"
 description = "Harvard Art Museums records as Linked Art"
 shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
-locked = """The graph also holds the only copy of the Perseus image Linked Art \
-and duplicates of the Perseus objects (process/reproducible-graph-builds). \
-Loading it from its file would delete them. Unlock in process/rebuild-ham-graph, \
-after process/perseus-images-graph."""
+locked = """In demo, the graph also holds the only loaded copy of the Perseus image \
+Linked Art and duplicates of the Perseus objects (process/reproducible-graph-builds). \
+Loading it from its file would delete them. Unlock in process/rebuild-ham-graph."""
+locked_in = ["demo"]
 
 [graphs.perseus-staging]
 iri = "https://aa.perseus.org/graph/staging/Perseus"
@@ -65,6 +66,15 @@ shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
 # loaded graph has them too. Not enforced until Cliff decides whether to fix
 # the data or the shapes (process/graph-manifest-loader).
 shacl_enforce = false
+
+[graphs.perseus-images-linkedart]
+iri = "https://aa.perseus.org/graph/linkedart/Perseus-images"
+file = "data/linkedart/perseus_images_linkedart.ttl"
+build = "data/linkedart/perseus_images_linkedart.ttl"
+layer = "linkedart"
+source = "Perseus"
+description = "Perseus A&A image records as Linked Art (process/perseus-images-graph)"
+shacl = "src/paa_graph_kb/shapes/linkedart.ttl"
 
 [graphs.met-staging]
 iri = "https://aa.perseus.org/graph/staging/Met"

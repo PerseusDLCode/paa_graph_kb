@@ -77,6 +77,10 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
         if value:
             g.add((s, prop, _iri(value)))
 
+    # The Met, like HAM, gives 0 and 0 for an object without a date range
+    begin, end = ((None, None) if obj.objectBeginDate == 0 and obj.objectEndDate == 0
+                  else (obj.objectBeginDate, obj.objectEndDate))
+
     # --- names, culture, type, material, period -----------------------------------
     for value, prop in (
         (obj.title, STG.title), (obj.culture, STG.culture), (obj.period, STG.periodLabel),
@@ -93,13 +97,13 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
         Field("object type", obj.objectName, "object_types", STG.aatType),
         Field("object type", obj.classification, "classifications", STG.aatType),
         Field("material", obj.medium, "materials", STG.materialAAT),
-    ), latest=obj.objectEndDate)
+    ), latest=end)
 
     # --- dating ------------------------------------------------------------------
-    if obj.objectBeginDate is not None:
-        g.add((s, STG.datebegin, Literal(obj.objectBeginDate, datatype=XSD.integer)))
-    if obj.objectEndDate is not None:
-        g.add((s, STG.dateend, Literal(obj.objectEndDate, datatype=XSD.integer)))
+    if begin is not None:
+        g.add((s, STG.datebegin, Literal(begin, datatype=XSD.integer)))
+    if end is not None:
+        g.add((s, STG.dateend, Literal(end, datatype=XSD.integer)))
 
     # --- geography: each level, plus one combined label (most specific first) ---------
     if obj.geographyType:

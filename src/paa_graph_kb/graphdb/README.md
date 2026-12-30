@@ -41,7 +41,7 @@ python -m paa_graph_kb.graphdb.manifest iri perseus-staging    # one graph's IRI
 
 Graph IRIs follow `https://aa.perseus.org/graph/{layer}/{source}`: `staging/HAM`,
 `staging/Perseus`, `staging/Perseus-images`, `staging/Met`, `linkedart/HAM`,
-`linkedart/Perseus`, `linkedart/Met`, plus `graph/equivalences` (identity links
+`linkedart/Perseus`, `linkedart/Perseus-images`, `linkedart/Met`, plus `graph/equivalences` (identity links
 between collections), `urn:graph:getty` (Getty Linked Art) and the ontology graph
 `http://www.cidoc-crm.org/cidoc-crm/`. `graphdb_env` holds only the connection
 (`GRAPHDB_BASE`, `REPOSITORY`).
@@ -50,8 +50,8 @@ between collections), `urn:graph:getty` (Getty Linked Art) and the ontology grap
 
 Every load goes through the loader, which for each graph:
 
-1. refuses a graph that `graphs.toml` marks `locked` (today `ham-linkedart`,
-   which also holds Perseus data; see the manifest);
+1. refuses a graph that `graphs.toml` marks `locked` for the repository (today
+   `ham-linkedart` in `demo`, where it also holds Perseus data; see the manifest);
 2. parses the file and stops on any IRI a strict parser rejects, and on SHACL
    violations where the manifest names shapes;
 3. replaces the graph with a Graph Store Protocol `PUT` (never appends);
@@ -63,7 +63,7 @@ Every load goes through the loader, which for each graph:
 ```bash
 make graphdb-load GRAPHS="perseus-staging perseus-linkedart"   # by name
 make graphdb-check GRAPHS=met-linkedart                        # checks only
-make graphdb-all                                               # every unlocked graph
+make graphdb-all                                               # every graph not locked there
 make graphdb-load-perseus-staging                              # named targets build the file first
 ```
 

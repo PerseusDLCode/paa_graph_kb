@@ -207,6 +207,18 @@ def test_ham_objects_without_a_date_range_get_none() -> None:
     assert years(0, 100) == {"datebegin", "dateend"}
 
 
+def test_met_objects_without_a_date_range_get_none() -> None:
+    def dates(begin: int, end: int) -> dict[str, str]:
+        g = Graph()
+        met_object_to_staging(g, MetObject.model_validate({
+            "objectID": 1, "objectDate": "late 1st century BCE", "objectBeginDate": begin, "objectEndDate": end}))
+        return {str(p).rsplit("#", 1)[1]: str(o) for _, p, o in g if "#date" in str(p)}
+    words = {"dated": "late 1st century BCE"}
+    assert dates(0, 0) == words
+    assert dates(-100, 0) == words | {"datebegin": "-100", "dateend": "0"}
+    assert dates(0, 100) == words | {"datebegin": "0", "dateend": "100"}
+
+
 # --- makers ---------------------------------------------------------------------------------------------------
 
 @pytest.mark.parametrize("g", [
@@ -318,6 +330,7 @@ def test_a_group_that_is_named(g: Callable[[], Graph], name: str) -> None:
 
 @pytest.mark.parametrize("g", [
     lambda: met(**met_maker("Near the", "Makron")), lambda: met(**met_maker("Attributed as", "Brygan")),
+    lambda: met(**met_maker("Assigned to", "Kothons Type B")),
     lambda: met(**met_maker("Restored by", "Pacetti")), lambda: ham(**ham_maker("Related to", "Makron")),
     lambda: ham(**ham_maker("Previously attributed to", "Makron", "Previous attribution")),
     lambda: ham(**ham_maker(None, "Makron", "Previous attribution")),  # never read as "by"
@@ -328,7 +341,7 @@ def test_text_only(g: Callable[[], Graph]) -> None:
     graph = g()
     assert makers(graph) == influences(graph) == set() and not statements(graph)
     assert not set(graph.subjects(RDF.type, CRM.E21_Person))
-    assert any("Makron" in t or "Brygan" in t or "Pacetti" in t for t in texts(graph))
+    assert any("Makron" in t or "Brygan" in t or "Pacetti" in t or "Kothons" in t for t in texts(graph))
 
 
 def test_a_wording_that_is_not_in_the_table_is_listed(capsys: pytest.CaptureFixture[str]) -> None:

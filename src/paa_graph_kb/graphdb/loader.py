@@ -2,12 +2,12 @@
 Replace a named graph in GraphDB with the contents of its manifest file.
 
     python -m paa_graph_kb.graphdb.loader load NAME [NAME ...]
-    python -m paa_graph_kb.graphdb.loader load --all      # every unlocked graph
+    python -m paa_graph_kb.graphdb.loader load --all      # every graph not locked there
     python -m paa_graph_kb.graphdb.loader check NAME ...  # checks only, no load
 
 Decided in docs/forum.org, process/reproducible-graph-builds. For each graph:
 
-1. refuse a graph the manifest marks ``locked``;
+1. refuse a graph the manifest marks ``locked`` for this repository;
 2. parse the file; stop on any IRI a strict parser rejects
    (utils/iri_check.py) or, if the manifest names shapes, any SHACL
    violation (for a graph with ``shacl_enforce = false``, report and log
@@ -179,7 +179,7 @@ def git_commit(root: Path) -> str:
 def load_graph(spec: GraphSpec, session: HttpSession, conn: Connection, root: Path,
                log: Path, check_only: bool = False) -> dict[str, Any]:
     """Check, replace, verify and log one graph; returns the log entry."""
-    if spec.locked:
+    if spec.is_locked(conn.repository):
         raise LoadError(f"{spec.name} is locked: {spec.locked}")
     with tempfile.TemporaryDirectory() as tmp:
         prep = prepare(spec, root, Path(tmp))
@@ -213,7 +213,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Load named graphs from their manifest files")
     parser.add_argument("cmd", choices=("load", "check"))
     parser.add_argument("names", nargs="*", help="graph names from graphs.toml")
-    parser.add_argument("--all", action="store_true", help="every graph that is not locked")
+    parser.add_argument("--all", action="store_true", help="every graph not locked for the repository")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="repository root")
     args = parser.parse_args()
     # rdflib warns for every literal it cannot turn into a Python value
@@ -221,8 +221,9 @@ def main() -> int:
     logging.getLogger("rdflib.term").setLevel(logging.ERROR)
 
     specs = load_manifest()
+    conn = Connection.from_env() if args.cmd == "load" else Connection("", "")
     if args.all:
-        names = [n for n, s in specs.items() if not s.locked]
+        names = [n for n, s in specs.items() if not s.is_locked(conn.repository)]
     else:
         names = args.names
     unknown = [n for n in names if n not in specs]
@@ -232,7 +233,6 @@ def main() -> int:
 
     log = Path(os.getenv("PAA_LOAD_LOG", str(DEFAULT_LOG)))
     session = requests.Session()
-    conn = Connection.from_env() if args.cmd == "load" else Connection("", "")
     failed = 0
     for name in names:
         try:
