@@ -1,0 +1,4 @@
+# Roman objects, certain only
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX aat: <http://vocab.getty.edu/aat/>
+SELECT ?object WHERE { ?object crm:P2_has_type aat:300020533 }

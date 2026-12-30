@@ -1,0 +1,110 @@
+# Worked examples for track-a/uncertain-assertions, on real objects. Not loaded anywhere; the titles are shortened.
+# Object addresses as decided on 2026-12-23. The text statements (template 32) stay as they are and are left out.
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix aat: <http://vocab.getty.edu/aat/> .
+
+# 0. No doubt: "Roman". The plain link.
+<https://hvrd.art/o/183938> a crm:E22_Human-Made_Object ; rdfs:label "Coin (AE4) of Constantius II" .
+<https://aa.perseus.org/id/event/172d0eaebbb9fc7253774390e133e4a517fc9b4a17be2582360138a50859a5b6> a crm:E12_Production ; crm:P108_has_produced <https://hvrd.art/o/183938> .
+<https://hvrd.art/o/183938> crm:P2_has_type aat:300020533 .
+
+# 1. Culture, a doubtful statement: "Roman?"
+<https://hvrd.art/o/288267> a crm:E22_Human-Made_Object ; rdfs:label "Four Sections of a Marble Frieze" .
+<https://aa.perseus.org/id/event/96104a546b226bbd817be2ec533ae24815d50259cfdfacda83eb6ee6cf4d6b80> a crm:E12_Production ; crm:P108_has_produced <https://hvrd.art/o/288267> .
+<https://hvrd.art/o/288267> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/b56223dd885831d79a9aa3f2e95f3260272753b2e7271b2611101946eb73e093> .
+<https://aa.perseus.org/id/assignment/b56223dd885831d79a9aa3f2e95f3260272753b2e7271b2611101946eb73e093> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Roman?"@en ;                       # the museum's words
+    crm:P2_has_type aat:300435722 ;                    # possibly
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P141_assigned aat:300020533 .
+
+# 2. The same, but stronger: "Probably Etruscan"
+<https://www.metmuseum.org/art/collection/search/246105> a crm:E22_Human-Made_Object ; rdfs:label "Amber from bow of a bronze fibula" .
+<https://aa.perseus.org/id/event/91f595b87b8d073e05b104d6c80399312fd711defde93b8055651a65b44fbe05> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/246105> .
+<https://www.metmuseum.org/art/collection/search/246105> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/f26a970e85643760b4c33109349b0d7967879e7097cead0f2a39020f16423f9b> .
+<https://aa.perseus.org/id/assignment/f26a970e85643760b4c33109349b0d7967879e7097cead0f2a39020f16423f9b> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Probably Etruscan"@en ;                       # the museum's words
+    crm:P2_has_type aat:300435721 ;                    # probably
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P141_assigned aat:300020471 .
+
+# 3. A choice: "Greek or Etruscan". One statement for each; the label of both says that one is meant.
+<https://www.metmuseum.org/art/collection/search/246520> a crm:E22_Human-Made_Object ; rdfs:label "Glass pendant bead" .
+<https://aa.perseus.org/id/event/ab782d18ba235f571d8719ae35ca30a1fc99ca9694261a746d10977a0f6be212> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/246520> .
+<https://www.metmuseum.org/art/collection/search/246520> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/a2f14f9dfd858440de6185651d299bcb68107e52772e40a19ba15ec94aa28a5d> .
+<https://aa.perseus.org/id/assignment/a2f14f9dfd858440de6185651d299bcb68107e52772e40a19ba15ec94aa28a5d> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Greek or Etruscan"@en ;                       # the museum's words
+    crm:P2_has_type aat:300435722 ;                    # possibly
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P141_assigned aat:300386130 .
+<https://www.metmuseum.org/art/collection/search/246520> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/234e6fd809aa36a98e20d6cc8f1bc496e13e1073a645faa640b7928b91f2a78f> .
+<https://aa.perseus.org/id/assignment/234e6fd809aa36a98e20d6cc8f1bc496e13e1073a645faa640b7928b91f2a78f> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Greek or Etruscan"@en ;                       # the museum's words
+    crm:P2_has_type aat:300435722 ;                    # possibly
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P141_assigned aat:300020471 .
+
+# 4. Only a detail: "Greek, Attic?". Greek is certain: the plain link, and no reified statement.
+<https://www.metmuseum.org/art/collection/search/759968> a crm:E22_Human-Made_Object ; rdfs:label "Terracotta fragment of an undetermined shape" .
+<https://aa.perseus.org/id/event/4c99da93314145ee0b8c92722d15f14eca897ed1a8d7609e5d5a836415f5f7bf> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/759968> .
+<https://www.metmuseum.org/art/collection/search/759968> crm:P2_has_type aat:300386130 .
+
+# 5. Only a detail: "Marble, Pentelic ?"
+<https://www.metmuseum.org/art/collection/search/250771> a crm:E22_Human-Made_Object ; rdfs:label "Marble fragment of a stele" .
+<https://aa.perseus.org/id/event/48cafc0721e666c0f6e6f2f4528c1b43623167a81e111626e80bcaa6e1fcf7b8> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/250771> .
+<https://www.metmuseum.org/art/collection/search/250771> crm:P45_consists_of aat:300011443 .
+
+# 6. Material: "Bronze ?"
+<https://www.metmuseum.org/art/collection/search/248057> a crm:E22_Human-Made_Object ; rdfs:label "Silver siliqua of Theodosius I" .
+<https://aa.perseus.org/id/event/4127c5e5776534f016cb2d27f82508da996a6de899ee3c762df340ef443620d0> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/248057> .
+<https://www.metmuseum.org/art/collection/search/248057> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/009650cd76e9717626b971284c8a3038aa5cdcc62b15c3ac6a8902e3a925e8b5> .
+<https://aa.perseus.org/id/assignment/009650cd76e9717626b971284c8a3038aa5cdcc62b15c3ac6a8902e3a925e8b5> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Material: Bronze ?"@en ;                       # the museum's words
+    crm:P2_has_type aat:300435722 ;                    # possibly
+    crm:P177_assigned_property_of_type crm:P45_consists_of ;
+    crm:P141_assigned aat:300010957 .
+
+# 7. Object type: "Kylix fragment?"
+<https://www.metmuseum.org/art/collection/search/755833> a crm:E22_Human-Made_Object ; rdfs:label "Terracotta fragment of a kylix?" .
+<https://aa.perseus.org/id/event/2cbbe90fef25c0b993c3c7a2ab8b9cf47d4bd8a8b182a477879039fe14f491e7> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/755833> .
+<https://www.metmuseum.org/art/collection/search/755833> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/e9af744c6271bb54676741e8b4831a2454381ae3a8142d489ec7505fe52b5316> .
+<https://aa.perseus.org/id/assignment/e9af744c6271bb54676741e8b4831a2454381ae3a8142d489ec7505fe52b5316> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Object type: Kylix fragment?"@en ;                       # the museum's words
+    crm:P2_has_type aat:300435722 ;                    # possibly
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P141_assigned aat:300198842 .
+
+# 8. Maker, a confident attribution: "Attributed to the Painter of Berlin 2268". The plain link.
+<https://www.metmuseum.org/art/collection/search/247333> a crm:E22_Human-Made_Object ; rdfs:label "Terracotta kylix with horses" .
+<https://aa.perseus.org/id/event/2cc0ab6ec1b04df0051a798f62a699c09438b1a72b0c1c4f17a3b1c488de3aef> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/247333> .
+<https://aa.perseus.org/id/person/1397af34558d755253e55a865b2832e37ebb33d158655e6382386dbe5c377562> a crm:E21_Person ; rdfs:label "Painter of Berlin 2268" .
+<https://aa.perseus.org/id/event/2cc0ab6ec1b04df0051a798f62a699c09438b1a72b0c1c4f17a3b1c488de3aef> crm:P14_carried_out_by <https://aa.perseus.org/id/person/1397af34558d755253e55a865b2832e37ebb33d158655e6382386dbe5c377562> .
+
+# 9. Maker, in doubt: "Attributed to the Epeleios Painter ?"
+<https://www.metmuseum.org/art/collection/search/704278> a crm:E22_Human-Made_Object ; rdfs:label "Terracotta fragment of a kylix: eye-cup" .
+<https://aa.perseus.org/id/event/53dfa3eaf136ccf0ce1e6e6a2277d599d8ab07b508d5be8059c4d73f26873f45> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/704278> .
+<https://aa.perseus.org/id/person/206c60a62b1ef587916a2cd9f4f784d8a3dd11226052f503d0692e5b4ecb0802> a crm:E21_Person ; rdfs:label "Epeleios Painter" .
+<https://aa.perseus.org/id/event/53dfa3eaf136ccf0ce1e6e6a2277d599d8ab07b508d5be8059c4d73f26873f45> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/44ef41b2fb3bc2e96f01912daeb764875c9ea9af21e7beb3a570e7e134a7aac5> .
+<https://aa.perseus.org/id/assignment/44ef41b2fb3bc2e96f01912daeb764875c9ea9af21e7beb3a570e7e134a7aac5> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Attributed to the Epeleios Painter ?"@en ;                       # the museum's words
+    crm:P2_has_type aat:300435722 ;                    # possibly
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P141_assigned <https://aa.perseus.org/id/person/206c60a62b1ef587916a2cd9f4f784d8a3dd11226052f503d0692e5b4ecb0802> .
+
+# 10. Another hand, in his manner: "Attributed to the manner of the Antiphon Painter". No doubt here, but not his work.
+<https://www.metmuseum.org/art/collection/search/255690> a crm:E22_Human-Made_Object ; rdfs:label "Kylix fragment" .
+<https://aa.perseus.org/id/event/487a67a2e63c0e14c09f00ce1dad251256ed6950608eb6e00adbdfd76832f7eb> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/255690> .
+<https://aa.perseus.org/id/person/ac87b69c25e88abf60f40feb2b70ea5490a95f16b357e0c210852c74981a2eba> a crm:E21_Person ; rdfs:label "Antiphon Painter" .
+<https://aa.perseus.org/id/event/487a67a2e63c0e14c09f00ce1dad251256ed6950608eb6e00adbdfd76832f7eb> crm:P15_was_influenced_by <https://aa.perseus.org/id/person/ac87b69c25e88abf60f40feb2b70ea5490a95f16b357e0c210852c74981a2eba> ;
+    crm:P2_has_type aat:300404288 .               # manner of (attribution qualifier)
+
+# 11. Another hand, from his circle: "Attributed ... as School of Makron". A group is the maker.
+<https://www.metmuseum.org/art/collection/search/709990> a crm:E22_Human-Made_Object ; rdfs:label "Terracotta fragment of a kylix" .
+<https://aa.perseus.org/id/event/5163269d8521b8305e0543fc919bf4b21898c23bc5e7dc27732b115f4f3fe23b> a crm:E12_Production ; crm:P108_has_produced <https://www.metmuseum.org/art/collection/search/709990> .
+<https://aa.perseus.org/id/person/0fa887487e18ee58fe93ddd85c72ff3013c70c4aa322122d40ec13ea0e68644e> a crm:E21_Person ; rdfs:label "Makron" .
+<https://aa.perseus.org/id/event/5163269d8521b8305e0543fc919bf4b21898c23bc5e7dc27732b115f4f3fe23b> crm:P14_carried_out_by <https://aa.perseus.org/id/group/f526a82b9aa1a3c76ba6d4248538938c3c8d6154323d96181b8f1e65d70f01fb> .
+<https://aa.perseus.org/id/group/f526a82b9aa1a3c76ba6d4248538938c3c8d6154323d96181b8f1e65d70f01fb> a crm:E74_Group ; rdfs:label "School of Makron"@en ;
+    crm:P2_has_type aat:300404284 ;                 # school of (attribution qualifier)
+    crm:P95i_was_formed_by <https://aa.perseus.org/id/event/f4ba0e81228f483483615d88710a8e76027ecbb179842179bec12cc9945b3fe7> .
+<https://aa.perseus.org/id/event/f4ba0e81228f483483615d88710a8e76027ecbb179842179bec12cc9945b3fe7> a crm:E66_Formation ; crm:P15_was_influenced_by <https://aa.perseus.org/id/person/0fa887487e18ee58fe93ddd85c72ff3013c70c4aa322122d40ec13ea0e68644e> .

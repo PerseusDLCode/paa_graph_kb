@@ -1,0 +1,10 @@
+#+TITLE: Draft: how to record the wording around a maker's name
+#+DATE: [2026-12-24 Thu]
+
+The draft table and its questions were not sent to Giulia. The questions are open for discussion at
+https://github.com/PerseusDLCode/paa_project/discussions/17.
+
+The rules that the build follows will be a table in =paa_vocabularies=, beside the AAT tables, every row marked
+=proposed=. It is not made yet (Part 2 of the task).
+
+The full list of wordings, by museum: [[file:maker_qualifiers.csv]].

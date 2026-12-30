@@ -1,0 +1,1545 @@
+source,field,value,objects,kind,word,certain,certain_aat,doubtful,doubtful_aat,sorted_by
+cleveland,culture,"Greece or Italy, Rome (?)",3,choice,possibly,,,Greece | Rome,,hand
+cleveland,culture,Etruscan or Faliscan,1,choice,or,,,Etruscan | Faliscan,300020471,rule
+cleveland,culture,Greece or Anatolia,1,choice,or,,,Greece | Anatolia,,rule
+cleveland,culture,Greek or South Italian,1,choice,or,,,Greek | South Italian,300386130,rule
+cleveland,culture,"Greek, Corinthian or modern forgery",1,choice,or,,,Greek,300386130,hand
+cleveland,culture,"Greek, Hellenistic, or Roman",1,choice,or,,,Greek | Roman,300386130 | 300020533,hand
+cleveland,culture,"Italy, Etruscan or modern forgery",1,choice,or,,,Etruscan,300020471,hand
+cleveland,culture,"Greece, Alexandria(?)",5,detail,possibly,Greece,,,,rule
+cleveland,culture,"Greek, Macedonian, probably minted at Pella (Macedonia), reign of Amyntas III",3,detail,probably,Greek,300386130,,,rule
+cleveland,culture,"Greek, Ptolemaic, minted at Alexandreia (Egypt), reign of Ptolemy V Epiphanes or Ptolemy VI Philometor",3,detail,or,Greek,300386130,,,rule
+cleveland,culture,"Greek, Siculo-Punic, probably minted at Lilybaion (Sicily)",3,detail,probably,Greek,300386130,,,rule
+cleveland,culture,"Greek, probably minted at Elis (Elis)",3,detail,probably,Greek,300386130,,,rule
+cleveland,culture,"Greek, probably minted at Phokikon (Phokis)",3,detail,probably,Greek,300386130,,,rule
+cleveland,culture,"Italy, Roman, Alexandrian(?)",3,detail,possibly,Roman,300020533,,,hand
+cleveland,culture,"South Italian, Daunian or Canosan",3,detail,or,South Italian,,,,rule
+cleveland,culture,"Classical, Poland (?)",2,detail,possibly,Classical,,,,rule
+cleveland,culture,"East Greek, probably Milesian",2,detail,probably,East Greek,300386130,,,rule
+cleveland,culture,"Greek, Sicily(?)",2,detail,possibly,Greek,300386130,,,rule
+cleveland,culture,"Cyprus, Alambra or Ayia Paraskeve, early Cypriot III-middle Cypriot I",1,detail,or,Cyprus,,,,rule
+cleveland,culture,"Etruscan (Etrusco-Corinthian), probably made at Vulci",1,detail,probably,Etruscan,300020471,,,rule
+cleveland,culture,"Etruscan, likely made at Vulci",1,detail,probably,Etruscan,300020471,,,rule
+cleveland,culture,"Greece, Alexandria or the Levant",1,detail,or,Greece,,,,rule
+cleveland,culture,"Greece, Corinth, presumably of Corinthian or Argive origin",1,detail,probably,Greece,,,,rule
+cleveland,culture,"Greece, Macedonia(?)",1,detail,possibly,Greece,,,,rule
+cleveland,culture,"Greece, Sicily(?)",1,detail,possibly,Greece,,,,rule
+cleveland,culture,"Greece, Sicyon(?)",1,detail,possibly,Greece,,,,rule
+cleveland,culture,"Greece, perhaps from workshop of Tarentum",1,detail,possibly,Greece,,,,rule
+cleveland,culture,"Greece, probably from workshop of Locri or Tarentum, Classical Period",1,detail,probably,Greece,,,,rule
+cleveland,culture,Greek (perhaps Black Sea area),1,detail,possibly,Greek,300386130,,,rule
+cleveland,culture,"Greek, Geometric, probably Arcadian",1,detail,probably,Greek,300386130,,,rule
+cleveland,culture,"Greek, Geometric, probably Corinthian",1,detail,probably,Greek,300386130,,,rule
+cleveland,culture,"Italy(?), Roman",1,detail,possibly,Roman,300020533,,,hand
+cleveland,culture,"Italy, Etruscan, probably Praenestine",1,detail,probably,Etruscan,300020471,,,hand
+cleveland,culture,"Italy, Florence (?)",1,detail,possibly,Italy,,,,rule
+cleveland,culture,"Italy, Rome, probably Augustan",1,detail,probably,Italy,,,,rule
+cleveland,culture,"Roman, probably Eastern Mediterranean",1,detail,probably,Roman,300020533,,,rule
+cleveland,culture,"Romania, possibly Cirna, middle Bronze Age",1,detail,possibly,Romania,,,,rule
+cleveland,culture,"Sicily(?), Greek, Severe period",1,detail,possibly,Greek,300386130,,,hand
+cleveland,culture,South Italian (Campanian?),1,detail,possibly,South Italian,,,,rule
+cleveland,culture,"South Italy, Locri (?), Greek",1,detail,possibly,Greek,300386130,,,hand
+cleveland,culture,"probably Syria, Roman",1,detail,probably,Roman,300020533,,,hand
+cleveland,culture,"probably Turkey, Roman",1,detail,probably,Roman,300020533,,,hand
+cleveland,culture,"possibly Hungary, Bronze Age",9,statement,possibly,,,Hungary,,rule
+cleveland,culture,"Italy, Roman (?)",4,statement,possibly,,,Roman,300020533,hand
+cleveland,culture,Greece (?),3,statement,possibly,,,Greece,,rule
+cleveland,culture,"Aegean, Minoan(?), Bronze Age",1,statement,possibly,Aegean,,Minoan,,hand
+cleveland,culture,"Italy, Roman(?)",1,statement,possibly,,,Roman,300020533,hand
+cleveland,culture,"Probably Greek, made in Italy or Eastern Mediterranean",1,statement,probably,,,Greek,300386130,rule
+cleveland,culture,"Sardinia, probably Nuragic culture",1,statement,probably,,,Nuragic,,hand
+cleveland,date,300s CE or later,3,choice,or,,,300s CE or later,,rule
+cleveland,date,"100 BCE–400 CE, or modern, before 1927?",1,choice,possibly,,,"100 BCE–400 CE, or modern, before 1927?",,rule
+cleveland,date,300s BCE or later,1,choice,or,,,300s BCE or later,,rule
+cleveland,date,500–475 BCE or modern (before 1926),1,choice,or,,,500–475 BCE or modern (before 1926),,rule
+cleveland,date,600–575 BCE or 1900s CE,1,choice,or,,,600–575 BCE or 1900s CE,,rule
+cleveland,date,700–500 BCE or 1900s CE,1,choice,or,,,700–500 BCE or 1900s CE,,rule
+cleveland,date,"c. 350–200 BCE, or possibly later",1,choice,possibly,,,"c. 350–200 BCE, or possibly later",,rule
+cleveland,date,probably 400–375 BCE,5,statement,probably,,,probably 400–375 BCE,,rule
+cleveland,date,200s BCE?,1,statement,possibly,,,200s BCE?,,rule
+cleveland,date,"c. 500 BCE, perhaps with modern patina",1,statement,possibly,,,"c. 500 BCE, perhaps with modern patina",,rule
+cleveland,date,probably 100–1 BCE,1,statement,probably,,,probably 100–1 BCE,,rule
+cleveland,material,Silver-plated copper alloy (?),3,statement,possibly,,,Silver-plated copper alloy,300011020,rule
+getty,culture,Greek (Boeotian?),1,detail,possibly,Greek,300386130,,,rule
+getty,place,Greece; or Turkey,1,choice,or,,,Turkey,,rule
+getty,place,"Caere (?), Etruria",1,detail,possibly,Etruria,,,,rule
+getty,place,"perhaps Rhegion, Southern Italy",1,detail,possibly,Southern Italy,,,,rule
+ham,culture,Hellenistic or Early Roman,44,choice,or,,,Hellenistic | Early Roman,300020533,rule
+ham,culture,Late Roman or Byzantine,3,choice,or,,,Late Roman | Byzantine,300020533,rule
+ham,culture,Greek or Etruscan,2,choice,or,,,Greek | Etruscan,300386130 | 300020471,rule
+ham,culture,Syro-Hittite or Phoenician,1,choice,or,,,Syro-Hittite | Phoenician,300020645,rule
+ham,culture,Roman?,21,statement,possibly,,,Roman,300020533,rule
+ham,culture,Cypriot?,19,statement,possibly,,,Cypriot,300020627,rule
+ham,culture,Byzantine?,9,statement,possibly,,,Byzantine,,rule
+ham,culture,Greek?,7,statement,possibly,,,Greek,300386130,rule
+ham,culture,Central Asian?,2,statement,possibly,,,Central Asian,,rule
+ham,culture,Chinese?,2,statement,possibly,,,Chinese,300018322,rule
+ham,culture,Etruscan (?),2,statement,possibly,,,Etruscan,300020471,rule
+ham,culture,Italian?,2,statement,possibly,,,Italian,300111198,rule
+ham,culture,Neo-Hittite ?,2,statement,possibly,,,Neo-Hittite,,rule
+ham,culture,Coptic?,1,statement,possibly,,,Coptic,,rule
+ham,culture,Egyptian?,1,statement,possibly,,,Egyptian,300020251,rule
+ham,culture,Urartian?,1,statement,possibly,,,Urartian,,rule
+ham,date,6th-13th century or later,6,choice,or,,,6th-13th century or later,,rule
+ham,date,3rd century BCE or later,4,choice,or,,,3rd century BCE or later,,rule
+ham,date,c. 113 or 112 BCE,4,choice,or,,,c. 113 or 112 BCE,,rule
+ham,date,1st-4th century CE or later,3,choice,or,,,1st-4th century CE or later,,rule
+ham,date,c. 108 or 107 BCE,3,choice,or,,,c. 108 or 107 BCE,,rule
+ham,date,c. 112 or 111 BCE,3,choice,or,,,c. 112 or 111 BCE,,rule
+ham,date,c. 114 or 113 BCE,3,choice,or,,,c. 114 or 113 BCE,,rule
+ham,date,c. 115 or 114 BCE,3,choice,or,,,c. 115 or 114 BCE,,rule
+ham,date,c. 116 or 115 BCE,3,choice,or,,,c. 116 or 115 BCE,,rule
+ham,date,104 or 102 BCE,2,choice,or,,,104 or 102 BCE,,rule
+ham,date,10th-8th century BCE or modern,2,choice,or,,,10th-8th century BCE or modern,,rule
+ham,date,12th-17th century or later,2,choice,or,,,12th-17th century or later,,rule
+ham,date,1569-1081 BCE or later,2,choice,or,,,1569-1081 BCE or later,,rule
+ham,date,31 BCE (or later),2,choice,or,,,31 BCE (or later),,rule
+ham,date,4th century BCE (or later),2,choice,or,,,4th century BCE (or later),,rule
+ham,date,6th century BCE or modern,2,choice,or,,,6th century BCE or modern,,rule
+ham,date,6th-3rd century BCE or modern,2,choice,or,,,6th-3rd century BCE or modern,,rule
+ham,date,Old Kingdom or later,2,choice,or,,,Old Kingdom or later,,rule
+ham,date,c. 109 or 108 BCE,2,choice,or,,,c. 109 or 108 BCE,,rule
+ham,date,c. 111 or 110 BCE,2,choice,or,,,c. 111 or 110 BCE,,rule
+ham,date,100 BCE or later,1,choice,or,,,100 BCE or later,,rule
+ham,date,109 or 108 BCE,1,choice,or,,,109 or 108 BCE,,rule
+ham,date,10th century BCE or later,1,choice,or,,,10th century BCE or later,,rule
+ham,date,138 CE or later,1,choice,or,,,138 CE or later,,rule
+ham,date,19th Dynasty or later,1,choice,or,,,19th Dynasty or later,,rule
+ham,date,1st century CE or later,1,choice,or,,,1st century CE or later,,rule
+ham,date,1st millennium CE or later,1,choice,or,,,1st millennium CE or later,,rule
+ham,date,1st-3rd century CE or later,1,choice,or,,,1st-3rd century CE or later,,rule
+ham,date,2000-1600 BCE or modern,1,choice,or,,,2000-1600 BCE or modern,,rule
+ham,date,225 CE or later,1,choice,or,,,225 CE or later,,rule
+ham,date,26th Dynasty or later,1,choice,or,,,26th Dynasty or later,,rule
+ham,date,2nd-3rd century CE or later,1,choice,or,,,2nd-3rd century CE or later,,rule
+ham,date,2nd-3rd century CE or modern,1,choice,or,,,2nd-3rd century CE or modern,,rule
+ham,date,2nd-early 1st Millennium BCE or later,1,choice,or,,,2nd-early 1st Millennium BCE or later,,rule
+ham,date,369 BCE-313 BCE or later,1,choice,or,,,369 BCE-313 BCE or later,,rule
+ham,date,380 BCE or later,1,choice,or,,,380 BCE or later,,rule
+ham,date,399 BCE-300 BCE or later,1,choice,or,,,399 BCE-300 BCE or later,,rule
+ham,date,3rd-4th century CE or later,1,choice,or,,,3rd-4th century CE or later,,rule
+ham,date,3rd-4th century CE or modern,1,choice,or,,,3rd-4th century CE or modern,,rule
+ham,date,4th dynasty or later,1,choice,or,,,4th dynasty or later,,rule
+ham,date,4th-late 1st century BCE or modern,1,choice,or,,,4th-late 1st century BCE or modern,,rule
+ham,date,575 BCE or later,1,choice,or,,,575 BCE or later,,rule
+ham,date,5th-4th century BCE or modern,1,choice,or,,,5th-4th century BCE or modern,,rule
+ham,date,86 (or 90-91) CE,1,choice,or,,,86 (or 90-91) CE,,rule
+ham,date,Ptolemaic or later,1,choice,or,,,Ptolemaic or later,,rule
+ham,date,"VIII/IX c., perhaps 795-796, 810-811, or 825-826",1,choice,possibly,,,"VIII/IX c., perhaps 795-796, 810-811, or 825-826",,rule
+ham,date,c. 117 or 116 BCE,1,choice,or,,,c. 117 or 116 BCE,,rule
+ham,date,c. 1569-1081 or later,1,choice,or,,,c. 1569-1081 or later,,rule
+ham,date,"c. 2000 BCE, or modern",1,choice,or,,,"c. 2000 BCE, or modern",,rule
+ham,date,c. 255 BCE-241 BCE or later,1,choice,or,,,c. 255 BCE-241 BCE or later,,rule
+ham,date,c. 302 BCE-281 BCE (or later),1,choice,or,,,c. 302 BCE-281 BCE (or later),,rule
+ham,date,c. 320 BCE-270 BCE or later,1,choice,or,,,c. 320 BCE-270 BCE or later,,rule
+ham,date,c. 4th century CE or modern,1,choice,or,,,c. 4th century CE or modern,,rule
+ham,date,c. 900 BCE or later,1,choice,or,,,c. 900 BCE or later,,rule
+ham,date,late 4th or early 3rd century BCE,1,choice,or,,,late 4th or early 3rd century BCE,,rule
+ham,date,late 5th or early 4th century BCE,1,choice,or,,,late 5th or early 4th century BCE,,rule
+ham,date,mid 4th-mid 3rd century BCE or later,1,choice,or,,,mid 4th-mid 3rd century BCE or later,,rule
+ham,date,second half 1st century CE or modern,1,choice,or,,,second half 1st century CE or modern,,rule
+ham,date,second half 4th-first half 3rd century BCE or modern,1,choice,or,,,second half 4th-first half 3rd century BCE or modern,,rule
+ham,date,second half 5th-first half 4th century BCE or later,1,choice,or,,,second half 5th-first half 4th century BCE or later,,rule
+ham,date,second half 8th century BCE or modern,1,choice,or,,,second half 8th century BCE or modern,,rule
+ham,date,976(?)-c. 1030/1035 CE,34,statement,possibly,,,976(?)-c. 1030/1035 CE,,rule
+ham,date,41-50(?) CE,28,statement,possibly,,,41-50(?) CE,,rule
+ham,date,50(?)-54 CE,27,statement,possibly,,,50(?)-54 CE,,rule
+ham,date,1042(?)- c.1050 CE,26,statement,possibly,,,1042(?)- c.1050 CE,,rule
+ham,date,1030/35-1042(?) CE,24,statement,possibly,,,1030/35-1042(?) CE,,rule
+ham,date,164- 183 ?,23,statement,possibly,,,164- 183 ?,,rule
+ham,date,22/23-(?)30 CE,15,statement,possibly,,,22/23-(?)30 CE,,rule
+ham,date,430 BCE-200 BCE (?),4,statement,possibly,,,430 BCE-200 BCE (?),,rule
+ham,date,610-613(?) CE,4,statement,possibly,,,610-613(?) CE,,rule
+ham,date,636-637(?) CE,4,statement,possibly,,,636-637(?) CE,,rule
+ham,date,639(?)-641 CE,4,statement,possibly,,,639(?)-641 CE,,rule
+ham,date,?38 BCE,4,statement,possibly,,,?38 BCE,,rule
+ham,date,1227-1261(?),3,statement,possibly,,,1227-1261(?),,rule
+ham,date,1227-1261(?) CE,3,statement,possibly,,,1227-1261(?) CE,,rule
+ham,date,2 BCE-4(?) CE,3,statement,possibly,,,2 BCE-4(?) CE,,rule
+ham,date,603(?)-610 CE,2,statement,possibly,,,603(?)-610 CE,,rule
+ham,date,606(?)-610 CE,2,statement,possibly,,,606(?)-610 CE,,rule
+ham,date,613-641(?) CE,2,statement,possibly,,,613-641(?) CE,,rule
+ham,date,632-635(?) CE,2,statement,possibly,,,632-635(?) CE,,rule
+ham,date,637-638(?) CE,2,statement,possibly,,,637-638(?) CE,,rule
+ham,date,638-639(?) CE,2,statement,possibly,,,638-639(?) CE,,rule
+ham,date,977-989 (?) CE,2,statement,possibly,,,977-989 (?) CE,,rule
+ham,date,(?)-641 CE,1,statement,possibly,,,(?)-641 CE,,rule
+ham,date,1001(?)-1005(?) CE,1,statement,possibly,,,1001(?)-1005(?) CE,,rule
+ham,date,1054(?)-1055 CE,1,statement,possibly,,,1054(?)-1055 CE,,rule
+ham,date,107-108 CE?,1,statement,possibly,,,107-108 CE?,,rule
+ham,date,1081-1087(?) CE,1,statement,possibly,,,1081-1087(?) CE,,rule
+ham,date,11th century?,1,statement,possibly,,,11th century?,,rule
+ham,date,12 - 11 BCE (?),1,statement,possibly,,,12 - 11 BCE (?),,rule
+ham,date,12 BCE (?),1,statement,possibly,,,12 BCE (?),,rule
+ham,date,1212-1221 (?) CE,1,statement,possibly,,,1212-1221 (?) CE,,rule
+ham,date,1224-1225(?) CE,1,statement,possibly,,,1224-1225(?) CE,,rule
+ham,date,1232-1254(?) CE,1,statement,possibly,,,1232-1254(?) CE,,rule
+ham,date,1237-(?) CE,1,statement,possibly,,,1237-(?) CE,,rule
+ham,date,1237-1242 (?) CE,1,statement,possibly,,,1237-1242 (?) CE,,rule
+ham,date,1237-1242(?) CE,1,statement,possibly,,,1237-1242(?) CE,,rule
+ham,date,128 BCE-85 BCE (?),1,statement,possibly,,,128 BCE-85 BCE (?),,rule
+ham,date,164-183 ?,1,statement,possibly,,,164-183 ?,,rule
+ham,date,164-183 CE?,1,statement,possibly,,,164-183 CE?,,rule
+ham,date,193 -196 ? CE,1,statement,possibly,,,193 -196 ? CE,,rule
+ham,date,193-196 ?,1,statement,possibly,,,193-196 ?,,rule
+ham,date,193-196 ?CE,1,statement,possibly,,,193-196 ?CE,,rule
+ham,date,20s BCE?,1,statement,possibly,,,20s BCE?,,rule
+ham,date,22/23-(?)26 CE,1,statement,possibly,,,22/23-(?)26 CE,,rule
+ham,date,22/23-30(?) CE,1,statement,possibly,,,22/23-30(?) CE,,rule
+ham,date,250-251 CE (?),1,statement,possibly,,,250-251 CE (?),,rule
+ham,date,251 CE (?),1,statement,possibly,,,251 CE (?),,rule
+ham,date,"2520 BCE-2195 BCE, possibly later",1,statement,possibly,,,"2520 BCE-2195 BCE, possibly later",,rule
+ham,date,26th-33rd dynasty? ca. 600 BCE-300 CE,1,statement,possibly,,,26th-33rd dynasty? ca. 600 BCE-300 CE,,rule
+ham,date,34 BCE-31 BCE (?),1,statement,possibly,,,34 BCE-31 BCE (?),,rule
+ham,date,41-(?)50 CE,1,statement,possibly,,,41-(?)50 CE,,rule
+ham,date,4th century BCE?,1,statement,possibly,,,4th century BCE?,,rule
+ham,date,5th century BCE?,1,statement,possibly,,,5th century BCE?,,rule
+ham,date,602-603(?) CE,1,statement,possibly,,,602-603(?) CE,,rule
+ham,date,613(?)-641 CE,1,statement,possibly,,,613(?)-641 CE,,rule
+ham,date,63 - 40 BCE ?,1,statement,possibly,,,63 - 40 BCE ?,,rule
+ham,date,69-79 CE?,1,statement,possibly,,,69-79 CE?,,rule
+ham,date,732 CE (?),1,statement,possibly,,,732 CE (?),,rule
+ham,date,741-742 CE (?),1,statement,possibly,,,741-742 CE (?),,rule
+ham,date,747-748 (?),1,statement,possibly,,,747-748 (?),,rule
+ham,date,751-769(?) CE,1,statement,possibly,,,751-769(?) CE,,rule
+ham,date,800-1000 ?,1,statement,possibly,,,800-1000 ?,,rule
+ham,date,842-843 (?) CE,1,statement,possibly,,,842-843 (?) CE,,rule
+ham,date,843 (?) -856 CE,1,statement,possibly,,,843 (?) -856 CE,,rule
+ham,date,856-866 (?),1,statement,possibly,,,856-866 (?),,rule
+ham,date,882 (?) CE,1,statement,possibly,,,882 (?) CE,,rule
+ham,date,8th-7th centuries BCE?,1,statement,possibly,,,8th-7th centuries BCE?,,rule
+ham,date,970-976(?) CE,1,statement,possibly,,,970-976(?) CE,,rule
+ham,date,989(?)-1001(?) CE,1,statement,possibly,,,989(?)-1001(?) CE,,rule
+ham,date,?96 BCE,1,statement,possibly,,,?96 BCE,,rule
+ham,date,Probably 19th century,1,statement,probably,,,Probably 19th century,,rule
+ham,date,"X c., probably d. 926",1,statement,probably,,,"X c., probably d. 926",,rule
+ham,date,c. 370 BCE (?),1,statement,possibly,,,c. 370 BCE (?),,rule
+ham,date,c. 410 BCE ?,1,statement,possibly,,,c. 410 BCE ?,,rule
+ham,date,c. 600-550 BCE?,1,statement,possibly,,,c. 600-550 BCE?,,rule
+ham,date,early 1st Millennium BCE?,1,statement,possibly,,,early 1st Millennium BCE?,,rule
+ham,date,possibly 3rd century BCE,1,statement,possibly,,,possibly 3rd century BCE,,rule
+ham,date,possibly c. 510-500 BCE,1,statement,possibly,,,possibly c. 510-500 BCE,,rule
+ham,date,probably 19th century,1,statement,probably,,,probably 19th century,,rule
+ham,date,"probably reign of Pepi II, c. 2246-2152 BCE",1,statement,probably,,,"probably reign of Pepi II, c. 2246-2152 BCE",,rule
+ham,date,Date and attribution uncertain,1,unknown,,,,,,rule
+ham,date,uncertain,1,unknown,,,,,,rule
+ham,material,Steatite or chlorite,56,choice,or,,,Steatite | chlorite,,rule
+ham,material,Bronze or silver,4,choice,or,,,Bronze | silver,300010957 | 300011029,rule
+ham,material,Lead or Pewter,3,choice,or,,,Lead | Pewter,300011022,rule
+ham,material,Marble or marble paste,2,choice,or,,,Marble | marble paste,300011443,rule
+ham,material,Volcanic stone or alabaster,2,choice,or,,,Volcanic stone | alabaster,300011101,rule
+ham,material,Bead: Bronze; Pin: Copper or low-tin bronze,1,choice,or,Bronze,300010957,Copper | low-tin bronze,300011020 | 300010957,hand
+ham,material,Black hematite or jet,1,choice,or,,,Black hematite | jet,,rule
+ham,material,Black steatite or schist,1,choice,or,,,Black steatite | schist,,rule
+ham,material,Black steatite or serpentine,1,choice,or,,,Black steatite | serpentine,,rule
+ham,material,Bone or ivory,1,choice,or,,,Bone | ivory,300011798 | 300011857,rule
+ham,material,Carnelian or garnet,1,choice,or,,,Carnelian | garnet,,rule
+ham,material,"Copper alloy, glass or amber inlays",1,choice,or,Copper alloy,300011020,Glass | Amber,300010797,hand
+ham,material,"Coptic limestone or fine sandstone, dark pinkish-orange",1,choice,or,,,Coptic limestone | fine sandstone,300011286 | 300011376,rule
+ham,material,Cup or skyphos,1,choice,or,,,Cup | skyphos,,rule
+ham,material,Fibula: leaded bronze or leaded copper; Pin: Copper,1,choice,or,Copper,300011020,leaded bronze | leaded copper,300010957 | 300011020,hand
+ham,material,Green jasper or heliotrope,1,choice,or,,,Green jasper | heliotrope,,rule
+ham,material,Ivory or bone,1,choice,or,,,Ivory | bone,300011857 | 300011798,rule
+ham,material,Marble or gypsum,1,choice,or,,,Marble | gypsum,300011443,rule
+ham,material,Mixed copper alloy or leaded bronze,1,choice,or,,,Mixed copper alloy | leaded bronze,300011020 | 300010957,rule
+ham,material,Opaque pale blue-green glass or faience,1,choice,or,,,Opaque pale blue-green glass | faience,300010797 | 300265183,rule
+ham,material,Silver or billon,1,choice,or,,,Silver | billon,300011029,rule
+ham,material,Steatite or possibly chlorite,1,choice,possibly,,,Steatite | chlorite,,rule
+ham,material,Terracotta? Earthenware?,1,choice,possibly,,,Terracotta | Earthenware,300010669 | 300140803,hand
+ham,material,White marble or alabaster,1,choice,or,,,White marble | alabaster,300011443 | 300011101,rule
+ham,material,"Bronze, traces of silvering and possible gilding",1,detail,possibly,Bronze,300010957,,,rule
+ham,material,"Crystalline Greek marble, perhaps from Naxos",1,detail,possibly,Crystalline Greek marble,300011443,,,rule
+ham,material,"Crystalline Greek marble, probably from Thasos",1,detail,probably,Crystalline Greek marble,300011443,,,rule
+ham,material,"Crystalline Greek marble, probably from the Greek islands",1,detail,probably,Crystalline Greek marble,300011443,,,rule
+ham,material,Cyrstalline Greek island marble (perhaps from Thasos),1,detail,possibly,Cyrstalline Greek island marble,300011443,,,rule
+ham,material,"Dolomitic marble, probably from Thasos",1,detail,probably,Dolomitic marble,300011443,,,rule
+ham,material,Greek island (Naxian?) marble,1,detail,possibly,Greek island marble,300011443,,,rule
+ham,material,"Greek mainland marble, probably Pentelic",1,detail,probably,Greek mainland marble,300011443,,,rule
+ham,material,"Greek marble, from Thasos or northwest Asia Minor",1,detail,or,Greek marble,300011443,,,rule
+ham,material,"Greek marble, probably from the Aegean islands",1,detail,probably,Greek marble,300011443,,,rule
+ham,material,"Green glaze, gold neck and handle (neck possibly modern)",1,detail,possibly,Gold,300011021,,,hand
+ham,material,Italian marble (?),1,detail,possibly,Marble,300011443,,,hand
+ham,material,"Low-grade crystalline marble, perhaps from western Asia Minor",1,detail,possibly,Low-grade crystalline marble,300011443,,,rule
+ham,material,"Low-grade marble from northwest Asia Minor or Propontis, with streaks of grey",1,detail,or,Marble,300011443,,,hand
+ham,material,Marble from Asia Minor (?),1,detail,possibly,Marble,300011443,,,hand
+ham,material,"Marble from Attica, seemingly Pentelic",1,detail,probably,Marble from Attica,300011443,,,rule
+ham,material,Marble from Greek islands (?),1,detail,possibly,Marble,300011443,,,hand
+ham,material,"Marble from Greek islands, Paros or Naxos",1,detail,or,Marble from Greek islands,300011443,,,rule
+ham,material,Marble from Greek mainland (Hymettan?),1,detail,possibly,Marble from Greek mainland,300011443,,,rule
+ham,material,Marble from mainland Greece (?),1,detail,possibly,Marble,300011443,,,hand
+ham,material,"Marble from mainland Greece, Pentelic (?)",1,detail,possibly,Marble from mainland Greece,300011443,,,rule
+ham,material,Marble from northwest (?) Asia Minor,1,detail,possibly,Marble,300011443,,,hand
+ham,material,Marble from the Greek islands or Western Asia Minor,1,detail,or,Marble,300011443,,,hand
+ham,material,"Marble from the northern Aegean, probably Thasos",1,detail,probably,Marble from the northern Aegean,300011443,,,rule
+ham,material,Marble seemingly from western Asia Minor,1,detail,probably,Marble,300011443,,,hand
+ham,material,"Marble, from Italy or North Africa",1,detail,or,Marble,300011443,,,rule
+ham,material,"Marble, probably Hymettan",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Marble, probably from Sounion",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Marble, seemingly Pentelic",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Marble, seemingly from Asia Minor",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Marble, seemingly from mainland Greece",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Marble, seemingly from mainland Greece, possibly Pentelic, with slight crystals",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Marble, seemingly from the Greek islands",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Marble, seemingly from western Asia Minor",1,detail,probably,Marble,300011443,,,rule
+ham,material,"Mixed copper alloy, lid possibly tinned",1,detail,possibly,Mixed copper alloy,300011020,,,rule
+ham,material,Pentelic (?) marble,1,detail,possibly,Marble,300011443,,,hand
+ham,material,Silver coin set in gold-plated(?) spoon,1,detail,possibly,Silver,300011029,,,hand
+ham,material,"Terracotta; pinkish-buff clay, apparently unpainted",1,detail,probably,Terracotta,300010669,,,rule
+ham,material,Thasian (?) marble,1,detail,possibly,Marble,300011443,,,hand
+ham,material,White marble with buff skin (or soiling),1,detail,or,White marble with buff skin,300011443,,,rule
+ham,material,Silver?,4,statement,possibly,,,Silver,300011029,rule
+ham,material,Bronze?,2,statement,possibly,,,Bronze,300010957,rule
+ham,material,Carnelian?,2,statement,possibly,,,Carnelian,,rule
+ham,material,Copper?,2,statement,possibly,,,Copper,300011020,rule
+ham,material,Probably shell,2,statement,probably,,,shell,300011829,rule
+ham,material,Black granite(?),1,statement,possibly,,,Black granite,300011183,rule
+ham,material,Blue glass?,1,statement,possibly,,,Blue glass,300010797,rule
+ham,material,Dark green jasper(?),1,statement,possibly,,,Dark green jasper,,rule
+ham,material,Gold-plated silver?,1,statement,possibly,,,Gold-plated silver,300011029,rule
+ham,material,Green stone (?),1,statement,possibly,,,Green stone,,rule
+ham,material,Lapis lazuli (?),1,statement,possibly,,,Lapis lazuli,,rule
+ham,material,"Layered stone, probably carnelian",1,statement,probably,Layered stone,,Carnelian,,hand
+ham,material,Light gray sandstone (?),1,statement,possibly,,,Light gray sandstone,300011376,rule
+ham,material,Mosaic on plaster with iron?,1,statement,possibly,Plaster,,Iron,300011002,hand
+ham,material,Plaster (?),1,statement,possibly,,,Plaster,,rule
+ham,material,Possibly sandstone,1,statement,possibly,,,sandstone,300011376,rule
+ham,material,Silver (?),1,statement,possibly,,,Silver,300011029,rule
+ham,material,Silver-plated?,1,statement,possibly,,,Silver-plated,300011029,rule
+ham,material,Silvered bronze?,1,statement,possibly,,,Silvered bronze,300010957,rule
+ham,material,Stone (?) glued onto clear chalcedony,1,statement,possibly,Chalcedony,,Stone,,hand
+ham,material,Stone?,1,statement,possibly,,,Stone,,rule
+ham,material,gold(?),1,statement,possibly,,,gold,300011021,rule
+ham,place,"Ancient & Byzantine World, Europe, Macedonia or Thessaly",3,choice,or,,,Macedonia | Thessaly,,rule
+ham,place,"Ancient & Byzantine World, Asia, Syria or Phoenicia",2,choice,or,,,Syria | Phoenicia,,rule
+ham,place,"Ancient & Byzantine World, Europe, Boeotia or Attica",2,choice,or,,,Boeotia | Attica,,rule
+ham,place,"Ancient & Byzantine World, Asia, Sidon or Damascus (Syria)",1,choice,or,,,Sidon | Damascus,,rule
+ham,place,"Ancient & Byzantine World, Europe, Macedonia, Aigai or Pella (Macedonia)",1,choice,or,,,Aigai | Pella,,rule
+ham,place,"Ancient & Byzantine World, Europe, South Italy or Sicily",1,choice,or,,,South Italy | Sicily,,rule
+ham,place,"Ancient & Byzantine World, Europe, Attica?",8,statement,possibly,,,Attica,,rule
+ham,place,"Ancient & Byzantine World, Europe, Sicily?",6,statement,possibly,,,Sicily,,rule
+ham,place,"Ancient & Byzantine World, Africa, Egypt?",4,statement,possibly,,,Egypt,,rule
+ham,place,"Ancient & Byzantine World, Asia?",4,statement,possibly,,,Asia,,rule
+ham,place,"Ancient & Byzantine World, Asia, Asia Minor?",3,statement,possibly,,,Asia Minor,,rule
+ham,place,"Ancient & Byzantine World, Europe, Argolis, Heraion (Argolis)?",3,statement,possibly,,,Heraion,,rule
+ham,place,"Ancient & Byzantine World, Europe, Corinth? (Corinthia)",3,statement,possibly,,,Corinth,,rule
+ham,place,"Ancient & Byzantine World, Asia, Smyrna (Ionia)?",2,statement,possibly,,,Smyrna,,rule
+ham,place,"Ancient & Byzantine World, Europe, Etruria?",2,statement,possibly,,,Etruria,,rule
+ham,place,"Ancient & Byzantine World, Europe, Northern Greece?",2,statement,possibly,,,Northern Greece,,rule
+ham,place,"Ancient & Byzantine World, Europe, South Italy?",2,statement,possibly,,,South Italy,,rule
+ham,place,"Ancient & Byzantine World, Asia, Damascus? (Syria)",1,statement,possibly,,,Damascus,,rule
+ham,place,"Ancient & Byzantine World, Europe, Argolis?",1,statement,possibly,,,Argolis,,rule
+ham,place,"Ancient & Byzantine World, Europe, Elis province, Olympia (?)",1,statement,possibly,,,Olympia,,rule
+ham,place,"Ancient & Byzantine World, Europe, Olympia (Elis)?",1,statement,possibly,,,Olympia,,rule
+ham,place,"Ancient & Byzantine World, Europe, Sardinia?",1,statement,possibly,,,Sardinia,,rule
+ham,place,"Middle East, Türkiye (Turkey), Istanbul?",1,statement,possibly,,,Istanbul,,rule
+ham,place,"Ancient & Byzantine World, Uncertain Mint",184,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, Pannonia (Uncertain Mint)",14,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Asia, Syria, Uncertain Mint",12,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, Gaul, Gaul (Uncertain Mint)",9,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Asia, Uncertain Mint",4,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, Uncertain European Mint",4,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Asia, Uncertain Mint (Pontus)",3,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, South Italy (Uncertain Mint)",3,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, Dacia (Uncertain Mint)",2,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, Macedonia, Uncertain Mint (Macedonia)",2,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, Umbria (Uncertain Mint)",2,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Asia, Uncertain Cyprus Mint",1,unknown,,,,,,rule
+ham,place,"Ancient & Byzantine World, Europe, Uncertain Sicilian Mint",1,unknown,,,,,,rule
+met,culture,Greek or Roman,97,choice,or,,,Greek | Roman,300386130 | 300020533,rule
+met,culture,Phoenician or Carthaginian,20,choice,or,,,Phoenician | Carthaginian,300020645,rule
+met,culture,Greek or Etruscan,13,choice,or,,,Greek | Etruscan,300386130 | 300020471,rule
+met,culture,Eastern Mediterranean or Italian,12,choice,or,,,Eastern Mediterranean | Italian,300111198,rule
+met,culture,Etruscan or Italic,12,choice,or,,,Etruscan | Italic,300020471,rule
+met,culture,Cypriot or Phoenician,9,choice,or,,,Cypriot | Phoenician,300020627 | 300020645,rule
+met,culture,Greek or Achaemenid,9,choice,or,,,Greek | Achaemenid,300386130,rule
+met,culture,Greek or Cypriot,9,choice,or,,,Greek | Cypriot,300386130 | 300020627,rule
+met,culture,East Greek or Lydian,7,choice,or,,,East Greek | Lydian,300386130,rule
+met,culture,East Germanic or nomadic (?),6,choice,possibly,,,East Germanic | nomadic,,rule
+met,culture,Etruscan or Roman,6,choice,or,,,Etruscan | Roman,300020471 | 300020533,rule
+met,culture,East Greek or Parthian,5,choice,or,,,East Greek | Parthian,300386130,rule
+met,culture,Egyptian or Cypriot,5,choice,or,,,Egyptian | Cypriot,300020251 | 300020627,rule
+met,culture,"Greek or Roman, Cypriot",5,choice,or,,,Greek | Roman,300386130 | 300020533,rule
+met,culture,Italic or Roman,5,choice,or,,,Italic | Roman,300020533,rule
+met,culture,Roman or later,5,choice,or,,,Roman,300020533,rule
+met,culture,Carthaginian or Eastern Mediterranean,4,choice,or,,,Carthaginian | Eastern Mediterranean,,rule
+met,culture,Eastern Mediterranean or South Italian,4,choice,or,,,Eastern Mediterranean | South Italian,,rule
+met,culture,Etruscan or South Italian,4,choice,or,,,Etruscan | South Italian,300020471,rule
+met,culture,Roman or Islamic,4,choice,or,,,Roman | Islamic,300020533,rule
+met,culture,Cypriot or Greek,3,choice,or,,,Cypriot | Greek,300020627 | 300386130,rule
+met,culture,Egyptian or Levantine,3,choice,or,,,Egyptian | Levantine,300020251,rule
+met,culture,Levantine or Cypriot,3,choice,or,,,Levantine | Cypriot,300020627,rule
+met,culture,Roman or Byzantine,3,choice,or,,,Roman | Byzantine,300020533,rule
+met,culture,Roman or Frankish,3,choice,or,,,Roman | Frankish,300020533,rule
+met,culture,"Greek, South Italian or Etruscan",2,choice,or,,,Greek | Etruscan,300386130 | 300020471,hand
+met,culture,Probably western Asiatic or Levantine,2,choice,probably,,,western Asiatic | Levantine,,rule
+met,culture,Roman or Greek,2,choice,or,,,Roman | Greek,300020533 | 300386130,rule
+met,culture,Campanian or South Italian Greek,1,choice,or,,,Campanian | South Italian Greek,,rule
+met,culture,Cycladic or Cretan,1,choice,or,,,Cycladic | Cretan,,rule
+met,culture,Cypriot or Aegean,1,choice,or,,,Cypriot | Aegean,300020627,rule
+met,culture,East Greek or Cypriot,1,choice,or,,,East Greek | Cypriot,300386130 | 300020627,rule
+met,culture,Egyptian or Levantin,1,choice,or,,,Egyptian | Levantin,300020251,rule
+met,culture,Egyptian or Phoenician,1,choice,or,,,Egyptian | Phoenician,300020251 | 300020645,rule
+met,culture,Etruscan or Campanian,1,choice,or,,,Etruscan | Campanian,300020471,rule
+met,culture,Etruscan or Praenestine,1,choice,or,,,Etruscan | Praenestine,300020471,rule
+met,culture,Etruscan or Umbrian,1,choice,or,,,Etruscan | Umbrian,300020471,rule
+met,culture,Euboean or Cypriot,1,choice,or,,,Euboean | Cypriot,300020627,rule
+met,culture,"Greek or Etruscan, South Italian (Campanian)",1,choice,or,,,Greek | Etruscan,300386130 | 300020471,rule
+met,culture,Greek or Scythian,1,choice,or,,,Greek | Scythian,300386130,rule
+met,culture,"Greek, Attic or Etruscan",1,choice,or,,,Greek | Etruscan,300386130 | 300020471,hand
+met,culture,"Greek, Ptolemaic or Roman",1,choice,or,,,Greek | Roman,300386130 | 300020533,hand
+met,culture,"Greek, Ptolemaic or Roman, Egyptian",1,choice,or,,,Greek | Roman,300386130 | 300020533,hand
+met,culture,"Greek, South Italian or Roman",1,choice,or,,,Greek | Roman,300386130 | 300020533,hand
+met,culture,"Hellenistic, Roman, or Islamic",1,choice,or,,,Hellenistic | Roman | Islamic,300020533,hand
+met,culture,Italian or British,1,choice,or,,,Italian | British,300111198 | 300111159,rule
+met,culture,Late Villanovan or Early Etruscan,1,choice,or,,,Late Villanovan | Early Etruscan,300020471,rule
+met,culture,Lydian or Achaemenid,1,choice,or,,,Lydian | Achaemenid,,rule
+met,culture,Minoan or Greek,1,choice,or,,,Minoan | Greek,300386130,rule
+met,culture,Mycenaean or Cypro-Mycenaean,1,choice,or,,,Mycenaean | Cypro-Mycenaean,,rule
+met,culture,Mycenaean or Italic,1,choice,or,,,Mycenaean | Italic,,rule
+met,culture,Near Eastern or Greek,1,choice,or,,,Near Eastern | Greek,300386130,rule
+met,culture,Possibly South Italian or Etruscan,1,choice,possibly,,,South Italian | Etruscan,300020471,rule
+met,culture,Roman or Islamic (?),1,choice,possibly,,,Roman | Islamic,300020533,rule
+met,culture,South Italian or Etruscan,1,choice,or,,,South Italian | Etruscan,300020471,rule
+met,culture,"Greek, Eastern Mediterranean or Italian",21,detail,or,Greek,300386130,,,rule
+met,culture,"Roman, probably Italian",20,detail,probably,Roman,300020533,,,rule
+met,culture,"Greek, Corinthian?",16,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Attic?",13,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, probably Attic",9,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, probably Boeotian",8,detail,probably,Greek,300386130,,,rule
+met,culture,"Roman, probably Egyptian",7,detail,probably,Roman,300020533,,,rule
+met,culture,"Greek, Attic ?",5,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Attic or Boeotian",5,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, Corinthian ?",5,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, South Italian?",5,detail,possibly,Greek,300386130,,,rule
+met,culture,"Egyptian, Ptolemaic or Roman",4,detail,or,Egyptian,300020251,,,rule
+met,culture,"Etruscan, Subgeometric, probably Caeretan",4,detail,probably,Etruscan,300020471,,,rule
+met,culture,"Greek, possibly Rhodian",4,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, probably Eastern Mediterranean",4,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, Eastern Mediterranean or possibly Italian",3,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Rhodian ?",3,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, possibly Attic",3,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, probably Rhodian",3,detail,probably,Greek,300386130,,,rule
+met,culture,"Apulian, possibly Tarentine",2,detail,possibly,Apulian,,,,rule
+met,culture,"Etruscan, Chiusi or environs",2,detail,or,Etruscan,300020471,,,rule
+met,culture,"Etruscan, Etrusco-Corinthian?",2,detail,possibly,Etruscan,300020471,,,rule
+met,culture,"Greek, Asia Minor, Myrina (?)",2,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Chalcidian?",2,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Cretan ?",2,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Eastern Mediterranean, possibly Alexandrian",2,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, South Italian (?)",2,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, South Italian ?",2,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, South Italian, Lucanian?",2,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, South Italian, probably Apulian",2,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, probably Asia Minor",2,detail,probably,Greek,300386130,,,rule
+met,culture,"Roman, possibly Egyptian",2,detail,possibly,Roman,300020533,,,rule
+met,culture,"Roman, probably northern Italian",2,detail,probably,Roman,300020533,,,rule
+met,culture,"East Greek, Clazomenian?",1,detail,possibly,East Greek,300386130,,,rule
+met,culture,"East Greek, perhaps Rhodian",1,detail,possibly,East Greek,300386130,,,rule
+met,culture,"Egyptian, Greek or Roman",1,detail,or,Egyptian,300020251,,,rule
+met,culture,"Etruscan, probably Chiusine",1,detail,probably,Etruscan,300020471,,,rule
+met,culture,"Etruscan, probably Tarquinian",1,detail,probably,Etruscan,300020471,,,rule
+met,culture,"Etruscan, probably Vulcian",1,detail,probably,Etruscan,300020471,,,rule
+met,culture,"Greek, Asia Minor ?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Asia Minor, Smyrna ?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Asia Minor, probably Myrina",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, Asia Minor, probably Smyrna",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, Attic (?)",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Attic or South Italian",1,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, Boeotian (or Attic)",1,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, Boeotian or Attic",1,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, Cretan or South Italian",1,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, Ionian ?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Laconian?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Locrian possibly",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Pergamene (?)",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Sicilian ?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Sicilian or South Italian",1,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, South Italian, Apulian?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, South Italian, Campanian or Sicilian",1,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, South Italian, Locrian ?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, South Italian, probably Paestan",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, Spain ?",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, Syria-Palestine or Egypt",1,detail,or,Greek,300386130,,,rule
+met,culture,"Greek, perhaps Attic",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, perhaps Boeotian",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, perhaps Corinthian",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, perhaps Laconian",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, perhaps from Asia Minor",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, possibly Boeotian",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, possibly Corinthian",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, possibly Cumaean",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, possibly Egyptian",1,detail,possibly,Greek,300386130,,,rule
+met,culture,"Greek, probably Corinthian",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, probably Cycladic or northern Ionian",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, probably Cypriot",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, probably Ptolemaic",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Greek, probably West Greek, possibly Centuripe",1,detail,probably,Greek,300386130,,,rule
+met,culture,"Italic, possibly Daunian",1,detail,possibly,Italic,,,,rule
+met,culture,"Roman, Cypriot (?)",1,detail,possibly,Roman,300020533,,,rule
+met,culture,"Roman, Egyptian (?)",1,detail,possibly,Roman,300020533,,,rule
+met,culture,"Roman, Gaul (?)",1,detail,possibly,Roman,300020533,,,rule
+met,culture,"Roman, South Italian (Campanian) ?",1,detail,possibly,Roman,300020533,,,rule
+met,culture,"Roman, Syro-Palestinian or Italian",1,detail,or,Roman,300020533,,,rule
+met,culture,Greek ?,11,statement,possibly,,,Greek,300386130,rule
+met,culture,Possibly Cypriot,10,statement,possibly,,,Cypriot,300020627,rule
+met,culture,Roman ?,4,statement,possibly,,,Roman,300020533,rule
+met,culture,Cypriot ?,3,statement,possibly,,,Cypriot,300020627,rule
+met,culture,Egyptian (?),3,statement,possibly,,,Egyptian,300020251,rule
+met,culture,Probably Etruscan,3,statement,probably,,,Etruscan,300020471,rule
+met,culture,Roman?,3,statement,possibly,,,Roman,300020533,rule
+met,culture,Etruscan?,2,statement,possibly,,,Etruscan,300020471,rule
+met,culture,Greek (?),2,statement,possibly,,,Greek,300386130,rule
+met,culture,Greek?,2,statement,possibly,,,Greek,300386130,rule
+met,culture,Islamic (?),2,statement,possibly,,,Islamic,,rule
+met,culture,Islamic?,2,statement,possibly,,,Islamic,,rule
+met,culture,Phoenician (?),2,statement,possibly,,,Phoenician,300020645,rule
+met,culture,Phoenician?,2,statement,possibly,,,Phoenician,300020645,rule
+met,culture,Roman (?),2,statement,possibly,,,Roman,300020533,rule
+met,culture,Cypriot?,1,statement,possibly,,,Cypriot,300020627,rule
+met,culture,East Greek ?,1,statement,possibly,,,East Greek,300386130,rule
+met,culture,Etruscan ?,1,statement,possibly,,,Etruscan,300020471,rule
+met,culture,"Greek?, Attic",1,statement,possibly,,,Greek,300386130,rule
+met,culture,"Minoan ?, Crete",1,statement,possibly,,,Minoan,,rule
+met,culture,Modern?,1,statement,possibly,,,,,rule
+met,culture,Possibly Carthaginian,1,statement,possibly,,,Carthaginian,,rule
+met,culture,Possibly Etruscan,1,statement,possibly,,,Etruscan,300020471,rule
+met,culture,Possibly Frankish,1,statement,possibly,,,Frankish,,rule
+met,culture,Possibly Greek,1,statement,possibly,,,Greek,300386130,rule
+met,culture,Possibly Merovingian,1,statement,possibly,,,Merovingian,,rule
+met,culture,Post-Roman (?),1,statement,possibly,,,Post-Roman,300020533,rule
+met,culture,Probably Phoenician,1,statement,probably,,,Phoenician,300020645,rule
+met,culture,South Italian ?,1,statement,possibly,,,South Italian,,rule
+met,culture,Venetian (?),1,statement,possibly,,,Venetian,,rule
+met,date,1st or 2nd century CE,53,choice,or,,,1st or 2nd century CE,,rule
+met,date,7th century BCE or later,26,choice,or,,,7th century BCE or later,,rule
+met,date,late 6th or early 5th century BCE,22,choice,or,,,late 6th or early 5th century BCE,,rule
+met,date,late 4th or early 3rd century BCE,13,choice,or,,,late 4th or early 3rd century BCE,,rule
+met,date,5th century BCE or later,9,choice,or,,,5th century BCE or later,,rule
+met,date,6th–4th century BCE or later,9,choice,or,,,6th–4th century BCE or later,,rule
+met,date,3rd or 2nd century BCE,7,choice,or,,,3rd or 2nd century BCE,,rule
+met,date,6th century BCE or later,7,choice,or,,,6th century BCE or later,,rule
+met,date,late 5th or early 4th century BCE,7,choice,or,,,late 5th or early 4th century BCE,,rule
+met,date,middle or 3rd quarter of the 6th century BCE,7,choice,or,,,middle or 3rd quarter of the 6th century BCE,,rule
+met,date,3rd century BCE or later,6,choice,or,,,3rd century BCE or later,,rule
+met,date,3rd century CE or later,6,choice,or,,,3rd century CE or later,,rule
+met,date,1st century CE or later,5,choice,or,,,1st century CE or later,,rule
+met,date,2nd or 3rd quarter of the 6th century BCE,5,choice,or,,,2nd or 3rd quarter of the 6th century BCE,,rule
+met,date,4th century CE or later,4,choice,or,,,4th century CE or later,,rule
+met,date,late 4th or 3rd century BCE,4,choice,or,,,late 4th or 3rd century BCE,,rule
+met,date,2nd or 3rd century CE,3,choice,or,,,2nd or 3rd century CE,,rule
+met,date,4th century BCE or later,3,choice,or,,,4th century BCE or later,,rule
+met,date,4th or 3rd century BCE,3,choice,or,,,4th or 3rd century BCE,,rule
+met,date,4th–5th century CE or later,3,choice,or,,,4th–5th century CE or later,,rule
+met,date,5th century CE or later,3,choice,or,,,5th century CE or later,,rule
+met,date,6th century or later,3,choice,or,,,6th century or later,,rule
+met,date,ca. 1600–1050 BCE or earlier,3,choice,or,,,ca. 1600–1050 BCE or earlier,,rule
+met,date,late 7th or early 6th century BCE,3,choice,or,,,late 7th or early 6th century BCE,,rule
+met,date,19th or early 20th century,2,choice,or,,,19th or early 20th century,,rule
+met,date,1st–3rd century CE or later,2,choice,or,,,1st–3rd century CE or later,,rule
+met,date,3rd–4th century CE or later,2,choice,or,,,3rd–4th century CE or later,,rule
+met,date,4th–3rd century BCE or later,2,choice,or,,,4th–3rd century BCE or later,,rule
+met,date,5th or 4th century BCE,2,choice,or,,,5th or 4th century BCE,,rule
+met,date,6th or 5th century BCE,2,choice,or,,,6th or 5th century BCE,,rule
+met,date,ca. 1400–1200 BCE or later,2,choice,or,,,ca. 1400–1200 BCE or later,,rule
+met,date,late 5th or 4th century BCE,2,choice,or,,,late 5th or 4th century BCE,,rule
+met,date,late 6th century or early 5th century BCE,2,choice,or,,,late 6th century or early 5th century BCE,,rule
+met,date,late 7th or first half of the 6th century BCE,2,choice,or,,,late 7th or first half of the 6th century BCE,,rule
+met,date,middle or 3rd quarter of the 5th century BCE,2,choice,or,,,middle or 3rd quarter of the 5th century BCE,,rule
+met,date,12th or 11th century BCE,1,choice,or,,,12th or 11th century BCE,,rule
+met,date,1st century BCE or 1st century CE,1,choice,or,,,1st century BCE or 1st century CE,,rule
+met,date,1st or 2nd century A.D,1,choice,or,,,1st or 2nd century A.D,,rule
+met,date,2400–2300 BCE or later,1,choice,or,,,2400–2300 BCE or later,,rule
+met,date,286–305 CE or 306/7–308/9,1,choice,or,,,286–305 CE or 306/7–308/9,,rule
+met,date,2nd half of 5th century BCE or later,1,choice,or,,,2nd half of 5th century BCE or later,,rule
+met,date,2nd half of the 5th or 4th century BCE,1,choice,or,,,2nd half of the 5th or 4th century BCE,,rule
+met,date,2nd half of the 5th or early 4th century BCE,1,choice,or,,,2nd half of the 5th or early 4th century BCE,,rule
+met,date,2nd millennium BCE or later,1,choice,or,,,2nd millennium BCE or later,,rule
+met,date,2nd or 1st century BCE,1,choice,or,,,2nd or 1st century BCE,,rule
+met,date,2nd or 3rd quarter of the 6th century,1,choice,or,,,2nd or 3rd quarter of the 6th century,,rule
+met,date,2nd or middle quarter of the 6th century BCE,1,choice,or,,,2nd or middle quarter of the 6th century BCE,,rule
+met,date,2nd quarter of the 4th century BCE or later,1,choice,or,,,2nd quarter of the 4th century BCE or later,,rule
+met,date,2nd quarter or middle of the 5th century BCE,1,choice,or,,,2nd quarter or middle of the 5th century BCE,,rule
+met,date,2nd quarter or middle of the 6th century BCE,1,choice,or,,,2nd quarter or middle of the 6th century BCE,,rule
+met,date,2nd–3rd century CE or later,1,choice,or,,,2nd–3rd century CE or later,,rule
+met,date,3rd quarter of the 5th century BCE or later,1,choice,or,,,3rd quarter of the 5th century BCE or later,,rule
+met,date,3rd–1st century BCE or 4th century CE,1,choice,or,,,3rd–1st century BCE or 4th century CE,,rule
+met,date,3rd–2nd century BCE or 1st century CE,1,choice,or,,,3rd–2nd century BCE or 1st century CE,,rule
+met,date,3rd–2nd century BCE or 2nd century CE?,1,choice,possibly,,,3rd–2nd century BCE or 2nd century CE?,,rule
+met,date,"3rd–2nd century BCE, or 1st century CE",1,choice,or,,,"3rd–2nd century BCE, or 1st century CE",,rule
+met,date,3rd–5th century CE or later,1,choice,or,,,3rd–5th century CE or later,,rule
+met,date,4th millennium BCE or ca. 1450–1400 BCE,1,choice,or,,,4th millennium BCE or ca. 1450–1400 BCE,,rule
+met,date,4th or 3rd century BCE ?,1,choice,possibly,,,4th or 3rd century BCE ?,,rule
+met,date,5th millennium or later,1,choice,or,,,5th millennium or later,,rule
+met,date,5th or early 4th century BCE,1,choice,or,,,5th or early 4th century BCE,,rule
+met,date,5th–6th century CE or later,1,choice,or,,,5th–6th century CE or later,,rule
+met,date,7th century or later,1,choice,or,,,7th century or later,,rule
+met,date,8th century CE or later,1,choice,or,,,8th century CE or later,,rule
+met,date,ca. 1600 BCE or later,1,choice,or,,,ca. 1600 BCE or later,,rule
+met,date,ca. 1750–1700 BCE or 3rd–1st century BCE,1,choice,or,,,ca. 1750–1700 BCE or 3rd–1st century BCE,,rule
+met,date,ca. 2nd half of 6th century BCE or later,1,choice,or,,,ca. 2nd half of 6th century BCE or later,,rule
+met,date,ca. 450 BCE or later,1,choice,or,,,ca. 450 BCE or later,,rule
+met,date,"ca. 5 BCE, or later",1,choice,or,,,"ca. 5 BCE, or later",,rule
+met,date,ca. 500 BCE or later,1,choice,or,,,ca. 500 BCE or later,,rule
+met,date,ca. 5th or 4th century BCE?,1,choice,possibly,,,ca. 5th or 4th century BCE?,,rule
+met,date,ca. late 5th or early 4th century BCE,1,choice,or,,,ca. late 5th or early 4th century BCE,,rule
+met,date,end of 6th or early 5th century BCE,1,choice,or,,,end of 6th or early 5th century BCE,,rule
+met,date,first half or middle of the 6th century BCE,1,choice,or,,,first half or middle of the 6th century BCE,,rule
+met,date,late 1st century BCE or 1st century CE,1,choice,or,,,late 1st century BCE or 1st century CE,,rule
+met,date,late 1st century BCE or later,1,choice,or,,,late 1st century BCE or later,,rule
+met,date,late 2nd or 1st century BCE,1,choice,or,,,late 2nd or 1st century BCE,,rule
+met,date,late 7th century or early 6th century BCE,1,choice,or,,,late 7th century or early 6th century BCE,,rule
+met,date,mid 5th century BCE or later,1,choice,or,,,mid 5th century BCE or later,,rule
+met,date,mid- or 2nd half of 6th century BCE,1,choice,or,,,mid- or 2nd half of 6th century BCE,,rule
+met,date,middle or 2nd half of the 6th century BCE,1,choice,or,,,middle or 2nd half of the 6th century BCE,,rule
+met,date,middle or second half of the 5th century BCE,1,choice,or,,,middle or second half of the 5th century BCE,,rule
+met,date,middle or third quarter of the 6th century BCE,1,choice,or,,,middle or third quarter of the 6th century BCE,,rule
+met,date,second or third quarter of the 6th century BCE,1,choice,or,,,second or third quarter of the 6th century BCE,,rule
+met,date,6th century BCE?,18,statement,possibly,,,6th century BCE?,,rule
+met,date,5th century BCE ?,11,statement,possibly,,,5th century BCE ?,,rule
+met,date,5th century BCE?,10,statement,possibly,,,5th century BCE?,,rule
+met,date,probably 7th century BCE,5,statement,probably,,,probably 7th century BCE,,rule
+met,date,2nd century BCE(?),4,statement,possibly,,,2nd century BCE(?),,rule
+met,date,3rd century BCE(?),3,statement,possibly,,,3rd century BCE(?),,rule
+met,date,4th century BCE ?,3,statement,possibly,,,4th century BCE ?,,rule
+met,date,4th century BCE(?),3,statement,possibly,,,4th century BCE(?),,rule
+met,date,6th century BCE(?),3,statement,possibly,,,6th century BCE(?),,rule
+met,date,6th–4th centuries? BCE,3,statement,possibly,,,6th–4th centuries? BCE,,rule
+met,date,early 3rd century BCE (?),3,statement,possibly,,,early 3rd century BCE (?),,rule
+met,date,mid-5th century? BCE,3,statement,possibly,,,mid-5th century? BCE,,rule
+met,date,probably 4th century BCE,3,statement,probably,,,probably 4th century BCE,,rule
+met,date,2nd century BCE (?),2,statement,possibly,,,2nd century BCE (?),,rule
+met,date,3rd century BCE (?),2,statement,possibly,,,3rd century BCE (?),,rule
+met,date,5th–4th century BCE?,2,statement,possibly,,,5th–4th century BCE?,,rule
+met,date,600–480 BCE?,2,statement,possibly,,,600–480 BCE?,,rule
+met,date,6th–3rd century BCE?,2,statement,possibly,,,6th–3rd century BCE?,,rule
+met,date,7th–6th century BCE?,2,statement,possibly,,,7th–6th century BCE?,,rule
+met,date,modern?,2,statement,possibly,,,modern?,,rule
+met,date,possibly 3rd–5th century CE,2,statement,possibly,,,possibly 3rd–5th century CE,,rule
+met,date,possibly 7th–6th century BCE,2,statement,possibly,,,possibly 7th–6th century BCE,,rule
+met,date,probably 3rd century CE,2,statement,probably,,,probably 3rd century CE,,rule
+met,date,probably 6th–4th century BCE,2,statement,probably,,,probably 6th–4th century BCE,,rule
+met,date,17th century?,1,statement,possibly,,,17th century?,,rule
+met,date,1900–1600 BCE?,1,statement,possibly,,,1900–1600 BCE?,,rule
+met,date,2nd century CE(?),1,statement,possibly,,,2nd century CE(?),,rule
+met,date,2nd–1st century BCE (?),1,statement,possibly,,,2nd–1st century BCE (?),,rule
+met,date,3rd century BCE ?,1,statement,possibly,,,3rd century BCE ?,,rule
+met,date,3rd century BCE?,1,statement,possibly,,,3rd century BCE?,,rule
+met,date,3rd century CE ?,1,statement,possibly,,,3rd century CE ?,,rule
+met,date,3rd–2nd century BCE(?),1,statement,possibly,,,3rd–2nd century BCE(?),,rule
+met,date,4th century B.C (?),1,statement,possibly,,,4th century B.C (?),,rule
+met,date,4th century BCE (?),1,statement,possibly,,,4th century BCE (?),,rule
+met,date,4th century BCE?,1,statement,possibly,,,4th century BCE?,,rule
+met,date,4th–3rd century BCE (?),1,statement,possibly,,,4th–3rd century BCE (?),,rule
+met,date,4th–5th century CE ?,1,statement,possibly,,,4th–5th century CE ?,,rule
+met,date,5th century? BCE,1,statement,possibly,,,5th century? BCE,,rule
+met,date,6th century (?),1,statement,possibly,,,6th century (?),,rule
+met,date,6th–4th century BCE ?,1,statement,possibly,,,6th–4th century BCE ?,,rule
+met,date,7th century BCE ?,1,statement,possibly,,,7th century BCE ?,,rule
+met,date,7th century BCE?,1,statement,possibly,,,7th century BCE?,,rule
+met,date,7th–5th century BCE ?,1,statement,possibly,,,7th–5th century BCE ?,,rule
+met,date,7th–5th century BCE?,1,statement,possibly,,,7th–5th century BCE?,,rule
+met,date,8th century BCE?,1,statement,possibly,,,8th century BCE?,,rule
+met,date,Modern?,1,statement,possibly,,,Modern?,,rule
+met,date,ca. 1600–1050 BCE (?),1,statement,possibly,,,ca. 1600–1050 BCE (?),,rule
+met,date,ca. 1600–1200 BCE (?),1,statement,possibly,,,ca. 1600–1200 BCE (?),,rule
+met,date,"ca. 2000–1900 BCE, possibly later",1,statement,possibly,,,"ca. 2000–1900 BCE, possibly later",,rule
+met,date,ca. 3rd century BCE?,1,statement,possibly,,,ca. 3rd century BCE?,,rule
+met,date,ca. 400 BCE?,1,statement,possibly,,,ca. 400 BCE?,,rule
+met,date,ca. 5th century BCE?,1,statement,possibly,,,ca. 5th century BCE?,,rule
+met,date,ca. 5th–4th century BCE ?,1,statement,possibly,,,ca. 5th–4th century BCE ?,,rule
+met,date,ca. 600 BCE(?),1,statement,possibly,,,ca. 600 BCE(?),,rule
+met,date,ca. 7th century BCE?,1,statement,possibly,,,ca. 7th century BCE?,,rule
+met,date,early 2nd century BCE(?),1,statement,possibly,,,early 2nd century BCE(?),,rule
+met,date,early 3rd century BCE ?,1,statement,possibly,,,early 3rd century BCE ?,,rule
+met,date,early 5th century B.C?,1,statement,possibly,,,early 5th century B.C?,,rule
+met,date,early 5th century BCE (?),1,statement,possibly,,,early 5th century BCE (?),,rule
+met,date,late 1st century BCE(?),1,statement,possibly,,,late 1st century BCE(?),,rule
+met,date,late 2nd century BCE(?),1,statement,possibly,,,late 2nd century BCE(?),,rule
+met,date,possibly 4th century BCE,1,statement,possibly,,,possibly 4th century BCE,,rule
+met,date,possibly 4th–3rd century BCE,1,statement,possibly,,,possibly 4th–3rd century BCE,,rule
+met,date,possibly 5th–4th century BCE,1,statement,possibly,,,possibly 5th–4th century BCE,,rule
+met,date,possibly 6th–5th century BCE,1,statement,possibly,,,possibly 6th–5th century BCE,,rule
+met,date,probably 1st half of the 5th century BCE,1,statement,probably,,,probably 1st half of the 5th century BCE,,rule
+met,date,probably 1st half of the 6th century BCE,1,statement,probably,,,probably 1st half of the 6th century BCE,,rule
+met,date,probably 5th century BCE,1,statement,probably,,,probably 5th century BCE,,rule
+met,date,probably 6th–5th century BCE,1,statement,probably,,,probably 6th–5th century BCE,,rule
+met,date,probably ca. 3rd century BCE,1,statement,probably,,,probably ca. 3rd century BCE,,rule
+met,date,probably early 5th century BCE,1,statement,probably,,,probably early 5th century BCE,,rule
+met,date,probably late 3rd–2nd century BCE,1,statement,probably,,,probably late 3rd–2nd century BCE,,rule
+met,date,probably late 4th–3rd century BCE,1,statement,probably,,,probably late 4th–3rd century BCE,,rule
+met,date,probably late 5th century BCE,1,statement,probably,,,probably late 5th century BCE,,rule
+met,date,probably late 6th century BCE,1,statement,probably,,,probably late 6th century BCE,,rule
+met,date,probably mid-6th century BCE,1,statement,probably,,,probably mid-6th century BCE,,rule
+met,material,Ivory or bone,18,choice,or,,,Ivory | bone,300011857 | 300011798,rule
+met,material,"Amber, bronze, ivory or bone",2,choice,or,Amber | Bronze,300010957,Ivory | Bone,300011857 | 300011798,hand
+met,material,Silver ? Bronze ?,2,choice,possibly,,,Silver | Bronze,300011029 | 300010957,hand
+met,material,"Amber, bronze, bone or ivory",1,choice,or,Amber | Bronze,300010957,Bone | Ivory,300011798 | 300011857,hand
+met,material,"Beryl, yellow, or Topaz",1,choice,or,,,Beryl | Topaz,,hand
+met,material,Carnelian or chalcedony,1,choice,or,,,Carnelian | chalcedony,,rule
+met,material,"Gold, Amethyst (or glass ?)",1,choice,possibly,Gold,300011021,Amethyst | Glass,300010797,hand
+met,material,Hematite or jasper,1,choice,or,,,Hematite | jasper,,rule
+met,material,Indurated limestone or fine-grained marble,1,choice,or,,,Indurated limestone | fine-grained marble,300011286 | 300011443,rule
+met,material,Rock Crystal or Glass ?,1,choice,possibly,,,Rock Crystal | Glass,300010797,rule
+met,material,Silver ? Bronze,1,choice,possibly,,,Silver | Bronze,300011029 | 300010957,hand
+met,material,"Marble, Pentelic ?",15,detail,possibly,Marble,300011443,,,rule
+met,material,"Marble, Parian ?",8,detail,possibly,Marble,300011443,,,rule
+met,material,"Marble, Island ?",3,detail,possibly,Marble,300011443,,,rule
+met,material,"Bronze, ivory possibly hippopotamus",1,detail,possibly,Bronze | Ivory,300010957 | 300011857,,,hand
+met,material,"Carnelian, burnt ?",1,detail,possibly,Carnelian,,,,rule
+met,material,"Glass, gold ? [No gold - CSL]",1,detail,possibly,Glass,300010797,,,rule
+met,material,"Marble (white with fairly large crystals, probably from the Greek islands)",1,detail,probably,Marble,300011443,,,rule
+met,material,Marble-Italian ?,1,detail,possibly,Marble,300011443,,,hand
+met,material,Marble-Parian ?,1,detail,possibly,Marble,300011443,,,hand
+met,material,"Terracotta Fabric: fairly fine orange (5 YR 6/6 grayer), with small sparkling inclusions. Slip, paint: white slip, pink and blue paint on drapery, blue-green on headdress. Method of manufacture: moldmade. Back, venting: back probably moldmade; no vent (?), open underneath.",1,detail,probably,Terracotta Fabric: fairly fine orange,300010669,,,rule
+met,material,"Terracotta Fabric: tan (10 YR 7/4, darker), fairly coarse, with small gray, white, and sparkling inclusions, voids. Slip, paint: white slip, red paint on flesh and hair. Method of manufacture: moldmade, hollow, probably all in one mold. Back, venting: back handmade, not detailed; long rectangular vent from waist to calves.",1,detail,probably,Terracotta Fabric: tan,300010669,,,rule
+met,material,"Terracotta indented beaker, probably made at Trier",1,detail,probably,Terracotta indented beaker,300010669,,,rule
+met,material,"White marble, probably Parian",1,detail,probably,White marble,300011443,,,rule
+met,material,Stone ?,4,statement,possibly,,,Stone,,rule
+met,material,Glass ? opaque white,3,statement,possibly,,,Glass opaque white,300010797,rule
+met,material,Bronze ?,2,statement,possibly,,,Bronze,300010957,rule
+met,material,Sard-Carnelian ?,2,statement,possibly,,,Sard-Carnelian,,rule
+met,material,Bone ?,1,statement,possibly,,,Bone,300011798,rule
+met,material,"Bronze, amber perhaps",1,statement,possibly,Bronze,300010957,Amber,,hand
+met,material,Carnelian ?,1,statement,possibly,,,Carnelian,,rule
+met,material,Carnelian-Garnet ?,1,statement,possibly,,,Carnelian-Garnet,,rule
+met,material,Carnelian-Sard ?,1,statement,possibly,,,Carnelian-Sard,,rule
+met,material,"Chalcedony, burnt carnelian ?",1,statement,possibly,Chalcedony,,Carnelian,,hand
+met,material,"Garnet, beryl ?",1,statement,possibly,Garnet,,Beryl,,hand
+met,material,Gemstone ?,1,statement,possibly,,,Gemstone,,rule
+met,material,Glass ? opaque on blue,1,statement,possibly,,,Glass opaque on blue,300010797,rule
+met,material,Glass ? opaque on blue [sic]; purple [CSL],1,statement,possibly,,,Glass opaque on blue [sic,300010797,rule
+met,material,"Glass, rock crystal, gold (?)",1,statement,possibly,Glass | Rock crystal,300010797,Gold,300011021,hand
+met,material,"Gold, garnet ?",1,statement,possibly,Gold,300011021,Garnet,,hand
+met,material,"Gold, iron ??",1,statement,possibly,Gold,300011021,Iron,300011002,hand
+met,material,"Gold, turquoise ?",1,statement,possibly,Gold,300011021,Turquoise,,hand
+met,material,Ivory ?,1,statement,possibly,,,Ivory,300011857,rule
+met,material,"Jasper, Bronze??",1,statement,possibly,Jasper,,Bronze,300010957,hand
+met,material,Metal ?,1,statement,possibly,,,Metal,,rule
+met,material,Serpentine?,1,statement,possibly,,,Serpentine,,rule
+met,material,Steatite ?,1,statement,possibly,,,Steatite,,rule
+met,object type,Mastoid or kyathos fragment,90,choice,or,fragment,,Mastoid | kyathos,,rule
+met,object type,Earring or spiral,70,choice,or,,,Earring | spiral,,rule
+met,object type,Kylix or skyphos fragment?,31,choice,possibly,fragment,,Kylix | skyphos,300198842,rule
+met,object type,Oinochoe or olpe fragment,30,choice,or,fragment,,Oinochoe | olpe,300198866,rule
+met,object type,Beaker or lamp,9,choice,or,,,Beaker | lamp,,rule
+met,object type,Oinochoe or olpe fragment?,8,choice,possibly,fragment,,Oinochoe | olpe,300198866,rule
+met,object type,Plate or palette,8,choice,or,,,Plate | palette,,rule
+met,object type,Mastoids or kyathoi fragments,6,choice,or,fragment,,Mastoids | kyathoi,,rule
+met,object type,Beaker or cup,5,choice,or,,,Beaker | cup,300043202,rule
+met,object type,Calyx-krater or column-krater fragment,4,choice,or,fragment,,Calyx-krater | column-krater,300198855 | 300001571,rule
+met,object type,Column-krater or calyx-krater fragment,4,choice,or,fragment,,Column-krater | calyx-krater,300001571 | 300198855,rule
+met,object type,Phiale or patera,4,choice,or,,,Phiale | patera,,rule
+met,object type,Spoon or ligula,4,choice,or,,,Spoon | ligula,,rule
+met,object type,Bobbins or rattles,3,choice,or,,,Bobbins | rattles,,rule
+met,object type,Calyx-krater or column-krater fragments,3,choice,or,fragment,,Calyx-krater | column-krater,300198855 | 300001571,rule
+met,object type,"Compass or divider, fragment",3,choice,or,,,Compass | divider,,rule
+met,object type,Counter or inlay,3,choice,or,,,Counter | inlay,,rule
+met,object type,Die-counter or draught piece,3,choice,or,,,Die-counter | draught piece,,rule
+met,object type,Disk or button,3,choice,or,,,Disk | button,,rule
+met,object type,Mouth plate or frontlet,3,choice,or,,,Mouth plate | frontlet,,rule
+met,object type,Oinochoai or olpai fragments,3,choice,or,fragment,,Oinochoai | olpai,,rule
+met,object type,Askos or strainer fragment,2,choice,or,fragment,,Askos | strainer,,rule
+met,object type,Chest or trough,2,choice,or,,,Chest | trough,,rule
+met,object type,Column-krater or calyx-krater fragments,2,choice,or,fragment,,Column-krater | calyx-krater,300001571 | 300198855,rule
+met,object type,Ear pick or Ligula,2,choice,or,,,Ear pick | Ligula,,rule
+met,object type,Earring or spiral with lion-griffin terminals,2,choice,or,,,Earring | spiral with lion-griffin terminals,,rule
+met,object type,Kantharos fragment (head vase)? or rhyton fragment?,2,choice,possibly,fragment,,Kantharos | rhyton,,rule
+met,object type,Krater or dinos fragment,2,choice,or,fragment,,Krater | dinos,300198855,rule
+met,object type,Kylix or skyphos fragments?,2,choice,possibly,fragment,,Kylix | skyphos,300198842,rule
+met,object type,"Ladle-saucer, or shovel",2,choice,or,,,Ladle-saucer | shovel,,rule
+met,object type,Lid or boss,2,choice,or,,,Lid | boss,,rule
+met,object type,Pendant or weight,2,choice,or,,,Pendant | weight,,rule
+met,object type,Plate or bowl fragment,2,choice,or,fragment,,Plate | bowl,300203596,rule
+met,object type,Spatula or curette,2,choice,or,,,Spatula | curette,,rule
+met,object type,Spearhead or point,2,choice,or,,,Spearhead | point,,rule
+met,object type,Stamnos or Column-krater fragment,2,choice,or,fragment,,Stamnos | Column-krater,300001571,rule
+met,object type,Architrave or lintel fragments,1,choice,or,fragment,,Architrave | lintel,,rule
+met,object type,Askos or pyxis fragments,1,choice,or,fragment,,Askos | pyxis,300198889,rule
+met,object type,Axehead or chisel ?,1,choice,possibly,,,Axehead | chisel,,rule
+met,object type,Bead or gaming piece,1,choice,or,,,Bead | gaming piece,,rule
+met,object type,Beaker or jar,1,choice,or,,,Beaker | jar,300195347,rule
+met,object type,Bobbin or rattle,1,choice,or,,,Bobbin | rattle,,rule
+met,object type,Bone or ivory fragment,1,choice,or,fragment,,Bone | ivory,,rule
+met,object type,Bone or ivory fragments,1,choice,or,fragment,,Bone | ivory,,rule
+met,object type,Bowl or goblet,1,choice,or,,,Bowl | goblet,300203596,rule
+met,object type,Bowl or jar,1,choice,or,,,Bowl | jar,300203596 | 300195347,rule
+met,object type,Bowl or lamp,1,choice,or,,,Bowl | lamp,300203596,rule
+met,object type,Bowl or plate fragment,1,choice,or,fragment,,Bowl | plate,300203596,rule
+met,object type,Bracelet or torque,1,choice,or,,,Bracelet | torque,,rule
+met,object type,Bronze ring or pendant,1,choice,or,,,Bronze ring | pendant,,rule
+met,object type,"Buttons or beads, 83",1,choice,or,,,Buttons | beads,,rule
+met,object type,Candelabrum or Kottabos,1,choice,or,,,Candelabrum | Kottabos,,rule
+met,object type,"Chest or trough, inscribed foot",1,choice,or,,,Chest | trough,,rule
+met,object type,Chisel or awl ?,1,choice,possibly,,,Chisel | awl,,rule
+met,object type,Chisel or ligula,1,choice,or,,,Chisel | ligula,,rule
+met,object type,Column-krater fragment or stamnos?,1,choice,possibly,fragment,,Column-krater | stamnos,300001571,rule
+met,object type,Column-krater or Dinos fragment,1,choice,or,fragment,,Column-krater | Dinos,300001571,rule
+met,object type,Counter or gaming piece,1,choice,or,,,Counter | gaming piece,,rule
+met,object type,Curette or spoon,1,choice,or,,,Curette | spoon,,rule
+met,object type,"Curving or round object, fragment",1,choice,or,,,Curving | round object,,rule
+met,object type,Dinos or column-krater fragment,1,choice,or,fragment,,Dinos | column-krater,300001571,rule
+met,object type,Dish or plaque fragments,1,choice,or,fragment,,Dish | plaque,,rule
+met,object type,Disks or buttons,1,choice,or,,,Disks | buttons,,rule
+met,object type,Earring or hair coil,1,choice,or,,,Earring | hair coil,,rule
+met,object type,Earrings or hair spirals,1,choice,or,,,Earrings | hair spirals,,rule
+met,object type,Fibula or amulet,1,choice,or,,,Fibula | amulet,,rule
+met,object type,Fibula or pin,1,choice,or,,,Fibula | pin,,rule
+met,object type,Finial or handle ?,1,choice,possibly,,,Finial | handle,,rule
+met,object type,Flask or jar,1,choice,or,,,Flask | jar,300195347,rule
+met,object type,Forceps or tweezers,1,choice,or,,,Forceps | tweezers,,rule
+met,object type,Furniture attachment or base in the form of a crab,1,choice,or,,,Furniture attachment | base in the form of a crab,300037680,rule
+met,object type,Furniture attachments for table or couch,1,choice,or,,,Furniture attachments for table | couch,300037680,rule
+met,object type,Furniture or vessel ornament with lions,1,choice,or,,,Furniture | vessel ornament with lions,300037680 | 300193015,rule
+met,object type,Handle or hollow cylinder,1,choice,or,,,Handle | hollow cylinder,,rule
+met,object type,Hydria fragment or Pelike fragment,1,choice,or,fragment,,Hydria | Pelike,300198844,rule
+met,object type,Jar or inkwell,1,choice,or,,,Jar | inkwell,300195347,rule
+met,object type,Kantharos or rhyton,1,choice,or,,,Kantharos | rhyton,,rule
+met,object type,Knife or lancet,1,choice,or,,,Knife | lancet,,rule
+met,object type,Kothon or pyxis,1,choice,or,,,Kothon | pyxis,300198889,rule
+met,object type,Krater or stamnos fragment,1,choice,or,fragment,,Krater | stamnos,300198855,rule
+met,object type,Kylix fragment or cup-skyphos?,1,choice,possibly,fragment,,Kylix | cup-skyphos,300198842 | 300043202,rule
+met,object type,Kylix fragment or plate,1,choice,or,fragment,,Kylix | plate,300198842,rule
+met,object type,Kylix or Skyphos fragment,1,choice,or,fragment,,Kylix | Skyphos,300198842,rule
+met,object type,Kylix or Skyphos fragments,1,choice,or,fragment,,Kylix | Skyphos,300198842,rule
+met,object type,Kylix or foot bowl fragment,1,choice,or,fragment,,Kylix | foot bowl,300198842 | 300203596,rule
+met,object type,Kylix or lekythos fragment?,1,choice,possibly,fragment,,Kylix | lekythos,300198842 | 300264937,rule
+met,object type,Kylix or skyphos fragment,1,choice,or,fragment,,Kylix | skyphos,300198842,rule
+met,object type,Kylix or stamnos fragments,1,choice,or,fragment,,Kylix | stamnos,300198842,rule
+met,object type,Kylix or stand fragments,1,choice,or,fragment,,Kylix | stand,300198842,rule
+met,object type,Lampstand or tripod,1,choice,or,,,Lampstand | tripod,,rule
+met,object type,Lid or Boss,1,choice,or,,,Lid | Boss,,rule
+met,object type,"Mask of a bat, fox, or dog on medallion",1,choice,or,,,Mask of a bat | fox | dog on medallion,,rule
+met,object type,Mirror ? or plate,1,choice,possibly,,,Mirror | plate,,rule
+met,object type,Necklace ? or neck ring,1,choice,possibly,,,Necklace | neck ring,,rule
+met,object type,Necklace or Torque,1,choice,or,,,Necklace | Torque,,rule
+met,object type,Necklace or collar,1,choice,or,,,Necklace | collar,,rule
+met,object type,Needle or skewer ?,1,choice,possibly,,,Needle | skewer,,rule
+met,object type,"Ornament or casing, engraved",1,choice,or,,,Ornament | casing,,rule
+met,object type,"Pin or brooch, pediment-shaped",1,choice,or,,,Pin | brooch,,rule
+met,object type,Pinax or metope fragment,1,choice,or,fragment,,Pinax | metope,,rule
+met,object type,Pinhead or pendant,1,choice,or,,,Pinhead | pendant,,rule
+met,object type,Plate or palette or whetstone,1,choice,or,,,Plate | palette | whetstone,,rule
+met,object type,Plate or pyxis fragment,1,choice,or,fragment,,Plate | pyxis,300198889,rule
+met,object type,"Rod, dipping, or pin",1,choice,or,,,Rod | dipping | pin,,rule
+met,object type,Seal or amulet,1,choice,or,,,Seal | amulet,,rule
+met,object type,"Seal, conoid, or pendant",1,choice,or,,,Seal | conoid | pendant,,rule
+met,object type,Shallow bowl or palette,1,choice,or,,,Shallow bowl | palette,300203596,rule
+met,object type,Shepherd's crook or staff,1,choice,or,,,Shepherd's crook | staff,,rule
+met,object type,Spearhead or arrowhead,1,choice,or,,,Spearhead | arrowhead,,rule
+met,object type,Spearhead or sword,1,choice,or,,,Spearhead | sword,,rule
+met,object type,Spoon or ladle,1,choice,or,,,Spoon | ladle,,rule
+met,object type,Spoon or tongue depressor,1,choice,or,,,Spoon | tongue depressor,,rule
+met,object type,Stemless cup or lid fragments,1,choice,or,fragment,,Stemless cup | lid,300043202,rule
+met,object type,Stemless cup or plate?,1,choice,possibly,,,Stemless cup | plate,300043202,rule
+met,object type,Step or stool of throne,1,choice,or,,,Step | stool of throne,,rule
+met,object type,Stylus or pin head ?,1,choice,possibly,,,Stylus | pin head,,rule
+met,object type,Stylus or rattle ?,1,choice,possibly,,,Stylus | rattle,,rule
+met,object type,Stylus or tool,1,choice,or,,,Stylus | tool,,rule
+met,object type,Trick bottle or cup,1,choice,or,,,Trick bottle | cup,300043202,rule
+met,object type,Trowel or cutter,1,choice,or,,,Trowel | cutter,,rule
+met,object type,Head of Dionysos ?,8,detail,possibly,Head,,,,rule
+met,object type,"Statuette of a woman votary, 5 ?",6,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statue of Pan or Melanthios,5,detail,or,Statue,300047600,,,rule
+met,object type,"Disk, perhaps a shield boss",3,detail,possibly,Disk,,,,rule
+met,object type,"Kantharos fragment, head vase?",3,detail,possibly,Kantharos fragment,,,,rule
+met,object type,Statuette of Ares ?,3,detail,possibly,Statuette,300189808,,,rule
+met,object type,"Statuette of a cock, 2?",3,detail,possibly,Statuette,300189808,,,rule
+met,object type,Handle of a cista lid or box,2,detail,or,Handle,,,,rule
+met,object type,Head of a man ?,2,detail,possibly,Head,,,,rule
+met,object type,Head of a woman or goddess,2,detail,or,Head,,,,rule
+met,object type,Mask of a woman ?,2,detail,possibly,Mask,,,,rule
+met,object type,"Neck-amphora fragment, Tyrrhenian?",2,detail,possibly,Neck-amphora fragment,300148696,,,rule
+met,object type,Pendant in the form of a jug or gourd,2,detail,or,Pendant,,,,rule
+met,object type,"Statuette of Hermes ?, 2",2,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a priest ?,2,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a woman ?,2,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of an orator ?,2,detail,possibly,Statuette,300189808,,,rule
+met,object type,"Balls, 12 for a game ?",1,detail,possibly,Balls,,,,rule
+met,object type,Bust of a barbarian (?),1,detail,possibly,Bust,300417950,,,rule
+met,object type,"Cup, cylindrical (inkstand?)",1,detail,possibly,Cup,300043202,,,rule
+met,object type,"Disk, Artemis and bees ?",1,detail,possibly,Disk,,,,rule
+met,object type,Earring in the form of a bearded satyr or triton,1,detail,or,Earring,,,,rule
+met,object type,Earring with swans or geese,1,detail,or,Earring,,,,rule
+met,object type,"Engraved panel attachment, perhaps from a tripod",1,detail,possibly,Engraved panel attachment,,,,rule
+met,object type,Figurine of a dog (?),1,detail,possibly,Figurine,300189808,,,rule
+met,object type,"Fitting, possible from a cart or chariot",1,detail,possibly,Fitting,,,,rule
+met,object type,"Fragment, mosaic dish or lid",1,detail,or,Fragment,,,,rule
+met,object type,"Fragment, mosaic rim (?)",1,detail,possibly,Fragment,,,,rule
+met,object type,Handle of a bowl or footbath,1,detail,or,Handle,,,,rule
+met,object type,Handle of a ladle or fire shovel,1,detail,or,Handle,,,,rule
+met,object type,Handle of a tripod or ring,1,detail,or,Handle,,,,rule
+met,object type,Handle of a vase or lamp,1,detail,or,Handle,,,,rule
+met,object type,Head of Acheloos?,1,detail,possibly,Head,,,,rule
+met,object type,Head of Aphrodite Anadyomene ?,1,detail,possibly,Head,,,,rule
+met,object type,Head of Aphrodite perhaps,1,detail,possibly,Head,,,,rule
+met,object type,Head of Artemis ?,1,detail,possibly,Head,,,,rule
+met,object type,Head of Asklepios?,1,detail,possibly,Head,,,,rule
+met,object type,Head of Ceres or Demeter,1,detail,or,Head,,,,rule
+met,object type,Head of Dionysos or a youth with wreath,1,detail,or,Head,,,,rule
+met,object type,Head of Zeus ?,1,detail,possibly,Head,,,,rule
+met,object type,"Head of a ""Temple Boy"" ?",1,detail,possibly,Head,,,,rule
+met,object type,Head of a Sphinx or Siren,1,detail,or,Head,,,,rule
+met,object type,"Head of a child, Eros ?",1,detail,possibly,Head,,,,rule
+met,object type,Head of a deity ?,1,detail,possibly,Head,,,,rule
+met,object type,Head of a goddess (Athena?),1,detail,possibly,Head,,,,rule
+met,object type,Head of a goddess ?,1,detail,possibly,Head,,,,rule
+met,object type,Head of a man wearing a wreath (Herakles?),1,detail,possibly,Head,,,,rule
+met,object type,"Head of a man, Dionysos ?",1,detail,possibly,Head,,,,rule
+met,object type,"Head of a man, Dionysos?",1,detail,possibly,Head,,,,rule
+met,object type,"Head of a satyr, attachment ?",1,detail,possibly,Head,,,,rule
+met,object type,Head of a satyr?,1,detail,possibly,Head,,,,rule
+met,object type,Head of a votary or deity,1,detail,or,Head,,,,rule
+met,object type,Head of a woman (a goddess?),1,detail,possibly,Head,,,,rule
+met,object type,Head of a woman or man,1,detail,or,Head,,,,rule
+met,object type,"Head of a woman, Aphrodite?",1,detail,possibly,Head,,,,rule
+met,object type,Head of a woman? with earrings,1,detail,possibly,Head,,,,rule
+met,object type,Head of a youth (young Augustus ?),1,detail,possibly,Head,,,,rule
+met,object type,Head of a youth ?,1,detail,possibly,Head,,,,rule
+met,object type,Head of silenos or mask,1,detail,or,Head,,,,rule
+met,object type,"Head, possibly of a comic actor",1,detail,possibly,Head,,,,rule
+met,object type,"Intaglio, cameo ?",1,detail,possibly,Intaglio,,,,rule
+met,object type,"Intaglio, veiled head of a woman in the round ?",1,detail,possibly,Intaglio,,,,rule
+met,object type,Mirror with satyr or Pan head,1,detail,or,Mirror,,,,rule
+met,object type,Mold of relief of griffin and goat ?,1,detail,possibly,Mold,,,,rule
+met,object type,"Ornament, stud or matrix for an ornament ?",1,detail,possibly,Ornament,,,,rule
+met,object type,"Pinax, griffin or sphinx",1,detail,or,Pinax,,,,rule
+met,object type,"Plaque with embossed design, fragment ?",1,detail,possibly,Plaque,,,,rule
+met,object type,Portrait bust of a general (Hadrian?),1,detail,possibly,Portrait bust,300015637,,,rule
+met,object type,Portrait bust of a man (Agrippa / Marcus Antonius?),1,detail,possibly,Portrait bust,300015637,,,rule
+met,object type,Portrait bust of a woman (Domatilla?),1,detail,possibly,Portrait bust,300015637,,,rule
+met,object type,"Portrait bust of a woman, perhaps the Empress Sabina",1,detail,possibly,Portrait bust,300015637,,,rule
+met,object type,"Portrait head of a man, Antiochus ?",1,detail,possibly,Portrait head,300015637,,,rule
+met,object type,"Portrait head of a woman, Livia ?",1,detail,possibly,Portrait head,300015637,,,rule
+met,object type,Portrait head of philosopher ?,1,detail,possibly,Portrait head,300015637,,,rule
+met,object type,Relief fragment with a youth and horse or centaur,1,detail,or,Relief fragment,300047230,,,rule
+met,object type,Relief of Boreas ?,1,detail,possibly,Relief,300047230,,,rule
+met,object type,Relief of Persephone and Iacchos ?,1,detail,possibly,Relief,300047230,,,rule
+met,object type,Relief of a charioteer?,1,detail,possibly,Relief,300047230,,,rule
+met,object type,Relief of armed figure collapsing (Capaneus ?),1,detail,possibly,Relief,300047230,,,rule
+met,object type,"Rod, dipping rod ?",1,detail,possibly,Rod,,,,rule
+met,object type,"Scepter, shaft ?",1,detail,possibly,Scepter,,,,rule
+met,object type,Spoon with head of a dog ?,1,detail,possibly,Spoon,,,,rule
+met,object type,Statue of Astarte ?,1,detail,possibly,Statue,300047600,,,rule
+met,object type,"Statue of a boy, Gaius Caesar ?",1,detail,possibly,Statue,300047600,,,rule
+met,object type,"Statue of a female votary or deity, seated",1,detail,or,Statue,300047600,,,rule
+met,object type,Statue of a goddess or votary with bird,1,detail,or,Statue,300047600,,,rule
+met,object type,Statue of a harpy or siren,1,detail,or,Statue,300047600,,,rule
+met,object type,Statue of a lyre (?) player,1,detail,possibly,Statue,300047600,,,rule
+met,object type,Statue of a philosopher or poet ?,1,detail,possibly,Statue,300047600,,,rule
+met,object type,"Statue of a woman, torso, Artemis, Amazon?",1,detail,possibly,Statue,300047600,,,rule
+met,object type,"Statue of a wounded warrior, Protesilaos ?",1,detail,possibly,Statue,300047600,,,rule
+met,object type,Statuette of Eros ? winged male figure,1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of Eros holding swan ?,1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of Poseidon or a river god,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of Zeus or Jupiter,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of Zeus or Poseidon,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a bird (duck ?),1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a bull or animal,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a bull or ox,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a charioteer or warrior,1,detail,or,Statuette,300189808,,,rule
+met,object type,"Statuette of a cow and calf, 2 (or sheep and lamb)",1,detail,or,Statuette,300189808,,,rule
+met,object type,"Statuette of a deity or votary; ""The Lady of Cyprus""",1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a fat boy (dwarf ?),1,detail,possibly,Statuette,300189808,,,rule
+met,object type,"Statuette of a god with cornucopia, relief ?",1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a horse or elephant rider,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a lion or monster,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a man ?,1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a monkey or satyr eating,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a muse ?,1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a priest (?) wearing bull mask,1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a priest or offrant,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a sheep or bull,1,detail,or,Statuette,300189808,,,rule
+met,object type,Statuette of a swan ?,1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a woman (kore ?),1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a woman or goddess with phiale,1,detail,or,Statuette,300189808,,,rule
+met,object type,"Statuette of a woman, Aphrodite ?",1,detail,possibly,Statuette,300189808,,,rule
+met,object type,"Statuette of a woman, perhaps a Hesperid",1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of a youth (Harpokrates ?) with knife,1,detail,possibly,Statuette,300189808,,,rule
+met,object type,"Statuette of philosopher on lamp stand, Hermarchos ?",1,detail,possibly,Statuette,300189808,,,rule
+met,object type,Statuette of striding warrior (Ares?),1,detail,possibly,Statuette,300189808,,,rule
+met,object type,"Torso of a man, fragmentary, from a pediment ?",1,detail,possibly,Torso,,,,rule
+met,object type,Vase fragment (loutrophoros?),1,detail,possibly,Vase fragment,300132254,,,rule
+met,object type,Vase in the form of a seated Eros (?),1,detail,possibly,Vase,300132254,,,rule
+met,object type,statue fragment of a hand holding a pyxis or bobbin,1,detail,or,statue fragment,300047600,,,rule
+met,object type,Kylix fragment?,50,statement,possibly,fragment,,Kylix,300198842,rule
+met,object type,Krater fragment?,48,statement,possibly,fragment,,Krater,300198855,rule
+met,object type,Skyphos fragment?,47,statement,possibly,fragment,,Skyphos,,rule
+met,object type,Oinochoe fragment?,36,statement,possibly,fragment,,Oinochoe,300198866,rule
+met,object type,Amphora fragment?,30,statement,possibly,fragment,,Amphora,300148696,rule
+met,object type,Lekythos fragment?,25,statement,possibly,fragment,,Lekythos,300264937,rule
+met,object type,Neck-amphora fragment?,25,statement,possibly,fragment,,Neck-amphora,300148696,rule
+met,object type,Plate fragment?,22,statement,possibly,fragment,,Plate,,rule
+met,object type,Lekanis fragment?,15,statement,possibly,fragment,,Lekanis,,rule
+met,object type,Pelike fragment?,14,statement,possibly,fragment,,Pelike,,rule
+met,object type,Bowl fragment?,11,statement,possibly,fragment,,Bowl,300203596,rule
+met,object type,Chous fragment?,10,statement,possibly,fragment,,Chous,,rule
+met,object type,Column-krater fragment?,10,statement,possibly,fragment,,Column-krater,300001571,rule
+met,object type,Pyxis fragment?,9,statement,possibly,fragment,,Pyxis,300198889,rule
+met,object type,Stamnos fragment?,8,statement,possibly,fragment,,Stamnos,,rule
+met,object type,Bell-krater fragment?,6,statement,possibly,fragment,,Bell-krater,300198855,rule
+met,object type,Bell-krater fragments?,6,statement,possibly,fragment,,Bell-krater,300198855,rule
+met,object type,Mastoid fragment?,6,statement,possibly,fragment,,Mastoid,,rule
+met,object type,Column-krater fragments?,5,statement,possibly,fragment,,Column-krater,300001571,rule
+met,object type,Kalpis fragment?,5,statement,possibly,fragment,,Kalpis,,rule
+met,object type,Object ?,5,statement,possibly,,,Object,,rule
+met,object type,Olpe fragment?,5,statement,possibly,fragment,,Olpe,,rule
+met,object type,Vase fragment?,5,statement,possibly,fragment,,Vase,300132254,rule
+met,object type,Cup-skyphos fragment?,4,statement,possibly,fragment,,Cup-skyphos,300043202,rule
+met,object type,Hydria fragment?,4,statement,possibly,fragment,,Hydria,300198844,rule
+met,object type,Lekanis lid fragment?,4,statement,possibly,fragment,,Lekanis lid,,rule
+met,object type,Lid fragment?,4,statement,possibly,fragment,,Lid,,rule
+met,object type,Salt cellar fragment?,4,statement,possibly,fragment,,Salt cellar,,rule
+met,object type,Stemless kylix fragment?,4,statement,possibly,fragment,,Stemless kylix,300198842,rule
+met,object type,Amphora fragments?,3,statement,possibly,fragment,,Amphora,300148696,rule
+met,object type,Askos fragment?,3,statement,possibly,fragment,,Askos,,rule
+met,object type,Dish fragment?,3,statement,possibly,fragment,,Dish,,rule
+met,object type,Fish plate fragment?,3,statement,possibly,fragment,,Fish plate,,rule
+met,object type,Kalathos fragment?,3,statement,possibly,fragment,,Kalathos,,rule
+met,object type,Kantharos fragment?,3,statement,possibly,fragment,,Kantharos,,rule
+met,object type,Neck-amphora fragments?,3,statement,possibly,fragment,,Neck-amphora,300148696,rule
+met,object type,Panathenaic prize amphora fragment?,3,statement,possibly,fragment,,Panathenaic prize amphora,300148696,rule
+met,object type,Psykter fragment?,3,statement,possibly,fragment,,Psykter,,rule
+met,object type,Skyphoi fragments?,3,statement,possibly,fragment,,Skyphoi,,rule
+met,object type,Undetermined closed shape?,3,statement,possibly,,,Undetermined closed shape,,rule
+met,object type,Alabastron fragment?,2,statement,possibly,fragment,,Alabastron,,rule
+met,object type,Calyx-cup fragment?,2,statement,possibly,fragment,,Calyx-cup,300043202,rule
+met,object type,Krater fragments?,2,statement,possibly,fragment,,Krater,300198855,rule
+met,object type,Lamp fragment?,2,statement,possibly,fragment,,Lamp,,rule
+met,object type,Lekanides fragments?,2,statement,possibly,fragment,,Lekanides,,rule
+met,object type,Needle ?,2,statement,possibly,,,Needle,,rule
+met,object type,Rhyton fragment?,2,statement,possibly,fragment,,Rhyton,,rule
+met,object type,Squat lekythos fragment?,2,statement,possibly,fragment,,Squat lekythos,300264937,rule
+met,object type,Stemmed dish fragment?,2,statement,possibly,fragment,,Stemmed dish,,rule
+met,object type,Strainer fragment?,2,statement,possibly,fragment,,Strainer,,rule
+met,object type,Undetermined open vase?,2,statement,possibly,,,Undetermined open vase,300132254,rule
+met,object type,Amphora ?,1,statement,possibly,,,Amphora,300148696,rule
+met,object type,Amphorae fragments?,1,statement,possibly,fragment,,Amphorae,,rule
+met,object type,Architectural fragment from the Pantheon?,1,statement,possibly,fragment,,Architectural from the Pantheon,,rule
+met,object type,Arrowhead ? with tang,1,statement,possibly,,,Arrowhead with tang,,rule
+met,object type,Aryballos fragment?,1,statement,possibly,fragment,,Aryballos,,rule
+met,object type,Beads ?,1,statement,possibly,,,Beads,,rule
+met,object type,Bowl fragments?,1,statement,possibly,fragment,,Bowl,300203596,rule
+met,object type,Calyx-fragment?,1,statement,possibly,fragment,,Calyx-,,rule
+met,object type,Chisel ?,1,statement,possibly,,,Chisel,,rule
+met,object type,Chous fragments?,1,statement,possibly,fragment,,Chous,,rule
+met,object type,Clasp ?,1,statement,possibly,,,Clasp,,rule
+met,object type,Clasp ? of locust,1,statement,possibly,,,Clasp of locust,,rule
+met,object type,Curette ?,1,statement,possibly,,,Curette,,rule
+met,object type,Curettes ?,1,statement,possibly,,,Curettes,,rule
+met,object type,Ear probe ?,1,statement,possibly,,,Ear probe,,rule
+met,object type,Furniture attachment (?),1,statement,possibly,,,Furniture attachment,300037680,rule
+met,object type,Head vase fragment?,1,statement,possibly,fragment,,Head vase,300132254,rule
+met,object type,Intaglio ?,1,statement,possibly,,,Intaglio,,rule
+met,object type,Kalpis fragments?,1,statement,possibly,fragment,,Kalpis,,rule
+met,object type,Kantharos fragments?,1,statement,possibly,fragment,,Kantharos,,rule
+met,object type,Knob fragment?,1,statement,possibly,fragment,,Knob,,rule
+met,object type,Kyathos fragment?,1,statement,possibly,fragment,,Kyathos,,rule
+met,object type,Kylikes fragments?,1,statement,possibly,fragment,,Kylikes,,rule
+met,object type,Kylix fragment ?,1,statement,possibly,fragment,,Kylix,300198842,rule
+met,object type,Kylix fragment?; lipped inside and out,1,statement,possibly,fragment,,Kylix,300198842,rule
+met,object type,Kylix fragments?; lipped inside and out,1,statement,possibly,fragment,,Kylix,300198842,rule
+met,object type,Lebes fragment?,1,statement,possibly,fragment,,Lebes,,rule
+met,object type,Lebes gamikos fragment?,1,statement,possibly,fragment,,Lebes gamikos,,rule
+met,object type,Lekythoi fragments?,1,statement,possibly,fragment,,Lekythoi,,rule
+met,object type,Lekythos fragments?,1,statement,possibly,fragment,,Lekythos,300264937,rule
+met,object type,Loutrophoros fragment?,1,statement,possibly,fragment,,Loutrophoros,,rule
+met,object type,Lydion fragment?,1,statement,possibly,fragment,,Lydion,,rule
+met,object type,Male ? figurine,1,statement,possibly,,,Male figurine,300189808,rule
+met,object type,Mastoid fragments?,1,statement,possibly,fragment,,Mastoid,,rule
+met,object type,Mirror support ? with Aphrodite,1,statement,possibly,,,Mirror support with Aphrodite,,rule
+met,object type,Mug fragment?,1,statement,possibly,fragment,,Mug,,rule
+met,object type,Neck-amphorae fragments?,1,statement,possibly,fragment,,Neck-amphorae,,rule
+met,object type,Nestoris fragment?,1,statement,possibly,fragment,,Nestoris,,rule
+met,object type,Nicosthenic neck-amphora fragment?,1,statement,possibly,fragment,,Nicosthenic neck-amphora,300148696,rule
+met,object type,Ornament (?),1,statement,possibly,,,Ornament,,rule
+met,object type,Ornament ? Tassel ?,1,statement,possibly,,,Ornament Tassel,,rule
+met,object type,Pelikai fragments?,1,statement,possibly,fragment,,Pelikai,,rule
+met,object type,Pinhead (?),1,statement,possibly,,,Pinhead,,rule
+met,object type,Plaque fragment?,1,statement,possibly,fragment,,Plaque,,rule
+met,object type,Plate fragments?,1,statement,possibly,fragment,,Plate,,rule
+met,object type,Plate?,1,statement,possibly,,,Plate,,rule
+met,object type,Plemochoe fragment?,1,statement,possibly,fragment,,Plemochoe,,rule
+met,object type,Probe ?,1,statement,possibly,,,Probe,,rule
+met,object type,Probe drain ?,1,statement,possibly,,,Probe drain,,rule
+met,object type,Psykter fragments?,1,statement,possibly,fragment,,Psykter,,rule
+met,object type,Scarab ?,1,statement,possibly,,,Scarab,,rule
+met,object type,Skyphos fragments?,1,statement,possibly,fragment,,Skyphos,,rule
+met,object type,Stamnos fragments?,1,statement,possibly,fragment,,Stamnos,,rule
+met,object type,Stemmed dish?,1,statement,possibly,,,Stemmed dish,,rule
+met,object type,Stemmed plate fragment?,1,statement,possibly,fragment,,Stemmed plate,,rule
+met,object type,Stylus ?,1,statement,possibly,,,Stylus,,rule
+met,object type,Tool ? Nail cleaner ?,1,statement,possibly,,,Tool Nail cleaner,,rule
+met,object type,Tripod leg ?,1,statement,possibly,,,Tripod leg,,rule
+met,object type,Undetermined closed shapes?,1,statement,possibly,,,Undetermined closed shapes,,rule
+met,object type,Volute-krater fragment?,1,statement,possibly,fragment,,Volute-krater,300198855,rule
+met,period,Late Republican or Imperial,186,choice,or,,,Late Republican | Imperial,,rule
+met,period,Classical or Hellenistic,102,choice,or,,,Classical | Hellenistic,,rule
+met,period,Late Classical or Hellenistic,101,choice,or,,,Late Classical | Hellenistic,,rule
+met,period,Archaic or Classical,75,choice,or,,,Archaic | Classical,,rule
+met,period,Late Hellenistic or Early Imperial,49,choice,or,,,Late Hellenistic | Early Imperial,,rule
+met,period,Hellenistic or Early Imperial,32,choice,or,,,Hellenistic | Early Imperial,,rule
+met,period,Late Imperial or Early Byzantine,25,choice,or,,,Late Imperial | Early Byzantine,,rule
+met,period,Early or Mid Imperial,24,choice,or,,,Early | Mid Imperial,,rule
+met,period,Late Classical or Early Hellenistic,24,choice,or,,,Late Classical | Early Hellenistic,,rule
+met,period,Mid or Late Imperial,17,choice,or,,,Mid | Late Imperial,,rule
+met,period,Archaic or later,15,choice,or,,,Archaic,,rule
+met,period,Augustan or Julio-Claudian,15,choice,or,,,Augustan | Julio-Claudian,,rule
+met,period,Hellenistic or Imperial,12,choice,or,,,Hellenistic | Imperial,,rule
+met,period,Early or Middle Bronze Age,11,choice,or,,,Early | Middle Bronze Age,,rule
+met,period,Late Republican or Early Imperial,9,choice,or,,,Late Republican | Early Imperial,,rule
+met,period,Middle or Late Bronze Age,9,choice,or,,,Middle | Late Bronze Age,,rule
+met,period,Late Hellenistic or Imperial,8,choice,or,,,Late Hellenistic | Imperial,,rule
+met,period,Late Imperial or Late Antique,8,choice,or,,,Late Imperial | Late Antique,,rule
+met,period,Late Republic or Early Imperial,8,choice,or,,,Late Republic | Early Imperial,,rule
+met,period,Cypro-Archaic or Cypro-Classical,6,choice,or,,,Cypro-Archaic | Cypro-Classical,,rule
+met,period,Cypro-Classical I or II,6,choice,or,,,Cypro-Classical I | II,,rule
+met,period,Hellenistic or Roman,6,choice,or,,,Hellenistic | Roman,,rule
+met,period,Late Archaic or Early Classical,6,choice,or,,,Late Archaic | Early Classical,,rule
+met,period,Late Bronze Age or Geometric,5,choice,or,,,Late Bronze Age | Geometric,,rule
+met,period,Classical or later,4,choice,or,,,Classical,,rule
+met,period,Imperial or later,4,choice,or,,,Imperial,,rule
+met,period,Late Hellenistic or Republican,4,choice,or,,,Late Hellenistic | Republican,,rule
+met,period,Geometric or Archaic,3,choice,or,,,Geometric | Archaic,,rule
+met,period,Hellenistic or Early Roman,3,choice,or,,,Hellenistic | Early Roman,,rule
+met,period,Late Bronze Age or earlier,3,choice,or,,,Late Bronze Age,,rule
+met,period,Late Cypriot II or III,3,choice,or,,,Late Cypriot II | III,,rule
+met,period,Archaic or Classical?,2,choice,possibly,,,Archaic | Classical,,rule
+met,period,Archaic or Early Classical,2,choice,or,,,Archaic | Early Classical,,rule
+met,period,Classical or Early Hellenistic,2,choice,or,,,Classical | Early Hellenistic,,rule
+met,period,Cypro-Geometric I or III,2,choice,or,,,Cypro-Geometric I | III,,rule
+met,period,Early Iron Age or later,2,choice,or,,,Early Iron Age,,rule
+met,period,Hadrianic or Early Antonine,2,choice,or,,,Hadrianic | Early Antonine,,rule
+met,period,Iron Age or later,2,choice,or,,,Iron Age,,rule
+met,period,Late Antique or Byzantine,2,choice,or,,,Late Antique | Byzantine,,rule
+met,period,Late Hellenistic or Late Republican,2,choice,or,,,Late Hellenistic | Late Republican,,rule
+met,period,Late Neolithic or Early Helladic I,2,choice,or,,,Late Neolithic | Early Helladic I,,rule
+met,period,Late Republican or Augustan,2,choice,or,,,Late Republican | Augustan,,rule
+met,period,Late Roman or Early Byzantine,2,choice,or,,,Late Roman | Early Byzantine,,rule
+met,period,Antonine or Severan,1,choice,or,,,Antonine | Severan,,rule
+met,period,Arcahic or later,1,choice,or,,,Arcahic,,rule
+met,period,Archaic or Classical ?,1,choice,possibly,,,Archaic | Classical,,rule
+met,period,Archiac or later,1,choice,or,,,Archiac,,rule
+met,period,Classical or Hellenistic ?,1,choice,possibly,,,Classical | Hellenistic,,rule
+met,period,Cypro-Archaic II or later,1,choice,or,,,Cypro-Archaic II,,rule
+met,period,Dynasty 18 or 19,1,choice,or,,,Dynasty 18 | 19,,rule
+met,period,Early Cycladic I or II,1,choice,or,,,Early Cycladic I | II,,rule
+met,period,Early Minoan II or Middle Minoan I,1,choice,or,,,Early Minoan II | Middle Minoan I,,rule
+met,period,Early Minoan II or later,1,choice,or,,,Early Minoan II,,rule
+met,period,Early or Middle Cypriot,1,choice,or,,,Early | Middle Cypriot,,rule
+met,period,Early or Middle Neolithic,1,choice,or,,,Early | Middle Neolithic,,rule
+met,period,Flavian or Trajanic,1,choice,or,,,Flavian | Trajanic,,rule
+met,period,Hadrianic or early Antonine,1,choice,or,,,Hadrianic | early Antonine,,rule
+met,period,Hellenistic or Late Imperial,1,choice,or,,,Hellenistic | Late Imperial,,rule
+met,period,Late Archaic or Classical,1,choice,or,,,Late Archaic | Classical,,rule
+met,period,Late Bronze Age or Modern,1,choice,or,,,Late Bronze Age,,rule
+met,period,Late Bronze or Early Iron Age,1,choice,or,,,Late Bronze | Early Iron Age,,rule
+met,period,Late Classical or later,1,choice,or,,,Late Classical,,rule
+met,period,Late Cypro-Archaic II or Cypro-Classical I,1,choice,or,,,Late Cypro-Archaic II | Cypro-Classical I,,rule
+met,period,Late Geometric or Orientalizing,1,choice,or,,,Late Geometric | Orientalizing,,rule
+met,period,Late Hellenistic or Augustan,1,choice,or,,,Late Hellenistic | Augustan,,rule
+met,period,Late Hellenistic or Republican (?),1,choice,possibly,,,Late Hellenistic | Republican,,rule
+met,period,Late Imperial or later,1,choice,or,,,Late Imperial,,rule
+met,period,Late Republic or Early Augustan,1,choice,or,,,Late Republic | Early Augustan,,rule
+met,period,"Late Republic or Early Imperial, Augustan",1,choice,or,,,Late Republic | Early Imperial,,rule
+met,period,Late Republic or Imperial,1,choice,or,,,Late Republic | Imperial,,rule
+met,period,Late Republican or Early Augustan,1,choice,or,,,Late Republican | Early Augustan,,rule
+met,period,Late Trajanic or Early Hadrianic,1,choice,or,,,Late Trajanic | Early Hadrianic,,rule
+met,period,Middle Cypriot II or III,1,choice,or,,,Middle Cypriot II | III,,rule
+met,period,Middle Cypriot III or Late Cypriot I,1,choice,or,,,Middle Cypriot III | Late Cypriot I,,rule
+met,period,Middle Minoan IIIA or possibly Hellenistic,1,choice,possibly,,,Middle Minoan IIIA | Hellenistic,,rule
+met,period,Neolithic or Early Bronze Age,1,choice,or,,,Neolithic | Early Bronze Age,,rule
+met,period,Neolithic or Late Minoan II,1,choice,or,,,Neolithic | Late Minoan II,,rule
+met,period,Neolithic or later,1,choice,or,,,Neolithic,,rule
+met,period,Republic or Imperial,1,choice,or,,,Republic | Imperial,,rule
+met,period,Villanovan or Etruscan,1,choice,or,,,Villanovan | Etruscan,,rule
+met,period,late Classical or Hellenistic,1,choice,or,,,late Classical | Hellenistic,,rule
+met,period,"Early Imperial, Augustan or Julio-Claudian",22,detail,or,Early Imperial,,,,rule
+met,period,"Imperial, Flavian or Trajanic",7,detail,or,Imperial,,,,rule
+met,period,"Early Imperial, Julio-Claudian or Flavian",4,detail,or,Early Imperial,,,,rule
+met,period,"Mid-Imperial, Antonine or Severan",4,detail,or,Mid-Imperial,,,,rule
+met,period,"Early Imperial, Augustan or early Julio-Claudian",3,detail,or,Early Imperial,,,,rule
+met,period,"Imperial, Late Flavian or Early Trajanic",3,detail,or,Imperial,,,,rule
+met,period,"Mid-Imperial, Hadrianic or Antonine",3,detail,or,Mid-Imperial,,,,rule
+met,period,"Cypro-Archaic, Probably",1,detail,probably,Cypro-Archaic,,,,rule
+met,period,"Cypro-Classical, probably",1,detail,probably,Cypro-Classical,,,,rule
+met,period,"Early Imperial, Augustan or Tiberian",1,detail,or,Early Imperial,,,,rule
+met,period,"Early Imperial, Augustan, probably",1,detail,probably,Early Imperial,,,,rule
+met,period,"Early Imperial, Claudian or Flavian",1,detail,or,Early Imperial,,,,rule
+met,period,"Early Imperial, Neronian or early Flavian",1,detail,or,Early Imperial,,,,rule
+met,period,"Early Imperial, perhaps Flavian",1,detail,possibly,Early Imperial,,,,rule
+met,period,"Early Minoan II, possibly",1,detail,possibly,Early Minoan II,,,,rule
+met,period,"Imperial, Augustan or Julio-Claudian",1,detail,or,Imperial,,,,rule
+met,period,Late Classical (or later),1,detail,or,Late Classical,,,,rule
+met,period,"Late Imperial, Early Byzantine, or Islamic",1,detail,or,Late Imperial,,,,rule
+met,period,"Late Imperial, or later",1,detail,or,Late Imperial,,,,rule
+met,period,"Late Roman, Early Byzantine, or Islamic",1,detail,or,Late Roman,,,,rule
+met,period,"Mid Imperial, Hadrianic or Antonine",1,detail,or,Mid Imperial,,,,rule
+met,period,"Mid Imperial, Late Hadrianic or Early Antonine",1,detail,or,Mid Imperial,,,,rule
+met,period,"Mid to Late Imperial, or later",1,detail,or,Mid to Late Imperial,,,,rule
+met,period,"Mid-Imperial, Hadrianic or early Antonine",1,detail,or,Mid-Imperial,,,,rule
+met,period,Classical ?,16,statement,possibly,,,Classical,,rule
+met,period,Corinthian?,12,statement,possibly,,,Corinthian,,rule
+met,period,Cypro-Archaic II ?,7,statement,possibly,,,Cypro-Archaic II,,rule
+met,period,Hellenistic ?,7,statement,possibly,,,Hellenistic,,rule
+met,period,Cypro-Geometric III ?,5,statement,possibly,,,Cypro-Geometric III,,rule
+met,period,Cypro-Archaic ?,3,statement,possibly,,,Cypro-Archaic,,rule
+met,period,Cypro-Geometric I ?,3,statement,possibly,,,Cypro-Geometric I,,rule
+met,period,Classical (?),2,statement,possibly,,,Classical,,rule
+met,period,Classical?,2,statement,possibly,,,Classical,,rule
+met,period,Cypro-Archaic I ?,2,statement,possibly,,,Cypro-Archaic I,,rule
+met,period,Cypro-Archaic II (?),2,statement,possibly,,,Cypro-Archaic II,,rule
+met,period,Cypro-Classical I ?,2,statement,possibly,,,Cypro-Classical I,,rule
+met,period,Early Hellenistic ?,2,statement,possibly,,,Early Hellenistic,,rule
+met,period,Hellenistic (?),2,statement,possibly,,,Hellenistic,,rule
+met,period,Late Bronze Age(?),2,statement,possibly,,,Late Bronze Age,,rule
+met,period,Late Cypriot ?,2,statement,possibly,,,Late Cypriot,,rule
+met,period,Late Hellenistic (?),2,statement,possibly,,,Late Hellenistic,,rule
+met,period,Possibly Archaic,2,statement,possibly,,,Archaic,,rule
+met,period,Possibly Late Cypriot I–II,2,statement,possibly,,,Late Cypriot I–II,,rule
+met,period,Archaic ?,1,statement,possibly,,,Archaic,,rule
+met,period,Cypro-Classical II ?,1,statement,possibly,,,Cypro-Classical II,,rule
+met,period,Early Geometric (?),1,statement,possibly,,,Early Geometric,,rule
+met,period,Early Hellenistic (?),1,statement,possibly,,,Early Hellenistic,,rule
+met,period,Early Roman (?),1,statement,possibly,,,Early Roman,,rule
+met,period,Late Bronze Age (?),1,statement,possibly,,,Late Bronze Age,,rule
+met,period,Late Bronze Age ?,1,statement,possibly,,,Late Bronze Age,,rule
+met,period,Late Classical?,1,statement,possibly,,,Late Classical,,rule
+met,period,Late Corinthian?,1,statement,possibly,,,Late Corinthian,,rule
+met,period,Late Hellenistic(?),1,statement,possibly,,,Late Hellenistic,,rule
+met,period,Middle Cypriot (?),1,statement,possibly,,,Middle Cypriot,,rule
+met,period,Middle Cypriot ?,1,statement,possibly,,,Middle Cypriot,,rule
+met,period,Possibly Late Cypriot II,1,statement,possibly,,,Late Cypriot II,,rule
+met,period,Probably Classical,1,statement,probably,,,Classical,,rule
+met,period,Probably Late Cypriot IIIA,1,statement,probably,,,Late Cypriot IIIA,,rule
+met,period,Probably Middle Bronze Age,1,statement,probably,,,Middle Bronze Age,,rule
+met,period,probably Late Minoan I,1,statement,probably,,,Late Minoan I,,rule
+perseus,date,Antonine or early Severan,3,choice,or,,,Antonine or early Severan,,rule
+perseus,date,"Mid fifth century, or first three quarters of fourth century?",3,choice,possibly,,,"Mid fifth century, or first three quarters of fourth century?",,rule
+perseus,date,Reign of Alexander the Great (336-323 BC) or later.,2,choice,or,,,Reign of Alexander the Great (336-323 BC) or later.,,rule
+perseus,date,Second half of fourth century or later.,2,choice,or,,,Second half of fourth century or later.,,rule
+perseus,date,A.D. 180 -183 or later,1,choice,or,,,A.D. 180 -183 or later,,rule
+perseus,date,Ca. 430 or later.,1,choice,or,,,Ca. 430 or later.,,rule
+perseus,date,"Dated by most scholars to the decade 570-560 BC, i.e. early within the second quarter of the 6th century. The broad dating to the second quarter of the century is based largely on a comparison with late Corinthian pottery, especially with respect to the degree of anatomical development apparent in the heads which appear on these vases (see Richter 1968 ). This degree of development also corresponds with the Tenea-Volomandra Group of kouroi. Within the quarter century, the Cheramyes dedications appear to be relatively early. Stylistically they are certainly later than the earliest group of large stone Samian dedications, sometimes dated to the 7th century, but they appear to be earlier than the Geneleos dedication, usually dated a decade or so later, i.e. a little before the middle of the century. As Kyrieleis points out, an absolute chronology for the Samian series cannot be proven, nor a precise correspondence with the Attic series established, but the relative sequence can now be reasonably well understood.",1,choice,or,,,"Dated by most scholars to the decade 570-560 BC, i.e. early within the second quarter of the 6th century. The broad dating to the second quarter of the century is based largely on a comparison with late Corinthian pottery, especially with respect to the degree of anatomical development apparent in the heads which appear on these vases (see Richter 1968 ). This degree of development also corresponds with the Tenea-Volomandra Group of kouroi. Within the quarter century, the Cheramyes dedications appear to be relatively early. Stylistically they are certainly later than the earliest group of large stone Samian dedications, sometimes dated to the 7th century, but they appear to be earlier than the Geneleos dedication, usually dated a decade or so later, i.e. a little before the middle of the century. As Kyrieleis points out, an absolute chronology for the Samian series cannot be proven, nor a precise correspondence with the Attic series established, but the relative sequence can now be reasonably well understood.",,rule
+perseus,date,"Evans period 3 or 4 (ca. 380 - 334 BC), cf. Ravel 1977 , 133-143.",1,choice,or,,,"Evans period 3 or 4 (ca. 380 - 334 BC), cf. Ravel 1977 , 133-143.",,rule
+perseus,date,"Issue 67 of the New Style coinage of Athens or 98/97 BC following Mørkholm 1984b , but see most recently Mattingly 1990 .",1,choice,or,,,"Issue 67 of the New Style coinage of Athens or 98/97 BC following Mørkholm 1984b , but see most recently Mattingly 1990 .",,rule
+perseus,date,Mid-fifth century or later.,1,choice,or,,,Mid-fifth century or later.,,rule
+perseus,date,"Most scholars date this piece to the Archaic period. However, it has been called an archaistic work of the Roman period (because it too perfectly assimilates all the Archaic features), or even an archaistic work of the Classical period (ca. 440 B.C.) like the Hermes Propylaios of Alkamenes ( Hermes Propylaios .",1,choice,or,,,"Most scholars date this piece to the Archaic period. However, it has been called an archaistic work of the Roman period (because it too perfectly assimilates all the Archaic features), or even an archaistic work of the Classical period (ca. 440 B.C.) like the Hermes Propylaios of Alkamenes ( Hermes Propylaios .",,rule
+perseus,date,"No building inscriptions or associated statue bases are preserved, and the dating of the various elements of the North Market is based on the style and technique of the preserved architectural members. The employment of a poros breccia in the foundations of the south L-shaped stoa, combined with other differences in material and technique, suggests that the south L-shaped stoa is later than the north.",1,choice,or,,,"No building inscriptions or associated statue bases are preserved, and the dating of the various elements of the North Market is based on the style and technique of the preserved architectural members. The employment of a poros breccia in the foundations of the south L-shaped stoa, combined with other differences in material and technique, suggests that the south L-shaped stoa is later than the north.",,rule
+perseus,date,"No proof positive for a date prior to or after the Persian sack of the Acropolis in 480. The nature of the break at the neck suggests the statue was intentionally decapitated, but this need not have been the work of the Persians. The relatively fresh surface had led most scholars to postulate a date in the 480s, damage by the Persians and eventual burial along with much other sculpture before the Periklean rebuilding program, but see Hurwit 1989 for full discussion of the various possibilities. Raubitschek has suggested a possible connection with an inscribed column and capital, but the link is uncertain, as is the date of the column itself.",1,choice,possibly,,,"No proof positive for a date prior to or after the Persian sack of the Acropolis in 480. The nature of the break at the neck suggests the statue was intentionally decapitated, but this need not have been the work of the Persians. The relatively fresh surface had led most scholars to postulate a date in the 480s, damage by the Persians and eventual burial along with much other sculpture before the Periklean rebuilding program, but see Hurwit 1989 for full discussion of the various possibilities. Raubitschek has suggested a possible connection with an inscribed column and capital, but the link is uncertain, as is the date of the column itself.",,rule
+perseus,date,"Period of Hermonax, or somewhat later (figures painted inside side handles suggests a late date",1,choice,or,,,"Period of Hermonax, or somewhat later (figures painted inside side handles suggests a late date",,rule
+perseus,date,"Posthumous issue of Philip 2, either Le Rider's series Pella 3 (ca. 323/2- ca. 315 BC) or Amphipolis 4 (after 315 BC). Le Rider's chronology is rejected by Price 1979 and Martin 1985 Appendix 4.",1,choice,or,,,"Posthumous issue of Philip 2, either Le Rider's series Pella 3 (ca. 323/2- ca. 315 BC) or Amphipolis 4 (after 315 BC). Le Rider's chronology is rejected by Price 1979 and Martin 1985 Appendix 4.",,rule
+perseus,date,Scholars are divided on the issue of whether or not this is a Roman copy: Biber suggests that the drapery and metal additions suggest that it is original. No copy or identical statue is known.,1,choice,or,,,Scholars are divided on the issue of whether or not this is a Roman copy: Biber suggests that the drapery and metal additions suggest that it is original. No copy or identical statue is known.,,rule
+perseus,date,"Setting aside the hypothesis which attributes some of the south metopes to an earlier, unfinished temple, there is no hard evidence to suggest that any of the sculpture predates the earliest Parthenon building accounts of 447 B.C. The metopes were carved on the ground and then hoisted into position in the exterior Doric frieze. Construction required that they be in place before the pediments were erected or the roof put on. This need, together with the early style exhibited by some of the metopes, suggests they were the first of the sculptural elements begun. One can assume they were finished before the statue of the Parthenos was dedicated in the temple in 438 B.C., since by that time the roof was presumably done and all supporting architectural members in place. The metopes can thus be reasonably dated to the years 447-438 B.C.",1,choice,probably,,,"Setting aside the hypothesis which attributes some of the south metopes to an earlier, unfinished temple, there is no hard evidence to suggest that any of the sculpture predates the earliest Parthenon building accounts of 447 B.C. The metopes were carved on the ground and then hoisted into position in the exterior Doric frieze. Construction required that they be in place before the pediments were erected or the roof put on. This need, together with the early style exhibited by some of the metopes, suggests they were the first of the sculptural elements begun. One can assume they were finished before the statue of the Parthenos was dedicated in the temple in 438 B.C., since by that time the roof was presumably done and all supporting architectural members in place. The metopes can thus be reasonably dated to the years 447-438 B.C.",,rule
+perseus,date,"Style of relief sculpture: the pose of the seated Muse now in Istanbul is thought to be derived from an earlier, seated female prototype, either a Muse (Ourania) or a Tyche figure. If a Tyche figure provided the inspiration for the pose, the altar reliefs must post-date ca. 300 B.C. (undisputed date of creation of Tyche figure). Others argue that the style of the standing female figure from the altar, now in Berlin, cannot be earlier than ca. 180 B.C. The style of the shoes worn by the relief figures has also been used as a dating device, with parallels cited in the late third century B.C.",1,choice,or,,,"Style of relief sculpture: the pose of the seated Muse now in Istanbul is thought to be derived from an earlier, seated female prototype, either a Muse (Ourania) or a Tyche figure. If a Tyche figure provided the inspiration for the pose, the altar reliefs must post-date ca. 300 B.C. (undisputed date of creation of Tyche figure). Others argue that the style of the standing female figure from the altar, now in Berlin, cannot be earlier than ca. 180 B.C. The style of the shoes worn by the relief figures has also been used as a dating device, with parallels cited in the late third century B.C.",,rule
+perseus,date,"Suggested dates have ranged from the late 5th century through the first quarter of the 4th century. Clairmont argued most recently for a later date, i.e. ca. 380 to 375 BC, but Daux, Stupperich and Vierneisel-Schlörb have challenged that assessment and support a date around 400 BC or slightly earlier.",1,choice,or,,,"Suggested dates have ranged from the late 5th century through the first quarter of the 4th century. Clairmont argued most recently for a later date, i.e. ca. 380 to 375 BC, but Daux, Stupperich and Vierneisel-Schlörb have challenged that assessment and support a date around 400 BC or slightly earlier.",,rule
+perseus,date,"The Siphnian Treasury is one of the most securely dated monuments of the Archaic period. As such, it is extremely important, since the date of so much else is pinned upon it. Our evidence for the date comes primarily from Herodotus ( Hdt. 3.57-58 ). He relates how the Siphnians grew prosperous from their gold and silver mines, how they dedicated the treasury at Delphi from a tithe of their profits and how, when they were building the treasury, they consulted the oracle to ask how long their prosperity would last. He also relates how Samian exiles came to prosperous Siphnos, ravaged the island and eventually extorted the sum of 100 talents. This is linked to Cambyses' attack on Egypt, which took place (according to well-dated Egyptian records) in 525 BC. The ravaging of the island and the huge sum extracted combined to bring an end to the prosperity of Siphnos, exactly as the oracle had foretold. Thus the expensive treasury must have been built by ca. 525, since after that time resources were lacking. How far back the prosperity extended and thus how long before 525 the treasury might have been built is not known, but the sense of the Greek suggests that all these events — the prosperity, the building of the treasury, the consulting of the oracle and the Samian sack — took place within a short space of time. As Robertson notes, the argument is partly circular, but the style of the sculpture accords well with a scheme which places them in the decade of the 520s. Pausanias ( Paus. 10.11.2 ) provides an additional piece of information. He says that the Siphnian mines were flooded and rendered inaccessible after the islanders neglected to pay the tithe to Delphi. There is no clear linkage of this event to the events of 525, although the evidence of the two sources is sometimes conflated. The text suggests the flooding was due to divine intervention; the suggestion has been made that natural causes were responsible. Whatever the explanation or the date of the closing of the mines, there is no evidence to suggest that Siphnos regained its earlier prosperity. In 1983 Francis and Vickers suggested a significant downdating of the Siphnian Treasury, by about fifty years ( Francis 1983 ). Boardman elucidated the weaknesses of their argument in a reply the following year ( Boardman 1984 ).",1,choice,or,,,"The Siphnian Treasury is one of the most securely dated monuments of the Archaic period. As such, it is extremely important, since the date of so much else is pinned upon it. Our evidence for the date comes primarily from Herodotus ( Hdt. 3.57-58 ). He relates how the Siphnians grew prosperous from their gold and silver mines, how they dedicated the treasury at Delphi from a tithe of their profits and how, when they were building the treasury, they consulted the oracle to ask how long their prosperity would last. He also relates how Samian exiles came to prosperous Siphnos, ravaged the island and eventually extorted the sum of 100 talents. This is linked to Cambyses' attack on Egypt, which took place (according to well-dated Egyptian records) in 525 BC. The ravaging of the island and the huge sum extracted combined to bring an end to the prosperity of Siphnos, exactly as the oracle had foretold. Thus the expensive treasury must have been built by ca. 525, since after that time resources were lacking. How far back the prosperity extended and thus how long before 525 the treasury might have been built is not known, but the sense of the Greek suggests that all these events — the prosperity, the building of the treasury, the consulting of the oracle and the Samian sack — took place within a short space of time. As Robertson notes, the argument is partly circular, but the style of the sculpture accords well with a scheme which places them in the decade of the 520s. Pausanias ( Paus. 10.11.2 ) provides an additional piece of information. He says that the Siphnian mines were flooded and rendered inaccessible after the islanders neglected to pay the tithe to Delphi. There is no clear linkage of this event to the events of 525, although the evidence of the two sources is sometimes conflated. The text suggests the flooding was due to divine intervention; the suggestion has been made that natural causes were responsible. Whatever the explanation or the date of the closing of the mines, there is no evidence to suggest that Siphnos regained its earlier prosperity. In 1983 Francis and Vickers suggested a significant downdating of the Siphnian Treasury, by about fifty years ( Francis 1983 ). Boardman elucidated the weaknesses of their argument in a reply the following year ( Boardman 1984 ).",,rule
+perseus,date,"The date of the Temple of Apollo is given by Herodotus ( Hdt. 5.62-63 ), who relates how the Alkmeonidai, an Athenian clan out of power at the time, contracted to build the temple at Delphi. The agreement followed an unsuccessful attempt to overthrow the Athenian tyrant Hippias, which in turn followed the assassination of Hippias' brother Hipparchos in 514 BC. Work presumably began shortly thereafter, since Herodotus goes on to explain how the Alkmeonidai bribed the Pythian priestess to enlist Spartan support in the overthrow of Hippias. Apparently it was the intention of the Alkmeonidai to curry favor with the oracle. Herodotus also relates that they built the East facade in marble although the contract called only for poros limestone; whether this was done before or after Hippias was expelled in 510 BC, i.e. in hope of or in gratitude for the victory, is unclear. A fragment of Philochoros may provide the answer ( Philoch., FGH 328 F 115 , a scholion to Pind. P. 7.9b ; see Stewart Sculpture, T34 ). It confirms Herodotus' information that the Alkmeonidai built the temple, but says that they initially used the funds to defeat Hippias, building the temple only after their victory but with greater gratitude ( μετ' εὐχαριστηρίων πλειόνων ), i.e. the marble of the East facade. In any case, both authors date the temple, certainly the sculpture of the pediments (perhaps the last part of the temple to be completed), to the years around 510 BC. This date has sometimes been contested because of the stylistic similarity between the pedimental korai and Antenor's kore ( Athens,Acropolis 681 ), which for a long time was dated about 530 BC. It is also known that the Egyptian king Amasis gave money for the temple before his death in 526 BC ( Hdt. 2.180 ). However, various discoveries, among them the disassociation of the Anonymous Caryatid from the Knidian Treasury, have led to a lowering of the chronology, which places Antenor's Kore around 520 BC. (It has been suggested that the dedicator Nearchos was a grandson of the famous potter Nearchos, since his known works date before the middle of the century.) This decreases the gap in time between the two commissions so that the similarity in style makes more sense. Since Antenor's other famous commission was the group of the Tyrannicides, those men responsible for Hipparchos's death, his alliance with the Alkmeonidai and connection with the temple at Delphi is all the more likely.",1,choice,probably,,,"The date of the Temple of Apollo is given by Herodotus ( Hdt. 5.62-63 ), who relates how the Alkmeonidai, an Athenian clan out of power at the time, contracted to build the temple at Delphi. The agreement followed an unsuccessful attempt to overthrow the Athenian tyrant Hippias, which in turn followed the assassination of Hippias' brother Hipparchos in 514 BC. Work presumably began shortly thereafter, since Herodotus goes on to explain how the Alkmeonidai bribed the Pythian priestess to enlist Spartan support in the overthrow of Hippias. Apparently it was the intention of the Alkmeonidai to curry favor with the oracle. Herodotus also relates that they built the East facade in marble although the contract called only for poros limestone; whether this was done before or after Hippias was expelled in 510 BC, i.e. in hope of or in gratitude for the victory, is unclear. A fragment of Philochoros may provide the answer ( Philoch., FGH 328 F 115 , a scholion to Pind. P. 7.9b ; see Stewart Sculpture, T34 ). It confirms Herodotus' information that the Alkmeonidai built the temple, but says that they initially used the funds to defeat Hippias, building the temple only after their victory but with greater gratitude ( μετ' εὐχαριστηρίων πλειόνων ), i.e. the marble of the East facade. In any case, both authors date the temple, certainly the sculpture of the pediments (perhaps the last part of the temple to be completed), to the years around 510 BC. This date has sometimes been contested because of the stylistic similarity between the pedimental korai and Antenor's kore ( Athens,Acropolis 681 ), which for a long time was dated about 530 BC. It is also known that the Egyptian king Amasis gave money for the temple before his death in 526 BC ( Hdt. 2.180 ). However, various discoveries, among them the disassociation of the Anonymous Caryatid from the Knidian Treasury, have led to a lowering of the chronology, which places Antenor's Kore around 520 BC. (It has been suggested that the dedicator Nearchos was a grandson of the famous potter Nearchos, since his known works date before the middle of the century.) This decreases the gap in time between the two commissions so that the similarity in style makes more sense. Since Antenor's other famous commission was the group of the Tyrannicides, those men responsible for Hipparchos's death, his alliance with the Alkmeonidai and connection with the temple at Delphi is all the more likely.",,rule
+perseus,date,"The date of the original is based on stylistic analysis and has been much debated. Recent scholarly opinion has favored a date in the third quarter of the 4th century, i.e. late in the career of Praxiteles if it is by him, or contemporary with his late works if instead by someone in his circle.",1,choice,or,,,"The date of the original is based on stylistic analysis and has been much debated. Recent scholarly opinion has favored a date in the third quarter of the 4th century, i.e. late in the career of Praxiteles if it is by him, or contemporary with his late works if instead by someone in his circle.",,rule
+perseus,date,"The date of the original is based on stylistic analysis and has been much debated. Recent scholarly opinion has favored a date in the third quarter of the 4th century, i.e. late in the career of Praxiteles if it is by him, or contemporary with his late works if instead by someone in his circle. The date of the original is based on stylistic analysis and has been much debated. Recent scholarly opinion has favored a date in the third quarter of the 4th century, i.e. late in the career of Praxiteles if it is by him, or contemporary with his late works if instead by someone in his circle.",1,choice,or,,,"The date of the original is based on stylistic analysis and has been much debated. Recent scholarly opinion has favored a date in the third quarter of the 4th century, i.e. late in the career of Praxiteles if it is by him, or contemporary with his late works if instead by someone in his circle. The date of the original is based on stylistic analysis and has been much debated. Recent scholarly opinion has favored a date in the third quarter of the 4th century, i.e. late in the career of Praxiteles if it is by him, or contemporary with his late works if instead by someone in his circle.",,rule
+perseus,date,"The dates 470 to 457 BC are based on the information of Pausanias that the temple was built from the spoils of the Eleans victory over the Pisans, in which they took control of the sanctuary at Olympia. The most likely date of the battle is ca. 470 BC. A terminus ante quem is given by the additional information that the Spartans dedicated a golden shield, which they hung at the apex of the eastern gable, following the victory at Tanagra of ca. 457 BC. In order that the shield hang from the roof, the building must have been complete or nearly so, presumably including its sculptural decoration.",1,choice,probably,,,"The dates 470 to 457 BC are based on the information of Pausanias that the temple was built from the spoils of the Eleans victory over the Pisans, in which they took control of the sanctuary at Olympia. The most likely date of the battle is ca. 470 BC. A terminus ante quem is given by the additional information that the Spartans dedicated a golden shield, which they hung at the apex of the eastern gable, following the victory at Tanagra of ca. 457 BC. In order that the shield hang from the roof, the building must have been complete or nearly so, presumably including its sculptural decoration.",,rule
+perseus,date,"The destruction of the early 6th century temple, followed almost immediately by the building of the Late Archaic temple, took place about 500 B.C. The date (see below for refinements) is based on pottery associated with the burned debris and fill connected with the subsequent rebuilding. General corroboration of the date is provided by the style of the sculpture which decorated the new temple. The situation is complicated, however, because there are four sets of pedimental sculpture associated with the new temple. The latest sets, East 2 and West 2, are identified by their findspots below the pediments, where they fell when the temple collapsed in Late Antiquity. The other two sets are represented by only a few fragments, principally heads but also other pieces. Since their scale and style, especially close to West Pediment 2, leave no doubt that they were originally designed for the pediments of this temple, they must represent earlier versions of the sculptural program. Final publication of these early pediments is still pending, but the latest reports (especially Williams 1987) suggest the following scenario. When the building of the Late Archaic temple commenced, a team of sculptors concentrated on the early East Pediment, possibly a depiction of the Rape of Aegina. This was completed and installed. Work on the early West Pediment, a battle scene with Amazons (?), was also begun. Before it was completed, however, a decision was made to change the subject matter of the pediments. The new West Pediment was apparently undertaken first, possibly because work on the west facade was already in progress. After West 2 had been completed, the east end of the building may have been temporarily closed off, since a door was cut in the opisthodomos wall to allow entry from the rear (West), while the front was being reworked. Later the rear opening was closed off with a grate, and again the East would have become the principal entrance. Finally, figures from the two early groups were exhibited in stoa-like structures on either side of the Altar Court in front of the temple. In his publications of the 1970s, Ohly dated the destruction and rebuilding, including the change of design and carving of West Pediment 2, to the decade 510-500 B.C. Perceiving a significantly advanced style of carving in East Pediment 2, he allowed for a substantial passage of time and dated it 485-480 B.C. A number of scholars, relying on Ohly, emphasized the difference in style between the two later pediments and supported the lengthy interval in date. In recent years, however, the various scholars most closely involved with the analysis of the Aegina material have modified the dating, and now envisage a narrower time frame for work on the Late Archaic temple. New studies of the pottery (M. Moore and D. Williams) suggest, with some leeway, that both the destruction and rebuilding may have taken place as late as the first decade of the 5th century, particularly the early 490s. Following Ohly's notion that political motivation lay behind the design change, Williams suggests that both the funds and the impetus to undertake such major renovations may have come from Aegina's raids on Phaleron, possibly while the Athenian fleet was in the eastern Mediterranean ca. 498 B.C. Work on West Pediment 2 would have followed soon after. Thus, the latest studies argue for a slight lowering of the dates of these phases. Williams reports that, in notes made before his death, Ohly also was moving in this direction. The dating of East Pediment 2 is somewhat more difficult and necessarily controversial, since it depends almost wholly on considerations of style. Arguments concerning the interpretation of the iconography and the evidence of Pindar (see Stewart) have been introduced, but these are not conclusive. Ohly's attribution to the second East Pediment of fragments previously associated with the earlier pediments suggests that he had come to believe the styles of the earlier and later pediments are not so distinct as once thought. His dates in the most recent Glyptothek Guide ( Ohly 1981 ), ca. 500 B.C. (West 2) and 495-490 B.C. (East 2) respectively, show that he inclined toward closing the gap. According to Williams, Martha Ohly-Dumm has identified the work of certain hands in all four of the pedimental groups. This suggests a single crew of sculptors or, at the least, strong continuity between the crews and hence less likelihood of a long interval separating the two later pediments.",1,choice,probably,,,"The destruction of the early 6th century temple, followed almost immediately by the building of the Late Archaic temple, took place about 500 B.C. The date (see below for refinements) is based on pottery associated with the burned debris and fill connected with the subsequent rebuilding. General corroboration of the date is provided by the style of the sculpture which decorated the new temple. The situation is complicated, however, because there are four sets of pedimental sculpture associated with the new temple. The latest sets, East 2 and West 2, are identified by their findspots below the pediments, where they fell when the temple collapsed in Late Antiquity. The other two sets are represented by only a few fragments, principally heads but also other pieces. Since their scale and style, especially close to West Pediment 2, leave no doubt that they were originally designed for the pediments of this temple, they must represent earlier versions of the sculptural program. Final publication of these early pediments is still pending, but the latest reports (especially Williams 1987) suggest the following scenario. When the building of the Late Archaic temple commenced, a team of sculptors concentrated on the early East Pediment, possibly a depiction of the Rape of Aegina. This was completed and installed. Work on the early West Pediment, a battle scene with Amazons (?), was also begun. Before it was completed, however, a decision was made to change the subject matter of the pediments. The new West Pediment was apparently undertaken first, possibly because work on the west facade was already in progress. After West 2 had been completed, the east end of the building may have been temporarily closed off, since a door was cut in the opisthodomos wall to allow entry from the rear (West), while the front was being reworked. Later the rear opening was closed off with a grate, and again the East would have become the principal entrance. Finally, figures from the two early groups were exhibited in stoa-like structures on either side of the Altar Court in front of the temple. In his publications of the 1970s, Ohly dated the destruction and rebuilding, including the change of design and carving of West Pediment 2, to the decade 510-500 B.C. Perceiving a significantly advanced style of carving in East Pediment 2, he allowed for a substantial passage of time and dated it 485-480 B.C. A number of scholars, relying on Ohly, emphasized the difference in style between the two later pediments and supported the lengthy interval in date. In recent years, however, the various scholars most closely involved with the analysis of the Aegina material have modified the dating, and now envisage a narrower time frame for work on the Late Archaic temple. New studies of the pottery (M. Moore and D. Williams) suggest, with some leeway, that both the destruction and rebuilding may have taken place as late as the first decade of the 5th century, particularly the early 490s. Following Ohly's notion that political motivation lay behind the design change, Williams suggests that both the funds and the impetus to undertake such major renovations may have come from Aegina's raids on Phaleron, possibly while the Athenian fleet was in the eastern Mediterranean ca. 498 B.C. Work on West Pediment 2 would have followed soon after. Thus, the latest studies argue for a slight lowering of the dates of these phases. Williams reports that, in notes made before his death, Ohly also was moving in this direction. The dating of East Pediment 2 is somewhat more difficult and necessarily controversial, since it depends almost wholly on considerations of style. Arguments concerning the interpretation of the iconography and the evidence of Pindar (see Stewart) have been introduced, but these are not conclusive. Ohly's attribution to the second East Pediment of fragments previously associated with the earlier pediments suggests that he had come to believe the styles of the earlier and later pediments are not so distinct as once thought. His dates in the most recent Glyptothek Guide ( Ohly 1981 ), ca. 500 B.C. (West 2) and 495-490 B.C. (East 2) respectively, show that he inclined toward closing the gap. According to Williams, Martha Ohly-Dumm has identified the work of certain hands in all four of the pedimental groups. This suggests a single crew of sculptors or, at the least, strong continuity between the crews and hence less likelihood of a long interval separating the two later pediments.",,rule
+perseus,date,"The inscriptions on the walls of the stoa provide a secure terminus ante quem of ca. 130 B.C. An inscription on a block presumed to be an architrave of the exterior colonnade names Orophernes (or Ariarathes?) as dedicator; if the association of the block with the building is correct, the stoa should be dated to ca. 155 B.C. The combination of Doric and Ionic orders is also cited as evidence for a date in the second century B.C.",1,choice,possibly,,,"The inscriptions on the walls of the stoa provide a secure terminus ante quem of ca. 130 B.C. An inscription on a block presumed to be an architrave of the exterior colonnade names Orophernes (or Ariarathes?) as dedicator; if the association of the block with the building is correct, the stoa should be dated to ca. 155 B.C. The combination of Doric and Ionic orders is also cited as evidence for a date in the second century B.C.",,rule
+perseus,date,The reversion to the former reverse type of lion attacking stag is probably to be dated to the end of the fourth century or third century.,1,choice,probably,,,The reversion to the former reverse type of lion attacking stag is probably to be dated to the end of the fourth century or third century.,,rule
+perseus,date,"The temple is dated to the mid-fourth century B.C. based on a number of factors: the discovery of a fragmentary black-figure lekythos of the mid-fourth century B.C. beneath the foundations; the technique of the foundations, particularly the use of crude poros, which is compared to other mid-fourth century B.C. buildings at Eretria; the form of the triglyphs; the relationship between the temple and the theater, which underwent a major reconstruction in the mid- or late fourth century B.C.; and finally, the plan and proportions of the temple, which can be compared to other fourth century B.C. temples, such as the Temple of Asklepios at Epidauros of ca. 370 B.C.",1,choice,or,,,"The temple is dated to the mid-fourth century B.C. based on a number of factors: the discovery of a fragmentary black-figure lekythos of the mid-fourth century B.C. beneath the foundations; the technique of the foundations, particularly the use of crude poros, which is compared to other mid-fourth century B.C. buildings at Eretria; the form of the triglyphs; the relationship between the temple and the theater, which underwent a major reconstruction in the mid- or late fourth century B.C.; and finally, the plan and proportions of the temple, which can be compared to other fourth century B.C. temples, such as the Temple of Asklepios at Epidauros of ca. 370 B.C.",,rule
+perseus,date,"There is no definite archaeological evidence for the dating of the earliest stage building; Fiechter dated it to the fifth century B.C. via analogy with the Theater of Dionysos at Athens ( Fiechter 1937, 39 ). Dinsmoor, however, argues that this early date is incorrect, based on a mistaken dating of the stone parascenia at the Athenian theater ( Dinsmoor 1975, 249 ). The presence of the parascenia, and the absence of an episcenium does seem to suggest a pre-Hellenistic date for the first stage building at Eretria, but whether or not it can be dated to the fifth century B.C. is disputed. Again, there is no conclusive archaeological evidence for the date of the second phase of construction of the theater, when the orchestra was sunk below ground level and the earlier stage building was supported by a stone structure with vaulted passage. This change probably occurred during the late fourth century B.C., a date which is supported by the evidence of inscriptions from votive bases which were erected on the new parodos walls: IG XII.9.273-275. The final reconstruction phase of the theater, thought by Fiechter to represent a major reconstruction phase before the destruction of Eretria by the Romans in 198 B.C., is now recognized to have been a hasty renovation employing many reused blocks, and almost certainly dating to post-198 B.C. ( Schefold 1966, 111 ).",1,choice,probably,,,"There is no definite archaeological evidence for the dating of the earliest stage building; Fiechter dated it to the fifth century B.C. via analogy with the Theater of Dionysos at Athens ( Fiechter 1937, 39 ). Dinsmoor, however, argues that this early date is incorrect, based on a mistaken dating of the stone parascenia at the Athenian theater ( Dinsmoor 1975, 249 ). The presence of the parascenia, and the absence of an episcenium does seem to suggest a pre-Hellenistic date for the first stage building at Eretria, but whether or not it can be dated to the fifth century B.C. is disputed. Again, there is no conclusive archaeological evidence for the date of the second phase of construction of the theater, when the orchestra was sunk below ground level and the earlier stage building was supported by a stone structure with vaulted passage. This change probably occurred during the late fourth century B.C., a date which is supported by the evidence of inscriptions from votive bases which were erected on the new parodos walls: IG XII.9.273-275. The final reconstruction phase of the theater, thought by Fiechter to represent a major reconstruction phase before the destruction of Eretria by the Romans in 198 B.C., is now recognized to have been a hasty renovation employing many reused blocks, and almost certainly dating to post-198 B.C. ( Schefold 1966, 111 ).",,rule
+perseus,date,"This statue was probably commissioned to celebrate either a peace made with Sparta in 374 B.C., after Timotheos' victory over the Spartans (also the founding of Eirene's cult in Athens) or the peace of Kallias in 371 B.C. Since an image of the statue is pictured on Panathenaic amphorae of 360/59 B.C. (dated by dipinti naming the archon of that year) it must have been completed by then.",1,choice,probably,,,"This statue was probably commissioned to celebrate either a peace made with Sparta in 374 B.C., after Timotheos' victory over the Spartans (also the founding of Eirene's cult in Athens) or the peace of Kallias in 371 B.C. Since an image of the statue is pictured on Panathenaic amphorae of 360/59 B.C. (dated by dipinti naming the archon of that year) it must have been completed by then.",,rule
+perseus,date,ca. A.D. 294-5 or A. D. 303-305,1,choice,or,,,ca. A.D. 294-5 or A. D. 303-305,,rule
+perseus,date,Presumably made in the archonship of Kallimedes,3,statement,probably,,,Presumably made in the archonship of Kallimedes,,rule
+perseus,date,"Mausolus died in 353 BC. Artemisia, who is mentioned prominently in connection with the building of the Mausoleum, died in 351 BC. The building was said to be incomplete at the time of her death. The dynasty came to an end not long after. Thus the likelihood that the project continued well into the 340s is not great. On the other hand, the Mausoleum was clearly provided for in the plan of the city, a project which should probably be attributed to Mausolus himself. The building was not necessarily begun during his lifetime, but it may have been. Since it is not known how long it took to complete the building, a date around the middle of the 4th century is the closest which can be determined.",2,statement,probably,,,"Mausolus died in 353 BC. Artemisia, who is mentioned prominently in connection with the building of the Mausoleum, died in 351 BC. The building was said to be incomplete at the time of her death. The dynasty came to an end not long after. Thus the likelihood that the project continued well into the 340s is not great. On the other hand, the Mausoleum was clearly provided for in the plan of the city, a project which should probably be attributed to Mausolus himself. The building was not necessarily begun during his lifetime, but it may have been. Since it is not known how long it took to complete the building, a date around the middle of the 4th century is the closest which can be determined.",,rule
+perseus,date,"No earlier than 432 BC, when Olynthus was ""synoecized""; destroyed by Philip II in 348 BC. Probably not built before ca. 400 BC, since most of the houses in this part of the city probably date to the fourth century.",2,statement,probably,,,"No earlier than 432 BC, when Olynthus was ""synoecized""; destroyed by Philip II in 348 BC. Probably not built before ca. 400 BC, since most of the houses in this part of the city probably date to the fourth century.",,rule
+perseus,date,(Early in?) reign of Agathocles (317-289 BC).,1,statement,possibly,,,(Early in?) reign of Agathocles (317-289 BC).,,rule
+perseus,date,(Later?) fourth century BC.,1,statement,possibly,,,(Later?) fourth century BC.,,rule
+perseus,date,"A date in the 6th century, probably around 580, has gained favor among those scholars who have discussed the work most recently.",1,statement,probably,,,"A date in the 6th century, probably around 580, has gained favor among those scholars who have discussed the work most recently.",,rule
+perseus,date,"According the the inscription this relief was set up in the Archonship of Pantainos, probably 105/6.",1,statement,probably,,,"According the the inscription this relief was set up in the Archonship of Pantainos, probably 105/6.",,rule
+perseus,date,"Accounts on the obverse side include those from all ten prytanies of 410/09 and therefore must have been carved after the conclusion of that year, in 409/08. The relief above the inscription must be contemporary. The reverse inscription was apparently added several years later, since it records the accounts of 407/06 BC.",1,statement,probably,,,"Accounts on the obverse side include those from all ten prytanies of 410/09 and therefore must have been carved after the conclusion of that year, in 409/08. The relief above the inscription must be contemporary. The reverse inscription was apparently added several years later, since it records the accounts of 407/06 BC.",,rule
+perseus,date,"Although Maussollos died in 353, it is clear that the work on his tomb site began much earlier, probably in the 360s, and continued after the accession of his wife, Artemisia, in 351.",1,statement,probably,,,"Although Maussollos died in 353, it is clear that the work on his tomb site began much earlier, probably in the 360s, and continued after the accession of his wife, Artemisia, in 351.",,rule
+perseus,date,"As far as the date of the design of the temple, if the Paionios of Ephesus mentioned by Vitruvius is the same architect who worked on the Artemision at Ephesus, he will have been free to design the Didymeion after completing the fourth-century Artemision (in ca. 330 B.C.?) Building inscriptions from ca. 299/98 B.C. refer to Seleucid funding of the construction of the temple, and indicate that work had begun; there are no building accounts from the period before 300 B.C. The dates and careers of Paionios and Daphnis are uncertain, and it is unclear how much time intervened between the planning of the temple and its actual construction. Inscribed building accounts suggest that the temple was substantially complete by ca. 250 B.C., when oracular pronouncements were made; certainly work continued at the Didymeion over the centuries, as attested by the style of carving of various elements. The adyton pilaster capitals and intervening frieze of griffins and lyres are dated to the early second century B.C. ( Voigtländer 1975a, 112-121 ). The frieze of Medusa heads and foliage from the exterior of the temple is dated stylistically to the Hadrianic period, as are the corner capitals with figural decoration from the peripteros Pülz 1989, 47-64 . The elaborate column bases of the east fac\ade, ornamented with meander patterns, laurel leaves, Nereids etc. have recently been dated to the Trajanic/Hadrianic period ( Pülz 1989, 17-46 ).The date of the construction of the naiskos in the adyton is uncertain; the return from Ecbatana of the cult image of Apollo by Seleukos is undated Paus. 1.16.3; 8.46.3 . Presumably the image will have needed a home, and the naiskos may well have been the first element of the new sanctuary to be completed, with construction covering the period ca. 300-270 B.C. ( Voigtländer 1975a, 34-43 ).",1,statement,probably,,,"As far as the date of the design of the temple, if the Paionios of Ephesus mentioned by Vitruvius is the same architect who worked on the Artemision at Ephesus, he will have been free to design the Didymeion after completing the fourth-century Artemision (in ca. 330 B.C.?) Building inscriptions from ca. 299/98 B.C. refer to Seleucid funding of the construction of the temple, and indicate that work had begun; there are no building accounts from the period before 300 B.C. The dates and careers of Paionios and Daphnis are uncertain, and it is unclear how much time intervened between the planning of the temple and its actual construction. Inscribed building accounts suggest that the temple was substantially complete by ca. 250 B.C., when oracular pronouncements were made; certainly work continued at the Didymeion over the centuries, as attested by the style of carving of various elements. The adyton pilaster capitals and intervening frieze of griffins and lyres are dated to the early second century B.C. ( Voigtländer 1975a, 112-121 ). The frieze of Medusa heads and foliage from the exterior of the temple is dated stylistically to the Hadrianic period, as are the corner capitals with figural decoration from the peripteros Pülz 1989, 47-64 . The elaborate column bases of the east fac\ade, ornamented with meander patterns, laurel leaves, Nereids etc. have recently been dated to the Trajanic/Hadrianic period ( Pülz 1989, 17-46 ).The date of the construction of the naiskos in the adyton is uncertain; the return from Ecbatana of the cult image of Apollo by Seleukos is undated Paus. 1.16.3; 8.46.3 . Presumably the image will have needed a home, and the naiskos may well have been the first element of the new sanctuary to be completed, with construction covering the period ca. 300-270 B.C. ( Voigtländer 1975a, 34-43 ).",,rule
+perseus,date,"Ceramic sherds from the foundations of the first temple date to the first third of the sixth century B.C. The first construction phase was abandoned shortly after the middle of the sixth century, probably due to the new planning of the sanctuary and its two major temples. The excavators propose that reconstruction of Temple B began in ca. 530 B.C., but admit that the initiation of this second phase of construction is not securely documented by ceramic evidence.",1,statement,probably,,,"Ceramic sherds from the foundations of the first temple date to the first third of the sixth century B.C. The first construction phase was abandoned shortly after the middle of the sixth century, probably due to the new planning of the sanctuary and its two major temples. The excavators propose that reconstruction of Temple B began in ca. 530 B.C., but admit that the initiation of this second phase of construction is not securely documented by ceramic evidence.",,rule
+perseus,date,Close to Starr's group 5 (see Starr 1970 ). Perhaps ca. 450-440 BC.,1,statement,possibly,,,Close to Starr's group 5 (see Starr 1970 ). Perhaps ca. 450-440 BC.,,rule
+perseus,date,Copy probably dates from the 2c AD.,1,statement,probably,,,Copy probably dates from the 2c AD.,,rule
+perseus,date,"Dated by style to about the middle of the 4th century. It has also been suggested that this statue is a Hellenistic copy of a 4th century type. Its burial in a 1st century BC context, perhaps in association with the Sullan sack of 86 BC, provides a terminus ante quem.",1,statement,possibly,,,"Dated by style to about the middle of the 4th century. It has also been suggested that this statue is a Hellenistic copy of a 4th century type. Its burial in a 1st century BC context, perhaps in association with the Sullan sack of 86 BC, provides a terminus ante quem.",,rule
+perseus,date,Dated possibly between 485/480 and 450(?) BC.,1,statement,possibly,,,Dated possibly between 485/480 and 450(?) BC.,,rule
+perseus,date,"Dedicatory inscription of Alexander the Great carved on the north-east anta of the pronaos probably in ca. 334 B.C.; architectural treatise written by architect Pytheos concerning the temple; the sculptural style of the ceiling coffers carved with reliefs suggests that they were completed by the third quarter of the fourth century B.C.; details of the architectural ornament can be compared to elements of the Mausoleum of Halicarnassus and the Temple of Zeus at Labraunda; coins with portrait of Cappadocian ruler Orophernes found in base of cult statue, ca. 158 B.C.",1,statement,probably,,,"Dedicatory inscription of Alexander the Great carved on the north-east anta of the pronaos probably in ca. 334 B.C.; architectural treatise written by architect Pytheos concerning the temple; the sculptural style of the ceiling coffers carved with reliefs suggests that they were completed by the third quarter of the fourth century B.C.; details of the architectural ornament can be compared to elements of the Mausoleum of Halicarnassus and the Temple of Zeus at Labraunda; coins with portrait of Cappadocian ruler Orophernes found in base of cult statue, ca. 158 B.C.",,rule
+perseus,date,First half of fifth century BC?,1,statement,possibly,,,First half of fifth century BC?,,rule
+perseus,date,First half of fourth century?,1,statement,possibly,,,First half of fourth century?,,rule
+perseus,date,"Found in a tomb with four other vases dating to ca. 430 BC, this was apparently an old family possession.",1,statement,probably,,,"Found in a tomb with four other vases dating to ca. 430 BC, this was apparently an old family possession.",,rule
+perseus,date,Fourth century BC (first half?).,1,statement,possibly,,,Fourth century BC (first half?).,,rule
+perseus,date,"Fourth century BC? (Cf. SNG Copenhagen . Not dated in Kraay 1981 , plate 71.)",1,statement,possibly,,,"Fourth century BC? (Cf. SNG Copenhagen . Not dated in Kraay 1981 , plate 71.)",,rule
+perseus,date,"Fourth century BC? (Cf. SNG Copenhagen Thrace, plate 4. Not dated in Kraay 1981 , plate 71.)",1,statement,possibly,,,"Fourth century BC? (Cf. SNG Copenhagen Thrace, plate 4. Not dated in Kraay 1981 , plate 71.)",,rule
+perseus,date,Fourth century?,1,statement,possibly,,,Fourth century?,,rule
+perseus,date,Inscribed blocks from the second century B.C. reused in the foundations provide a terminus post quem . The use of lime mortar dates the monument to the Roman period; the renewed interest in the Sanctuary in the Augustan period suggests a probable date for the construction of the Propylon.,1,statement,probably,,,Inscribed blocks from the second century B.C. reused in the foundations provide a terminus post quem . The use of lime mortar dates the monument to the Roman period; the renewed interest in the Sanctuary in the Augustan period suggests a probable date for the construction of the Propylon.,,rule
+perseus,date,"It has also been suggested that this statue is a Hellenistic copy of a 4th century type. Its burial in a 1st century BC context, perhaps in association with the Sullan sack of 86 BC, provides a terminus ante quem.",1,statement,possibly,,,"It has also been suggested that this statue is a Hellenistic copy of a 4th century type. Its burial in a 1st century BC context, perhaps in association with the Sullan sack of 86 BC, provides a terminus ante quem.",,rule
+perseus,date,"Le Rider group 8 (see Le Rider 1977, 189-191 with plate 4 ), dated ca. 180 to early first century. On style, this example probably belongs relatively early in the series.",1,statement,probably,,,"Le Rider group 8 (see Le Rider 1977, 189-191 with plate 4 ), dated ca. 180 to early first century. On style, this example probably belongs relatively early in the series.",,rule
+perseus,date,"Le Rider's group 1, but this should postdate the examples of the Asyut and decadrachm hoard. Perhaps not before ca. 470 BC.",1,statement,possibly,,,"Le Rider's group 1, but this should postdate the examples of the Asyut and decadrachm hoard. Perhaps not before ca. 470 BC.",,rule
+perseus,date,"Lippold 1950, 227 has assigned this original to the early fourth century on the basis of the eponymous copy in Munich ( Munich GL 302? ), which is largely complete.",1,statement,possibly,,,"Lippold 1950, 227 has assigned this original to the early fourth century on the basis of the eponymous copy in Munich ( Munich GL 302? ), which is largely complete.",,rule
+perseus,date,Numerous terracota votive objects remain from the destroyed treasury and a possible cult building.,1,statement,possibly,,,Numerous terracota votive objects remain from the destroyed treasury and a possible cult building.,,rule
+perseus,date,Perhaps made after the Battle of Chaironeia when Alexander visited Athens.,1,statement,possibly,,,Perhaps made after the Battle of Chaironeia when Alexander visited Athens.,,rule
+perseus,date,Possibly built to commemorate the victory at the Battle of Himera.,1,statement,possibly,,,Possibly built to commemorate the victory at the Battle of Himera.,,rule
+perseus,date,Probably a late work of Hermonax.,1,statement,probably,,,Probably a late work of Hermonax.,,rule
+perseus,date,Probably an early work of Exekias,1,statement,probably,,,Probably an early work of Exekias,,rule
+perseus,date,Probably an early work of Onesimos.,1,statement,probably,,,Probably an early work of Onesimos.,,rule
+perseus,date,Related ceramic finds (Corinthian pottery) in the excavation levels; evidence of changes in masonry technique in terrace walls. Reference in Herodotus to capture of Old Smyrna by Alyattes Hdt. 1.16.2 . Style of carving of tufa capitals and (?) bases.,1,statement,possibly,,,Related ceramic finds (Corinthian pottery) in the excavation levels; evidence of changes in masonry technique in terrace walls. Reference in Herodotus to capture of Old Smyrna by Alyattes Hdt. 1.16.2 . Style of carving of tufa capitals and (?) bases.,,rule
+perseus,date,"Richter ( Richter 1954, 37 ) suggests that this relief copies a Greek original dating to the late fifth century, perhaps later than the Great Eleusinian Relief ( Athens, NM 126 ), as the drapery on this relief (particularly Persephone's chiton) is more transparent, and that the thymiaterion was added by a copyist.",1,statement,possibly,,,"Richter ( Richter 1954, 37 ) suggests that this relief copies a Greek original dating to the late fifth century, perhaps later than the Great Eleusinian Relief ( Athens, NM 126 ), as the drapery on this relief (particularly Persephone's chiton) is more transparent, and that the thymiaterion was added by a copyist.",,rule
+perseus,date,Second half of fifth century BC?,1,statement,possibly,,,Second half of fifth century BC?,,rule
+perseus,date,"Shape and drawing style suggest a date in the later fifth century BC, probably shortly after the production of the Birds in 414 BC.",1,statement,probably,,,"Shape and drawing style suggest a date in the later fifth century BC, probably shortly after the production of the Birds in 414 BC.",,rule
+perseus,date,"Some scholars have suggested that Melite was modeled after the form of Eirene of Kephisodotos' Eirene and Ploutos type . The similarity of these two female figures is of a general nature, restricted mostly to the clothing, so that, at best, a chronological relation may be asserted for the two figures: it is most likely that this monument postdates Kephisodotos' Eirene, which may be dated to the 370s.",1,statement,probably,,,"Some scholars have suggested that Melite was modeled after the form of Eirene of Kephisodotos' Eirene and Ploutos type . The similarity of these two female figures is of a general nature, restricted mostly to the clothing, so that, at best, a chronological relation may be asserted for the two figures: it is most likely that this monument postdates Kephisodotos' Eirene, which may be dated to the 370s.",,rule
+perseus,date,"The baths, are thought to have been built in the time of Constantine, perhaps when the emperor came to Arles (Arelate) for a Christian Council meeeting in 314.",1,statement,possibly,,,"The baths, are thought to have been built in the time of Constantine, perhaps when the emperor came to Arles (Arelate) for a Christian Council meeeting in 314.",,rule
+perseus,date,"The evidence for the date of the Hellenistic stoas comes from a building inscription on the rear wall concerning activity in the sanctuary. The text is as follows: ΕΔΟΞΕΤΗΙΒΟΥΛΗΙΚΑΙΤΩΙΔΗΜΩΙΗΓΗΣΙΑΝΑΞΕΙΠΕΠΡΟΣΤΗΝΞΥΛΩΣΙΝΤΗΣΣΤΟΙΗΣΤΗΣΚΑΙΝΗΣΤΗΣΕΝΤΩΙΙΕΡΩΙΤΟΥΑΠΟΛΛΩΝΟΣΜΗΕΞΕΙΝΑΙΠΙΝΑΚΑΑΝΑΘΕΙΝΑΙΜΗΔΕΑΛΛΟΜΗΔΕΝΟΠΩΣΜΗΒΛΑΠΤΗΤΑΙΗΞΥΛΩΣΙΣΜΗΔΕΠΡΟΣΤΟΥΣΚΙΟΝΑΣ[Η]ΝΔΕΤΙΣΒΟΥΛΗΤΑΙΑΝΑΤΙΘΕΝΑΙΤΙΕΙΣΤΗΝΣΤΟΙΗΝΤΗ[.]ΚΑΙΝΗΝΑΝΑΤΙΘΕΤΩΠΡΟΣΤΟΥΣΤΟΙΧΟΥΣΤΟΥΣΑΛΕΙΨΟΜΕΝΟΥΣΥΠΟΚΑΤΩΤΟΥΑΝΤΙΔΟΚΙΟΥΤΟΥΛΙΘΙΝΟΥΗΝΔΕΤΙΣΑΝΑΘΗΙΠΑΡΑΤΟΨΗΦΙΣΜΑΟΦΕΙΛΕΤΩΔΕΚΑΣΤΑΤΗΡΑΣΙΕΡΟΥΣΤΟΥΑΠΟΛΛΩΝΟΣ . ""The Boule and the demos decreed: Hegesianax spoke that (no-one?) should come out to dedicate tablets against the framework of the new stoa in the sanctuary of Apollo,....... and nor should the framework be damaged..... and if anyone wishes to dedicate anything in the new stoa, let him dedicate it against the ..... walls beneath the stone supporting beam; and if anyone dedicates not in accordance with the decree, let him be liable for ten staters to the priests of Apollo."" The inscription is dated on the basis of its letter forms to ca. 340-320 B.C. The construction technique and materials of the foundations indicate that a pre-Hellenistic structure stood on the site of the sanctuary.",1,statement,possibly,,,"The evidence for the date of the Hellenistic stoas comes from a building inscription on the rear wall concerning activity in the sanctuary. The text is as follows: ΕΔΟΞΕΤΗΙΒΟΥΛΗΙΚΑΙΤΩΙΔΗΜΩΙΗΓΗΣΙΑΝΑΞΕΙΠΕΠΡΟΣΤΗΝΞΥΛΩΣΙΝΤΗΣΣΤΟΙΗΣΤΗΣΚΑΙΝΗΣΤΗΣΕΝΤΩΙΙΕΡΩΙΤΟΥΑΠΟΛΛΩΝΟΣΜΗΕΞΕΙΝΑΙΠΙΝΑΚΑΑΝΑΘΕΙΝΑΙΜΗΔΕΑΛΛΟΜΗΔΕΝΟΠΩΣΜΗΒΛΑΠΤΗΤΑΙΗΞΥΛΩΣΙΣΜΗΔΕΠΡΟΣΤΟΥΣΚΙΟΝΑΣ[Η]ΝΔΕΤΙΣΒΟΥΛΗΤΑΙΑΝΑΤΙΘΕΝΑΙΤΙΕΙΣΤΗΝΣΤΟΙΗΝΤΗ[.]ΚΑΙΝΗΝΑΝΑΤΙΘΕΤΩΠΡΟΣΤΟΥΣΤΟΙΧΟΥΣΤΟΥΣΑΛΕΙΨΟΜΕΝΟΥΣΥΠΟΚΑΤΩΤΟΥΑΝΤΙΔΟΚΙΟΥΤΟΥΛΙΘΙΝΟΥΗΝΔΕΤΙΣΑΝΑΘΗΙΠΑΡΑΤΟΨΗΦΙΣΜΑΟΦΕΙΛΕΤΩΔΕΚΑΣΤΑΤΗΡΑΣΙΕΡΟΥΣΤΟΥΑΠΟΛΛΩΝΟΣ . ""The Boule and the demos decreed: Hegesianax spoke that (no-one?) should come out to dedicate tablets against the framework of the new stoa in the sanctuary of Apollo,....... and nor should the framework be damaged..... and if anyone wishes to dedicate anything in the new stoa, let him dedicate it against the ..... walls beneath the stone supporting beam; and if anyone dedicates not in accordance with the decree, let him be liable for ten staters to the priests of Apollo."" The inscription is dated on the basis of its letter forms to ca. 340-320 B.C. The construction technique and materials of the foundations indicate that a pre-Hellenistic structure stood on the site of the sanctuary.",,rule
+perseus,date,"The frieze, like the metopes and the pediments, is dated within the 15-year span 447-432 B.C. covered by the Parthenon accounts. Stylistically at least some of the metopes appear to precede the frieze. The frieze, in turn, logically precedes the pediment, since it must be installed long before the pedimental figures can be hoisted into place. Because some of the same sculptors apparently worked on the metopes and frieze, and perhaps the pediments as well, it is generally assumed that the metopes were begun first, followed by the frieze and lastly the pediments. The only intervening date of importance is 438 B.C., when the cult statue was dedicated, implying, as the argument goes, that the roof must have been completed and the frieze course thus in place. This date is relevant to the frieze sculpture for those who believe the slabs were carved in workshops on the ground, in which case the dedication provides a terminus ante for the completion of the carving. Other scholars, beginning with Dinsmoor, believe the frieze blocks were hoisted into place in a rough state, and the sculpting was done in situ. One piece of evidence for this theory is the narrow band which runs along the base of the slabs. It was apparently pre-cut, and its function was to provide a setting line for the as-yet-unfinished slabs. In some cases a similar band runs across the top. The way in which the composition cuts across slabs with little regard for their edges, especially on the north and south sides, is also cited as evidence for this view. According to this school of thought the bulk of the carving was done in the 430s rather than the 440s. Scholars who believe the frieze is stylistically closer to the pediments than to the metopes find confirmation here. Within the frieze some scholars believe the south was finished last and possibly in a hurried fashion, thus accounting for the looser style of carving. Nonetheless, given the immense length of the frieze and the number of sculptors who must have worked on it, the style is remarkably uniform.",1,statement,probably,,,"The frieze, like the metopes and the pediments, is dated within the 15-year span 447-432 B.C. covered by the Parthenon accounts. Stylistically at least some of the metopes appear to precede the frieze. The frieze, in turn, logically precedes the pediment, since it must be installed long before the pedimental figures can be hoisted into place. Because some of the same sculptors apparently worked on the metopes and frieze, and perhaps the pediments as well, it is generally assumed that the metopes were begun first, followed by the frieze and lastly the pediments. The only intervening date of importance is 438 B.C., when the cult statue was dedicated, implying, as the argument goes, that the roof must have been completed and the frieze course thus in place. This date is relevant to the frieze sculpture for those who believe the slabs were carved in workshops on the ground, in which case the dedication provides a terminus ante for the completion of the carving. Other scholars, beginning with Dinsmoor, believe the frieze blocks were hoisted into place in a rough state, and the sculpting was done in situ. One piece of evidence for this theory is the narrow band which runs along the base of the slabs. It was apparently pre-cut, and its function was to provide a setting line for the as-yet-unfinished slabs. In some cases a similar band runs across the top. The way in which the composition cuts across slabs with little regard for their edges, especially on the north and south sides, is also cited as evidence for this view. According to this school of thought the bulk of the carving was done in the 430s rather than the 440s. Scholars who believe the frieze is stylistically closer to the pediments than to the metopes find confirmation here. Within the frieze some scholars believe the south was finished last and possibly in a hurried fashion, thus accounting for the looser style of carving. Nonetheless, given the immense length of the frieze and the number of sculptors who must have worked on it, the style is remarkably uniform.",,rule
+perseus,date,The group probably dates before the earthquake of A.D. 62; one herm bust (1980.203) seems to show restoration that may have been accomplished after the earthquake.,1,statement,probably,,,The group probably dates before the earthquake of A.D. 62; one herm bust (1980.203) seems to show restoration that may have been accomplished after the earthquake.,,rule
+perseus,date,"The style of the sculpture has usually been thought earlier than that of the inscriptions (inscriptions: second quarter of the 5th century by style, but they have no absolute fixed date). However, if the sculpture exhibits a lingering rather than true archaic style, as had been thought, it is difficult to know how late in the 5th century it was carved. Daux suggested a range of 485-470 BC. Jeffery preferred a date around 465 BC for the inscriptions. Perhaps under the influence of a late dating of the inscriptions, scholars had leaned toward the low end of this range. Most recently, however, Holtzmann has argued for a date just before 480 BC, in which case the style is less out of line with sculpture elsewhere in Greece than had previously been thought. Daux pointed out that the inscriptions may have been added at a later time, despite the close relationship to the reliefs.",1,statement,possibly,,,"The style of the sculpture has usually been thought earlier than that of the inscriptions (inscriptions: second quarter of the 5th century by style, but they have no absolute fixed date). However, if the sculpture exhibits a lingering rather than true archaic style, as had been thought, it is difficult to know how late in the 5th century it was carved. Daux suggested a range of 485-470 BC. Jeffery preferred a date around 465 BC for the inscriptions. Perhaps under the influence of a late dating of the inscriptions, scholars had leaned toward the low end of this range. Most recently, however, Holtzmann has argued for a date just before 480 BC, in which case the style is less out of line with sculpture elsewhere in Greece than had previously been thought. Daux pointed out that the inscriptions may have been added at a later time, despite the close relationship to the reliefs.",,rule
+perseus,date,"Though dated to ca. 460 BC in the sculpture catalogue of the National Museum, most scholars now agree that the relief must have been carved in the second half of the 4th century. Prototypes for the figures of the nymphs probably were made in the 330s. Edwards, who has studied this group of reliefs most closely, finds parallels for the drapery among the later 4th century grave stelai and believes this relief fits best into the decade 330-20 BC.",1,statement,probably,,,"Though dated to ca. 460 BC in the sculpture catalogue of the National Museum, most scholars now agree that the relief must have been carved in the second half of the 4th century. Prototypes for the figures of the nymphs probably were made in the 330s. Edwards, who has studied this group of reliefs most closely, finds parallels for the drapery among the later 4th century grave stelai and believes this relief fits best into the decade 330-20 BC.",,rule
+perseus,date,Thought by the excavators to belong to the building program which followed a major destruction of the Acropolis of Xanthos ca. 470 (probably connected with the campaign of Kimon along the coast of Asia Minor). The excavators have associated the frieze of Satyrs and Animals with Building G.,1,statement,probably,,,Thought by the excavators to belong to the building program which followed a major destruction of the Acropolis of Xanthos ca. 470 (probably connected with the campaign of Kimon along the coast of Asia Minor). The excavators have associated the frieze of Satyrs and Animals with Building G.,,rule
+perseus,date,"Uncertain, but most probably after 332 BC.",1,statement,probably,,,"Uncertain, but most probably after 332 BC.",,rule
+perseus,date,"Waywell dates the Mattei Athena itself to ca. 130-90 BC, on the assumption that such scale copies were not made in Athens before the period of Roman control in Greece (beginning in 146 BC) and that it should predate Sulla's sack in 87/86 BC, when the Piraeus Athena, presumably its model, was apparently removed from its original location and was lost. He dates the Piraeus Athena, archetype of the Mattei, to ca. 475 BC on the basis of style. See further notes under subject.",1,statement,probably,,,"Waywell dates the Mattei Athena itself to ca. 130-90 BC, on the assumption that such scale copies were not made in Athens before the period of Roman control in Greece (beginning in 146 BC) and that it should predate Sulla's sack in 87/86 BC, when the Piraeus Athena, presumably its model, was apparently removed from its original location and was lost. He dates the Piraeus Athena, archetype of the Mattei, to ca. 475 BC on the basis of style. See further notes under subject.",,rule
+perseus,date,Wreathed Athena and walking bull are early types: ca. 440-430 BC?,1,statement,possibly,,,Wreathed Athena and walking bull are early types: ca. 440-430 BC?,,rule
+perseus,date,"belongs to the period of the Meidias Painter, but probably not by his hand",1,statement,probably,,,"belongs to the period of the Meidias Painter, but probably not by his hand",,rule
+perseus,date,"ca. 480 BC? This obol appears to belong to Williams' Period 1 (which he dates ca. 510-478: see Williams 1972 ), and may have been part of the increased production of coinage at Phocis at the time of the Persian invasion.",1,statement,possibly,,,"ca. 480 BC? This obol appears to belong to Williams' Period 1 (which he dates ca. 510-478: see Williams 1972 ), and may have been part of the increased production of coinage at Phocis at the time of the Persian invasion.",,rule
+perseus,date,ca. 500-480 BC?,1,statement,possibly,,,ca. 500-480 BC?,,rule
+perseus,date,"There is little or no secure evidence for the initial construction date of the prytaneion. Its dating is based on its relationship to adjacent buildings, namely the bouleuterion (or ekklesiasterion) at Priene and the Sacred Stoa. The bouleuterion, which is adjacent to the prytaneion at the north-west, provides a terminus post quem for the construction of the prytaneion in its earliest phase. The prytaneion abuts against its east wall and the polished exterior east wall of the bouleuterion became the interior face of the west wall of the prytaneion. If the traditional dating of the bouleuterion to ca. 200 B.C. is adhered to (questioned by Miller 1978, 121-24 ), then the prytaneion will date to shortly after the construction of the bouleuterion. Certain construction techniques, especially the vaults and the use of mortar, characterize the Imperial building phase, although when the transformation took place, and whether or not the peristyle courtyard belongs to the earlier phase or only the Roman phase are uncertain. The appearance of many reused building elements also provides evidence for the rebuilding of the prytaneion. A third century A.D. dedicatory inscription is preserved on a column shaft in the courtyard.",1,unknown,,,,,,rule
+perseus,material,Marble?,29,statement,possibly,,,Marble,300011443,rule
+perseus,material,Bronze?,13,statement,possibly,,,Bronze,300010957,rule
+perseus,object type,House or sanctuary,1,choice,or,,,House | sanctuary,,rule
+perseus,object type,Fragment of amphora (?),1,detail,possibly,Fragment,,,,rule
+perseus,object type,"Stele, relief-decorated?",1,detail,possibly,Stele,,,,rule
+perseus,object type,Single sculpture?,34,statement,possibly,,,Single sculpture,300047090,rule
+perseus,object type,Perhaps from statuary group,18,statement,possibly,,,from statuary group,,rule
+perseus,object type,Architectural?,14,statement,possibly,,,Architectural,,rule
+perseus,object type,"Stele (?), relief-decorated",10,statement,possibly,,,Stele,,rule
+perseus,object type,Furniture?,6,statement,possibly,,,Furniture,300037680,rule
+perseus,object type,Free-standing statue?,4,statement,possibly,,,Free-standing statue,300047600,rule
+perseus,object type,Tripod base?,3,statement,possibly,,,Tripod base,,rule
+perseus,object type,"Statue base (?), relief-decorated",2,statement,possibly,,,Statue base,300047600,rule
+perseus,object type,Bell krater (?),1,statement,possibly,,,Bell krater,300198855,rule
+perseus,period,Julio-Claudian or Hadrianic,1,choice,or,,,Julio-Claudian | Hadrianic,,rule
+perseus,period,Roman?,9,statement,possibly,,,Roman,,rule
+perseus,period,Hadrianic?,3,statement,possibly,,,Hadrianic,,rule
+perseus,period,Severan?,2,statement,possibly,,,Severan,,rule
+perseus,period,Flavian-Antonine?,1,statement,possibly,,,Flavian-Antonine,,rule
+perseus,period,Trajanic?,1,statement,possibly,,,Trajanic,,rule
+perseus,place,Probably found in Near East or Italy,4,choice,probably,,,found in Near East | Italy,,rule
+perseus,place,Asia Minor or Syria,2,choice,or,,,Asia Minor | Syria,,rule
+perseus,place,From the areas of Rome or Naples,2,choice,or,,,From the areas of Rome | Naples,,rule
+perseus,place,Acharnai (Attica) in 1811 or soon thereafter,1,choice,or,,,Acharnai in 1811 | soon thereafter,,rule
+perseus,place,Aigion or Patras,1,choice,or,,,Aigion | Patras,,rule
+perseus,place,Asia Minor or Phoenicia,1,choice,or,,,Asia Minor | Phoenicia,,rule
+perseus,place,Athens or Aegina,1,choice,or,,,Athens | Aegina,,rule
+perseus,place,Athens or Vulci,1,choice,or,,,Athens | Vulci,,rule
+perseus,place,"Athens, Kerameikos (in 1981), in the fill of the path in front of the precinct of Demetria and Pamphile (precinct XII); Clairmont notes that it may have also have come from precinct X or XI.",1,choice,or,,,Clairmont notes that it may have also have come from precinct X | XI.,,rule
+perseus,place,"Attica, Vouliagmeni or Vari (in 1931-1932)",1,choice,or,,,Vouliagmeni | Vari,,rule
+perseus,place,Egypt or Eastern Mediterranean,1,choice,or,,,Egypt | Eastern Mediterranean,,rule
+perseus,place,From the area of Rome or Naples,1,choice,or,,,From the area of Rome | Naples,,rule
+perseus,place,Gaul or northern Italy,1,choice,or,,,Gaul | northern Italy,,rule
+perseus,place,Greece or Asia Minor,1,choice,or,,,Greece | Asia Minor,,rule
+perseus,place,Pella or Amphipolis,1,choice,or,,,Pella | Amphipolis,,rule
+perseus,place,Probably found in Asia Minor or Syria,1,choice,probably,,,found in Asia Minor | Syria,,rule
+perseus,place,Probably found in Cyprus or Syria,1,choice,probably,,,found in Cyprus | Syria,,rule
+perseus,place,Probably from Samos or Ionia,1,choice,probably,,,from Samos | Ionia,,rule
+perseus,place,Rusafa or Tell Minis,1,choice,or,,,Rusafa | Tell Minis,,rule
+perseus,place,Sparta or Megalopolis,1,choice,or,,,Sparta | Megalopolis,,rule
+perseus,place,Thrace or Macedonia,1,choice,or,,,Thrace | Macedonia,,rule
+perseus,place,"Uncertain, Eastern",9,detail,or,Eastern,,,,rule
+perseus,place,"Probably from Athens, Acropolis",8,detail,probably,Acropolis,,,,rule
+perseus,place,"Probably from Athens, Acropolis (S. Slope)",4,detail,probably,Acropolis,,,,rule
+perseus,place,"Probably from Athens, Kerameikos",4,detail,probably,Kerameikos,,,,rule
+perseus,place,"Uncertain, Eastern Mediterranean",4,detail,or,Eastern Mediterranean,,,,rule
+perseus,place,"Possibly from Athens, Acropolis (S. Slope)",3,detail,possibly,Acropolis,,,,rule
+perseus,place,"Probably from Athens, Agora",3,detail,probably,Agora,,,,rule
+perseus,place,"Possibly from Athens, Acropolis",2,detail,possibly,Acropolis,,,,rule
+perseus,place,"Possibly from Athens, Agora",2,detail,possibly,Agora,,,,rule
+perseus,place,"Possibly from Athens, Kerameikos",2,detail,possibly,Kerameikos,,,,rule
+perseus,place,"Probably from Athens, Acropolis (N. Slope)",2,detail,probably,Acropolis,,,,rule
+perseus,place,"Probably from Kabeirion, near Thebes",2,detail,probably,near Thebes,,,,rule
+perseus,place,"Probably from Piraeus, Mounichia",2,detail,probably,Mounichia,,,,rule
+perseus,place,"Uncertain, (Ephesus?)",2,detail,possibly,,,,,rule
+perseus,place,"Athens (?), from J. Erneris (5 April 1881)",1,detail,possibly,from J. Erneris,,,,rule
+perseus,place,Athens (Piraeus?),1,detail,possibly,Athens,,,,rule
+perseus,place,"Athens, Acropolis (found with Athens, Acropolis 690 SW of the Parthenon in 1886 or 1888).",1,detail,or,Acropolis .,,,,rule
+perseus,place,"Athens, Acropolis, found east of Parthenon in 1882. (Akr. 609 was found near Erechtheion in 1886 or 1887).",1,detail,or,found east of Parthenon in 1882. .,,,,rule
+perseus,place,"Athens, Theseion (1902?)",1,detail,possibly,Theseion,,,,rule
+perseus,place,"Athens, in or near the ruins of the Church of Hagios Dimitrios Loumbardiaris, between the Pnyx and the Philopappos Monument (in 1840)",1,detail,or,between the Pnyx and the Philopappos Monument,,,,rule
+perseus,place,"Athens, in the so-called Valerian Wall (in 1860 or 1861), near the Tower of the Winds",1,detail,or,near the Tower of the Winds,,,,rule
+perseus,place,"Athens, near Monastiraki (in 1887 or 1892)",1,detail,or,near Monastiraki,,,,rule
+perseus,place,Delos (perhaps discovered during the excavations of Homolle between 1878-1879).,1,detail,possibly,Delos .,,,,rule
+perseus,place,"Eleusis, in the area of the Hiera Oikia or Sacred House (in 1924), for which reason it is thought to belong to the pediment of the Sacred House",1,detail,or,for which reason it is thought to belong to the pediment of the Sacred House,,,,rule
+perseus,place,"In the harbor of Karustias (?), according to Svoronos",1,detail,possibly,according to Svoronos,,,,rule
+perseus,place,Near East (or Italy?),1,detail,possibly,Near East,,,,rule
+perseus,place,Pompeii (perhaps),1,detail,possibly,Pompeii,,,,rule
+perseus,place,"Possibly from Aegina, Harbor",1,detail,possibly,Harbor,,,,rule
+perseus,place,"Possibly from Athens, Academy",1,detail,possibly,Academy,,,,rule
+perseus,place,"Possibly from Athens, Athmonon (deme)",1,detail,possibly,Athmonon,,,,rule
+perseus,place,"Possibly from Athens, Eleusinion in Agrai",1,detail,possibly,Eleusinion in Agrai,,,,rule
+perseus,place,"Possibly from Athens, Pythion",1,detail,possibly,Pythion,,,,rule
+perseus,place,"Possibly from Piraeus, Thesmophorion",1,detail,possibly,Thesmophorion,,,,rule
+perseus,place,"Probably found in Athens, Theater of Dionysos",1,detail,probably,Theater of Dionysos,,,,rule
+perseus,place,"Probably found in Samos, Heraion",1,detail,probably,Heraion,,,,rule
+perseus,place,"Probably found in Thebes, Egypt",1,detail,probably,Egypt,,,,rule
+perseus,place,"Probably found in Tivoli, in a villa.",1,detail,probably,in a villa.,,,,rule
+perseus,place,"Probably from Samos, Sanctuary of Hera",1,detail,probably,Sanctuary of Hera,,,,rule
+perseus,place,"Rome (?), in 1767",1,detail,possibly,in 1767,,,,rule
+perseus,place,"Rome, at the corner of Via Cavour and Piazza dell'Esquilino (in the foundation of a house belonging to Signore Besi [Bessi?]), in 1886",1,detail,possibly,in 1886,,,,rule
+perseus,place,"Rome, in the (gardens of?) the Villa Ludovisi",1,detail,possibly,in the the Villa Ludovisi,,,,rule
+perseus,place,"Rome, near the Ponte Palatino (in the riverbed or on the banks)",1,detail,or,near the Ponte Palatino,,,,rule
+perseus,place,Thebes (perhaps the Ismenion),1,detail,possibly,Thebes,,,,rule
+perseus,place,"Xanthos (on a steep hillside just outside the city): two blocks of friezes found in 1838 and 1840; the remaining sculptures, which had fallen down the slope (resulting from an earthquake?) were found in 1841-1842.",1,detail,possibly,which had fallen down the slope were found in 1841-1842.,,,,rule
+perseus,place,Probably from Athens,40,statement,probably,,,from Athens,,rule
+perseus,place,Possibly from Athens,25,statement,possibly,,,from Athens,,rule
+perseus,place,Probably from Attica,22,statement,probably,,,from Attica,,rule
+perseus,place,Possibly from Attica,14,statement,possibly,,,from Attica,,rule
+perseus,place,Possibly from Rome,12,statement,possibly,,,from Rome,,rule
+perseus,place,Probably from Rome,9,statement,probably,,,from Rome,,rule
+perseus,place,Probably found in Italy,8,statement,probably,,,found in Italy,,rule
+perseus,place,"Athens, probably Acropolis",6,statement,probably,,,Acropolis,,rule
+perseus,place,Ephesus (?),5,statement,possibly,,,Ephesus,,rule
+perseus,place,Possibly from Alexandria,5,statement,possibly,,,from Alexandria,,rule
+perseus,place,Probably found in Near East,5,statement,probably,,,found in Near East,,rule
+perseus,place,Possibly from Asia Minor,4,statement,possibly,,,from Asia Minor,,rule
+perseus,place,Possibly from Chiusi,4,statement,possibly,,,from Chiusi,,rule
+perseus,place,Possibly from Delos,4,statement,possibly,,,from Delos,,rule
+perseus,place,Possibly from Vulci,4,statement,possibly,,,from Vulci,,rule
+perseus,place,Ephesus?,3,statement,possibly,,,Ephesus,,rule
+perseus,place,Possibly from Italy,3,statement,possibly,,,from Italy,,rule
+perseus,place,Possibly from Piraeus,3,statement,possibly,,,from Piraeus,,rule
+perseus,place,Possibly from Sparta,3,statement,possibly,,,from Sparta,,rule
+perseus,place,Possibly from Tanagra,3,statement,possibly,,,from Tanagra,,rule
+perseus,place,Probably found in Asia Minor,3,statement,probably,,,found in Asia Minor,,rule
+perseus,place,Probably from Anavyssos (Vari),3,statement,probably,,,from Anavyssos,,rule
+perseus,place,Probably from Campania,3,statement,probably,,,from Campania,,rule
+perseus,place,Probably from Eleusis,3,statement,probably,,,from Eleusis,,rule
+perseus,place,Probably from Olympia,3,statement,probably,,,from Olympia,,rule
+perseus,place,Probably from Piraeus,3,statement,probably,,,from Piraeus,,rule
+perseus,place,Probably from Salamis,3,statement,probably,,,from Salamis,,rule
+perseus,place,Syria (?),3,statement,possibly,,,Syria,,rule
+perseus,place,Asia?,2,statement,possibly,,,Asia,,rule
+perseus,place,Colonia Patricia?,2,statement,possibly,,,Colonia Patricia,,rule
+perseus,place,Ionia?,2,statement,possibly,,,Ionia,,rule
+perseus,place,Lugdunum?,2,statement,possibly,,,Lugdunum,,rule
+perseus,place,Perhaps from Athens,2,statement,possibly,,,from Athens,,rule
+perseus,place,Perhaps from Vulci,2,statement,possibly,,,from Vulci,,rule
+perseus,place,Possibly from Aegina,2,statement,possibly,,,from Aegina,,rule
+perseus,place,Possibly from Cumae,2,statement,possibly,,,from Cumae,,rule
+perseus,place,Possibly from Spain,2,statement,possibly,,,from Spain,,rule
+perseus,place,Possibly from Syria,2,statement,possibly,,,from Syria,,rule
+perseus,place,Possibly from Tegea,2,statement,possibly,,,from Tegea,,rule
+perseus,place,Probably found in France,2,statement,probably,,,found in France,,rule
+perseus,place,Probably found in Piraeus,2,statement,probably,,,found in Piraeus,,rule
+perseus,place,Probably from Corinth,2,statement,probably,,,from Corinth,,rule
+perseus,place,Probably from Egypt,2,statement,probably,,,from Egypt,,rule
+perseus,place,Probably from Ephesos,2,statement,probably,,,from Ephesos,,rule
+perseus,place,Probably from Epidauros,2,statement,probably,,,from Epidauros,,rule
+perseus,place,Probably from Gela,2,statement,probably,,,from Gela,,rule
+perseus,place,Probably from Italy,2,statement,probably,,,from Italy,,rule
+perseus,place,Probably from Mt. Pentelikon,2,statement,probably,,,from Mt. Pentelikon,,rule
+perseus,place,Probably from Ostia,2,statement,probably,,,from Ostia,,rule
+perseus,place,Probably from Phrygia,2,statement,probably,,,from Phrygia,,rule
+perseus,place,Probably from Rhamnous,2,statement,probably,,,from Rhamnous,,rule
+perseus,place,Probably from Sparta,2,statement,probably,,,from Sparta,,rule
+perseus,place,Probably from Vulci,2,statement,probably,,,from Vulci,,rule
+perseus,place,"Rhamnous (in 1879), possibly together with Rhamnous 310 .",2,statement,possibly,,,together with Rhamnous 310 .,,rule
+perseus,place,Rome (?),2,statement,possibly,,,Rome,,rule
+perseus,place,"Uncertain, Asia?",2,statement,possibly,,,Asia,,rule
+perseus,place,Andros?,1,statement,possibly,,,Andros,,rule
+perseus,place,Antioch?,1,statement,possibly,,,Antioch,,rule
+perseus,place,Asia Minor?,1,statement,possibly,,,Asia Minor,,rule
+perseus,place,"Athens, Acropolis, near the East end of the North side of the Parthenon, probably just below its original position.",1,statement,probably,,,just below its original position.,,rule
+perseus,place,"Athens, probably Akropolis",1,statement,probably,,,Akropolis,,rule
+perseus,place,Caesaraugusta?,1,statement,possibly,,,Caesaraugusta,,rule
+perseus,place,Carthage (?),1,statement,possibly,,,Carthage,,rule
+perseus,place,Corfinium (?),1,statement,possibly,,,Corfinium,,rule
+perseus,place,Dodona?,1,statement,possibly,,,Dodona,,rule
+perseus,place,Eastern Mediterranean?,1,statement,possibly,,,Eastern Mediterranean,,rule
+perseus,place,"Elis, perhaps Palaeopolis",1,statement,possibly,,,Palaeopolis,,rule
+perseus,place,Ephesus ?,1,statement,possibly,,,Ephesus,,rule
+perseus,place,Gaul?,1,statement,possibly,,,Gaul,,rule
+perseus,place,"Italy, probably near Naples",1,statement,probably,,,near Naples,,rule
+perseus,place,Lete (?),1,statement,possibly,,,Lete,,rule
+perseus,place,Mycalessus?,1,statement,possibly,,,Mycalessus,,rule
+perseus,place,Mylasa (?),1,statement,possibly,,,Mylasa,,rule
+perseus,place,Mysia?,1,statement,possibly,,,Mysia,,rule
+perseus,place,Narce?,1,statement,possibly,,,Narce,,rule
+perseus,place,Pergamon (?),1,statement,possibly,,,Pergamon,,rule
+perseus,place,Perhaps from Arezzo,1,statement,possibly,,,from Arezzo,,rule
+perseus,place,Perhaps from Cyprus,1,statement,possibly,,,from Cyprus,,rule
+perseus,place,Perhaps from Sicily,1,statement,possibly,,,from Sicily,,rule
+perseus,place,Phokikon?,1,statement,possibly,,,Phokikon,,rule
+perseus,place,Possibly from Akragas,1,statement,possibly,,,from Akragas,,rule
+perseus,place,Possibly from Amyklai,1,statement,possibly,,,from Amyklai,,rule
+perseus,place,Possibly from Aphrodisias,1,statement,possibly,,,from Aphrodisias,,rule
+perseus,place,Possibly from Campania,1,statement,possibly,,,from Campania,,rule
+perseus,place,Possibly from Corinth,1,statement,possibly,,,from Corinth,,rule
+perseus,place,Possibly from Dolichaeum,1,statement,possibly,,,from Dolichaeum,,rule
+perseus,place,Possibly from Dorylaion,1,statement,possibly,,,from Dorylaion,,rule
+perseus,place,Possibly from Ephesos,1,statement,possibly,,,from Ephesos,,rule
+perseus,place,Possibly from Epidauros,1,statement,possibly,,,from Epidauros,,rule
+perseus,place,Possibly from Etruria,1,statement,possibly,,,from Etruria,,rule
+perseus,place,Possibly from Gaul,1,statement,possibly,,,from Gaul,,rule
+perseus,place,Possibly from Kyzikos,1,statement,possibly,,,from Kyzikos,,rule
+perseus,place,Possibly from Latium,1,statement,possibly,,,from Latium,,rule
+perseus,place,Possibly from Marathon,1,statement,possibly,,,from Marathon,,rule
+perseus,place,Possibly from Nola,1,statement,possibly,,,from Nola,,rule
+perseus,place,Possibly from Physkos,1,statement,possibly,,,from Physkos,,rule
+perseus,place,Possibly from Plataea,1,statement,possibly,,,from Plataea,,rule
+perseus,place,Possibly from Rhodes,1,statement,possibly,,,from Rhodes,,rule
+perseus,place,Possibly from Soloi-Pompeiopolis (acc. Vermeule),1,statement,possibly,,,from Soloi-Pompeiopolis,,rule
+perseus,place,Possibly from Tarentum,1,statement,possibly,,,from Tarentum,,rule
+perseus,place,Possibly from Thessaly,1,statement,possibly,,,from Thessaly,,rule
+perseus,place,Possibly from Troas,1,statement,possibly,,,from Troas,,rule
+perseus,place,Probably found in Athens,1,statement,probably,,,found in Athens,,rule
+perseus,place,Probably found in Athens (taken to England with the Elgin collection),1,statement,probably,,,found in Athens,,rule
+perseus,place,Probably found in Attica,1,statement,probably,,,found in Attica,,rule
+perseus,place,Probably found in Cività Lavinia,1,statement,probably,,,found in Cività Lavinia,,rule
+perseus,place,Probably found in Eastern Mediterranean,1,statement,probably,,,found in Eastern Mediterranean,,rule
+perseus,place,Probably found in Ithome,1,statement,probably,,,found in Ithome,,rule
+perseus,place,Probably found in Palmyra,1,statement,probably,,,found in Palmyra,,rule
+perseus,place,Probably found in Southern Asia Minor,1,statement,probably,,,found in Southern Asia Minor,,rule
+perseus,place,Probably found in Syria,1,statement,probably,,,found in Syria,,rule
+perseus,place,Probably found in Tanagra,1,statement,probably,,,found in Tanagra,,rule
+perseus,place,Probably found in Tegea,1,statement,probably,,,found in Tegea,,rule
+perseus,place,Probably from Aghiorgitika,1,statement,probably,,,from Aghiorgitika,,rule
+perseus,place,Probably from Alexandria,1,statement,probably,,,from Alexandria,,rule
+perseus,place,Probably from Anagyrous (Vari),1,statement,probably,,,from Anagyrous,,rule
+perseus,place,Probably from Anaphe,1,statement,probably,,,from Anaphe,,rule
+perseus,place,Probably from Apollonia,1,statement,probably,,,from Apollonia,,rule
+perseus,place,Probably from Aricia,1,statement,probably,,,from Aricia,,rule
+perseus,place,Probably from Asia Minor,1,statement,probably,,,from Asia Minor,,rule
+perseus,place,Probably from Boeotia,1,statement,probably,,,from Boeotia,,rule
+perseus,place,Probably from Brauron,1,statement,probably,,,from Brauron,,rule
+perseus,place,Probably from Chalandri,1,statement,probably,,,from Chalandri,,rule
+perseus,place,Probably from Chalcis,1,statement,probably,,,from Chalcis,,rule
+perseus,place,Probably from Chios,1,statement,probably,,,from Chios,,rule
+perseus,place,Probably from Delos,1,statement,probably,,,from Delos,,rule
+perseus,place,Probably from Eretria,1,statement,probably,,,from Eretria,,rule
+perseus,place,Probably from Gaul,1,statement,probably,,,from Gaul,,rule
+perseus,place,Probably from Greece,1,statement,probably,,,from Greece,,rule
+perseus,place,Probably from Gytheion,1,statement,probably,,,from Gytheion,,rule
+perseus,place,Probably from Ithome,1,statement,probably,,,from Ithome,,rule
+perseus,place,Probably from Karystos,1,statement,probably,,,from Karystos,,rule
+perseus,place,Probably from Klazomenai,1,statement,probably,,,from Klazomenai,,rule
+perseus,place,Probably from Korsiae (Prodromos),1,statement,probably,,,from Korsiae,,rule
+perseus,place,Probably from Kythnos,1,statement,probably,,,from Kythnos,,rule
+perseus,place,Probably from Latium,1,statement,probably,,,from Latium,,rule
+perseus,place,Probably from Loukou (Kynouria),1,statement,probably,,,from Loukou,,rule
+perseus,place,Probably from Megara,1,statement,probably,,,from Megara,,rule
+perseus,place,Probably from Melos,1,statement,probably,,,from Melos,,rule
+perseus,place,Probably from Menidi,1,statement,probably,,,from Menidi,,rule
+perseus,place,Probably from Minturno,1,statement,probably,,,from Minturno,,rule
+perseus,place,Probably from Orvieto,1,statement,probably,,,from Orvieto,,rule
+perseus,place,Probably from Palaeopolis,1,statement,probably,,,from Palaeopolis,,rule
+perseus,place,Probably from Rhodes,1,statement,probably,,,from Rhodes,,rule
+perseus,place,Probably from Sicily,1,statement,probably,,,from Sicily,,rule
+perseus,place,Probably from Sounion,1,statement,probably,,,from Sounion,,rule
+perseus,place,Probably from Tanagra,1,statement,probably,,,from Tanagra,,rule
+perseus,place,Probably from Tegea,1,statement,probably,,,from Tegea,,rule
+perseus,place,Probably from Thespiai,1,statement,probably,,,from Thespiai,,rule
+perseus,place,Probably from Tralles,1,statement,probably,,,from Tralles,,rule
+perseus,place,Probably from Triphylia,1,statement,probably,,,from Triphylia,,rule
+perseus,place,"Salamis (or Aigina, as noted by Karouzou), probably before 1829",1,statement,probably,,,before 1829,,rule
+perseus,place,"Salamis, possibly from the necropolis at Ambelaki.",1,statement,possibly,,,from the necropolis at Ambelaki.,,rule
+perseus,place,Zeugitania (?),1,statement,possibly,,,Zeugitania,,rule
+perseus,place,from ? Locri,1,statement,possibly,,,from Locri,,rule
+perseus,place,probably from Caere,1,statement,probably,,,from Caere,,rule
+perseus,place,probably from Chalcis,1,statement,probably,,,from Chalcis,,rule
+perseus,place,probably from South Italy,1,statement,probably,,,from South Italy,,rule
+perseus,place,probably from Tarquinia,1,statement,probably,,,from Tarquinia,,rule
+perseus,place,Uncertain,39,unknown,,,,,,rule
+perseus,place,Uncertain (Caria or Phoenicia),1,unknown,,,,,,rule
