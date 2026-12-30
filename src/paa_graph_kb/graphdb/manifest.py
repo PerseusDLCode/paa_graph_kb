@@ -42,6 +42,10 @@ class GraphSpec:
     shacl: Path | None = None
     shacl_enforce: bool = True
     locked: str | None = None
+    locked_in: tuple[str, ...] | None = None  # None: in every repository
+
+    def is_locked(self, repository: str) -> bool:
+        return self.locked is not None and (self.locked_in is None or repository in self.locked_in)
 
     @property
     def rdf_format(self) -> str:
@@ -60,6 +64,10 @@ def load_manifest(path: Path = MANIFEST) -> dict[str, GraphSpec]:
         unknown = set(entry) - set(GraphSpec.__dataclass_fields__)
         if unknown:
             raise ValueError(f"{path}: graph {name} has unknown keys {', '.join(sorted(unknown))}")
+        if "locked_in" in entry and "locked" not in entry:
+            raise ValueError(f"{path}: graph {name}: locked_in needs locked, the reason")
+        if not isinstance(entry.get("locked_in", []), list):
+            raise ValueError(f"{path}: graph {name}: locked_in must be a list of repositories")
         if entry["layer"] not in LAYERS:
             raise ValueError(f"{path}: graph {name}: unknown layer {entry['layer']}")
         if Path(entry["file"]).suffix not in FORMATS:
@@ -75,6 +83,7 @@ def load_manifest(path: Path = MANIFEST) -> dict[str, GraphSpec]:
             shacl=Path(entry["shacl"]) if "shacl" in entry else None,
             shacl_enforce=entry.get("shacl_enforce", True),
             locked=entry.get("locked"),
+            locked_in=tuple(entry["locked_in"]) if "locked_in" in entry else None,
         )
     iris = [s.iri for s in specs.values()]
     dupes = {i for i in iris if iris.count(i) > 1}
@@ -93,7 +102,8 @@ def main() -> int:
     specs = load_manifest()
     if args.cmd == "list":
         for s in specs.values():
-            flag = "  [locked]" if s.locked else ""
+            where = " in " + ", ".join(s.locked_in) if s.locked_in is not None else ""
+            flag = f"  [locked{where}]" if s.locked else ""
             print(f"{s.name:24} {s.iri:55} {s.file}{flag}")
         return 0
     if args.name not in specs:

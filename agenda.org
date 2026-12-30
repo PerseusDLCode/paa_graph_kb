@@ -178,6 +178,14 @@ Completion criterion: the visual items exist in the new graph; their
 count, and a sample of their triples, match what the HAM graph holds
 for them today (any difference explained).
 
+[2026-12-30] Built from image staging alone and loaded into =paa_dev= as =graph/linkedart/Perseus-images=
+(=perseus-images-linkedart= in =graphs.toml=): 1,046,434 triples, SHACL passes. *63,119 visual items, as in =demo='s HAM graph*, with
+the same number of triples for each property. In a sample of one item in sixteen (23,779 triples), 24 differ: 19 by the repaired characters of
+2026-12-04 ("François"), 5 by a space that the regenerated JSON has at the end of an archive number ("1998.07.1675 "). =demo= was only read.
+What remains: *the objects do not point to their images.* =demo= has 37,305 links from 4,717 Perseus objects, made by template 25, which needs
+object and image staging in one graph; no build here gives it both. The remodel spec builds this graph from template 24 alone, so the
+links are left for =track-a/perseus-remodel-templates=. Until then =demo='s HAM graph has the only copy of them.
+
 ** TODO Rebuild the HAM graph from HAM staging alone
 :PROPERTIES:
 :CUSTOM_ID: process/rebuild-ham-graph
@@ -224,6 +232,12 @@ old one is =data/ham/objects_2026-07=.] Delete =data/staging/ham_staging.ttl= so
 of them with a date in words). Staging writes this as the year 0. It should write no range.
 
 [2026-12-30] Fixed on =feature/track-a/uncertain-assertions=: no range is written, and the date in words is kept.
+
+[2026-12-30] The file is rebuilt from the ancient department (27,963 objects, 3,012,149 triples; SHACL passes) and loaded into =paa_dev=. The
+lock in =graphs.toml= now names its repositories: =ham-linkedart= is refused in =demo= only.
+What remains: the comparison with =demo='s graph by =objectid=, the 65 =la:equivalent= links, the match table's HAM objects,
+=queries/research/01=, and removing =run_constructs.sh= and the guard. =demo= still holds the only loaded links from Perseus objects to their images
+(see [[#process/perseus-images-graph][process/perseus-images-graph]]).
 
 ** TODO Reproducible repository: config in git, full rebuild target
 :PROPERTIES:
@@ -1106,6 +1120,11 @@ and for Cliff. The table for Giulia is a draft and has not been sent.
 on =uncertain-assertions= in =paa_vocabularies=. Waiting for Claude Chat's Review and Cliff's merge of both, the vocabulary branch
 first: without the rules table the staging of the three museums stops with a message. When the graphs are next loaded into
 =paa_dev=, repeat the inference check of the design.
+
+[2026-12-30] Both merged. Every graph was rebuilt with them and loaded into =paa_dev= (=feature/process/rebuild-after-uncertain-assertions=),
+with four krater terms and two kothon rules more (=krater-terms= in =paa_vocabularies=). The inference check passes and the README's counts
+hold but for five kothons: [[file:docs/uncertain_assertions/README.org::#built][What was built]]. The Met's 37 ranges of 0 to 0 are gone, as HAM's are.
+What remains: Cliff's merge of both branches, and the review of the proposed terms and maker rules.
 
 ** DONE Canonicalize external IRIs; propose equivalence property
 :PROPERTIES:
@@ -2022,6 +2041,33 @@ An object gets one material link at most ("gold and glass").
 
 Completion criterion: a mixed medium links each material the tables hold, with a
 test.
+
+[2026-12-30] The wider task is [[#track-a/list-parts][track-a/list-parts]], which would close this one.
+
+** TODO One link for each part of a list :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/list-parts
+:ASSIGNEES: Claude Code
+:SOURCE: chat/2026-12-30
+:END:
+"Gold, garnet" is gold and garnet; today the longest word wins, so it is garnet only. Link each part. The same reading should give an
+object type its main noun: "Ring with scarab" is a ring, "Pendant in the form of an amphora" a pendant. Shared rule
+(=vocabularies/wordings.py=), so review-gated. Takes in [[#track-a/mixed-materials][track-a/mixed-materials]] and the "head noun" point of
+[[#track-a/met-object-types][track-a/met-object-types]]. Not started.
+
+Completion criterion: each part of a list that the tables hold is linked, and an object type is linked by its main noun; tests with
+the examples above; the changed links counted for HAM, the Met and Cleveland; Claude Chat's Review recorded.
+
+** TODO Decide what a ruler is to a coin :trackA:
+:PROPERTIES:
+:CUSTOM_ID: track-a/coin-rulers
+:ASSIGNEES: Cliff
+:SOURCE: chat/2026-12-30
+:END:
+HAM has 13,117 "Coin Constituent" entries, rulers among them. Template 17 links them all as makers of the coins. Found in
+[[#track-a/attribution-qualifiers][track-a/attribution-qualifiers]].
+
+Completion criterion: Cliff's decision recorded in the forum, with a task for template 17 if it changes.
 
 ** TODO Decide whether a technique may be inferred from a title :trackA:
 :PROPERTIES:

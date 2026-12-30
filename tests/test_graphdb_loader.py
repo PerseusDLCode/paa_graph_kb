@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-from rdflib import Graph, URIRef
+from rdflib import Graph, Literal, URIRef
 
 from paa_graph_kb.graphdb.loader import (
     Connection,
@@ -183,6 +183,26 @@ def test_locked_graph_is_not_loaded(tmp_path: Path) -> None:
     assert db.puts == []
 
 
+def test_a_lock_applies_to_the_repositories_it_names(tmp_path: Path) -> None:
+    db, spec = FakeGraphDB(), _spec(tmp_path, locked="holds other data", locked_in=("demo",))
+    with pytest.raises(LoadError, match="locked: holds other data"):
+        load_graph(spec, db, CONN, tmp_path, tmp_path / "l")
+    assert db.puts == []
+    load_graph(spec, db, Connection("http://graphdb", "paa_dev"), tmp_path, tmp_path / "l")
+    assert len(db.puts) == 1
+
+
+def test_the_ham_graph_is_locked_in_demo_only() -> None:
+    ham = load_manifest()["ham-linkedart"]
+    assert ham.is_locked("demo") and not ham.is_locked("paa_dev")
+
+
+def test_manifest_rejects_a_lock_without_a_reason(tmp_path: Path) -> None:
+    body = ENTRY.format(name="a", iri="http://g/1") + 'locked_in = ["demo"]\n'
+    with pytest.raises(ValueError, match="needs locked"):
+        load_manifest(_write_manifest(tmp_path, body))
+
+
 def test_shacl_violation_blocks_unless_not_enforced(tmp_path: Path) -> None:
     shapes = tmp_path / "shapes.ttl"
     shapes.write_text(
@@ -215,6 +235,13 @@ def test_check_only_does_not_touch_graphdb(tmp_path: Path) -> None:
     db = FakeGraphDB()
     entry = load_graph(_spec(tmp_path), db, CONN, tmp_path, tmp_path / "l", check_only=True)
     assert entry["triples"] == 2 and db.puts == []
+
+
+@pytest.mark.parametrize("char", ["\x1e", "\x0c", "\x85", "\u2028"])
+def test_a_control_character_in_a_text_does_not_split_the_triple(char: str) -> None:
+    g = Graph()
+    g.add((URIRef("https://example.org/a"), URIRef("https://example.org/p"), Literal(f"N{char}imes")))
+    assert len(sorted_ntriples(g)) == 1
 
 
 def test_hash_ignores_statement_order() -> None:

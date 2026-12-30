@@ -120,7 +120,7 @@ help:
 	@echo "  make graphdb-load-ontology           - Load CIDOC-CRM ontology"
 	@echo "  make graphdb-load-ham-staging        - Load HAM staging"
 	@echo "  make graphdb-load-perseus-staging    - Load Perseus staging (objects and images)"
-	@echo "  make graphdb-load-perseus-linkedart  - Load Perseus Linked Art"
+	@echo "  make graphdb-load-perseus-linkedart  - Load Perseus Linked Art (objects and images)"
 	@echo "  make graphdb-load-met                - Load Met staging and Linked Art"
 	@echo "  make graphdb-load-getty              - Load Getty Linked Art (JSON-LD)"
 	@echo "  make graphdb-load-links              - Load the equivalences graph"
@@ -130,7 +130,7 @@ help:
 	@echo "  make graphdb-ham-all                 - DISABLED (see docs/forum.org, process/reproducible-graph-builds)"
 	@echo "  make graphdb-perseus-all             - Load Perseus data"
 	@echo "  make graphdb-getty-all               - Load Getty data"
-	@echo "  make graphdb-all                     - Load every graph not locked in graphs.toml"
+	@echo "  make graphdb-all                     - Load every graph not locked for the repository"
 
 setup:
 	@echo "Installing paa_graph_kb package..."
@@ -295,8 +295,8 @@ graphdb-ham-all: graphdb-guard graphdb-load-ham-staging graphdb-run-constructs
 graphdb-load-perseus-staging: $(PERSEUS_OBJECTS_TTL) $(PERSEUS_IMAGES_TTL) $(GRAPHDB_ENV)
 	$(LOADER) load perseus-staging perseus-images-staging
 
-graphdb-load-perseus-linkedart: $(PERSEUS_LINKEDART) $(GRAPHDB_ENV)
-	$(LOADER) load perseus-linkedart
+graphdb-load-perseus-linkedart: $(PERSEUS_LINKEDART) $(PERSEUS_IMAGES_LINKEDART) $(GRAPHDB_ENV)
+	$(LOADER) load perseus-linkedart perseus-images-linkedart
 
 $(PERSEUS_IMAGES_LINKEDART): $(PERSEUS_IMAGES_TTL)
 	@echo "Building Perseus images Linked Art from staging..."
@@ -323,7 +323,7 @@ graphdb-getty-all: getty-bundle graphdb-load-getty
 graphdb-load-links: $(EQUIVALENCES) $(GRAPHDB_ENV)
 	$(LOADER) load equivalences
 
-# Every graph that graphs.toml does not lock
+# Every graph that graphs.toml does not lock for the repository
 graphdb-all: $(GRAPHDB_ENV)
 	$(LOADER) load --all
 
