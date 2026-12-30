@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-from rdflib import Graph, URIRef
+from rdflib import Graph, Literal, URIRef
 
 from paa_graph_kb.graphdb.loader import (
     Connection,
@@ -235,6 +235,13 @@ def test_check_only_does_not_touch_graphdb(tmp_path: Path) -> None:
     db = FakeGraphDB()
     entry = load_graph(_spec(tmp_path), db, CONN, tmp_path, tmp_path / "l", check_only=True)
     assert entry["triples"] == 2 and db.puts == []
+
+
+@pytest.mark.parametrize("char", ["\x1e", "\x0c", "\x85", "\u2028"])
+def test_a_control_character_in_a_text_does_not_split_the_triple(char: str) -> None:
+    g = Graph()
+    g.add((URIRef("https://example.org/a"), URIRef("https://example.org/p"), Literal(f"N{char}imes")))
+    assert len(sorted_ntriples(g)) == 1
 
 
 def test_hash_ignores_statement_order() -> None:

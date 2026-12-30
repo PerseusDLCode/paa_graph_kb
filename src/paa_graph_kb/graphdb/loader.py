@@ -98,7 +98,8 @@ class Prepared:
 def sorted_ntriples(graph: Graph) -> list[str]:
     """One N-Triples line per triple, sorted (rdflib's output order is not stable)."""
     text = graph.serialize(format="nt", encoding="utf-8").decode("utf-8")
-    return sorted(line for line in text.splitlines() if line.strip())
+    # not splitlines(): that also splits at control characters inside a literal ("N\x1eimes", HAM)
+    return sorted(line for line in text.split("\n") if line.strip())
 
 
 def content_hash(lines: Iterable[str]) -> str:
