@@ -8,7 +8,7 @@ The detail behind [[file:../forum.org::#track-a/uncertain-assertions][track-a/un
 |---+---|
 | [[file:doubtful_values.csv]] | every doubtful wording: source, field, objects, kind, the certain and the doubtful part, AAT ids |
 | [[file:maker_qualifiers.csv]] | every wording around a maker's name, with its class |
-| [[file:qualifiers_draft.org]] | draft table for Giulia; not sent |
+| [[file:qualifiers_draft.org]] | pointer: the draft table for Giulia was replaced by [[https://github.com/PerseusDLCode/paa_project/discussions/17][Discussion 17]] |
 | [[file:examples.ttl]] | the patterns on twelve real objects |
 | [[file:certain.rq]], [[file:certain_and_possible.rq]] | the two searches |
 | [[file:count_values.py]], [[file:effect.py]] | the scripts that made the counts; analysis only |

@@ -475,6 +475,10 @@ is. This takes in the open design of [[#track-a/attribution-qualifiers][track-a/
 
    - *Decision*: As soon as is reasonable, with instructions
 
+/How these are read:/ 2, "No", means that "manner of" and the like are not doubts, as in 1; 9 is superseded.
+[2026-12-30] Cliff: build the draft maker rules now, marked provisional. Giulia is not asked for answers; the wording
+is an open topic, to be talked over at a project meeting in Boston at the end of January 2027.
+
 **** Research
 [2026-12-24] Claude Chat, in brief. Decided by Cliff the same day: a doubtful statement is reified in Linked Art's
 way, as an attribute assignment, and never gets the plain link; the museum's text stays. Three kinds of doubt were proposed: the
@@ -495,8 +499,8 @@ directly for Cleveland.
    query. That is enough: nobody has asked to search for choices.
 5. *Dates.* No reified dates. Periods need none either: "Classical or Hellenistic" is a period node with that name, which claims
    nothing false. HAM's missing dates are a separate fault, below.
-6. *Makers.* The case for the direct link: "attributed to" is five of every six attributions, and without it a search
-   for the Berlin Painter finds 3 works instead of 51. The Getty links it directly. The Met adds "?" when it does doubt. The case against:
+6. *Makers.* The case for the direct link: "attributed to" is two thirds of all attributions (3,061 of 4,591), and
+   without it a search for the Berlin Painter finds 3 works instead of 51. The Getty links it directly. The Met adds "?" when it does doubt. The case against:
    AAT describes "attributed to" as minor to moderate uncertainty. The text keeps the wording, so the
    choice can be reversed by a rebuild.
 7. *Who says so.* Decision 8. Perseus sometimes names a scholar ("according to Richter"); that stays in the entry's text.
@@ -513,6 +517,23 @@ directly for Cleveland.
 
 /Found on the way:/ 9,782 HAM objects have no date range, but staging gives them the year 0. Noted in
 [[file:../agenda.org::#process/rebuild-ham-graph][process/rebuild-ham-graph]].
+
+**** Review
+[2026-12-29] Claude Chat, of the design (213954a).
+
+Approved. I re-ran =count_values.py= and =effect.py= on Cliff's caches: both CSV files came out identical, and the
+figures in the README agree. Linked Art's pages and the AAT terms I looked up (300435722, 300404269) say what the
+design reports. Corrections:
+1. *Choices are often half recorded.* Of 876 objects with a choice of culture, material or object type, 218 get a
+   statement for each side and 272 for one side only, because the other has no AAT id in our tables. "Kylix or
+   skyphos fragment?" becomes "possibly kylix". The commonest missing: Hellenistic (44, HAM), olpe (38), skyphos (36),
+   Carthaginian (20), Italic (17).
+2. *300111198 is modern Italian.* 15 objects would become "possibly Italian" with it ("Eastern Mediterranean or
+   Italian").
+3. *192 Perseus sculptor attributions have no rule:* "literary attestation" (135) and "suggested attribution" (57).
+   They were classed as "literary evidence" and left out of the table for Giulia.
+4. "Five of every six attributions" in the Analysis, point 6: it is two thirds (3,061 of 4,591). (Fixed above,
+   2026-12-30.)
 
 ** Track A: external IRI canonicalization and owl:sameAs
 :PROPERTIES:
