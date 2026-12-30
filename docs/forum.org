@@ -431,24 +431,49 @@ is. This takes in the open design of [[#track-a/attribution-qualifiers][track-a/
 1. *Is "attributed to" a doubt?* Recommend no, for every source: link the painter as the maker, and keep the
    words as text. Only "possibly", "probably", "?" and "or" count as doubt. This replaces the decision of 2026-12-02 for this
    one wording.
+
+   - *Decision:* No
+
 2. *What about "manner of", "workshop of" and the like?* They are not doubts either: they say that someone else made
    it. Recommend Linked Art's present form: "manner of", "style of", "after" as made under the artist's influence;
    "workshop", "school", "circle", "follower" as made by a group. "Near" and "related to" stay text until
    Giulia has answered.
+
+   - *Decision:* No
+
 3. *Which form for a doubtful maker?* Recommend the short one, the same as for culture and material: "possibly: made by
    Makron". Linked Art's own example is longer, and is only needed when place and date are in doubt with the maker.
+
+   - *Decision:* the short one
 4. *Use both "possibly" and "probably"?* Recommend yes. The museums use both, and AAT has a general concept for each.
    "?", "perhaps" and a bare "or" become "possibly".
+
+   - *Decision:* yes
+
 5. *"Greek or Etruscan".* Recommend one statement for each, both labelled with the museum's words, so that
    nobody reads them as two separate possibilities.
+
+   - *Decision:* one statement for each
+
 6. *"Greek, Attic?" and "Marble, Pentelic ?".* Recommend the plain link to Greek and to marble, with the doubt left in the text, as
    you proposed. This gives HAM back 23 right material links.
+
+   - *Decision:* plain link, with doubt left in text
+   
 7. *Apply this to the Met too?* Recommend yes, by this rule and not by the one HAM and Cleveland now share. The Met has
    804 wrong plain links from doubtful wordings: 330 cultures, 34 materials and 440 object types ("Kylix fragment?").
    The present shared rule would also remove more than 800 right ones.
+
+   - *Decision*: yes
+   
 8. *Name the museum in each statement?* Recommend no. The graph that holds the statement already says whose it is.
+
+   - *Decision:* no
+
 9. *When does Giulia get [[file:uncertain_assertions/qualifiers_draft.org][the draft table]]?* It has five questions for her. Points 1 and 2 should wait for her answers before
    they are built; the rest need not.
+
+   - *Decision*: As soon as is reasonable, with instructions
 
 **** Research
 [2026-12-24] Claude Chat, in brief. Decided by Cliff the same day: a doubtful statement is reified in Linked Art's
