@@ -10,6 +10,10 @@
     crm:P108_has_produced <https://clevelandart.org/art/1927.6> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/4ad154b34b7c7fb279ce5057c8147bfd5f3e47450c53f90d525663685ffd312f> .
 
+<https://aa.perseus.org/id/event/54d1ae16b0c24c908bc0d0ea8de8f50f79f745f3d9122b11f56ef29df24a7f83> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/2004.30.d> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/4c4f5678787f4a3e9ebd0436dac47a51630ad18cc2fb83bb777c7d4147debaec> .
+
 <https://aa.perseus.org/id/event/577cba6dbbfe9d5b70866dda6c06ad023ce3e3ccef251cf1357f578c668999f9> a crm:E12_Production ;
     crm:P108_has_produced <https://clevelandart.org/art/1924.259> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/7600f85fa24abeb0c4b095ff4792258092f36c698dcf4e38eea76d9a7fb6182a> .
@@ -34,6 +38,10 @@
     crm:P108_has_produced <https://clevelandart.org/art/1915.533.d> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/be8f1cd1e5aa1c4bc1d50fa59b7a0c121dbe2bc4380f4249c054c7dddb7f511b> .
 
+<https://aa.perseus.org/id/event/922a0e0dbb4d6f35a3a727e9a4ad03fe6ee2eff1a12e1523fbc60bc1433c8e20> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/2004.30> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/05208cad8726126621793ad0a51b5c4de5a6cf5ba6ad840be65ed54f8ec2bcba> .
+
 <https://aa.perseus.org/id/event/a6369525d68434e4b8df8d8768a0d775589eedeff0fb43b9aac1fb84557daa38> a crm:E12_Production ;
     crm:P108_has_produced <https://clevelandart.org/art/1924.197> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/7077f15ac6ce2572fe85ae74bd2ae56f6a212f6d1917d0d7e668fdc2515fec2a> .
@@ -42,6 +50,14 @@
     crm:P108_has_produced <https://clevelandart.org/art/1927.433> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/1f56f105c4e71a6fa33a4b2c6274317a3cbbcd00d488178c8b28f105a0f36611> .
 
+<https://aa.perseus.org/id/event/b8cb34e43849c14c1c88faa023a1f1e1e23abd5293eb8f21b615382d5d1ebca4> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1971.46> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/dbcd556f6bd415b26b84482b1f5dedced3ab30efb26bbf85870740d19e437971> .
+
+<https://aa.perseus.org/id/event/d9095b1c25154769aa27cceffc8ef368c6a3d09399ce2675d25d071d8b01334f> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/1915.533.a> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/17f3e0df4adefd1800386361af95ca3d08d6b8cb51dc3637cc424f5a94c3c1c3> .
+
 <https://aa.perseus.org/id/event/f248f493eeb293a155df18abc2bb8f0884ddda8640484e8c2928f55956fb1158> a crm:E12_Production ;
     crm:P108_has_produced <https://clevelandart.org/art/1924.872> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/cdb20f986536aa560c57071db37ab8b36931c59c989f562fb4b8d1c8feb83e5c> .
@@ -49,6 +65,16 @@
 <https://aa.perseus.org/id/event/fb18eea5ab43375233983456d0a78ce65c215a89cca54bfaa0ddbd6a204480ee> a crm:E12_Production ;
     crm:P108_has_produced <https://clevelandart.org/art/1929.135> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/9cd4a935ad692a13a8fcefc86ca4fb926f36d2becfae9e3e6068fe39c02dcb81> .
+
+<https://aa.perseus.org/id/timespan/05208cad8726126621793ad0a51b5c4de5a6cf5ba6ad840be65ed54f8ec2bcba> a crm:E52_Time-Span ;
+    rdfs:label "c. 350–200 BCE" ;
+    crm:P82a_begin_of_the_begin -360 ;
+    crm:P82b_end_of_the_end -190 .
+
+<https://aa.perseus.org/id/timespan/17f3e0df4adefd1800386361af95ca3d08d6b8cb51dc3637cc424f5a94c3c1c3> a crm:E52_Time-Span ;
+    rdfs:label "c. 520 BCE" ;
+    crm:P82a_begin_of_the_begin -525 ;
+    crm:P82b_end_of_the_end -515 .
 
 <https://aa.perseus.org/id/timespan/1f56f105c4e71a6fa33a4b2c6274317a3cbbcd00d488178c8b28f105a0f36611> a crm:E52_Time-Span ;
     rdfs:label "c. 530–520 BCE" ;
@@ -64,6 +90,11 @@
     rdfs:label "c. 720–700 BCE" ;
     crm:P82a_begin_of_the_begin -725 ;
     crm:P82b_end_of_the_end -655 .
+
+<https://aa.perseus.org/id/timespan/4c4f5678787f4a3e9ebd0436dac47a51630ad18cc2fb83bb777c7d4147debaec> a crm:E52_Time-Span ;
+    rdfs:label "c. 350–200 BCE, or possibly later" ;
+    crm:P82a_begin_of_the_begin -360 ;
+    crm:P82b_end_of_the_end -190 .
 
 <https://aa.perseus.org/id/timespan/7077f15ac6ce2572fe85ae74bd2ae56f6a212f6d1917d0d7e668fdc2515fec2a> a crm:E52_Time-Span ;
     rdfs:label "470–460 BCE" ;
@@ -109,4 +140,9 @@
     rdfs:label "c. 600–580 BCE" ;
     crm:P82a_begin_of_the_begin -605 ;
     crm:P82b_end_of_the_end -575 .
+
+<https://aa.perseus.org/id/timespan/dbcd556f6bd415b26b84482b1f5dedced3ab30efb26bbf85870740d19e437971> a crm:E52_Time-Span ;
+    rdfs:label "c. 520–515 BCE" ;
+    crm:P82a_begin_of_the_begin -520 ;
+    crm:P82b_end_of_the_end -515 .
 

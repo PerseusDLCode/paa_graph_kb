@@ -10,13 +10,16 @@ from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import RDF, XSD
 
 from paa_graph_kb.clients.ham_client import HAMClient
-from paa_graph_kb.models.ham.models import HAMObject, HAMPublication
-from paa_graph_kb.vocabularies import aat_mappings
+from paa_graph_kb.models.ham.models import HAMObject, HAMPublication, PersonRef
+from paa_graph_kb.harvesters.attributions import ID, Maker, Record, report_unlisted, split_name, stage_attributions
+from paa_graph_kb.vocabularies.aat_tables import attribution_rules
 from paa_graph_kb.vocabularies.external_iris import canonical_iri
+from paa_graph_kb.vocabularies.wordings import Field, stage_concepts
 
 STG = Namespace("https://aa.perseus.org/staging#")
 EXS = Namespace("https://aa.perseus.org/staging/")
-AAT = "http://vocab.getty.edu/aat/"
+# HAM's roles for who made the object
+MAKER_ROLES = ("Artist", "Alternative attribution", "Previous attribution")
 
 
 def _safe_lang_literal(text: str) -> Literal:
@@ -41,42 +44,39 @@ def object_to_staging(g: Graph, obj: HAMObject, source: str = "ham") -> None:
             if t.title:
                 g.add((s, STG.title, _safe_lang_literal(t.title)))
 
-    # Culture (with AAT mapping)
+    # Culture
     if obj.culture:
         g.add((s, STG.culture, _safe_lang_literal(obj.culture)))
-        culture_uri = aat_mappings.get_aat_uri(aat_mappings.linkable(obj.culture), category="cultures")
-        if culture_uri:
-            g.add((s, STG.cultureAAT, URIRef(culture_uri)))
 
-    # Worktypes (with AAT mapping)
+    # Worktypes
     if obj.worktypes:
         for wt in obj.worktypes:
             if wt.worktype:
                 g.add((s, STG.typeLabel, _safe_lang_literal(wt.worktype)))
-                type_uri = aat_mappings.get_aat_uri(aat_mappings.linkable(wt.worktype), category="object_types")
-                if type_uri:
-                    g.add((s, STG.aatType, URIRef(type_uri)))
 
-    # Classification (with AAT mapping)
+    # Classification
     if obj.classification:
         g.add((s, STG.typeLabel, _safe_lang_literal(obj.classification)))
-        class_uri = aat_mappings.get_aat_uri(aat_mappings.linkable(obj.classification), category="classifications")
-        if class_uri:
-            g.add((s, STG.aatType, URIRef(class_uri)))
 
-    # Materials (with AAT mapping)
+    # Materials
     if obj.medium:
         g.add((s, STG.material, _safe_lang_literal(obj.medium)))
-        material_uri = aat_mappings.get_aat_uri(aat_mappings.linkable(obj.medium), category="materials")
-        if material_uri:
-            g.add((s, STG.materialAAT, URIRef(material_uri)))
 
-    # Techniques (with AAT mapping)
+    # Techniques
     if obj.technique:
         g.add((s, STG.technique, _safe_lang_literal(obj.technique)))
-        technique_uri = aat_mappings.get_aat_uri(aat_mappings.linkable(obj.technique), category="techniques")
-        if technique_uri:
-            g.add((s, STG.techniqueAAT, URIRef(technique_uri)))
+
+    # HAM gives 0 and 0 for an object without a date range
+    begin, end = (None, None) if obj.datebegin == 0 and obj.dateend == 0 else (obj.datebegin, obj.dateend)
+
+    # AAT concepts: plain links for what HAM is sure of, doubtful statements for the rest
+    stage_concepts(g, s, (
+        Field("culture", obj.culture, "cultures", STG.cultureAAT),
+        *(Field("object type", wt.worktype, "object_types", STG.aatType) for wt in obj.worktypes or []),
+        Field("object type", obj.classification, "classifications", STG.aatType),
+        Field("material", obj.medium, "materials", STG.materialAAT),
+        Field("technique", obj.technique, "techniques", STG.techniqueAAT),
+    ), latest=end)
 
     # Period
     if obj.periodid is not None:
@@ -121,10 +121,10 @@ def object_to_staging(g: Graph, obj: HAMObject, source: str = "ham") -> None:
         g.add((s, STG.standardreferencenumber, Literal(obj.standardreferencenumber)))
 
     # Dating information
-    if obj.datebegin is not None:
-        g.add((s, STG.datebegin, Literal(obj.datebegin, datatype=XSD.integer)))
-    if obj.dateend is not None:
-        g.add((s, STG.dateend, Literal(obj.dateend, datatype=XSD.integer)))
+    if begin is not None:
+        g.add((s, STG.datebegin, Literal(begin, datatype=XSD.integer)))
+    if end is not None:
+        g.add((s, STG.dateend, Literal(end, datatype=XSD.integer)))
     if obj.dated:
         g.add((s, STG.dated, Literal(obj.dated)))
     if obj.century:
@@ -239,7 +239,26 @@ def object_to_staging(g: Graph, obj: HAMObject, source: str = "ham") -> None:
                         )
                     )
 
-    # People/Agents (artists, makers, etc.)
+    # Makers. HAM's prefix ("After") belongs to this object; the person node is shared by all of a person's objects.
+    makers = [p for p in obj.people or [] if p.personid and p.name and p.role in MAKER_ROLES]
+
+    def maker_of(i: int, name: str, group: bool) -> Maker:
+        personid = makers[i].personid
+        return Maker(URIRef(f"https://aa.perseus.org/staging/person/{personid}"), URIRef(f"{ID}person/{personid}"))
+
+    def name_of(p: PersonRef) -> tuple[str, str]:
+        """(wording, name). One of HAM's names holds the wording: "Attributed to The Woman Painter"."""
+        before, name = split_name(p.name or "")
+        rule = attribution_rules().get(("before", before.lower().removesuffix(" the")))
+        return (before, name) if rule and rule.rule != "member" and not p.prefix else (p.prefix or "", p.name or "")
+
+    # A former or alternative attribution without a prefix goes by its role, so that it is never read as "by"
+    stage_attributions(g, s, [
+        Record(name_of(p)[1], name_of(p)[0] or ("" if p.role == "Artist" else p.role or ""),
+               text=p.displayname or p.name or "", role=p.role) for p in makers], maker_of)
+
+    # The other people (rulers and moneyers on coins, overseers); and what HAM says of a person, makers included
+    named = {str(n) for a in g.objects(s, STG.hasAttribution) for n in g.objects(a, STG.maker)}
     if obj.people:
         for person in obj.people:
             if person.personid:
@@ -247,19 +266,21 @@ def object_to_staging(g: Graph, obj: HAMObject, source: str = "ham") -> None:
                 person_node = URIRef(
                     f"https://aa.perseus.org/staging/person/{person.personid}"
                 )
-                g.add((s, STG.hasPerson, person_node))
-                g.add((person_node, RDF.type, STG.Person))
+                if person.role in MAKER_ROLES:
+                    if str(person_node) not in named:  # text only: the graph has no such person
+                        continue
+                else:
+                    g.add((s, STG.hasPerson, person_node))
+                    g.add((person_node, RDF.type, STG.Person))
+                    if person.role:
+                        g.add((person_node, STG.personRole, Literal(person.role)))
                 g.add(
                     (person_node, STG.personid, Literal(person.personid, datatype=XSD.integer))
                 )
 
                 # Person identity
-                if person.name:
+                if person.name and person.role not in MAKER_ROLES:  # a maker's name is staged above
                     g.add((person_node, STG.personName, Literal(person.name)))
-                if person.displayname:
-                    g.add((person_node, STG.personDisplayName, Literal(person.displayname)))
-                if person.role:
-                    g.add((person_node, STG.personRole, Literal(person.role)))
                 if person.culture:
                     g.add((person_node, STG.personCulture, Literal(person.culture)))
                 if person.displaydate:
@@ -457,6 +478,7 @@ def main() -> None:
     g.bind("exs", EXS)
     for obj in objects:
         object_to_staging(g, obj, source="ham")
+    report_unlisted(g)
 
     if args.enrich_persons:
         # not in the object cache, whose every record is read as an object

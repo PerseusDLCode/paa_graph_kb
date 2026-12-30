@@ -110,8 +110,6 @@ stg:personid        a rdfs:Property ; rdfs:label "Person ID"@en ; rdfs:range xsd
                       rdfs:comment "HAM person identifier"@en .
 stg:personName      a rdfs:Property ; rdfs:label "Person name"@en ;
                       rdfs:comment "Person's name"@en .
-stg:personDisplayName a rdfs:Property ; rdfs:label "Person display name"@en ;
-                      rdfs:comment "Formatted name for display"@en .
 stg:personAlphaSort a rdfs:Property ; rdfs:label "Person alpha sort"@en ;
                       rdfs:comment "Name in sortable format (lastname, firstname)"@en .
 stg:personRole      a rdfs:Property ; rdfs:label "Person role"@en ;
@@ -262,8 +260,33 @@ stg:partOf          a rdfs:Property ; rdfs:label "Part of"@en ;
                       rdfs:comment "Object IRI of the whole that this object is a part of"@en .
 stg:attribution     a rdfs:Property ; rdfs:label "Attribution"@en ;
                       rdfs:comment "The museum's attribution as text, with its qualifier"@en .
-stg:madeBy          a rdfs:Property ; rdfs:label "Made by"@en ;
-                      rdfs:comment "A maker (stg:Person or stg:Group) whom the museum names without a doubtful qualifier"@en .
+stg:hasAttribution  a rdfs:Property ; rdfs:label "Has attribution"@en ;
+                      rdfs:comment "Links an object to one maker in its record, with the wording for this object only"@en .
+stg:attributionRule a rdfs:Property ; rdfs:label "Attribution rule"@en ;
+                      rdfs:comment "maker, influence, group, doubt, text or unlisted: see harvesters/attributions.py"@en .
+stg:unlistedWording a rdfs:Property ; rdfs:label "Unlisted wording"@en ;
+                      rdfs:comment "A wording around a maker's name that attribution_rules.csv does not have"@en .
+stg:maker           a rdfs:Property ; rdfs:label "Maker"@en ;
+                      rdfs:comment "The stg:Person or stg:Group that an attribution names"@en .
+stg:personIRI       a rdfs:Property ; rdfs:label "Person IRI"@en ;
+                      rdfs:comment "The maker's address in the graph"@en .
+stg:qualifierAAT    a rdfs:Property ; rdfs:label "AAT qualifier IRI"@en ;
+                      rdfs:comment "AAT concept of the attribution qualifier (manner of, school of, ...)"@en .
+stg:groupIRI        a rdfs:Property ; rdfs:label "Group IRI"@en ;
+                      rdfs:comment "Address of the group that made the object (School of Makron)"@en .
+stg:groupName       a rdfs:Property ; rdfs:label "Group name"@en .
+
+# Doubtful statements (forum: track-a/uncertain-assertions)
+stg:hasDoubt        a rdfs:Property ; rdfs:label "Has doubtful statement"@en .
+stg:doubtAbout      a rdfs:Property ; rdfs:label "Doubt about"@en ;
+                      rdfs:comment "What the statement is about: object or production"@en .
+stg:doubtProperty   a rdfs:Property ; rdfs:label "Doubt property"@en ;
+                      rdfs:comment "The CIDOC-CRM property of the plain link that is not made"@en .
+stg:doubtValue      a rdfs:Property ; rdfs:label "Doubt value"@en .
+stg:doubtDegree     a rdfs:Property ; rdfs:label "Doubt degree"@en ;
+                      rdfs:comment "AAT possibly or probably"@en .
+stg:doubtWording    a rdfs:Property ; rdfs:label "Doubt wording"@en ;
+                      rdfs:comment "The museum's words"@en .
 stg:Group           a rdfs:Class ; rdfs:label "Staging Group"@en ;
                       rdfs:comment "A group, class or workshop of vase-painters"@en .
 stg:findspot        a rdfs:Property ; rdfs:label "Findspot"@en .

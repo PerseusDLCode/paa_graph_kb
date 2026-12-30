@@ -1,6 +1,11 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    rdfs:label "Fragment from Black-Figure Neck-Amphora of Panathenaic Shape (Storage Vessel): Apollo and Zeus"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/43610b28387c4726ac9bbfd751a2eb55a06eb519a15c6a0454b71668867e1d20> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     rdfs:label "Fragment from Red-Figure Oinochoe (Wine Jug) or Hydria (Water Jar): Woman Holding Box"@en ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/84c0e7fcb3d6d353428eebbf3c44a2ef3143b920cd555fddee49a15de1561874> ;
@@ -61,6 +66,21 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/bbad316bb829e938539014d49ee40846fcd010305ad01fbd5152c27b2ce56f3f> ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
 
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    rdfs:label "Black-Figure Dinos (Mixing Vessel): Warships (Int.); Heroic Scenes (Top)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/5749ad5504322e97f3663a61c0de79b6f92a7c0cdc6f8df2b80442b778472724> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300386130> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    rdfs:label "The Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/79caae2081d17a2eb239f5168c1cef6336d7344ff0d0b8fbf3fb9eb746943b05> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300047090> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
+    rdfs:label "Baseplate for the Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/c886ed480ebc61f4b9b8d5f1a0eb2db6342d5e1bd063f65111dc04ae494b9b92> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300047090> .
+
 <http://vocab.getty.edu/aat/300020471> rdfs:label "Etruscan (Etrusco-Corinthian)"@en .
 
 <https://aa.perseus.org/id/name/27846b19ad54b2dfe49396b59a3ef82ac756bbafd23c09ad92f29d56da17a7ce> a crm:E33_E41_Linguistic_Appellation ;
@@ -75,9 +95,17 @@
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Geometric Neck-Handled Amphora (Storage Vessel): Prothesis (Laying out of Corpse), Mourners, Chariots"@en .
 
+<https://aa.perseus.org/id/name/43610b28387c4726ac9bbfd751a2eb55a06eb519a15c6a0454b71668867e1d20> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Fragment from Black-Figure Neck-Amphora of Panathenaic Shape (Storage Vessel): Apollo and Zeus"@en .
+
 <https://aa.perseus.org/id/name/49c380cc4c162c65d797aff660a310371081eccf46988de248597c5cae94ec28> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B)"@en .
+
+<https://aa.perseus.org/id/name/5749ad5504322e97f3663a61c0de79b6f92a7c0cdc6f8df2b80442b778472724> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Black-Figure Dinos (Mixing Vessel): Warships (Int.); Heroic Scenes (Top)"@en .
 
 <https://aa.perseus.org/id/name/6ad2b14b7213320964d66b81d523b89ef031a43bd913d34e1f240cb81e923757> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
@@ -86,6 +114,10 @@
 <https://aa.perseus.org/id/name/754fa605c4c69a285eafbead2c926015c77442700182b2e37f23a7031a29c8c9> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Black-Figure Neck-Amphora (Storage Vessel): Animal Friezes"@en .
+
+<https://aa.perseus.org/id/name/79caae2081d17a2eb239f5168c1cef6336d7344ff0d0b8fbf3fb9eb746943b05> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "The Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"@en .
 
 <https://aa.perseus.org/id/name/84c0e7fcb3d6d353428eebbf3c44a2ef3143b920cd555fddee49a15de1561874> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
@@ -99,9 +131,15 @@
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Black-Figure White-Ground Lekythos (Oil Vessel): Horseman, Horse between Warriors, Dog"@en .
 
+<https://aa.perseus.org/id/name/c886ed480ebc61f4b9b8d5f1a0eb2db6342d5e1bd063f65111dc04ae494b9b92> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Baseplate for the Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"@en .
+
 <https://aa.perseus.org/id/name/fdb71369b2ed9d4fb20edaf64610264c8d255f49321cdd64dc1ec4786be3b11e> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads"@en .
+
+<http://vocab.getty.edu/aat/300047090> rdfs:label "Sculpture"@en .
 
 <https://aa.perseus.org/id/name/ff44c531be8ef5fb92b06433f8a23641e63e400bc525880f9e0b0c432b0dc151> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;

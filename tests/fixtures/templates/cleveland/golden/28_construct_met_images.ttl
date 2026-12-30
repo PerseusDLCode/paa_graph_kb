@@ -2,6 +2,14 @@
 @prefix la: <https://linked.art/ns/terms/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/25ef26d71c1d1371a87b8c11633af549d3b342bcaae5285d854440c7522ce948>,
+        <https://aa.perseus.org/id/digital/97b3c809121dbeebc7239de833104d2f1df9bb1d82648c1e8ed872b5ca75cc97>,
+        <https://aa.perseus.org/id/digital/ba01a783680246bc40f45450e1006a3820aa05bd2f43f8715228c9d1ff767d38>,
+        <https://aa.perseus.org/id/digital/ca20399163d8999f4136b1c55a7ee814ce0e408b85078b4d8d0fdaf27194d408>,
+        <https://aa.perseus.org/id/digital/dde9a0dbb6f7fae521254a6ee89bd33263655ad9e50e16102e844551cb3a3578>,
+        <https://aa.perseus.org/id/digital/de23452d93cceed5fb215b25572860b797c26e1512c0e20bd09ed8993562c05c> .
+
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/1cd6ae6c754f842baf27300f8fe3e34feda530c26fad3af2945822a2e2737f10>,
         <https://aa.perseus.org/id/digital/1d958734b929b348dc9bf50729985bce488364365cf815b9041565d2c8553089>,
@@ -68,20 +76,85 @@
         <https://aa.perseus.org/id/digital/91846eaa2a0413642191aa103237274b18942a50716a396c8a8fd5ac1608395c>,
         <https://aa.perseus.org/id/digital/a0c9db7e8dcd959023def8da73aedae4f4f4d4b0523c183edbd8fae34f74ae57> .
 
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/32763e9169d1fc5d2c556ca233ebd8aca057eacaf1e92f67f2c08a69ca4ab727>,
+        <https://aa.perseus.org/id/digital/433363b04b8f5c0f5741e590f5e5e012994a74d38c49eec34e4b2d48e3e17af1>,
+        <https://aa.perseus.org/id/digital/43cd5b908eba022b05bcd66f425b39fc9693727b95022524b4713ba22c0d00d4>,
+        <https://aa.perseus.org/id/digital/83114c6715ec77e0ae91b59655244a8d62043267ab72ef7d3a15b1ad7121a487>,
+        <https://aa.perseus.org/id/digital/ba2da41bf04ef160e63c2eecd24591e6cb3c59ee1d13689686eced35a9853150>,
+        <https://aa.perseus.org/id/digital/d7cfcfea811491629fcfd5ec64b11c429c25e2a44d68ec5816d8316e84cd5fed>,
+        <https://aa.perseus.org/id/digital/ea10574af76433a8f3b0281d1a441bb5400565a8dba448e3ffc82e033ec30ee4> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/05cb3926ab63eafe4cd14cdec583b1036aa933ff51910229c0c9a894d57723aa>,
+        <https://aa.perseus.org/id/digital/13992e3835e22688620cbf062d7689af3b7d2ba98d3c393225263e8746b29939>,
+        <https://aa.perseus.org/id/digital/185f7d78a30f0479cc294023acce0fc0490cad14811cdd006f880d5207724c0f>,
+        <https://aa.perseus.org/id/digital/1eb9ee95b2f1f55f3632dbcb9b5c8d0df0f52ff511fc79c7d835a265b77832b3>,
+        <https://aa.perseus.org/id/digital/2abc87fc3c16cc7da6fc609de581dce563f0e67cf9bd05cb8b6df832ab04897b>,
+        <https://aa.perseus.org/id/digital/2e049711076b3535589f159a90f46c04ca1ce9e897102793a7d2c1cc871c1c2c>,
+        <https://aa.perseus.org/id/digital/3320b4a2254affc91212ec3744924f1d3490394a0aedf2f7242d51c0d34cb7f3>,
+        <https://aa.perseus.org/id/digital/35276a4571490980092a44795167ea3bcfb98b808d0d3a17df676c56a2395010>,
+        <https://aa.perseus.org/id/digital/38bc874f90101e376aea2bd10cabde33f5714bc2ab8d9242bf0209e1770e9d4e>,
+        <https://aa.perseus.org/id/digital/3fd2d8ab8ba15eb16ac644700f59b1a293d8b75e0cd6fc778ab607e9495f60db>,
+        <https://aa.perseus.org/id/digital/5097eb4330bd9d3d2c144ad3eb48fc51bfbdc061f356797b98cdb9ae7167a39e>,
+        <https://aa.perseus.org/id/digital/5a79d4830b8793816656524c3cc336eb36167799ba6bc05d159f86b268c79e7e>,
+        <https://aa.perseus.org/id/digital/6569f963def7f8fe91e1d399df3a4b6c81ecab909ee81556ed4ea944484047ad>,
+        <https://aa.perseus.org/id/digital/80816714e0f9c546d36bfef4d141290520473dcaed91aa875f2b18faf09c802d>,
+        <https://aa.perseus.org/id/digital/9d481d2295e3797b0b3851bae07feb33dc6c31238d8942fa70dbb46ce1f82020>,
+        <https://aa.perseus.org/id/digital/9e54f7642b06b6c2762c063f2d236252904acce86ced0063da7e31a06055fc78>,
+        <https://aa.perseus.org/id/digital/a30ebdc40587e3358f16c47b141cc58a608911931d3c58b15816d0674ea31ee5>,
+        <https://aa.perseus.org/id/digital/b47729232b872b2cb899ebfc0292a994d63539aff7c784211b9091d3f85440cc>,
+        <https://aa.perseus.org/id/digital/b654e8dad5eb879b4b78aa49bef21fe9a6906089f2fe3415285b7cfc47f6c6ee>,
+        <https://aa.perseus.org/id/digital/bd48368a23f53187c75f216505dae025d9339fb620c83e16401cdbcc98b01cba>,
+        <https://aa.perseus.org/id/digital/bfde748e024e558a6b9839e28d96d579bc2a2362f2aa6756f6674b71b96016fb>,
+        <https://aa.perseus.org/id/digital/c68273f6cd4d201a910be1a86250b6017d7f8ee45e5d2d9d03c5d50f3b2058c9>,
+        <https://aa.perseus.org/id/digital/da3ad5062ed9e8ddefeae52a9e5c67fc49bf29561237110058ebf2f1e879b6b4>,
+        <https://aa.perseus.org/id/digital/e468cd081d694877ef9d396647fc1bea82616348fd5b51a70aee9ecef43dff13>,
+        <https://aa.perseus.org/id/digital/e6b3c5c1ec340bcd119dccf18c69d6e0af1596a35d84b597f4a5cfa033902d0d>,
+        <https://aa.perseus.org/id/digital/ea33b3d58076bb3635e40a4f287931f27e27201ccdebf0fd455f06b296555c35>,
+        <https://aa.perseus.org/id/digital/f01a2012cbefff8e1405f10ce6814a73880b70ec4bb271541d83e61f5c18321c>,
+        <https://aa.perseus.org/id/digital/f750f0e9dc69d0d9883fe79bebb0e8dbd7df26445ae8048f1a3055b50127de5c>,
+        <https://aa.perseus.org/id/digital/fd615b7807fcf4c92b90986e861e2c77fc26032006b7e9c08efcd46f7d12bc20> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/222bedf08aa24d826e21a5d8a1530be8a5277e556c82f005e898d5c04cda905f>,
+        <https://aa.perseus.org/id/digital/2d30cbd5211b6c2049e53b361737508d87cb3ff4d209ed5e95c39e9022fd58f8>,
+        <https://aa.perseus.org/id/digital/3e82dce702e4fa76487805d2636618dd154863a1e734e058d2980b966cff1bef>,
+        <https://aa.perseus.org/id/digital/7c4a693a7e4635614faa28f3d303814b31c5a69ab0895aa3472d16fd10d992f8>,
+        <https://aa.perseus.org/id/digital/c12da93d0edb99a38db0d1e29d53772a3029daadc7d77402fd8f90ad1e2c5879>,
+        <https://aa.perseus.org/id/digital/e564afed50b76b531e66e9017e0b810d9105f98848076b220ae4900747f00452>,
+        <https://aa.perseus.org/id/digital/e727d15ba8609127472d10d73e5f05a4639e631b1c398387778e86754ebee488>,
+        <https://aa.perseus.org/id/digital/ee7aa1ad3691380fbb7ae34342e4d97069a6127a818c02aabea16fe4d24b4b2e> .
+
 <https://aa.perseus.org/id/digital/01db4f9b6321773c59d933ffd1a37f7d8036f35b27a7add09d5c08d836ed1d25> a la:DigitalObject ;
     rdfs:label "1924.533_alt0_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.533/1924.533_alt0_print.jpg> .
+
+<https://aa.perseus.org/id/digital/05cb3926ab63eafe4cd14cdec583b1036aa933ff51910229c0c9a894d57723aa> a la:DigitalObject ;
+    rdfs:label "2004.30_alt12_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt12_print.jpg> .
 
 <https://aa.perseus.org/id/digital/0c90a86c70d7a9d94bae4d68dcb96a565c6e1095cdad3da1e52ef1887dc08ab6> a la:DigitalObject ;
     rdfs:label "1927.433_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1927.433/1927.433_print.jpg> .
 
+<https://aa.perseus.org/id/digital/13992e3835e22688620cbf062d7689af3b7d2ba98d3c393225263e8746b29939> a la:DigitalObject ;
+    rdfs:label "2004.30_alt6_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt6_print.jpg> .
+
 <https://aa.perseus.org/id/digital/13c0243433672f483ac23488248498fdc58726b1af708654652ba5dbfb76c199> a la:DigitalObject ;
     rdfs:label "1924.197_alt2_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt2_print.jpg> .
+
+<https://aa.perseus.org/id/digital/185f7d78a30f0479cc294023acce0fc0490cad14811cdd006f880d5207724c0f> a la:DigitalObject ;
+    rdfs:label "2004.30_alt7_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt7_print.jpg> .
 
 <https://aa.perseus.org/id/digital/1b76495508eefa32705680eb14776a5dbdbbe2aa0724be66084f38a767fffd0c> a la:DigitalObject ;
     rdfs:label "1924.872_alt0_print.jpg" ;
@@ -103,6 +176,11 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.d/1915.533.d_alt0_print.jpg> .
 
+<https://aa.perseus.org/id/digital/1eb9ee95b2f1f55f3632dbcb9b5c8d0df0f52ff511fc79c7d835a265b77832b3> a la:DigitalObject ;
+    rdfs:label "2004.30_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_print.jpg> .
+
 <https://aa.perseus.org/id/digital/20fc3980ec85ad3dd880ebd3058de7963bc91dc8ee366d6972a95df1e84c2d9c> a la:DigitalObject ;
     rdfs:label "1928.859_alt1_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
@@ -113,10 +191,20 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1927.6/1927.6_print.jpg> .
 
+<https://aa.perseus.org/id/digital/222bedf08aa24d826e21a5d8a1530be8a5277e556c82f005e898d5c04cda905f> a la:DigitalObject ;
+    rdfs:label "2004.30.d_alt5_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_alt5_print.jpg> .
+
 <https://aa.perseus.org/id/digital/259f4a5e5174a55218be605d3fca051e5465c163aae6a15516f7eb6e699677c4> a la:DigitalObject ;
     rdfs:label "1924.872_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.872/1924.872_print.jpg> .
+
+<https://aa.perseus.org/id/digital/25ef26d71c1d1371a87b8c11633af549d3b342bcaae5285d854440c7522ce948> a la:DigitalObject ;
+    rdfs:label "1915.533.a_alt2_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.a/1915.533.a_alt2_print.jpg> .
 
 <https://aa.perseus.org/id/digital/2656a1f0dc34e4d19793022af5839d698fc0c95932b6fdae660448825860551d> a la:DigitalObject ;
     rdfs:label "1926.549_print.jpg" ;
@@ -128,6 +216,21 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1928.660/1928.660_alt0_print.jpg> .
 
+<https://aa.perseus.org/id/digital/2abc87fc3c16cc7da6fc609de581dce563f0e67cf9bd05cb8b6df832ab04897b> a la:DigitalObject ;
+    rdfs:label "2004.30_alt8_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt8_print.jpg> .
+
+<https://aa.perseus.org/id/digital/2d30cbd5211b6c2049e53b361737508d87cb3ff4d209ed5e95c39e9022fd58f8> a la:DigitalObject ;
+    rdfs:label "2004.30.d_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_print.jpg> .
+
+<https://aa.perseus.org/id/digital/2e049711076b3535589f159a90f46c04ca1ce9e897102793a7d2c1cc871c1c2c> a la:DigitalObject ;
+    rdfs:label "2004.30_alt5_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt5_print.jpg> .
+
 <https://aa.perseus.org/id/digital/300e52e690903ad5766b7607729f35bc97628a95e2c3d2fea897b87ae366cded> a la:DigitalObject ;
     rdfs:label "1924.533_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
@@ -138,10 +241,50 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1929.134/1929.134_alt0_print.jpg> .
 
+<https://aa.perseus.org/id/digital/32763e9169d1fc5d2c556ca233ebd8aca057eacaf1e92f67f2c08a69ca4ab727> a la:DigitalObject ;
+    rdfs:label "1971.46_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1971.46/1971.46_print.jpg> .
+
+<https://aa.perseus.org/id/digital/3320b4a2254affc91212ec3744924f1d3490394a0aedf2f7242d51c0d34cb7f3> a la:DigitalObject ;
+    rdfs:label "2004.30_alt25_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt25_print.jpg> .
+
 <https://aa.perseus.org/id/digital/34aa07065fa84655b8cb6c9269899daa67c307624c0e447ef0debec5e73d4fc7> a la:DigitalObject ;
     rdfs:label "1924.197_alt11_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt11_print.jpg> .
+
+<https://aa.perseus.org/id/digital/35276a4571490980092a44795167ea3bcfb98b808d0d3a17df676c56a2395010> a la:DigitalObject ;
+    rdfs:label "2004.30_alt24_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt24_print.jpg> .
+
+<https://aa.perseus.org/id/digital/38bc874f90101e376aea2bd10cabde33f5714bc2ab8d9242bf0209e1770e9d4e> a la:DigitalObject ;
+    rdfs:label "2004.30_alt17_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt17_print.jpg> .
+
+<https://aa.perseus.org/id/digital/3e82dce702e4fa76487805d2636618dd154863a1e734e058d2980b966cff1bef> a la:DigitalObject ;
+    rdfs:label "2004.30.d_alt1_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_alt1_print.jpg> .
+
+<https://aa.perseus.org/id/digital/3fd2d8ab8ba15eb16ac644700f59b1a293d8b75e0cd6fc778ab607e9495f60db> a la:DigitalObject ;
+    rdfs:label "2004.30_alt9_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt9_print.jpg> .
+
+<https://aa.perseus.org/id/digital/433363b04b8f5c0f5741e590f5e5e012994a74d38c49eec34e4b2d48e3e17af1> a la:DigitalObject ;
+    rdfs:label "1971.46_alt3_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt3_print.jpg> .
+
+<https://aa.perseus.org/id/digital/43cd5b908eba022b05bcd66f425b39fc9693727b95022524b4713ba22c0d00d4> a la:DigitalObject ;
+    rdfs:label "1971.46_alt5_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt5_print.jpg> .
 
 <https://aa.perseus.org/id/digital/474170de8e9baf69c25c459940e29908642312444c38631931bd569605e60013> a la:DigitalObject ;
     rdfs:label "1924.197_alt9_print.jpg" ;
@@ -153,10 +296,25 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1929.135/1929.135_print.jpg> .
 
+<https://aa.perseus.org/id/digital/5097eb4330bd9d3d2c144ad3eb48fc51bfbdc061f356797b98cdb9ae7167a39e> a la:DigitalObject ;
+    rdfs:label "2004.30_alt18_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt18_print.jpg> .
+
 <https://aa.perseus.org/id/digital/51e169c53057ea6e3007012d6df26bda77fe2830ca6452799c9f59197eb6b0aa> a la:DigitalObject ;
     rdfs:label "1928.859_alt0_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1928.859/1928.859_alt0_print.jpg> .
+
+<https://aa.perseus.org/id/digital/5a79d4830b8793816656524c3cc336eb36167799ba6bc05d159f86b268c79e7e> a la:DigitalObject ;
+    rdfs:label "2004.30_alt0_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt0_print.jpg> .
+
+<https://aa.perseus.org/id/digital/6569f963def7f8fe91e1d399df3a4b6c81ecab909ee81556ed4ea944484047ad> a la:DigitalObject ;
+    rdfs:label "2004.30_alt20_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt20_print.jpg> .
 
 <https://aa.perseus.org/id/digital/6c9036cf8d3f6346a2757d194dedb26a7fb19d17c23ea7d8525145b1ad1509d1> a la:DigitalObject ;
     rdfs:label "1924.259_print.jpg" ;
@@ -188,6 +346,21 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1928.660/1928.660_print.jpg> .
 
+<https://aa.perseus.org/id/digital/7c4a693a7e4635614faa28f3d303814b31c5a69ab0895aa3472d16fd10d992f8> a la:DigitalObject ;
+    rdfs:label "2004.30.d_alt4_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_alt4_print.jpg> .
+
+<https://aa.perseus.org/id/digital/80816714e0f9c546d36bfef4d141290520473dcaed91aa875f2b18faf09c802d> a la:DigitalObject ;
+    rdfs:label "2004.30_alt10_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt10_print.jpg> .
+
+<https://aa.perseus.org/id/digital/83114c6715ec77e0ae91b59655244a8d62043267ab72ef7d3a15b1ad7121a487> a la:DigitalObject ;
+    rdfs:label "1971.46_alt4_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt4_print.jpg> .
+
 <https://aa.perseus.org/id/digital/864713904e362141d8f3ae3dabb74dd63c586426c460f4a1e8979eee25c30731> a la:DigitalObject ;
     rdfs:label "1915.533.d_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
@@ -218,30 +391,95 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.d/1915.533.d_alt1_print.jpg> .
 
+<https://aa.perseus.org/id/digital/97b3c809121dbeebc7239de833104d2f1df9bb1d82648c1e8ed872b5ca75cc97> a la:DigitalObject ;
+    rdfs:label "1915.533.a_alt4_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.a/1915.533.a_alt4_print.jpg> .
+
 <https://aa.perseus.org/id/digital/9c9b836b5d6970fe62d6cb2926f64805b3bb2bed2974bbc3385ab3fd13ea113f> a la:DigitalObject ;
     rdfs:label "1924.197_alt8_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt8_print.jpg> .
+
+<https://aa.perseus.org/id/digital/9d481d2295e3797b0b3851bae07feb33dc6c31238d8942fa70dbb46ce1f82020> a la:DigitalObject ;
+    rdfs:label "2004.30_alt26_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt26_print.jpg> .
 
 <https://aa.perseus.org/id/digital/9e0fc71ae7ee8a32a75a75c8e45a87c0d31c8e0744c2b9ded14b39545f7d235e> a la:DigitalObject ;
     rdfs:label "1924.197_alt6_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt6_print.jpg> .
 
+<https://aa.perseus.org/id/digital/9e54f7642b06b6c2762c063f2d236252904acce86ced0063da7e31a06055fc78> a la:DigitalObject ;
+    rdfs:label "2004.30_alt15_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt15_print.jpg> .
+
 <https://aa.perseus.org/id/digital/a0c9db7e8dcd959023def8da73aedae4f4f4d4b0523c183edbd8fae34f74ae57> a la:DigitalObject ;
     rdfs:label "1929.135_alt0_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1929.135/1929.135_alt0_print.jpg> .
+
+<https://aa.perseus.org/id/digital/a30ebdc40587e3358f16c47b141cc58a608911931d3c58b15816d0674ea31ee5> a la:DigitalObject ;
+    rdfs:label "2004.30_alt2_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt2_print.jpg> .
+
+<https://aa.perseus.org/id/digital/b47729232b872b2cb899ebfc0292a994d63539aff7c784211b9091d3f85440cc> a la:DigitalObject ;
+    rdfs:label "2004.30_alt3_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt3_print.jpg> .
+
+<https://aa.perseus.org/id/digital/b654e8dad5eb879b4b78aa49bef21fe9a6906089f2fe3415285b7cfc47f6c6ee> a la:DigitalObject ;
+    rdfs:label "2004.30_alt19_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt19_print.jpg> .
+
+<https://aa.perseus.org/id/digital/ba01a783680246bc40f45450e1006a3820aa05bd2f43f8715228c9d1ff767d38> a la:DigitalObject ;
+    rdfs:label "1915.533.a_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.a/1915.533.a_print.jpg> .
+
+<https://aa.perseus.org/id/digital/ba2da41bf04ef160e63c2eecd24591e6cb3c59ee1d13689686eced35a9853150> a la:DigitalObject ;
+    rdfs:label "1971.46_alt0_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt0_print.jpg> .
+
+<https://aa.perseus.org/id/digital/bd48368a23f53187c75f216505dae025d9339fb620c83e16401cdbcc98b01cba> a la:DigitalObject ;
+    rdfs:label "2004.30_alt27_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt27_print.jpg> .
 
 <https://aa.perseus.org/id/digital/bd6db6b7316e7797492d5ebc71a489f0f2ca4219df46739a47125fc81d72298d> a la:DigitalObject ;
     rdfs:label "1928.859_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1928.859/1928.859_print.jpg> .
 
+<https://aa.perseus.org/id/digital/bfde748e024e558a6b9839e28d96d579bc2a2362f2aa6756f6674b71b96016fb> a la:DigitalObject ;
+    rdfs:label "2004.30_alt1_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt1_print.jpg> .
+
+<https://aa.perseus.org/id/digital/c12da93d0edb99a38db0d1e29d53772a3029daadc7d77402fd8f90ad1e2c5879> a la:DigitalObject ;
+    rdfs:label "2004.30.d_alt2_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_alt2_print.jpg> .
+
 <https://aa.perseus.org/id/digital/c28f03a8110857c48577190af1305c7f69df262727e8bbb72b3f4c6ff66708e5> a la:DigitalObject ;
     rdfs:label "1924.259_alt2_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.259/1924.259_alt2_print.jpg> .
+
+<https://aa.perseus.org/id/digital/c68273f6cd4d201a910be1a86250b6017d7f8ee45e5d2d9d03c5d50f3b2058c9> a la:DigitalObject ;
+    rdfs:label "2004.30_alt22_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt22_print.jpg> .
+
+<https://aa.perseus.org/id/digital/ca20399163d8999f4136b1c55a7ee814ce0e408b85078b4d8d0fdaf27194d408> a la:DigitalObject ;
+    rdfs:label "1915.533.a_alt3_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.a/1915.533.a_alt3_print.jpg> .
 
 <https://aa.perseus.org/id/digital/ca7fade55b453acd145af9b639d33c53ccfcbacf3e80003b66bd4c8952c969f1> a la:DigitalObject ;
     rdfs:label "1926.549_alt0_print.jpg" ;
@@ -263,20 +501,90 @@
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt3_print.jpg> .
 
+<https://aa.perseus.org/id/digital/d7cfcfea811491629fcfd5ec64b11c429c25e2a44d68ec5816d8316e84cd5fed> a la:DigitalObject ;
+    rdfs:label "1971.46_alt2_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt2_print.jpg> .
+
+<https://aa.perseus.org/id/digital/da3ad5062ed9e8ddefeae52a9e5c67fc49bf29561237110058ebf2f1e879b6b4> a la:DigitalObject ;
+    rdfs:label "2004.30_alt16_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt16_print.jpg> .
+
 <https://aa.perseus.org/id/digital/dcdce3caa4c441d2fd86bd374f96eb6133cec4c3a7afeddba573c0bc00a742c7> a la:DigitalObject ;
     rdfs:label "1924.197_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_print.jpg> .
+
+<https://aa.perseus.org/id/digital/dde9a0dbb6f7fae521254a6ee89bd33263655ad9e50e16102e844551cb3a3578> a la:DigitalObject ;
+    rdfs:label "1915.533.a_alt0_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.a/1915.533.a_alt0_print.jpg> .
+
+<https://aa.perseus.org/id/digital/de23452d93cceed5fb215b25572860b797c26e1512c0e20bd09ed8993562c05c> a la:DigitalObject ;
+    rdfs:label "1915.533.a_alt1_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1915.533.a/1915.533.a_alt1_print.jpg> .
+
+<https://aa.perseus.org/id/digital/e468cd081d694877ef9d396647fc1bea82616348fd5b51a70aee9ecef43dff13> a la:DigitalObject ;
+    rdfs:label "2004.30_alt21_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt21_print.jpg> .
+
+<https://aa.perseus.org/id/digital/e564afed50b76b531e66e9017e0b810d9105f98848076b220ae4900747f00452> a la:DigitalObject ;
+    rdfs:label "2004.30.d_alt6_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_alt6_print.jpg> .
+
+<https://aa.perseus.org/id/digital/e6b3c5c1ec340bcd119dccf18c69d6e0af1596a35d84b597f4a5cfa033902d0d> a la:DigitalObject ;
+    rdfs:label "2004.30_alt11_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt11_print.jpg> .
+
+<https://aa.perseus.org/id/digital/e727d15ba8609127472d10d73e5f05a4639e631b1c398387778e86754ebee488> a la:DigitalObject ;
+    rdfs:label "2004.30.d_alt0_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_alt0_print.jpg> .
+
+<https://aa.perseus.org/id/digital/ea10574af76433a8f3b0281d1a441bb5400565a8dba448e3ffc82e033ec30ee4> a la:DigitalObject ;
+    rdfs:label "1971.46_alt1_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/1971.46/1971.46_alt1_print.jpg> .
+
+<https://aa.perseus.org/id/digital/ea33b3d58076bb3635e40a4f287931f27e27201ccdebf0fd455f06b296555c35> a la:DigitalObject ;
+    rdfs:label "2004.30_alt4_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt4_print.jpg> .
+
+<https://aa.perseus.org/id/digital/ee7aa1ad3691380fbb7ae34342e4d97069a6127a818c02aabea16fe4d24b4b2e> a la:DigitalObject ;
+    rdfs:label "2004.30.d_alt3_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30.d/2004.30.d_alt3_print.jpg> .
+
+<https://aa.perseus.org/id/digital/f01a2012cbefff8e1405f10ce6814a73880b70ec4bb271541d83e61f5c18321c> a la:DigitalObject ;
+    rdfs:label "2004.30_alt23_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt23_print.jpg> .
 
 <https://aa.perseus.org/id/digital/f2caf298aabc838a977f380c334d2dfe17e708df3bdf2761304867d6ba8cf484> a la:DigitalObject ;
     rdfs:label "1924.197_alt10_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt10_print.jpg> .
 
+<https://aa.perseus.org/id/digital/f750f0e9dc69d0d9883fe79bebb0e8dbd7df26445ae8048f1a3055b50127de5c> a la:DigitalObject ;
+    rdfs:label "2004.30_alt14_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt14_print.jpg> .
+
 <https://aa.perseus.org/id/digital/fc4f60826e0f2afd751b3935063b351d201c32f2049b7f6d54a931f1c2313ed6> a la:DigitalObject ;
     rdfs:label "1924.197_alt7_print.jpg" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
     la:access_point <https://openaccess-cdn.clevelandart.org/1924.197/1924.197_alt7_print.jpg> .
+
+<https://aa.perseus.org/id/digital/fd615b7807fcf4c92b90986e861e2c77fc26032006b7e9c08efcd46f7d12bc20> a la:DigitalObject ;
+    rdfs:label "2004.30_alt13_print.jpg" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> ;
+    la:access_point <https://openaccess-cdn.clevelandart.org/2004.30/2004.30_alt13_print.jpg> .
 
 <https://aa.perseus.org/id/right/6e9411f0bf05902cbd1764305d8cff7e8473cd1fd661af289bb5ccf218798911> a crm:E30_Right ;
     rdfs:label "Copyright"@en ;

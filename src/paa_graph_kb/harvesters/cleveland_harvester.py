@@ -23,18 +23,15 @@ from rdflib.namespace import RDF, XSD
 
 from paa_graph_kb.clients.cleveland_client import GREEK_AND_ROMAN_ART, ClevelandClient
 from paa_graph_kb.harvesters import Harvester
-from paa_graph_kb.harvesters.met_harvester import EXS, STG, _aat, _iri, _lit
-from paa_graph_kb.models.cleveland.models import ClevelandArtwork, Creator
-from paa_graph_kb.vocabularies.aat_mappings import linkable
+from paa_graph_kb.harvesters.attributions import ID, Maker, Record, report_unlisted, sha, stage_attributions
+from paa_graph_kb.harvesters.met_harvester import EXS, STG, _iri, _lit
+from paa_graph_kb.models.cleveland.models import ClevelandArtwork
 from paa_graph_kb.vocabularies.external_iris import cleveland_object_iri
+from paa_graph_kb.vocabularies.wordings import Field, in_doubt, stage_concepts
 
 SOURCE = "cleveland"
 MUSEUM = "Cleveland Museum of Art"
 
-# Qualifiers that name the maker. The rest ("manner of", "near the", "circle of", ...) stay text until
-# track-a/attribution-qualifiers. "and" marks the second of two makers.
-DIRECT = {None, "attributed to", "signed by", "and"}
-_GROUP = re.compile(r"\b(group|class|workshop)\b", re.I)
 # A forgery, or a work "in the style of" a culture, is not of that culture. The statement keeps the wording.
 _NOT_OF = re.compile(r"forgery|\bstyle\b", re.I)
 _BAPD = re.compile(r"\bBAPD\s*#?\s*(\d+)")
@@ -43,16 +40,6 @@ _BAPD = re.compile(r"\bBAPD\s*#?\s*(\d+)")
 def plain(text: str) -> str:
     """Museum HTML ("<em>komasts</em>") as plain text."""
     return html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
-
-
-def is_group(name: str) -> bool:
-    """"Leagros Group", "Class K": a group. "Painter N, Thiasos Group": a painter."""
-    return bool(_GROUP.search(name)) and "painter" not in name.lower()
-
-
-def names_makers(creators: list[Creator]) -> bool:
-    """False if any creator is an alternative: "X or Y" names no one, so all of it stays text."""
-    return all(c.qualifier != "or" for c in creators)
 
 
 def artwork_to_staging(g: Graph, obj: ClevelandArtwork) -> None:
@@ -80,10 +67,12 @@ def artwork_to_staging(g: Graph, obj: ClevelandArtwork) -> None:
     ):
         if value:
             g.add((s, prop, _lit(plain(value))))
-    if obj.type != "Forgery" and not _NOT_OF.search(culture):
-        _aat(g, s, STG.cultureAAT, linkable(culture), "cultures")
-    _aat(g, s, STG.aatType, linkable(obj.type), "object_types")
-    _aat(g, s, STG.materialAAT, linkable(obj.technique), "materials")
+    is_of = obj.type != "Forgery" and (in_doubt(culture) or not _NOT_OF.search(culture))
+    stage_concepts(g, s, (
+        Field("culture", culture if is_of else None, "cultures", STG.cultureAAT),
+        Field("object type", obj.type, "object_types", STG.aatType),
+        Field("material", obj.technique, "materials", STG.materialAAT),
+    ), latest=obj.creation_date_latest)
 
     for number, prop in ((obj.creation_date_earliest, STG.datebegin), (obj.creation_date_latest, STG.dateend)):
         if number is not None:
@@ -101,17 +90,17 @@ def artwork_to_staging(g: Graph, obj: ClevelandArtwork) -> None:
         # the form HAM uses, so that the same vase number reads the same in both
         g.add((s, STG.standardreferencenumber, Literal(f"Beazley Archive Database #{number_text}")))
 
-    # --- makers: the museum's words always; a link only where they name the maker ---------
-    if obj.creators:
-        text = " ".join(" ".join(filter(None, (c.qualifier, c.description or c.name))) for c in obj.creators)
-        g.add((s, STG.attribution, _lit(text[0].upper() + text[1:])))
-    if names_makers(obj.creators):
-        for c in obj.creators:
-            if c.qualifier in DIRECT:
-                maker = URIRef(f"https://aa.perseus.org/staging/person/{SOURCE}:{c.id}")
-                g.add((s, STG.madeBy, maker))
-                g.add((maker, RDF.type, STG.Group if is_group(c.name) else STG.Person))
-                g.add((maker, STG.personName, Literal(c.name)))
+    # --- makers ------------------------------------------------------------------------------
+    records = []
+    for n, c in enumerate(obj.creators):
+        text = " ".join(filter(None, (c.qualifier, c.description or c.name)))
+        records.append(Record(c.name, c.qualifier or "", text=text[0].upper() + text[1:] if n == 0 else text))
+
+    def maker_of(i: int, name: str, group: bool) -> Maker:
+        node = URIRef(f"https://aa.perseus.org/staging/person/{SOURCE}:{obj.creators[i].id}")
+        return Maker(node, URIRef(f"{ID}{'group' if group else 'person'}/{sha(str(node))}"))
+
+    stage_attributions(g, s, records, maker_of)
 
     # --- images: the largest JPEG (the full size is a TIFF) --------------------------------
     n = 0
@@ -142,6 +131,7 @@ class ClevelandHarvester(Harvester):
         g.bind("exs", EXS)
         for obj in records:
             artwork_to_staging(g, obj)
+        report_unlisted(g)
         out_path.parent.mkdir(parents=True, exist_ok=True)
         return g
 

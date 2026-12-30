@@ -1,6 +1,9 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/8c6f404d9019d3ccb65bb5ec779d51c619c120f20f3a6ae1800fab315353f050> .
+
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4af6a6df0741d0d083eca01eded6faac2faf1cd32edd53e020ec4771fc72fcc4> .
 
@@ -37,6 +40,15 @@
 <https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/fcc6e87e72dfc73edd01d7fa4e47c7dc8ee36aba27bbcc130251c1e41ebc4370> .
 
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/9c4e9d8e0cc0fae1dba4ab92585db31b981d4f8c372ed5e142a777f289c1461c> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/79ae5d5a13d6b2524f43ebd29c99c2c8ab6c5f9594324ffde03ff5974d08914e> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/6eddcde3b74f8e848edf6f87e56f32265acceb4f0cc98a4bcd593deb75a3ddaa> .
+
 <https://aa.perseus.org/id/text/392fd3acaa2e436394d8ef897a8ea63f372897e5c5dea313c41090c70936ff6c> a crm:E33_Linguistic_Object ;
     rdfs:label "Description"@en ;
     crm:P190_has_symbolic_content "Four men decorate the body of this sturdy oil vessel, perhaps in a scene of homecoming. Unlike on later, white-ground lekythoi, the painter has used white only as an accent—now faded—on the shield and the clothing and broad-brimmed hats of some of the men. The letters scattered across the background do not spell any recognizable Greek words, perhaps suggesting an illiterate painter and/or clientele." ;
@@ -52,9 +64,24 @@
     crm:P190_has_symbolic_content "The relatively large eyes and head of this seated woman are characteristic of figures painted by the Shuvalov Painter, a painter known to have painted numerous small vases during the mid- to late fifth century BC. Along with many mythological subjects, the Shuvalov Painter often showed women in domestic settings, as here; the box or chest she holds could be a bridal gift."@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
+<https://aa.perseus.org/id/text/6eddcde3b74f8e848edf6f87e56f32265acceb4f0cc98a4bcd593deb75a3ddaa> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "The baseplate is nearly square in shape, but two edges are noticeably concave. A modern hole facilitates mounting (with a modern rod in the right leg), and marks show the placement of both feet, once attached with lead solder. A nearly circular lead solder mark located at the front left corner likely corresponds to the placement of a small tree, now lost."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
 <https://aa.perseus.org/id/text/7165953ecd02abeaf1378deb600508a0496901e9a37f3b8c8929beb85e361cd4> a crm:E33_Linguistic_Object ;
     rdfs:label "Description"@en ;
     crm:P190_has_symbolic_content "Used for mixing wine and water at a symposium (drinking party), this vase bears images of komasts, or revelers, potentially mirroring the actions of its users. The three bearded men on side A stand out for their earrings, long drapery, and Eastern-style headdresses, and for the parasol held by one. Similar features have been noticed on numerous other red-figure vases, now called “Anakreontic” by scholars. This name refers to Anakreon, a 6th-century BC lyric poet from East Greece sometimes credited with inventing the barbitos, the long-stringed lyre played by the central figure on side A. The youths on side B, one draped, two nude and dancing, are less unusual." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/79ae5d5a13d6b2524f43ebd29c99c2c8ab6c5f9594324ffde03ff5974d08914e> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "The Cleveland Apollo has been called both Lizard-Slayer (Sauroktonos) and Python-Slayer. The first name comes from the Roman author Pliny the Elder (23–79 CE), who noted in describing bronze works made by the Athenian sculptor Praxiteles (active around 370–330 BCE), “the youthful Apollo [is] known as the Sauroktonos because he is aiming an arrow at a lizard [Greek sauros] which is stealing toward him.”Scholars have long connected this description with artworks showing the young Greek god Apollo in a distinctive pose and hairstyle, standing on his right leg and leaning to his left. In more completely preserved versions, Apollo reaches toward a tree with his left arm and seems to take aim at a lizard. The Cleveland Apollo shows the adolescent god similarly posed and coiffed, making it an important addition to the Apollo Sauroktonos group—the only surviving large-scale bronze sculpture of the type. The young Greek god Apollo, identifiable by his distinctive hairstyle and pose, stands on his right leg and leans to his left, probably toward a now-lost tree. Although now separated, the left forearm and hand survive, together with an unusual lizard-like creature, perhaps drawn from the world of myth. A flat bronze base also remains, though it may be a later adaptation. A tree or other support has been lost, probably smaller than in the marble versions. Given its material and very high artistic quality—note the lifelike hair, fingernails, and inlaid copper lips and nipples—more than one scholar has suggested that the Cleveland Apollo could be the very sculpture seen by Pliny. Some have called the sculpture “Python-Slayer,” seeing the oddly shaped serpentine creature with asymmetrical legs as the mythical Python killed by Apollo in establishing his sanctuary at Delphi. But technical details may explain some of the asymmetry, and no other specific evidence connects it to Delphi. Most scholars would retain the name Sauroktonos (Lizard-Slayer) for the Cleveland Apollo, even as some debate whether it was made by Praxiteles himself or a later follower." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/8c6f404d9019d3ccb65bb5ec779d51c619c120f20f3a6ae1800fab315353f050> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Comparison with better-preserved vases—and with other artworks and monuments, such as the famous Siphnian Treasury at Delphi—helps to fill in some of the action no longer surviving from the rest of this vase, which once showed Apollo and Herakles struggling for the Delphic tripod. One claw-footed leg of the tripod survives, across the chest of Zeus, the bearded figure who intervened to stop the quarrel between two of his sons. Apollo is the unbearded figure at left, while Herakles would have appeared beyond the break on the right." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
 <https://aa.perseus.org/id/text/8e321e8bb9e803250141175b55350fc8ac6f22976575a1783b43c76d612011fe> a crm:E33_Linguistic_Object ;
@@ -70,6 +97,11 @@
 <https://aa.perseus.org/id/text/9a984b14632d8c293a77b779f657244bf880c8f22b960fb408270004cc5dcf0c> a crm:E33_Linguistic_Object ;
     rdfs:label "Description"@en ;
     crm:P190_has_symbolic_content "Two satyr-maenad pairs rush across this vase, similar but not identical to one another. The leading satyr is balding and infibulated, the trailing one more hirsute; the leading maenad carries a thyrsos, the trailing one two torches. On the reverse, a stock scene appears, with three youths standing, as if in conversation."@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/9c4e9d8e0cc0fae1dba4ab92585db31b981d4f8c372ed5e142a777f289c1461c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Designed for use at a symposium, or drinking party, this large dinos has a wide mouth allowing easy access to its contents—wine mixed with water (and sometimes other ingredients for flavoring). While drinking, symposiasts would often recite poetry and celebrate the mythological exploits of gods and heroes, perhaps prompted by the images painted on their pottery. Here, the vase-painter clearly anticipated such use; when the vessel was full, the ships painted on the inside of the rim would appear to sail across the “wine-dark sea” (to borrow a phrase found frequently in Homer’s Iliad and Odyssey). Other heroic scenes, including Herakles wrestling the Nemean lion and Theseus battling the Minotaur, appear on top of the rim, interspersed with chariots and anonymous combats." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
 <https://aa.perseus.org/id/text/aa0b4594683d1615ab463de1b1b7fd80c9fa1119968235a4ddd591c4343de447> a crm:E33_Linguistic_Object ;

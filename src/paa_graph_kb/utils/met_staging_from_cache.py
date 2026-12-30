@@ -13,8 +13,10 @@ from pathlib import Path
 
 from rdflib import Graph
 
+from paa_graph_kb.harvesters.attributions import one_name_each, report_unlisted
 from paa_graph_kb.harvesters.met_harvester import EXS, STG, met_object_to_staging
 from paa_graph_kb.models.met.models import MetObject
+from paa_graph_kb.vocabularies.aat_tables import attribution_rules
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
@@ -34,6 +36,7 @@ def main():
     g.bind("stg", STG)
     g.bind("exs", EXS)
 
+    attribution_rules()  # stop here if the table is missing: the loop goes on after an error
     count = errors = 0
     # The base Client names cache files by request hash, so identify object records by content.
     for file_path in args.cache_dir.glob("*.json"):
@@ -48,6 +51,8 @@ def main():
             logger.error(f"Error processing {file_path.name}: {e}")
             errors += 1
 
+    one_name_each(g)
+    report_unlisted(g)
     logger.info(f"Conversion complete. Processed: {count}, Errors: {errors}")
     args.out.parent.mkdir(parents=True, exist_ok=True)
     g.serialize(destination=args.out, format="turtle")

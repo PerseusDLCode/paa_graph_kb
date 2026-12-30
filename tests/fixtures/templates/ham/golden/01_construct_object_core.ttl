@@ -1,9 +1,17 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://aa.perseus.org/id/thing/022fa7bce180b8de71c553862825262f9fcf2cfa4a060c940c6ae5833a5a7439> a crm:E22_Human-Made_Object ;
+    rdfs:label "Red-figure Cup Fragment: man in himation seated on stool"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/fe2e58de25f30a006104ddca1177fb976f85b323aaf3f3e5d7fc2b8e94fefa4a> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300117130>,
+        <http://vocab.getty.edu/aat/300386130> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
-    rdfs:label "Amphora (storage jar): Chariot Race"@en ;
-    crm:P1_is_identified_by <https://aa.perseus.org/id/name/24631ee8590bdd862a7da55ff11e30751ce51b562f76cad9ca516a55f28312c4> ;
+    rdfs:label "Amphora (storage jar): Chariot Race"@en,
+        "Black-figure Neck Amphora: Chariot Race"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/24631ee8590bdd862a7da55ff11e30751ce51b562f76cad9ca516a55f28312c4>,
+        <https://aa.perseus.org/id/name/fe32e2e6f39f9dae7ada30cfe5be5f805ce12049e1b243dff30ba9a17b1b39fd> ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
 
@@ -14,20 +22,48 @@
         <http://vocab.getty.edu/aat/300386130> .
 
 <https://aa.perseus.org/id/thing/227c57a7430ab9ca660496e228a940f213f95e0619a27ee85cdf4f351c038936> a crm:E22_Human-Made_Object ;
-    rdfs:label "Hydria (water jar): The Ransom of Hector"@en ;
-    crm:P1_is_identified_by <https://aa.perseus.org/id/name/50aeb526237de7724d9eefe86b92253c6349d4ed17cb8b26487ee6b932a9060d> ;
+    rdfs:label "Attic Red-figure Hydria: The Ransom of Hector"@en,
+        "Hydria (water jar): The Ransom of Hector"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/50aeb526237de7724d9eefe86b92253c6349d4ed17cb8b26487ee6b932a9060d>,
+        <https://aa.perseus.org/id/name/ddd670081e07b8db4bc3b4c49dac54f5848388f353ac7e833fe97756cf898eb8> ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
 
 <https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> a crm:E22_Human-Made_Object ;
-    rdfs:label "Bell Krater (bowl for mixing wine and water): Torch Race"@en ;
-    crm:P1_is_identified_by <https://aa.perseus.org/id/name/dedaaba98ec3feccc982e5b2710ae7e725884115056cd6842bcc39092468a8bf> ;
+    rdfs:label "Bell Krater (bowl for mixing wine and water): Torch Race"@en,
+        "Red-figure Bell Krater: Torch Race with Prize Hydria; Three Youths"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/dedaaba98ec3feccc982e5b2710ae7e725884115056cd6842bcc39092468a8bf>,
+        <https://aa.perseus.org/id/name/fb97d4fe51d57d814a5b147a9828916a8403f9222da57d949b7fad19ab3d9494> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/3fa839285a8e3f552a86ed3b9232aad82655d2a449018fec7aac67b75fed843f> a crm:E22_Human-Made_Object ;
+    rdfs:label "Kylix (drinking cup): Men and Women at the Symposium"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/ac0b4f12acaf90025bcee98ea3d7142a1165982b02b2f564307afe768641f1e5> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> a crm:E22_Human-Made_Object ;
+    rdfs:label "Hydria (water jar): Dionysos and Entourage"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/d7e8617b5de39a8c6410f36b6959400676823151a61c246cb325ccdc685fd64a> ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
 
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     rdfs:label "Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior"@en ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/e14b07bec2503aa0bff3d41f112504869fbe97c86ff354c7422de420b1e1596a> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
+    rdfs:label "Kylix (drinking cup): Two Men with Staffs"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/c208c818b6eb6c228756361ea6d2f13026a55136dc8c3403d8431694402faecb> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
+        <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
+    rdfs:label "Red-figure Kylix: Youth Running to Right"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/342df78078d878826574cfef5a920f4fcd0ba752b1bbdf570dd3161d82fdd7df> ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
 
@@ -73,6 +109,9 @@
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
 
+<http://vocab.getty.edu/aat/300117130> rdfs:label "Fragments"@en,
+        "sherd"@en .
+
 <https://aa.perseus.org/id/name/080ed787d9338abfe91ae2a541293f3d17931616d832a8f95dbb416e4e5c93ee> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Amphora (storage jar): Gods and Attendants"@en .
@@ -84,6 +123,10 @@
 <https://aa.perseus.org/id/name/24631ee8590bdd862a7da55ff11e30751ce51b562f76cad9ca516a55f28312c4> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Amphora (storage jar): Chariot Race"@en .
+
+<https://aa.perseus.org/id/name/342df78078d878826574cfef5a920f4fcd0ba752b1bbdf570dd3161d82fdd7df> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Red-figure Kylix: Youth Running to Right"@en .
 
 <https://aa.perseus.org/id/name/46ec304dd22c6967781c556c6a54d3076ddf5835292a5f58c398a67748129f8b> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
@@ -109,6 +152,22 @@
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Nolan Amphora (storage jar): Seated Woman and Man with Staff; Draped Man with Staff"@en .
 
+<https://aa.perseus.org/id/name/ac0b4f12acaf90025bcee98ea3d7142a1165982b02b2f564307afe768641f1e5> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Kylix (drinking cup): Men and Women at the Symposium"@en .
+
+<https://aa.perseus.org/id/name/c208c818b6eb6c228756361ea6d2f13026a55136dc8c3403d8431694402faecb> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Kylix (drinking cup): Two Men with Staffs"@en .
+
+<https://aa.perseus.org/id/name/d7e8617b5de39a8c6410f36b6959400676823151a61c246cb325ccdc685fd64a> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Hydria (water jar): Dionysos and Entourage"@en .
+
+<https://aa.perseus.org/id/name/ddd670081e07b8db4bc3b4c49dac54f5848388f353ac7e833fe97756cf898eb8> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Attic Red-figure Hydria: The Ransom of Hector"@en .
+
 <https://aa.perseus.org/id/name/dedaaba98ec3feccc982e5b2710ae7e725884115056cd6842bcc39092468a8bf> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Bell Krater (bowl for mixing wine and water): Torch Race"@en .
@@ -120,6 +179,18 @@
 <https://aa.perseus.org/id/name/faa0a7b356fe69d41dd81e7f11a9d504618512e76f973a360fcb94536435f465> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Pelike (wine container): Striding Herakles"@en .
+
+<https://aa.perseus.org/id/name/fb97d4fe51d57d814a5b147a9828916a8403f9222da57d949b7fad19ab3d9494> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Red-figure Bell Krater: Torch Race with Prize Hydria; Three Youths"@en .
+
+<https://aa.perseus.org/id/name/fe2e58de25f30a006104ddca1177fb976f85b323aaf3f3e5d7fc2b8e94fefa4a> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Red-figure Cup Fragment: man in himation seated on stool"@en .
+
+<https://aa.perseus.org/id/name/fe32e2e6f39f9dae7ada30cfe5be5f805ce12049e1b243dff30ba9a17b1b39fd> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Black-figure Neck Amphora: Chariot Race"@en .
 
 <http://vocab.getty.edu/aat/300193015> rdfs:label "Vessels"@en,
         "vessel"@en .

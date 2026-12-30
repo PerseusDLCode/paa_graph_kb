@@ -1,0 +1,23 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/event/24c98dc68419bda5edd81c17e019935e5e50ea5f290254f6ba687337fd4d80cf> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> ;
+    crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/e91acc6e77370c1f01b7aa49dc38bdd94e81615405fbbc60a164eab23b630009> .
+
+<https://aa.perseus.org/id/event/7bb56a0fbb4ab306a4e6ab8cbeae36a682300d18ff97dead7dcd572ab17617f1> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> ;
+    crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/2c9e7cca4579387d734d1158573b5143be168d701d5f7e4b8009a0cf7f2e22aa> .
+
+<https://aa.perseus.org/id/assignment/2c9e7cca4579387d734d1158573b5143be168d701d5f7e4b8009a0cf7f2e22aa> a crm:E13_Attribute_Assignment ;
+    rdfs:label "? The Pistoxenos Painter"@en ;
+    crm:P141_assigned <https://aa.perseus.org/id/person/18241> ;
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/e91acc6e77370c1f01b7aa49dc38bdd94e81615405fbbc60a164eab23b630009> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Probably school of Euergides"@en ;
+    crm:P141_assigned <https://aa.perseus.org/id/group/c55d13292b0aef0682656756658a61d109e92357c122c9b0d7a2c82a88a54e87> ;
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435721> .
+

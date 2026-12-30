@@ -2,7 +2,8 @@
 #+DATE: [2026-12-24 Thu]
 #+AUTHOR: Claude Code
 
-The detail behind [[file:../forum.org::#track-a/uncertain-assertions][track-a/uncertain-assertions]]. Design only: nothing here is implemented or loaded.
+The detail behind [[file:../forum.org::#track-a/uncertain-assertions][track-a/uncertain-assertions]]. The design was made on 2026-12-24
+and built on 2026-12-30: see [[#built][What was built]]. Nothing is loaded yet. The rest of this file is the design as it was reviewed.
 
 | File | What |
 |---+---|
@@ -11,9 +12,110 @@ The detail behind [[file:../forum.org::#track-a/uncertain-assertions][track-a/un
 | [[file:qualifiers_draft.org]] | pointer: the draft table for Giulia was replaced by [[https://github.com/PerseusDLCode/paa_project/discussions/17][Discussion 17]] |
 | [[file:examples.ttl]] | the patterns on twelve real objects |
 | [[file:certain.rq]], [[file:certain_and_possible.rq]] | the two searches |
-| [[file:count_values.py]], [[file:effect.py]] | the scripts that made the counts; analysis only |
+| [[file:count_values.py]], [[file:effect.py]] | the scripts that made the counts; analysis only, with the shared rule as it was then |
 
 Sources: the caches in =data/= on 2026-12-24, and the AAT tables of =paa_vocabularies= ac36d0e.
+
+* What was built
+:PROPERTIES:
+:CUSTOM_ID: built
+:END:
+[2026-12-30] For culture, material, object type and makers, at HAM, the Met and Cleveland. All counts are from full builds
+from the caches in =data/=, before and after.
+
+| What | Where |
+|---+---|
+| splitting a wording into its certain and doubtful part | =src/paa_graph_kb/vocabularies/wordings.py= |
+| the corrections by hand | =src/paa_graph_kb/vocabularies/doubtful_wordings.csv= |
+| what a wording around a maker's name means | =aat/attribution_rules.csv= in =paa_vocabularies=: *provisional*, every row is =proposed= |
+| reading makers by those rules | =src/paa_graph_kb/harvesters/attributions.py= |
+| the doubtful statements | template 33 |
+| influence and groups; the museum's words | template 30 |
+| the makers | templates 16, 17 and 26; 27 is gone |
+
+To change a maker rule: change its row, rebuild. A wording without a row is kept as text, and the build lists it; today there is none.
+
+*Not covered:*
+- *The Getty.* Its graph is loaded as the Getty publishes it. 11 of its objects link a painter plainly despite "near", "manner of",
+  "perhaps by" and the like, so a search for a painter's works will include them.
+- *Perseus*, until the remodel templates; they will read the same table of rules.
+- Dates, periods and places: text only.
+
+** Culture, material, object type
+Objects whose doubtful wording gave a wrong plain link, and all objects with a link:
+| | Wrong before | after | Linked before | after, old terms | after, new terms |
+|---+---+---+---+---+---|
+| Met culture | 330 | 0 | 30,670 | 30,330 | 31,710 |
+| Met material | 34 | 0 | 31,967 | 31,934 | 33,033 |
+| Met object type | 440 | 0 | 26,839 | 26,819 | 30,608 |
+| HAM culture | 0 | 0 | 18,680 | 18,672 | 24,295 |
+| HAM material | 2 | 0 | 24,392 | 24,415 | 25,886 |
+| HAM object type | 0 | 0 | 27,559 | 27,559 | 27,570 |
+| Cleveland culture | 0 | 0 | 417 | 440 | 482 |
+| Cleveland material | 0 | 0 | 622 | 628 | 654 |
+| Cleveland object type | 0 | 0 | 429 | 429 | 430 |
+
+Doubtful statements:
+| | Old terms | New terms |
+|---+---+---|
+| Met: culture and object type / material / maker | 915 / 64 / 80 | 1,792 / 90 / 80 |
+| HAM | 105 / 54 / 9 | 168 / 195 / 9 |
+| Cleveland | 12 / 3 / 7 | 15 / 3 / 7 |
+| *All* | *1,249* | *2,359* |
+
+- *Choices.* Of 868 objects with a choice, 696 now have a statement for each side, 144 for one side only and 28 for none
+  (with the old terms 220, 266 and 382).
+- *The 681 right culture links.* 15 of them were wrong by our own rule and are gone: "Graeco-Persian" (7) was linked to Persian and now has
+  its own concept; "Graeco-Phoenician" (4) to Phoenician and "South Italian" (4) to modern Italian, and AAT has nothing for either. The other 666 are kept.
+- *Modern Italian* (300111198) is linked only when the object's latest year is 1000 or later. 8 HAM and 2 more Met objects lose it, some of them
+  because the museum gives no date range.
+- *One wording still gets one link.* The longest term in the table wins, so a new term can replace an older link: "Gold, garnet" was gold
+  and is now garnet. This changes the material of about 202 Met, 27 HAM and 7 Cleveland objects. Linking each part of a list would keep both; that is a
+  separate decision. 581 Met object types change in the same way, mostly for the better: 523 amphorae are now neck-amphorae, and
+  "Pendant, vase" (23) is a pendant.
+- The build of 2026-12-30 has 191 new terms, all =proposed=, 27 of them without a concept. "Handle", "lid", "stand" and the like are left without one on
+  purpose: "Urn with lid" would become a lid.
+
+** Makers
+First maker of each object. "Expected" is from the design's count of the wordings.
+| | Met, expected | built | HAM, expected | built | Cleveland, expected | built |
+|---+---+---+---+---+---+---|
+| made by the artist or a named group | 1,855 | 1,844 | 277 | 277 | 53 | 48 |
+| in doubt | 59 | 65 | 9 | 9 | 7 | 7 |
+| influenced by the artist | 97 | 97 | 120 | 120 | 4 | 4 |
+| made by a group around the artist | 28 | 28 | 16 | 16 | 1 | 1 |
+| text only | 99 | 104 | 12 | 12 | 3 | 8 |
+
+HAM and Cleveland are counted with all their makers. HAM's 277 are 227, two groups, and 48 of "Emile Gilliéron or son".
+The differences:
+- Met: 8 of the "made by" are in doubt, because of a "?" inside the name ("Splanchnopt Painter?") or an "or" with the second maker. 3 are only text:
+  "Brygan", "Macronian" and "Penthesilean" name nobody. Two in doubt are text for the same reason ("Nicosthenic or").
+- Cleveland: "attributed to Praxiteles or Follower" and "Douris or Painter of London E 55" make the first maker doubtful as well (4 and 1).
+  "Follower" is not a person, so it is text (5).
+- The Met's second makers (58) come on top: 33 makers, 15 in doubt, 3 influences, 7 text.
+
+Objects for seven painters, at HAM, the Met and Cleveland together:
+| | Maker before | Maker | Possible maker | Influence | Group around |
+|---+---+---+---+---+---|
+| Berlin Painter | 19 | 18 | 0 | 1 | 0 |
+| Makron | 225 | 202 | 5 | 0 | 16 |
+| Douris | 58 | 46 | 5 | 3 | 4 |
+| Kleophrades Painter | 10 | 9 | 0 | 0 | 0 |
+| Achilles Painter | 21 | 18 | 0 | 1 | 0 |
+| Exekias | 4 | 1 | 0 | 1 | 0 |
+| Lysippides Painter | 7 | 3 | 0 | 4 | 0 |
+
+- What is missing from a row is text only ("near", "related to").
+- *Makron at the Met:* 210 before; now 194 by him, 5 possibly, 10 by his school or followers, 1 text only. At HAM 15: 8, 0, 6 and 1.
+- *Phidias:* 108 objects at HAM were his works. Now all 108 are made under his influence, and none by him.
+- *One address per artist.* The Met's artists have a ULAN or name address, no longer the Met's constituent number; the Met's makers
+  went from 1,267 addresses to 627. Named groups are groups (E74), not persons.
+
+** Checks
+- The one rule reads every culture, material and object type in =doubtful_values.csv= as the design did.
+- No object has the plain link and a doubtful statement for the same concept. No maker's role (PC14) is left without the maker's link.
+- The shapes pass on all fixtures, on Cleveland's graph and on 2,000 Met objects.
+- Still to do when it is loaded into =paa_dev=: the inference check of the design.
 
 * What is there
 Objects with a doubtful value, by kind. "Unknown" ("Uncertain Mint") is not a doubt: the museum says that it does

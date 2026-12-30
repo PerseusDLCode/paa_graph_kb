@@ -1,4 +1,4 @@
-"""Met-specific CONSTRUCT templates (26: persons, 27: person-production for artists without a constituentID)."""
+"""Met-specific CONSTRUCT templates (26: persons, with 17: their productions; 28: images; 29: subjects)."""
 from __future__ import annotations
 
 import hashlib
@@ -37,7 +37,7 @@ def obj(object_id: int, **fields) -> MetObject:
 def staging() -> Graph:
     g = Graph()
     for o in (
-        # 1: a constituent with a Met ID (template 17's territory), plus the flat artist* block
+        # 1: a constituent with a Met ID, plus the flat artist* block
         obj(1, constituents=[{"constituentID": 161, "role": "Artist", "name": "Amasis Painter",
                               "constituentULAN_URL": ULAN}],
             artistDisplayName="Amasis Painter", artistRole="Artist", artistAlphaSort="Amasis Painter",
@@ -54,9 +54,9 @@ def staging() -> Graph:
     return g
 
 
-def test_constituent_person_keeps_id_iri(staging):
+def test_a_constituent_is_addressed_by_ulan_number(staging):
     out = construct(staging, "26_construct_met_persons.rq")
-    p = URIRef("https://aa.perseus.org/id/person/161")
+    p = person_iri("ulan|http://vocab.getty.edu/ulan/500028012")
     assert (p, RDF.type, CRM["E21_Person"]) in out
     assert (p, RDFS.label, Literal("Amasis Painter")) in out
     assert (p, LA.equivalent, URIRef("http://vocab.getty.edu/ulan/500028012")) in out  # canonical, not the page URL
@@ -77,26 +77,19 @@ def test_same_name_without_ulan_collapses_case_insensitively(staging):
     assert len(set(out.subjects(RDF.type, CRM["E21_Person"]))) == 3
 
 
-def test_production_links_for_artists_without_constituent_id(staging):
-    out = construct(staging, "27_construct_met_person_production.rq")
-    ulan_person = person_iri("ulan|http://vocab.getty.edu/ulan/1")
-    prods = {s for s in out.subjects(CRM.P14_carried_out_by, ulan_person)}
-    assert len(prods) == 2  # objects 2 and 3
-    assert len(list(out.subjects(CRM["P02_has_range"], ulan_person))) == 2  # one role assignment each
-    name_person = person_iri("met|name|unknown painter")
-    assert len(list(out.subjects(CRM.P14_carried_out_by, name_person))) == 2  # objects 4 and 5
-
-
-def test_constituents_with_ids_are_left_to_template_17(staging):
-    out = construct(staging, "27_construct_met_person_production.rq")
-    assert not list(out.subjects(CRM.P14_carried_out_by, URIRef("https://aa.perseus.org/id/person/161")))
+def test_each_artist_is_linked_once_at_one_address(staging):
+    out = construct(staging, "17_construct_person_production.rq")
+    for key, objects in (("ulan|http://vocab.getty.edu/ulan/500028012", 1), ("ulan|http://vocab.getty.edu/ulan/1", 2),
+                         ("met|name|unknown painter", 2)):
+        assert len(set(out.subjects(CRM.P14_carried_out_by, person_iri(key)))) == objects
+        assert len(list(out.subjects(CRM["P02_has_range"], person_iri(key)))) == objects  # one role assignment each
+    assert len(set(out.objects(None, CRM.P14_carried_out_by))) == 3
 
 
 def test_templates_ignore_other_sources():
     g = Graph()
     met_object_to_staging(g, obj(9, artistDisplayName="Someone", artistRole="Artist"), source="ham")
     assert len(construct(g, "26_construct_met_persons.rq")) == 0
-    assert len(construct(g, "27_construct_met_person_production.rq")) == 0
 
 
 def test_images_one_digital_object_per_image_url():

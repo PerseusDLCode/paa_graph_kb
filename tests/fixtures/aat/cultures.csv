@@ -1,2 +1,4 @@
 source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
+etruscan,all,300020471,Etruscan (culture or style),exact,proposed,,,was 300389007 (Nyanga (language)): wrong concept; proposed 300020471
 greek,all,300386130,Hellenic,exact,proposed,,,"audit: greek -> ""Hellenic"": needs an expert"
+roman,all,300020533,Roman (ancient Italian culture or period),exact,proposed,,,was 300220890: no such concept; proposed 300020533

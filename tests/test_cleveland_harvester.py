@@ -9,10 +9,10 @@ from rdflib import Graph, Namespace, URIRef
 from rdflib.namespace import RDF
 
 from paa_graph_kb.clients.cleveland_client import ClevelandClient
-from paa_graph_kb.harvesters.cleveland_harvester import artwork_to_staging, is_group
+from paa_graph_kb.harvesters.attributions import is_group
+from paa_graph_kb.harvesters.cleveland_harvester import artwork_to_staging
 from paa_graph_kb.harvesters.met_harvester import STG
 from paa_graph_kb.models.cleveland.models import ClevelandArtwork
-from paa_graph_kb.vocabularies.aat_mappings import linkable
 from paa_graph_kb.vocabularies.external_iris import cleveland_object_iri
 
 TEMPLATES = Path(__file__).parent.parent / "src/paa_graph_kb/resources/templates"
@@ -52,7 +52,7 @@ def test_templates_use_the_museum_iri() -> None:
 
 
 @pytest.mark.parametrize("qualifier,linked", [
-    ("attributed to", 1), ("signed by", 1), (None, 1), ("manner of", 0), ("near the", 0), ("circle of", 0),
+    ("attributed to", 1), ("signed by", 1), (None, 1), ("manner of", 0), ("near the", 0), ("possibly by", 0),
 ])
 def test_only_direct_attributions_link_but_all_keep_their_text(qualifier: str | None, linked: int) -> None:
     g = construct("30_construct_attributions.rq", staged(creators=[creator("Douris", qualifier)]))
@@ -62,7 +62,7 @@ def test_only_direct_attributions_link_but_all_keep_their_text(qualifier: str | 
 
 def test_alternative_makers_link_neither() -> None:
     g = staged(creators=[creator("Praxiteles", "attributed to"), creator("Follower", "or", 8)])
-    assert not list(g.objects(None, STG.madeBy))
+    assert not list(construct("30_construct_attributions.rq", g).objects(None, CRM.P14_carried_out_by))
 
 
 def test_groups_are_not_persons() -> None:
@@ -82,10 +82,10 @@ def test_beazley_number_and_plain_text() -> None:
     assert [str(o) for o in g.objects(None, STG.description)] == ["Two komasts & a dog"]
 
 
-@pytest.mark.parametrize("term", ["Greek or South Italian", "Italy, Roman (?)", "electrum", "possibly Hungary"])
-def test_doubtful_terms_get_no_aat_link(term: str) -> None:
-    assert linkable(term) == ""
-    assert linkable("Greek, Corinthian") == "Greek, Corinthian"
+@pytest.mark.parametrize("term,linked", [
+    ("Greek or South Italian", 0), ("Italy, Roman (?)", 0), ("possibly Hungary", 0), ("Greek, Corinthian", 1)])
+def test_doubtful_cultures_get_no_plain_link(term: str, linked: int) -> None:
+    assert len(list(staged(culture=[term]).objects(None, STG.cultureAAT))) == linked
 
 
 def test_client_reads_all_pages_and_rejects_a_short_answer(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:

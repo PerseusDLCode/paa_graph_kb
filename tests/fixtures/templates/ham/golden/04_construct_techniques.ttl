@@ -14,6 +14,10 @@
     crm:P108_has_produced <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> ;
     crm:P32_used_general_technique <https://aa.perseus.org/id/type/30563f98a5eec7b2bacd3fc4f27e43378084bc774f835449506d98933ae9115d> .
 
+<https://aa.perseus.org/id/event/24c98dc68419bda5edd81c17e019935e5e50ea5f290254f6ba687337fd4d80cf> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> ;
+    crm:P32_used_general_technique <https://aa.perseus.org/id/type/b04cfc4f7ab7c0ddaf744cd077fefabd5b19ee573809b91328d149f4b035744e> .
+
 <https://aa.perseus.org/id/event/26dc618c29dcacb13cc2ac96e9602b22e129684ad26193534f2286186abe6f34> a crm:E12_Production ;
     crm:P108_has_produced <https://aa.perseus.org/id/thing/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> ;
     crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
@@ -34,6 +38,14 @@
     crm:P108_has_produced <https://aa.perseus.org/id/thing/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> ;
     crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
 
+<https://aa.perseus.org/id/event/7bb56a0fbb4ab306a4e6ab8cbeae36a682300d18ff97dead7dcd572ab17617f1> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> ;
+    crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
+
+<https://aa.perseus.org/id/event/7fefa19e79346ef0a3de66eb224846f097f22740f9ec2487a1391f291d549e1f> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> ;
+    crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
+
 <https://aa.perseus.org/id/event/864fe243280ce670c056e59fbf2785be12046fa173a77446a2d77235d6970831> a crm:E12_Production ;
     crm:P108_has_produced <https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> ;
     crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
@@ -46,6 +58,10 @@
     crm:P108_has_produced <https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> ;
     crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
 
+<https://aa.perseus.org/id/event/c7994cb4e8aa55351edb4dc31cdbce3817ff6274c68cfd9664e1d1fb036563a7> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/3fa839285a8e3f552a86ed3b9232aad82655d2a449018fec7aac67b75fed843f> ;
+    crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
+
 <https://aa.perseus.org/id/event/e54556c8e1a01d1cc5128845195b1f7524a3c0034910060a0128e8e6662ac809> a crm:E12_Production ;
     crm:P108_has_produced <https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> ;
     crm:P32_used_general_technique <https://aa.perseus.org/id/type/99f30a4ed6d03f974c236b847dfd7d6297b3df965330ca0dd7ccef9f2a241252> .
@@ -55,6 +71,9 @@
 
 <http://vocab.getty.edu/aat/300020201> a crm:E55_Type ;
     rdfs:label "Red-figure"@en .
+
+<https://aa.perseus.org/id/type/b04cfc4f7ab7c0ddaf744cd077fefabd5b19ee573809b91328d149f4b035744e> a crm:E55_Type ;
+    rdfs:label "Wheel-made"@en .
 
 <https://aa.perseus.org/id/type/30563f98a5eec7b2bacd3fc4f27e43378084bc774f835449506d98933ae9115d> a crm:E55_Type ;
     rdfs:label "Black-figure"@en ;

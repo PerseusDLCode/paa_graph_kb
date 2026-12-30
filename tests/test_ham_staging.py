@@ -13,7 +13,7 @@ from paa_graph_kb.cli import staging_loader
 from paa_graph_kb.cli.staging_loader import EXS, STG
 from paa_graph_kb.clients.ham_client import HAMClient
 from paa_graph_kb.harvesters.ham_harvester import harvest
-from paa_graph_kb.vocabularies.aat_mappings import linkable
+from paa_graph_kb.vocabularies.wordings import concept
 
 BASE = "https://api.example.org"
 
@@ -88,9 +88,9 @@ def test_a_term_the_tables_would_link_wrongly_stays_text(tmp_path, monkeypatch, 
     assert Literal(term, lang="en") in set(g.objects(EXS["o/ham:1"]))
 
 
-@pytest.mark.parametrize("term", ["South Italian", "Graeco-Persian", "Greco-Roman", "Graeco-Roman", "Roman?"])
+@pytest.mark.parametrize("term", ["South Italian", "Graeco-Persian", "Greco-Roman", "Graeco-Roman", "Indo-Greek"])
 def test_terms_the_museums_share_a_refusal_for(term):
-    assert linkable(term) == ""
+    assert concept(term, "cultures", latest=1900) is None
 
 
 # --- the harvest ----------------------------------------------------------------------------------------

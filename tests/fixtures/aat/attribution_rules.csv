@@ -1,0 +1,111 @@
+wording,position,rule,named,doubt,aat_id,aat_label,status,reviewer,date,note
+(none),before,maker,,,,,proposed,,,
+?,before,maker,,possibly,,,proposed,,,
+adaptation of work attributed to,before,influence,,,300404286,after (attribution qualifier),proposed,,,as after: move the link to the original once it has an address
+after,before,influence,,,300404286,after (attribution qualifier),proposed,,,"Linked Art points influenced_by at the original work for a copy of a known work. Move the link to the original once it has an address of its own (the Diadoumenos; the Parthenon frieze, for HAM's 108 After Phidias)"
+akin to,before,text,,,,,proposed,,,
+and,before,maker,,,,,proposed,,,
+apparently by,before,maker,,probably,,,proposed,,,
+ascribed to,before,maker,,,,,proposed,,,
+assigned to,before,maker,,,,,proposed,,,
+associated in style with,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+associated with,before,text,,,,,proposed,,,
+attributed,before,maker,,,,,proposed,,,
+attributed as,before,text,,,,,proposed,,,often an adjective (Brygan) and not a name
+attributed as close to,before,text,,,,,proposed,,,
+attributed as follower of,before,group,Followers of,,300404282,follower of (attribution qualifier),proposed,,,
+attributed as manner of,before,influence,,,300404288,manner of (attribution qualifier),proposed,,,
+attributed as related to,before,text,,,,,proposed,,,
+attributed as school of,before,group,School of,,300404284,school of (attribution qualifier),proposed,,,
+attributed as workshop of,before,group,Workshop of,,300404274,workshop of (attribution qualifier),proposed,,,
+attributed near,before,text,,,,,proposed,,,
+attributed possibly to,before,maker,,possibly,,,proposed,,,
+attributed to,before,maker,,,,,proposed,,,
+attributed to a follower of,before,group,Followers of,,300404282,follower of (attribution qualifier),proposed,,,
+attributed to a painter associated with,before,text,,,,,proposed,,,
+attributed to a painter in,before,member,,,,,proposed,,,the name is the group's
+attributed to a painter of,before,member,,,,,proposed,,,the name is the group's
+attributed to a painter recalling,before,text,,,,,proposed,,,
+attributed to a painter related to,before,text,,,,,proposed,,,
+attributed to an artist in,before,member,,,,,proposed,,,the name is the group's
+attributed to an artist near,before,text,,,,,proposed,,,
+attributed to an artist not far from,before,text,,,,,proposed,,,
+attributed to an artist recalling,before,text,,,,,proposed,,,
+attributed to an artist related in style to,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+attributed to an artist related to,before,text,,,,,proposed,,,
+attributed to an artist working in the manner of,before,influence,,,300404288,manner of (attribution qualifier),proposed,,,
+attributed to class w:,before,maker,,,,,proposed,,,
+attributed to near,before,text,,,,,proposed,,,
+attributed to or near,before,maker,,possibly,,,proposed,,,he or someone near him
+attributed to the /attributed as school of,before,group,School of,,300404284,school of (attribution qualifier),proposed,,,
+attributed to the circle of,before,group,Circle of,,300404283,circle of (attribution qualifier),proposed,,,
+attributed to the earlier,before,member,Earlier,,,,proposed,,,Earlier | Mannerists
+attributed to the followers of,before,group,Followers of,,300404282,follower of (attribution qualifier),proposed,,,
+attributed to the group of,before,member,Group of,,,,proposed,,,the group is named after the artist
+attributed to the later,before,member,Later,,,,proposed,,,Later | Mannerists
+attributed to the manner of,before,influence,,,300404288,manner of (attribution qualifier),proposed,,,
+attributed to the painter of,before,maker,Painter of,,,,proposed,,,the Met splits the name: Painter of | London D 12
+attributed to the school of,before,group,School of,,300404284,school of (attribution qualifier),proposed,,,
+attributed to the workshop of,before,group,Workshop of,,300404274,workshop of (attribution qualifier),proposed,,,
+attributed to/as,before,maker,,,,,proposed,,,
+attributeed to,before,maker,,,,,proposed,,,
+by,before,maker,,,,,proposed,,,
+circle of,before,group,Circle of,,300404283,circle of (attribution qualifier),proposed,,,
+class of,before,member,Class of,,,,proposed,,,the class is named after a vase or an artist
+close in style to,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+close to,before,text,,,,,proposed,,,
+closely related to,before,text,,,,,proposed,,,
+compared to,before,text,,,,,proposed,,,
+compared with a work near,before,text,,,,,proposed,,,
+compared with work by,before,text,,,,,proposed,,,
+connected in style to,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+connected in style with,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+connected in style with the work,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+connected with,before,text,,,,,proposed,,,
+connected with the work of,before,text,,,,,proposed,,,
+copy of original attributed to,before,influence,,,300404286,after (attribution qualifier),proposed,,,as after: move the link to the original once it has an address
+copy of work attributed to,before,influence,,,300404286,after (attribution qualifier),proposed,,,as after: move the link to the original once it has an address
+designed by,before,maker,,,,,proposed,,,
+die cut by,before,maker,,,,,proposed,,,
+die engraved by,before,maker,,,,,proposed,,,
+group of,before,member,Group of,,,,proposed,,,the group is named after the artist
+in the manner of,before,influence,,,300404288,manner of (attribution qualifier),proposed,,,
+inscribed by,before,maker,,,,,proposed,,,
+manner of,before,influence,,,300404288,manner of (attribution qualifier),proposed,,,
+name vase of,before,maker,,,,,proposed,,,
+near,before,text,,,,,proposed,,,
+near to,before,text,,,,,proposed,,,
+or,before,maker,,or,,,proposed,,,this maker and the one before are alternatives
+or near,before,text,,or,,,proposed,,,the maker before is one alternative; near is text only
+original attributed to,before,influence,,,300404286,after (attribution qualifier),proposed,,,as after: move the link to the original once it has an address
+pose attributed to,before,text,,,,,proposed,,,not the maker
+possibly attributable to a painter of,before,member,,possibly,,,proposed,,,the name is the group's
+possibly by,before,maker,,possibly,,,proposed,,,
+previously attributed to,before,text,,,,,proposed,,,not the maker
+probably,before,maker,,probably,,,proposed,,,
+probably by,before,maker,,probably,,,proposed,,,
+probably school of,before,group,School of,probably,300404284,school of (attribution qualifier),proposed,,,
+recalls,before,text,,,,,proposed,,,
+related to,before,text,,,,,proposed,,,
+related to the style of,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+resembles,before,text,,,,,proposed,,,
+resembles rather early work of,before,text,,,,,proposed,,,
+restored by,before,text,,,,,proposed,,,not the maker
+roman copy of greek original by,before,influence,,,300404286,after (attribution qualifier),proposed,,,as after: move the link to the original once it has an address
+school of,before,group,School of,,300404284,school of (attribution qualifier),proposed,,,
+signed by,before,maker,,,,,proposed,,,
+style of,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+very close in style to the work of,before,influence,,,300404285,style of (attribution qualifier),proposed,,,
+workshop of,before,group,Workshop of,,300404274,workshop of (attribution qualifier),proposed,,,
+?,after,,,possibly,,,proposed,,,
+or,after,,,or,,,proposed,,,"this maker and the next, or one named only in the suffix, are alternatives"
+possibly,after,,,possibly,,,proposed,,,
+antiphonic,name,text,,,,,proposed,,,"an adjective, not the artist"
+apulian,name,text,,,,,proposed,,,"an adjective, not the artist"
+brygan,name,text,,,,,proposed,,,"an adjective, not the artist"
+epeleian,name,text,,,,,proposed,,,"an adjective, not the artist"
+follower,name,text,,,,,proposed,,,no one is named: Praxiteles or Follower
+macronian,name,text,,,,,proposed,,,"an adjective, not the artist"
+nicosthenic,name,text,,,,,proposed,,,"an adjective, not the artist"
+penthesilean,name,text,,,,,proposed,,,"an adjective, not the artist"
+sicilian,name,text,,,,,proposed,,,"an adjective, not the artist"

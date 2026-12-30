@@ -1,6 +1,10 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/828e2d909d970722b923b3a2e6f943374c4e96a5da39a67bc2a3572d12bdddd3>,
+        <https://aa.perseus.org/id/identifier/f4780a2bc5e24e8ae3dc335f4f6d8c1582f4c1482f81832e1b4033947ac0a0d8> .
+
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/76ffe4bc437c18a698bcd25d171b922ff3c6ae5b0dbca685871aca9dbc45bdb3>,
         <https://aa.perseus.org/id/identifier/e6bbb1bf92e7118edcc0d25215eab5d1318687490cef4becff73a3e30ffeadad> .
@@ -49,6 +53,16 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/6cbf228fe9691f3e5d75c8598f99824c055c8bfbceb53edd9c43e987fa2982be>,
         <https://aa.perseus.org/id/identifier/a6d9a1e4ca891a542b98063387dfb7fec12d7a8598d9424614d485fe009727e3> .
 
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/545062934fcf4be315504f75ede8a6f85ef42f9c6a1d6ba4bab9dbc5bf636e1f>,
+        <https://aa.perseus.org/id/identifier/57c88b4e116a8b71d380f56f1067712897add703a43a49469e96622c330437e0> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/5fe7a5ef34b02bb6688977004cc0a667069c05e1977e3fa67c05ef51fc658590> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/d410e3c747e3b8fa5f43fcbf6280166b676e58a64352b079aad815bd1c1850be> .
+
 <https://aa.perseus.org/id/identifier/1237ae612ec12a16b031ae298b29de8beb270e84209cbd16b6f3001ed2a02f4d> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #216072" .
@@ -81,9 +95,21 @@
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #302236" .
 
+<https://aa.perseus.org/id/identifier/545062934fcf4be315504f75ede8a6f85ef42f9c6a1d6ba4bab9dbc5bf636e1f> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "Beazley Archive Database #5166" .
+
 <https://aa.perseus.org/id/identifier/5484284f17f9a3967cf6c5d83495b638910a4c3532979d7f4eec583865f08265> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1924.872" .
+
+<https://aa.perseus.org/id/identifier/57c88b4e116a8b71d380f56f1067712897add703a43a49469e96622c330437e0> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "1971.46" .
+
+<https://aa.perseus.org/id/identifier/5fe7a5ef34b02bb6688977004cc0a667069c05e1977e3fa67c05ef51fc658590> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "2004.30" .
 
 <https://aa.perseus.org/id/identifier/671971b1aae98e7e27891c699386a5c22254377a6e969bac9c11c56e8a019aba> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
@@ -105,6 +131,10 @@
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1924.197" .
 
+<https://aa.perseus.org/id/identifier/828e2d909d970722b923b3a2e6f943374c4e96a5da39a67bc2a3572d12bdddd3> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "1915.533.a" .
+
 <https://aa.perseus.org/id/identifier/8e0dc99da45a231f7f69f593f3a58c0e3ecd6c8a53e6117bbea9702ef8eb49d9> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1924.533" .
@@ -121,6 +151,10 @@
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1929.134" .
 
+<https://aa.perseus.org/id/identifier/d410e3c747e3b8fa5f43fcbf6280166b676e58a64352b079aad815bd1c1850be> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "2004.30.d" .
+
 <https://aa.perseus.org/id/identifier/d48bdb060cb68279b34054eba41e52d02a72b33e6693f4c110c265c130ceb66c> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #1001465" .
@@ -136,6 +170,10 @@
 <https://aa.perseus.org/id/identifier/ee978a6d9995edf47cc06ca971d6833659a17e5b99a3690a84e91f8a2e444de2> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #217811" .
+
+<https://aa.perseus.org/id/identifier/f4780a2bc5e24e8ae3dc335f4f6d8c1582f4c1482f81832e1b4033947ac0a0d8> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "Beazley Archive Database #306991" .
 
 <https://aa.perseus.org/id/identifier/f7ebeda7aa05492da88da29ec02351d2f095eebaf784ca300455bb019cda46b1> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;

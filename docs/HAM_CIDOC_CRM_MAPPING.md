@@ -24,6 +24,7 @@
 | `worktypes[].worktype` | `stg:typeLabel` + `stg:aatType` | 01 | `crm:P2_has_type` → AAT URI with `rdfs:label` | ✅ |
 | `classification` | `stg:typeLabel` + `stg:aatType` | 01, 11 | `crm:P2_has_type` → AAT URI + `crm:E55_Type` with label | ✅ |
 | `culture` | `stg:culture` + `stg:cultureAAT` | 01 | `crm:P2_has_type` → AAT URI with `rdfs:label` | ✅ |
+| `culture`, `medium`, `worktype` in doubt ("Roman?") | `stg:hasDoubt` | 33 | `crm:P140i_was_attributed_by` → `crm:E13_Attribute_Assignment` ([docs/uncertain_assertions](uncertain_assertions/README.org)) | ✅ |
 | `style` | `stg:style` | 11 | `crm:P2_has_type` → `crm:E55_Type` with label | ✅ |
 
 ## Materials & Techniques
@@ -37,7 +38,7 @@
 
 | HAM Field | Staging Property | Template | CIDOC-CRM Pattern | Status |
 |-----------|------------------|----------|-------------------|--------|
-| `datebegin` | `stg:datebegin` | 10 | `crm:E52_Time-Span` → `crm:P82a_begin_of_the_begin` | ✅ |
+| `datebegin` | `stg:datebegin` | 10 | `crm:E52_Time-Span` → `crm:P82a_begin_of_the_begin` (0 to 0 is HAM's "no range", and is left out) | ✅ |
 | `dateend` | `stg:dateend` | 10 | `crm:E52_Time-Span` → `crm:P82b_end_of_the_end` | ✅ |
 | `dated` | `stg:dated` | 10 | `rdfs:label` on timespan | ✅ |
 | `century` | `stg:century` | 10 | `rdfs:label` on timespan | ✅ |
@@ -50,7 +51,7 @@
 |-----------|------------------|----------|-------------------|--------|
 | `people[].personid` | `stg:personid` | 16, 17 | `crm:E21_Person` | ✅ |
 | `people[].name` | `stg:personName` | 16 | `crm:E33_E41_Linguistic_Appellation` | ✅ |
-| `people[].displayname` | `stg:personDisplayName` | 16 | `crm:P190_has_symbolic_content` | ✅ |
+| `people[].prefix`, `people[].displayname` | `stg:hasAttribution`, `stg:attribution` | 17, 30, 33 | maker, influence, group, doubtful statement or text only, by `attribution_rules.csv` in `paa_vocabularies` | ✅ |
 | `people[].role` | `stg:personRole` | 17 | `crm:PC14_carried_out_by` → `crm:P14.1_in_the_role_of` | ✅ |
 | `people[].culture` | `stg:personCulture` | 16 | `crm:E55_Type` with label | ✅ |
 | `people[].birthplace` | `stg:personBirthPlace` | 16 | `crm:E67_Birth` → `crm:P7_took_place_at` → `crm:E53_Place` | ✅ |

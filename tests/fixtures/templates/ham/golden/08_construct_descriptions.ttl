@@ -1,6 +1,9 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://aa.perseus.org/id/thing/022fa7bce180b8de71c553862825262f9fcf2cfa4a060c940c6ae5833a5a7439> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4f011e457966be5f20911f46420e03174bd394e20770ba9d4d7dc3f4c43895ec> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/3b2700603f272a4ca6f89b90a85df59e6677543d844304bef7a3ddf5636c89d3> .
 
@@ -16,9 +19,21 @@
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/831947aadba04c83541b95a6079206f835bf7f0b057c4d96896de5acd21d2b41>,
         <https://aa.perseus.org/id/text/c2c3e09fb936f25d2636adf4c1bbe8b39ab11db063e889f9d53869f55936d8bd> .
 
+<https://aa.perseus.org/id/thing/3fa839285a8e3f552a86ed3b9232aad82655d2a449018fec7aac67b75fed843f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/22081f6471a0fe712eb92e69ecc7e70235a35783d5295a57500d44523c5e3195> .
+
+<https://aa.perseus.org/id/thing/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/8b20f7040ec9449a45b2030bcc30f75ad5c05ea44ec31783d91ca272dd245e42> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/62965253dd4b6290f61f9ac931635d87c28c11d4c1da66391c5151591e4abc30>,
         <https://aa.perseus.org/id/text/9815be79593e02942070585d6b41f2f4f29078b9daeee70a633d335e44a3aedd> .
+
+<https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/e56f21b7f0824cacc1595b87ad724a186674629bacfde2a52a48f4381b6f1407> .
+
+<https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/496b5c46fbe576671bbf8419c6466b3037ca071329a7440c91cc0cc6279e4e3f> .
 
 <https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4b2e9f890fb50df5dcb8f4eaf9d3e083ce2acbf874e9032f05f32252fccb92a7> .
@@ -59,6 +74,19 @@ Strips of meander pattern act as ground line for the two figures, and are the on
     crm:P190_has_symbolic_content "Attic red-figure bell krater. SIDE A: Dionysus with a satyr and a maenad. The satyr plays a flute, and wears a wreath on his head. The Maenad plays a drum. Movement is indicated by her pose and the flowing skirt of her chiton, suggesting that she might be dancing. Her hair is encircled with a wreath made of two snakes. White paint is added to the tassel on the drum. In the center, Dionysus stands wearing a himation over a chiton. He is bearded, and his long hair is encircled by an ivy wreath. He holds an ivy staff in his right hand and pours wine from a kantharos with his left hand. SIDE B: The death of Orpheus. The three figures are set in an incised rock landscape atop a meander frieze. Left: one of the Thracian maenads wears a chlamys over a chiton, with her hair bound by a sphendone. She stabs Orpheus with a long spear. Center: Orpheus, nude with a folded mantle around his shoulders and left arm. He moves to avoid the woman’s spear, stretching out his right leg and supporting himself with his left hand. He holds his lyre above his head with his right arm. Right: a second Thracian maenad, wearing a peplos, with her hair also bound by a sphendone. Her contorted pose is awkwardly rendered, with her left arm and hand crossing her body holding a Thracian knife, and her right hand grasping the lyre. The strings of the lyre are painted in black paint added over the black background." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
+<https://aa.perseus.org/id/text/22081f6471a0fe712eb92e69ecc7e70235a35783d5295a57500d44523c5e3195> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Attic red-figure kylix (drinking cup); losses have been restored in plaster and inpainted. The foot of the cup was lost and has not been restored. 
+
+Interior: a man and a woman at the symposium
+The tondo is encircled by a meander frieze with a pattern of crosses and X’s within squares. The man and woman recline on a couch with a double-volute bed post. A small table stands in front of the couch with two boots underneath. The woman on the left reclines on a double-folded pillow, holding a flute case and turning backwards to face her companion. The bearded man on the right, also reclining on a double-folded pillow, holds a double flute and gestures to the woman. A symposium basket hangs in the center above the couple. A fragmentary inscription is painted above the basket:  [H .  Π] Α Ι Σ    Κ [A Λ . . ] ("The boy/girl is beautiful.").
+ 
+Exterior: men and women at the symposium
+A. Four people reclining on two couches. Both couches have a double-volute bed post and a table below, with the guests’ boots stored underneath, mirroring the interior tondo.The two standing figures are a male flute player and a nude male youth serving one of the reclining guests with two vessels, a strainer with a swan-head handle and an oinochoe. Symposiasts from left: a woman holds a cup by the foot with her left hand and reaches for her forehead with her right hand. A man reaches for the servant youth with his right arm while supporting his weight with his left arm.  A woman holds a cup by the foot with her left hand and holds her shoulder with her left hand, turning to face the man to her right.The man gestures to the woman with both hands. Symposium baskets and kylikes hang above the scene.
+ 
+B.  The scene on this side is heavily damaged, with substantial losses and some firing damage. The composition seems to reflect that of Side A. Four people recline on two couches, with two tables and two pairs of boots below. The nude servant on the left may hold a ladle. The second servant on the right pours an oinochoe. Symposium baskets and kylikes hang above the scene.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
 <https://aa.perseus.org/id/text/3a619b7b1f60187254d54fcde1c88fbae97afb3acba612a69a1112f91a23fdef> a crm:E33_Linguistic_Object ;
     rdfs:label "Commentary"@en ;
     crm:P190_has_symbolic_content """The vase depicts events from the Iliad (XXIV 475-478) in which Priam, the king of Troy, visits Achilles's camp to beg for the body of his son, Hector. In a brutal act, Achilles killed Hector, dragging his body behind a chariot. Though full of emotion, the scene is relatively rare on painted vases. 
@@ -71,6 +99,11 @@ The vase itself is an example of early red-figure style, indicated by the combin
     crm:P190_has_symbolic_content "Chariot racing was the sport of kings, tyrants, and aristocrats. Breeding and training horses required considerable wealth, and victory in a race carried significant prestige. Chariot races are a suitable motif for friezes. The painter of this amphora made effective use of the available space to convey the event’s dynamics: four overlapping four-horse chariots speed around the vessel’s body, a charioteer ducks under a handle, and turning posts fly by. As often on black-figure vases, it is difficult to determine whether the race is mythological or drawn from real life, perhaps depicting the Olympic games, founded in 776 BCE." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300411884> .
 
+<https://aa.perseus.org/id/text/496b5c46fbe576671bbf8419c6466b3037ca071329a7440c91cc0cc6279e4e3f> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Interior: Nude youth running to right wearing a vine wreath in his hair. Outline of hair reserved and applied purple, now faded, used for the wreath. Poor execution. The vase is entirely covered with a fair black glaze except for the border of the interior medallion, edge of foot, and panel under each handle." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
 <https://aa.perseus.org/id/text/4b2e9f890fb50df5dcb8f4eaf9d3e083ce2acbf874e9032f05f32252fccb92a7> a crm:E33_Linguistic_Object ;
     rdfs:label "Description"@en ;
     crm:P190_has_symbolic_content """Red-figure Nolan amphora, minor restorations.
@@ -78,6 +111,11 @@ The vase itself is an example of early red-figure style, indicated by the combin
 SIDE A: Demeter and Triptolemos. The goddess Demeter, left, wears a peplos, earrings, and a crown with a veil. With her right hand she proffers grain, which is added in red paint, to Triptolemos. She holds a scepter in her left hand. Triptolemos, right, wears a chlamys and a petasos. The hat hangs on the back of his neck by a cord added in red paint.
 
 SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. The presence of Plouton on this vase in connection with Demeter calls to mind Hades’ abduction of Persephone. Demeter’s meeting and encounter with Triptolemos occurred while she was searching for Persephone, which resulted in Triptolemos spreading the goddess’ gift of agriculture throughout the land. Plouton's cornucopia implicates his partial, indirect agency in the spread of agriculture in Greece.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/4f011e457966be5f20911f46420e03174bd394e20770ba9d4d7dc3f4c43895ec> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content "Interior: continuous meander to left; Side A: part of tendril under handle; male in himation seated on stool to right, right hand on hip, holding stick in left hand. Full relief contours; dilute glaze musculature; preliminary sketch. Thickness at top 0.3 cm, thickness at center of tondo border 0.42 cm, thickness at center of exterior ground line 0.42 cm." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
 <https://aa.perseus.org/id/text/5e8d3c058a02c2c58fd65b95be45823bc5880e1ef1e1b13ebb711c4dd6814ac4> a crm:E33_Linguistic_Object ;
@@ -196,6 +234,14 @@ On the other side, a satyr a in long skirt draws water, or maybe even wine, from
     crm:P190_has_symbolic_content "Ancient Greek athletic games took place in a religious context. On this mixing bowl for wine and water, competitors in a torch race run toward an altar with a man in priestly robes and the metal water jar (hydria) awarded to the victor. Reflecting actual practice, the youthful runners are shown nude (“gymnastics” comes from Greek gymnos, “naked”). Their bulky bodies and tiny genitalia express physical aptitude and sexual modesty. The olive tree at right suggests that the race honored the goddess Athena and was an Athenian event. The vessel was exported to Gela, a Greek city in Sicily (Italy)." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300411884> .
 
+<https://aa.perseus.org/id/text/8b20f7040ec9449a45b2030bcc30f75ad5c05ea44ec31783d91ca272dd245e42> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Dionysos sits in the center of the scene holding a thyrsos and looking to the right. On his right, a woman wearing a chiton stands and pets the god's panther. Above her in the upper right is a seated youth, likely the god Hermes who holds a caduceus and at the far right, a woman sits facing right and looking to the left. To the left of Dionysos is a bearded-satyr, also holding a thyrsos. At the far left is a woman wearing a long chiton and himation. 
+
+On the back of the vessel is a winding vine of palmettes, lotus buds, and tendrils. Under each lateral handle, a palmette. The lip is decorated with an egg-and-dart. At the bottom of the scene, a band of alternating meander and checkerboard square. 
+Added white highlighting details including the panther, an Eros, and diadems. Yellow also highlights the panthers.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
 <https://aa.perseus.org/id/text/919160a0ea0f32fd4404c923e9ac2d8ce4ee1754ca52285dd2a13e6507cce8f8> a crm:E33_Linguistic_Object ;
     rdfs:label "Description"@en ;
     crm:P190_has_symbolic_content """Side A: Zeus and Hermes with Poseidon and attendants. Zeus is seated in a throne and holding a javelin. To the right is Hermes carrying a caduceus, and on the left stands Poseidon with his trident. A male figure stands to the far right (Dionysos?) wearing an animal pelt. Behind Poseidon on the left is a youth carrying a round garland in each hand. Great detail is given to Zeus's throne, the feet of which terminate in lion's paws. Underneath the seat is shown a sphinx and hare.
@@ -260,4 +306,10 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     rdfs:label "Commentary"@en ;
     crm:P190_has_symbolic_content "The vessel represents a scene of courtship or exchange. Courtship scenes appear frequently on red-figure vases of the early fifth century BCE where men are depicted offering gifts to women (e.g. fruits, ribbons, and wreaths). Here, the woman's femininity is emphasized by the wool basket, which was a tool associated with the female task of wool working." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300056130> .
+
+<https://aa.perseus.org/id/text/e56f21b7f0824cacc1595b87ad724a186674629bacfde2a52a48f4381b6f1407> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Interior: two old men with staffs seated in circle with meander border.
+Exterior: Palaestra scene: wrestling, boxing, umpire at center. Hoplitodromoi.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 

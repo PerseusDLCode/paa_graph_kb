@@ -5,6 +5,7 @@
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1972 ;
+    stg:attribution "Attributed to The Berlin Painter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/287350> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -28,6 +29,7 @@
     stg:description "A bearded Dionysos stands facing right, wearing a long chiton, whose fine creases are done in diluted gloss, and mantle. He holds a staff with an ivy sprig in his left hand and a kantharos (two-handled drinking cup) drawn in silhouette in his right. He wears a wreath and stands barefoot." ;
     stg:dimensions "Overall: 34 x 11.4 cm (13 3/8 x 4 1/2 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:287350/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/287350/#191919>,
         <https://aa.perseus.org/staging/color/287350/#323232>,
         <https://aa.perseus.org/staging/color/287350/#646464>,
@@ -44,7 +46,6 @@
         <https://aa.perseus.org/staging/image/287350/455471>,
         <https://aa.perseus.org/staging/image/287350/455472>,
         <https://aa.perseus.org/staging/image/287350/6276> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/27645> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/287350> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -58,6 +59,7 @@
     stg:standardreferencenumber "Beazley Archive Database #202016" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
     stg:title "Lekythos (oil flask): Dionysos Holding a Kantharos"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
@@ -66,6 +68,7 @@
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1972 ;
+    stg:attribution "Attributed to Group E"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/287365> ;
     stg:century "6th century BCE" ;
     stg:classification "Vessels" ;
@@ -116,6 +119,7 @@ To the right of the warrior stands a woman, facing him and gesturing to him with
 Each figural scene is in a reserved panel bordered on top by a frieze of lotus and palmettes. There is a band of rays at the base of the body.""" ;
     stg:dimensions "43.2 cm h x 28.2 cm diam (17 x 11 1/8 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:287365/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/287365/#000000>,
         <https://aa.perseus.org/staging/color/287365/#191919>,
         <https://aa.perseus.org/staging/color/287365/#323232>,
@@ -130,7 +134,6 @@ Each figural scene is in a reserved panel bordered on top by a frieze of lotus a
         <https://aa.perseus.org/staging/image/287365/455812>,
         <https://aa.perseus.org/staging/image/287365/455813>,
         <https://aa.perseus.org/staging/image/287365/455814> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/35091> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/287365> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -148,6 +151,7 @@ Additionally, a handwritten note in the 1973 catalogue written by David Mitten q
     stg:standardreferencenumber "Beazley Archive Database #301042" ;
     stg:style "Black-figure" ;
     stg:technique "Black-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020195> ;
     stg:title "Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
@@ -156,6 +160,7 @@ Additionally, a handwritten note in the 1973 catalogue written by David Mitten q
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1972 ;
+    stg:attribution "Attributed to The Providence Painter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/287377> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -185,6 +190,7 @@ Decoration and ornament is limited. The figures on both sides stand on a continu
 1. The Nolan type amphora was favored by the Providence Painter, see Beazley, Attice Red-Figure Vases, (2nd edition), 635-646, 1163.""" ;
     stg:dimensions "31.8 x 17.9 cm (12 1/2 x 7 1/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:287377/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/287377/#000000>,
         <https://aa.perseus.org/staging/color/287377/#190000>,
         <https://aa.perseus.org/staging/color/287377/#191919>,
@@ -205,7 +211,6 @@ Decoration and ornament is limited. The figures on both sides stand on a continu
         <https://aa.perseus.org/staging/image/287377/457445>,
         <https://aa.perseus.org/staging/image/287377/6277>,
         <https://aa.perseus.org/staging/image/287377/6657> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/29005> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/287377> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -221,14 +226,73 @@ A handwritten note in the 1973 catalogue written by David Mitten quotes a March 
     stg:standardreferencenumber "Beazley Archive Database #207394" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
     stg:title "Nolan Amphora (storage jar): Seated Woman and Man with Staff; Draped Man with Staff"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:287760> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300117130> ;
+    stg:accessionmethod "Purchase" ;
+    stg:accessionyear 1995 ;
+    stg:attribution "School of Makron"@en ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/287760> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Fragments" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#7d4b32",
+        "#af6432",
+        "#af9696",
+        "#afafaf",
+        "#c87d4b",
+        "#c8c8c8",
+        "#e1e1e1",
+        "#fafafa" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Purchase through the generosity of Jonathan H. Kagan, Mr. and Mrs. Evangelos Karvounis, Ian M. Watson McLaughlin, Nicholas S. Zoullas and the Florence Gould Foundation, and the Alpheus Hyatt Purchasing, Director's Discretionary and Marian H. Phinney Funds" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -475 ;
+    stg:dated "c. 470-460 BCE" ;
+    stg:dateend -465 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description "Interior: continuous meander to left; Side A: part of tendril under handle; male in himation seated on stool to right, right hand on hip, holding stick in left hand. Full relief contours; dilute glaze musculature; preliminary sketch. Thickness at top 0.3 cm, thickness at center of tondo border 0.42 cm, thickness at center of exterior ground line 0.42 cm." ;
+    stg:dimensions "Greatest dim.: 8.3 cm (3 1/4 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:287760/0> ;
+    stg:hasColor <https://aa.perseus.org/staging/color/287760/#191919>,
+        <https://aa.perseus.org/staging/color/287760/#323232>,
+        <https://aa.perseus.org/staging/color/287760/#7d4b32>,
+        <https://aa.perseus.org/staging/color/287760/#af6432>,
+        <https://aa.perseus.org/staging/color/287760/#af9696>,
+        <https://aa.perseus.org/staging/color/287760/#afafaf>,
+        <https://aa.perseus.org/staging/color/287760/#c87d4b>,
+        <https://aa.perseus.org/staging/color/287760/#c8c8c8>,
+        <https://aa.perseus.org/staging/color/287760/#e1e1e1>,
+        <https://aa.perseus.org/staging/color/287760/#fafafa> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/287760/24665>,
+        <https://aa.perseus.org/staging/image/287760/308> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/287760> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 287760 ;
+    stg:objectnumber "1995.18.63" ;
+    stg:periodId 906 ;
+    stg:periodLabel "Classical period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:78965_dynmc> ;
+    stg:provenance "Dr. J. Robert Guy, Oxford England (?-1994) sold; to Peter Sharrar, New York (1994-1995), sold: to Harvard University Art Museums." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #21923" ;
+    stg:style "Red-figure" ;
+    stg:title "Red-figure Cup Fragment: man in himation seated on stool"@en ;
+    stg:typeLabel "Fragments"@en,
+        "sherd"@en .
 
 <https://aa.perseus.org/staging/o/ham:288090> a stg:Object ;
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1960 ;
+    stg:attribution "Manner of Peleus Painter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288090> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -255,6 +319,7 @@ Under rim: olive wreath; ground line: meander pattern; tongue pattern at handle 
 Recomposed from fragments, with some inpainting.""" ;
     stg:dimensions "36.1 cm h x 39.6 cm diam. (14 3/16 x 15 9/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:288090/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/288090/#191919>,
         <https://aa.perseus.org/staging/color/288090/#323232>,
         <https://aa.perseus.org/staging/color/288090/#4b4b4b>,
@@ -270,7 +335,6 @@ Recomposed from fragments, with some inpainting.""" ;
         <https://aa.perseus.org/staging/image/288090/22429>,
         <https://aa.perseus.org/staging/image/288090/428909>,
         <https://aa.perseus.org/staging/image/288090/428910> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/21551> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288090> ;
     stg:labeltext "Ancient Greek athletic games took place in a religious context. On this mixing bowl for wine and water, competitors in a torch race run toward an altar with a man in priestly robes and the metal water jar (hydria) awarded to the victor. Reflecting actual practice, the youthful runners are shown nude (“gymnastics” comes from Greek gymnos, “naked”). Their bulky bodies and tiny genitalia express physical aptitude and sexual modesty. The olive tree at right suggests that the race honored the goddess Athena and was an Athenian event. The vessel was exported to Gela, a Greek city in Sicily (Italy)." ;
     stg:material "Terracotta"@en ;
@@ -285,7 +349,9 @@ Recomposed from fragments, with some inpainting.""" ;
     stg:standardreferencenumber "Beazley Archive Database #213533" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
-    stg:title "Bell Krater (bowl for mixing wine and water): Torch Race"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
+    stg:title "Bell Krater (bowl for mixing wine and water): Torch Race"@en,
+        "Red-figure Bell Krater: Torch Race with Prize Hydria; Three Youths"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
 
@@ -293,6 +359,7 @@ Recomposed from fragments, with some inpainting.""" ;
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Purchase" ;
     stg:accessionyear 1933 ;
+    stg:attribution "Circle of Leagros"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288110> ;
     stg:century "6th century BCE" ;
     stg:classification "Vessels" ;
@@ -315,6 +382,7 @@ Recomposed from fragments, with some inpainting.""" ;
     stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
     stg:dimensions "actual: 38 x 25 cm (14 15/16 x 9 13/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:288110/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/288110/#191919>,
         <https://aa.perseus.org/staging/color/288110/#323232>,
         <https://aa.perseus.org/staging/color/288110/#4b4b4b>,
@@ -335,7 +403,6 @@ Recomposed from fragments, with some inpainting.""" ;
         <https://aa.perseus.org/staging/image/288110/428953>,
         <https://aa.perseus.org/staging/image/288110/53164>,
         <https://aa.perseus.org/staging/image/288110/53167> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/20051> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288110> ;
     stg:labeltext "Chariot racing was the sport of kings, tyrants, and aristocrats. Breeding and training horses required considerable wealth, and victory in a race carried significant prestige. Chariot races are a suitable motif for friezes. The painter of this amphora made effective use of the available space to convey the event’s dynamics: four overlapping four-horse chariots speed around the vessel’s body, a charioteer ducks under a handle, and turning posts fly by. As often on black-figure vases, it is difficult to determine whether the race is mythological or drawn from real life, perhaps depicting the Olympic games, founded in 776 BCE." ;
     stg:material "Terracotta"@en ;
@@ -350,7 +417,9 @@ Recomposed from fragments, with some inpainting.""" ;
     stg:standardreferencenumber "Beazley Archive Database #302177" ;
     stg:style "Black-figure" ;
     stg:technique "Black-figure"@en ;
-    stg:title "Amphora (storage jar): Chariot Race"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020195> ;
+    stg:title "Amphora (storage jar): Chariot Race"@en,
+        "Black-figure Neck Amphora: Chariot Race"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
 
@@ -358,6 +427,7 @@ Recomposed from fragments, with some inpainting.""" ;
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Gift" ;
     stg:accessionyear 1927 ;
+    stg:attribution "Attributed to The Berlin Painter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288118> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -410,6 +480,7 @@ On the other side: presumably a Nereid. The Nereids were the sea-nymph daughters
 Strips of meander pattern act as ground line for the two figures, and are the only ornamental decoration. A small trident/psi has also been carved into the foot, apparently in modern times; the same mark is found on the foot of 1927.148, another amphora donated by Edward Perry Warren.""" ;
     stg:dimensions "30.8 cm h x 18 cm diam. (12 1/8 x 7 1/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:288118/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/288118/#191919>,
         <https://aa.perseus.org/staging/color/288118/#323232>,
         <https://aa.perseus.org/staging/color/288118/#4b4b4b>,
@@ -426,7 +497,6 @@ Strips of meander pattern act as ground line for the two figures, and are the on
         <https://aa.perseus.org/staging/image/288118/29725>,
         <https://aa.perseus.org/staging/image/288118/428823>,
         <https://aa.perseus.org/staging/image/288118/428824> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/27645> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288118> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -440,6 +510,7 @@ Strips of meander pattern act as ground line for the two figures, and are the on
     stg:standardreferencenumber "Beazley Archive Database #201859" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
     stg:title "Neck Amphora (storage jar): Nereus (or Triton) with Scepter and Dolphin; Woman Running"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
@@ -448,6 +519,7 @@ Strips of meander pattern act as ground line for the two figures, and are the on
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1960 ;
+    stg:attribution "Attributed to The Harrow Painter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/288394> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -510,6 +582,7 @@ A similar scene of musicians decorates another column krater by the Harrow Paint
 Both scenes are framed by friezes of ivy-vines on the sides, black tongues at the top, and a simple reserved orange ground-line. The side of the top rim is decorated with horizontal palmettes on the Theseus side of the vase, and ivy vines on the musician side. The top of the rim is decorated with lotus buds, with elaborate single palmettes on each side where the handles are attached. There is a ray pattern on the lower body.""" ;
     stg:dimensions "Height with handles: 49 × Diam with handles:48.5 × Depth: 43 cm (19 5/16 × 19 1/8 × 16 15/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:288394/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/288394/#191919>,
         <https://aa.perseus.org/staging/color/288394/#323232>,
         <https://aa.perseus.org/staging/color/288394/#646464>,
@@ -532,7 +605,6 @@ Both scenes are framed by friezes of ivy-vines on the sides, black tongues at th
         <https://aa.perseus.org/staging/image/288394/551178>,
         <https://aa.perseus.org/staging/image/288394/551179>,
         <https://aa.perseus.org/staging/image/288394/551180> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/20863> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/288394> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -546,6 +618,7 @@ Both scenes are framed by friezes of ivy-vines on the sides, black tongues at th
     stg:standardreferencenumber "Beazley Archive Database #202875" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
     stg:title "Column Krater (mixing bowl for wine and water): Theseus and Poseidon; Musician and Audience"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
@@ -554,6 +627,7 @@ Both scenes are framed by friezes of ivy-vines on the sides, black tongues at th
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Gift" ;
     stg:accessionyear 1959 ;
+    stg:attribution "Group of Polygnotos"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/289230> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -581,6 +655,7 @@ SIDE A: Demeter and Triptolemos. The goddess Demeter, left, wears a peplos, earr
 SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. The presence of Plouton on this vase in connection with Demeter calls to mind Hades’ abduction of Persephone. Demeter’s meeting and encounter with Triptolemos occurred while she was searching for Persephone, which resulted in Triptolemos spreading the goddess’ gift of agriculture throughout the land. Plouton's cornucopia implicates his partial, indirect agency in the spread of agriculture in Greece.""" ;
     stg:dimensions "actual: 36.5 x 16.7 cm (14 3/8 x 6 9/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:289230/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/289230/#000000>,
         <https://aa.perseus.org/staging/color/289230/#000019>,
         <https://aa.perseus.org/staging/color/289230/#191919>,
@@ -596,7 +671,6 @@ SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. Th
         <https://aa.perseus.org/staging/image/289230/471222>,
         <https://aa.perseus.org/staging/image/289230/471223>,
         <https://aa.perseus.org/staging/image/289230/471224> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/21577> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/289230> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -610,6 +684,7 @@ SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. Th
     stg:standardreferencenumber "Beazley Archive Database #213756" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
     stg:title "Nolan Amphora (storage jar): Demeter and Triptolemos; Pluton"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
@@ -618,6 +693,7 @@ SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. Th
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Transfer" ;
     stg:accessionyear 1977 ;
+    stg:attribution "The Affecter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/289257> ;
     stg:century "6th century BCE" ;
     stg:classification "Vessels" ;
@@ -646,6 +722,7 @@ Side B: Zeus and Poseidon with attendants. Zeus and Poseidon stand in the center
 The figural panels are bordered on the top by a lotus chain. A pattern of rays decorate the vessel's base. Added red and white occur throughout to highlight details including the individuals' dress, hair, and muscular definition.""" ;
     stg:dimensions "H. 38.5 x W. with handles 27.5 x Dia. 25.5 cm (15 3/16 x 10 13/16 x 10 1/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:289257/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/289257/#191919>,
         <https://aa.perseus.org/staging/color/289257/#323232>,
         <https://aa.perseus.org/staging/color/289257/#4b4b4b>,
@@ -660,7 +737,6 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
         <https://aa.perseus.org/staging/image/289257/125974>,
         <https://aa.perseus.org/staging/image/289257/428947>,
         <https://aa.perseus.org/staging/image/289257/428948> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/28277> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/289257> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -674,6 +750,7 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
     stg:standardreferencenumber "Beazley Archive Database #301357" ;
     stg:style "Black-figure" ;
     stg:technique "Black-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020195> ;
     stg:title "Amphora (storage jar): Gods and Attendants"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
@@ -682,6 +759,7 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1960 ;
+    stg:attribution "The Curti Painter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/290813> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -705,6 +783,7 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
     stg:description "Attic red-figure bell krater. SIDE A: Dionysus with a satyr and a maenad. The satyr plays a flute, and wears a wreath on his head. The Maenad plays a drum. Movement is indicated by her pose and the flowing skirt of her chiton, suggesting that she might be dancing. Her hair is encircled with a wreath made of two snakes. White paint is added to the tassel on the drum. In the center, Dionysus stands wearing a himation over a chiton. He is bearded, and his long hair is encircled by an ivy wreath. He holds an ivy staff in his right hand and pours wine from a kantharos with his left hand. SIDE B: The death of Orpheus. The three figures are set in an incised rock landscape atop a meander frieze. Left: one of the Thracian maenads wears a chlamys over a chiton, with her hair bound by a sphendone. She stabs Orpheus with a long spear. Center: Orpheus, nude with a folded mantle around his shoulders and left arm. He moves to avoid the woman’s spear, stretching out his right leg and supporting himself with his left hand. He holds his lyre above his head with his right arm. Right: a second Thracian maenad, wearing a peplos, with her hair also bound by a sphendone. Her contorted pose is awkwardly rendered, with her left arm and hand crossing her body holding a Thracian knife, and her right hand grasping the lyre. The strings of the lyre are painted in black paint added over the black background." ;
     stg:dimensions "30 cm h x 25.2 cm diam. (11 13/16 x 9 15/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:290813/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/290813/#000000>,
         <https://aa.perseus.org/staging/color/290813/#191919>,
         <https://aa.perseus.org/staging/color/290813/#323232>,
@@ -721,7 +800,6 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
         <https://aa.perseus.org/staging/image/290813/455800>,
         <https://aa.perseus.org/staging/image/290813/455801>,
         <https://aa.perseus.org/staging/image/290813/455802> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/34301> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/290813> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -735,7 +813,210 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
     stg:standardreferencenumber "Beazley Archive Database #213539" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
     stg:title "Bell Krater (mixing bowl for wine and water): Dionysos with Satyr and Maenad; Death of Orpheus"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:290821> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1960 ;
+    stg:attribution "Class of Brussels A 3099"@en ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/290821> ;
+    stg:century "5th-4th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#644b32",
+        "#646464",
+        "#7d7d7d",
+        "#966432",
+        "#969696",
+        "#afafaf",
+        "#c87d4b" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of David M. Robinson" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -425 ;
+    stg:dated "c. 400 BCE" ;
+    stg:dateend -375 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Dionysos sits in the center of the scene holding a thyrsos and looking to the right. On his right, a woman wearing a chiton stands and pets the god's panther. Above her in the upper right is a seated youth, likely the god Hermes who holds a caduceus and at the far right, a woman sits facing right and looking to the left. To the left of Dionysos is a bearded-satyr, also holding a thyrsos. At the far left is a woman wearing a long chiton and himation. 
+
+On the back of the vessel is a winding vine of palmettes, lotus buds, and tendrils. Under each lateral handle, a palmette. The lip is decorated with an egg-and-dart. At the bottom of the scene, a band of alternating meander and checkerboard square. 
+Added white highlighting details including the panther, an Eros, and diadems. Yellow also highlights the panthers.""" ;
+    stg:dimensions """35.6 x 24.7 cm (14 x 9 3/4 in.)
+with handles: 35.6 x 27 cm (14 x 10 5/8 in.)""" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:290821/0> ;
+    stg:hasColor <https://aa.perseus.org/staging/color/290821/#191919>,
+        <https://aa.perseus.org/staging/color/290821/#323232>,
+        <https://aa.perseus.org/staging/color/290821/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/290821/#644b32>,
+        <https://aa.perseus.org/staging/color/290821/#646464>,
+        <https://aa.perseus.org/staging/color/290821/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/290821/#966432>,
+        <https://aa.perseus.org/staging/color/290821/#969696>,
+        <https://aa.perseus.org/staging/color/290821/#afafaf>,
+        <https://aa.perseus.org/staging/color/290821/#c87d4b> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/290821/16290>,
+        <https://aa.perseus.org/staging/image/290821/16291>,
+        <https://aa.perseus.org/staging/image/290821/428943>,
+        <https://aa.perseus.org/staging/image/290821/428944>,
+        <https://aa.perseus.org/staging/image/290821/428945>,
+        <https://aa.perseus.org/staging/image/290821/428946> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/290821> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 290821 ;
+    stg:objectnumber "1960.347" ;
+    stg:periodId 1419 ;
+    stg:periodLabel "Classical period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:DDC251770_dynmc> ;
+    stg:provenance "Hamburger Collection Frankfurt. [Rudolph Lepke's Kunst-Auctions-Haus, Berlin, Katalog, 2035,\"Werke Antiker Kunst, Sammlungen A. Loebbecke-Braunschweig und Dr. Witte-Rostock,\" p. 13, pl. 2, no. 456, by 1930]. David M. Robinson, Oxford, Mississippi, (by 1937-1959) bequest; to the Fogg Museum, 1960." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #217539" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
+    stg:title "Hydria (water jar): Dionysos and Entourage"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:290994> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1960 ;
+    stg:attribution "? The Pistoxenos Painter"@en ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/290994> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#000000",
+        "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#646464",
+        "#7d7d7d",
+        "#969696",
+        "#afafaf",
+        "#c8c8c8",
+        "#e1e1e1" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of David M. Robinson" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -465 ;
+    stg:dated "c. 460 BCE" ;
+    stg:dateend -455 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Interior: two old men with staffs seated in circle with meander border.
+Exterior: Palaestra scene: wrestling, boxing, umpire at center. Hoplitodromoi.""" ;
+    stg:dimensions "H. 14 cm (5 1/2 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:290994/0> ;
+    stg:hasColor <https://aa.perseus.org/staging/color/290994/#000000>,
+        <https://aa.perseus.org/staging/color/290994/#191919>,
+        <https://aa.perseus.org/staging/color/290994/#323232>,
+        <https://aa.perseus.org/staging/color/290994/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/290994/#646464>,
+        <https://aa.perseus.org/staging/color/290994/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/290994/#969696>,
+        <https://aa.perseus.org/staging/color/290994/#afafaf>,
+        <https://aa.perseus.org/staging/color/290994/#c8c8c8>,
+        <https://aa.perseus.org/staging/color/290994/#e1e1e1> ;
+    stg:hasDoubt <https://aa.perseus.org/staging/doubt/ham:290994/0> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/290994/31828> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/290994> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 290994 ;
+    stg:objectnumber "1960.349" ;
+    stg:periodId 906 ;
+    stg:periodLabel "Classical period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:VRS43419_dynmc> ;
+    stg:provenance "From Vari" ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #211553" ;
+    stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
+    stg:title "Kylix (drinking cup): Two Men with Staffs"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:291503> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1959 ;
+    stg:attribution "Attributed to Painter of London E 55; Previously attributed to Douris"@en ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/291503> ;
+    stg:century "5th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#4b4b4b",
+        "#646464",
+        "#7d4b32",
+        "#7d7d96",
+        "#969696",
+        "#af644b",
+        "#afafaf",
+        "#c87d4b" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of David M. Robinson" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -480 ;
+    stg:dated "480-470 BCE" ;
+    stg:dateend -470 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Attic red-figure kylix (drinking cup); losses have been restored in plaster and inpainted. The foot of the cup was lost and has not been restored. 
+
+Interior: a man and a woman at the symposium
+The tondo is encircled by a meander frieze with a pattern of crosses and X’s within squares. The man and woman recline on a couch with a double-volute bed post. A small table stands in front of the couch with two boots underneath. The woman on the left reclines on a double-folded pillow, holding a flute case and turning backwards to face her companion. The bearded man on the right, also reclining on a double-folded pillow, holds a double flute and gestures to the woman. A symposium basket hangs in the center above the couple. A fragmentary inscription is painted above the basket:  [H .  Π] Α Ι Σ    Κ [A Λ . . ] ("The boy/girl is beautiful.").
+ 
+Exterior: men and women at the symposium
+A. Four people reclining on two couches. Both couches have a double-volute bed post and a table below, with the guests’ boots stored underneath, mirroring the interior tondo.The two standing figures are a male flute player and a nude male youth serving one of the reclining guests with two vessels, a strainer with a swan-head handle and an oinochoe. Symposiasts from left: a woman holds a cup by the foot with her left hand and reaches for her forehead with her right hand. A man reaches for the servant youth with his right arm while supporting his weight with his left arm.  A woman holds a cup by the foot with her left hand and holds her shoulder with her left hand, turning to face the man to her right.The man gestures to the woman with both hands. Symposium baskets and kylikes hang above the scene.
+ 
+B.  The scene on this side is heavily damaged, with substantial losses and some firing damage. The composition seems to reflect that of Side A. Four people recline on two couches, with two tables and two pairs of boots below. The nude servant on the left may hold a ladle. The second servant on the right pours an oinochoe. Symposium baskets and kylikes hang above the scene.""" ;
+    stg:dimensions "12.1 × 32.2 cm (4 3/4 × 12 11/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:291503/0>,
+        <https://aa.perseus.org/staging/attribution/ham:291503/1> ;
+    stg:hasColor <https://aa.perseus.org/staging/color/291503/#191919>,
+        <https://aa.perseus.org/staging/color/291503/#323232>,
+        <https://aa.perseus.org/staging/color/291503/#4b4b4b>,
+        <https://aa.perseus.org/staging/color/291503/#646464>,
+        <https://aa.perseus.org/staging/color/291503/#7d4b32>,
+        <https://aa.perseus.org/staging/color/291503/#7d7d96>,
+        <https://aa.perseus.org/staging/color/291503/#969696>,
+        <https://aa.perseus.org/staging/color/291503/#af644b>,
+        <https://aa.perseus.org/staging/color/291503/#afafaf>,
+        <https://aa.perseus.org/staging/color/291503/#c87d4b> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/291503/13201>,
+        <https://aa.perseus.org/staging/image/291503/13202>,
+        <https://aa.perseus.org/staging/image/291503/334243>,
+        <https://aa.perseus.org/staging/image/291503/404301>,
+        <https://aa.perseus.org/staging/image/291503/409230>,
+        <https://aa.perseus.org/staging/image/291503/410285>,
+        <https://aa.perseus.org/staging/image/291503/410286>,
+        <https://aa.perseus.org/staging/image/291503/479064>,
+        <https://aa.perseus.org/staging/image/291503/479065>,
+        <https://aa.perseus.org/staging/image/291503/479066> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/291503> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 291503 ;
+    stg:objectnumber "1959.124" ;
+    stg:periodId 906 ;
+    stg:periodLabel "Classical period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:764529> ;
+    stg:provenance "David M. Robinson, Oxford, Mississippi, (by 1959), bequest; to the Fogg Art Museum, 1959." ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Beazley Archive Database #205186" ;
+    stg:style "Red-figure" ;
+    stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
+    stg:title "Kylix (drinking cup): Men and Women at the Symposium"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
 
@@ -743,6 +1024,7 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1925 ;
+    stg:attribution "The Geras Painter"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/291593> ;
     stg:century "5th century BCE" ;
     stg:classification "Vessels" ;
@@ -767,6 +1049,7 @@ The figural panels are bordered on the top by a lotus chain. A pattern of rays d
 On the other side, a satyr a in long skirt draws water, or maybe even wine, from a well.""" ;
     stg:dimensions "h. 21.2 x diam. 15.8 cm (8 3/8 x 6 1/4 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:291593/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/291593/#191919>,
         <https://aa.perseus.org/staging/color/291593/#323232>,
         <https://aa.perseus.org/staging/color/291593/#4b4b4b>,
@@ -785,7 +1068,6 @@ On the other side, a satyr a in long skirt draws water, or maybe even wine, from
         <https://aa.perseus.org/staging/image/291593/486059>,
         <https://aa.perseus.org/staging/image/291593/9371>,
         <https://aa.perseus.org/staging/image/291593/9373> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/18273> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/291593> ;
     stg:material "Terracotta"@en ;
     stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
@@ -799,7 +1081,66 @@ On the other side, a satyr a in long skirt draws water, or maybe even wine, from
     stg:standardreferencenumber "Beazley Archive Database #202582" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
     stg:title "Pelike (wine container): Striding Herakles"@en ;
+    stg:typeLabel "Vessels"@en,
+        "vessel"@en .
+
+<https://aa.perseus.org/staging/o/ham:291676> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300193015> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1925 ;
+    stg:attribution "Probably school of Euergides"@en ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/291676> ;
+    stg:century "6th century BCE" ;
+    stg:classification "Vessels" ;
+    stg:colorName "#191919",
+        "#323232",
+        "#643219",
+        "#646464",
+        "#7d7d7d",
+        "#96644b",
+        "#969696",
+        "#afafaf",
+        "#c8c8c8",
+        "#e1e1e1" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Joseph C. Hoppin" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -530 ;
+    stg:dated "c. 525-500 BCE" ;
+    stg:dateend -520 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description "Interior: Nude youth running to right wearing a vine wreath in his hair. Outline of hair reserved and applied purple, now faded, used for the wreath. Poor execution. The vase is entirely covered with a fair black glaze except for the border of the interior medallion, edge of foot, and panel under each handle." ;
+    stg:dimensions "7.1 x 18 cm (2 13/16 x 7 1/16 in.)" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:291676/0> ;
+    stg:hasColor <https://aa.perseus.org/staging/color/291676/#191919>,
+        <https://aa.perseus.org/staging/color/291676/#323232>,
+        <https://aa.perseus.org/staging/color/291676/#643219>,
+        <https://aa.perseus.org/staging/color/291676/#646464>,
+        <https://aa.perseus.org/staging/color/291676/#7d7d7d>,
+        <https://aa.perseus.org/staging/color/291676/#96644b>,
+        <https://aa.perseus.org/staging/color/291676/#969696>,
+        <https://aa.perseus.org/staging/color/291676/#afafaf>,
+        <https://aa.perseus.org/staging/color/291676/#c8c8c8>,
+        <https://aa.perseus.org/staging/color/291676/#e1e1e1> ;
+    stg:hasDoubt <https://aa.perseus.org/staging/doubt/ham:291676/0> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/291676/196269> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/291676> ;
+    stg:material "Terracotta"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010669> ;
+    stg:objectid 291676 ;
+    stg:objectnumber "1925.30.29" ;
+    stg:periodId 928 ;
+    stg:periodLabel "Archaic period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:INV108550_dynmc> ;
+    stg:provenance "JCH purchased in Athens in 1890s." ;
+    stg:source "ham" ;
+    stg:style "Red-figure" ;
+    stg:technique "Wheel-made"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300053908> ;
+    stg:title "Red-figure Kylix: Youth Running to Right"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
 
@@ -807,6 +1148,7 @@ On the other side, a satyr a in long skirt draws water, or maybe even wine, from
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
     stg:accessionyear 1972 ;
+    stg:attribution "The Pioneer Group"@en ;
     stg:catalogPage <https://www.harvardartmuseums.org/collections/object/303416> ;
     stg:century "6th century BCE" ;
     stg:classification "Vessels" ;
@@ -837,6 +1179,7 @@ Between Priam and Achilles is the inscription in Greek "Priamos." Several additi
 The figural scene is framed on the top and sides by a knotted-net border and on the bottom by a band of dentils. Below the framed scene runs a wide band of palmettes. Added red is used for the inscriptions as well as several details (Achilles's fillet, blood on Hector's body and dripping from the meat).""" ;
     stg:dimensions "38.1 cm h x 38 cm diam at handles (15 x 14 15/16 in.)" ;
     stg:division "Asian and Mediterranean Art" ;
+    stg:hasAttribution <https://aa.perseus.org/staging/attribution/ham:303416/0> ;
     stg:hasColor <https://aa.perseus.org/staging/color/303416/#191919>,
         <https://aa.perseus.org/staging/color/303416/#323232>,
         <https://aa.perseus.org/staging/color/303416/#4b4b4b>,
@@ -860,7 +1203,6 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
         <https://aa.perseus.org/staging/image/303416/428808>,
         <https://aa.perseus.org/staging/image/303416/6655>,
         <https://aa.perseus.org/staging/image/303416/6656> ;
-    stg:hasPerson <https://aa.perseus.org/staging/person/22378> ;
     stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/303416> ;
     stg:labeltext "This vessel calls attention to the importance of proper burial. The heroes of the Iliad are afraid that their bodies will lie unburied in the battlefield, ripped apart by dogs and vultures. Trojan Hector escapes this fate when his father, Priam, ransoms his body from the Greek hero Achilles. In this rendering, the wounds and tied ankles of Hector’s body recall how Achilles dragged it behind his chariot. The prominent corpse identifies the scene for the viewer and is appropriate for a water jar: washing the body was an essential part of Greek funerary ritual. In the narrative of the Iliad, in contrast, Hector’s corpse remains hidden while Priam and Achilles converse. Telling a story in word and image requires different strategies. In this image, every element is significant. Achilles’ dinner knife lends him an air of brutality, and the armor on the right evokes the events preceding the ransom." ;
     stg:material "Terracotta"@en ;
@@ -875,9 +1217,91 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:standardreferencenumber "Beazley Archive Database #352403" ;
     stg:style "Red-figure" ;
     stg:technique "Red-figure"@en ;
-    stg:title "Hydria (water jar): The Ransom of Hector"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300020201> ;
+    stg:title "Attic Red-figure Hydria: The Ransom of Hector"@en,
+        "Hydria (water jar): The Ransom of Hector"@en ;
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
+
+<https://aa.perseus.org/staging/attribution/ham:287350/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/27645> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:287365/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/35091> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:287377/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/29005> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:287760/0> stg:attributionRule "group" ;
+    stg:groupIRI <https://aa.perseus.org/id/group/3f6fcf6278f5ee89a9ad73b83e1891ba9a13c7227515da5bcefee8fd8af60fbd> ;
+    stg:groupName "School of Makron" ;
+    stg:maker <https://aa.perseus.org/staging/person/27335> ;
+    stg:personRole "Artist" ;
+    stg:qualifierAAT <http://vocab.getty.edu/aat/300404284> .
+
+<https://aa.perseus.org/staging/attribution/ham:288090/0> stg:attributionRule "influence" ;
+    stg:maker <https://aa.perseus.org/staging/person/21551> ;
+    stg:personRole "Artist" ;
+    stg:qualifierAAT <http://vocab.getty.edu/aat/300404288> .
+
+<https://aa.perseus.org/staging/attribution/ham:288110/0> stg:attributionRule "group" ;
+    stg:groupIRI <https://aa.perseus.org/id/group/daf85c59d1501406d33ce1f241d74c18ea0f8e27cbc5a1b58576dc1814c6870c> ;
+    stg:groupName "Circle of Leagros" ;
+    stg:maker <https://aa.perseus.org/staging/person/20051> ;
+    stg:personRole "Artist" ;
+    stg:qualifierAAT <http://vocab.getty.edu/aat/300404283> .
+
+<https://aa.perseus.org/staging/attribution/ham:288118/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/27645> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:288394/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/20863> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:289230/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/group/89587285370510> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:289257/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/28277> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:290813/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/34301> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:290821/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/group/241003594961225> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:290994/0> stg:attributionRule "doubt" ;
+    stg:maker <https://aa.perseus.org/staging/person/18241> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:291503/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/60297> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:291503/1> stg:attributionRule "text" .
+
+<https://aa.perseus.org/staging/attribution/ham:291593/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/18273> ;
+    stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/attribution/ham:291676/0> stg:attributionRule "doubt" ;
+    stg:groupIRI <https://aa.perseus.org/id/group/c55d13292b0aef0682656756658a61d109e92357c122c9b0d7a2c82a88a54e87> ;
+    stg:groupName "School of Euergides" ;
+    stg:maker <https://aa.perseus.org/staging/person/21549> ;
+    stg:personRole "Artist" ;
+    stg:qualifierAAT <http://vocab.getty.edu/aat/300404284> .
+
+<https://aa.perseus.org/staging/attribution/ham:303416/0> stg:attributionRule "maker" ;
+    stg:maker <https://aa.perseus.org/staging/person/22378> ;
+    stg:personRole "Artist" .
 
 <https://aa.perseus.org/staging/color/287350/#191919> stg:hexValue "#1eb264" .
 
@@ -936,6 +1360,26 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/color/287377/#af6432> stg:hexValue "#e9715f" .
 
 <https://aa.perseus.org/staging/color/287377/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/287760/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/287760/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/287760/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/287760/#af6432> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/287760/#af9696> stg:hexValue "#ae5596" .
+
+<https://aa.perseus.org/staging/color/287760/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/287760/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/287760/#c8c8c8> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/287760/#e1e1e1> stg:hexValue "#955ba5" .
+
+<https://aa.perseus.org/staging/color/287760/#fafafa> stg:hexValue "#955ba5" .
 
 <https://aa.perseus.org/staging/color/288090/#191919> stg:hexValue "#1eb264" .
 
@@ -1077,6 +1521,66 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 
 <https://aa.perseus.org/staging/color/290813/#c87d4b> stg:hexValue "#ed7758" .
 
+<https://aa.perseus.org/staging/color/290821/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/290821/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/290821/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/290821/#644b32> stg:hexValue "#59ba4a" .
+
+<https://aa.perseus.org/staging/color/290821/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/290821/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/290821/#966432> stg:hexValue "#e46867" .
+
+<https://aa.perseus.org/staging/color/290821/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/290821/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/290821/#c87d4b> stg:hexValue "#ed7758" .
+
+<https://aa.perseus.org/staging/color/290994/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/290994/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/290994/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/290994/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/290994/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/290994/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/290994/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/290994/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/290994/#c8c8c8> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/290994/#e1e1e1> stg:hexValue "#955ba5" .
+
+<https://aa.perseus.org/staging/color/291503/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/291503/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/291503/#4b4b4b> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/291503/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/291503/#7d4b32> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/291503/#7d7d96> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/291503/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/291503/#af644b> stg:hexValue "#e0626d" .
+
+<https://aa.perseus.org/staging/color/291503/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/291503/#c87d4b> stg:hexValue "#ed7758" .
+
 <https://aa.perseus.org/staging/color/291593/#191919> stg:hexValue "#1eb264" .
 
 <https://aa.perseus.org/staging/color/291593/#323232> stg:hexValue "#2eb45d" .
@@ -1096,6 +1600,26 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/color/291593/#af7d4b> stg:hexValue "#e9715f" .
 
 <https://aa.perseus.org/staging/color/291593/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/291676/#191919> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/291676/#323232> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/291676/#643219> stg:hexValue "#59ba4a" .
+
+<https://aa.perseus.org/staging/color/291676/#646464> stg:hexValue "#7866ad" .
+
+<https://aa.perseus.org/staging/color/291676/#7d7d7d> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/291676/#96644b> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/291676/#969696> stg:hexValue "#8761aa" .
+
+<https://aa.perseus.org/staging/color/291676/#afafaf> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/291676/#c8c8c8> stg:hexValue "#8c5fa8" .
+
+<https://aa.perseus.org/staging/color/291676/#e1e1e1> stg:hexValue "#955ba5" .
 
 <https://aa.perseus.org/staging/color/303416/#191919> stg:hexValue "#1eb264" .
 
@@ -1117,10 +1641,30 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 
 <https://aa.perseus.org/staging/color/303416/#afafaf> stg:hexValue "#8c5fa8" .
 
+<https://aa.perseus.org/staging/doubt/ham:290994/0> stg:doubtAbout "production" ;
+    stg:doubtDegree <http://vocab.getty.edu/aat/300435722> ;
+    stg:doubtProperty <http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by> ;
+    stg:doubtValue <https://aa.perseus.org/id/person/18241> ;
+    stg:doubtWording "? The Pistoxenos Painter"@en .
+
+<https://aa.perseus.org/staging/doubt/ham:291676/0> stg:doubtAbout "production" ;
+    stg:doubtDegree <http://vocab.getty.edu/aat/300435721> ;
+    stg:doubtProperty <http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by> ;
+    stg:doubtValue <https://aa.perseus.org/id/group/c55d13292b0aef0682656756658a61d109e92357c122c9b0d7a2c82a88a54e87> ;
+    stg:doubtWording "Probably school of Euergides"@en .
+
+<https://aa.perseus.org/staging/group/241003594961225> a stg:Group ;
+    stg:personIRI <https://aa.perseus.org/id/group/db3105aad149b2cca34085d4f7d9f19e346be807fd121795d956246905791518> ;
+    stg:personName "Class of Brussels A 3099" .
+
+<https://aa.perseus.org/staging/group/89587285370510> a stg:Group ;
+    stg:personIRI <https://aa.perseus.org/id/group/517aaa52268ee7460c742d6bec4207dc325540e0502681ed57e2c09388dc9e15> ;
+    stg:personName "Group of Polygnotos" .
+
 <https://aa.perseus.org/staging/image/287350/24907> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19378_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181838> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:19378_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 530 ;
@@ -1131,7 +1675,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758746> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804403> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758746> ;
     stg:imageDate "2015-08-24"^^xsd:date ;
     stg:imageDescription "A vessel with a flat base and narrow body which connects to a tall fluted stem. It is painted in red and black.  A man in long draping robes stands slightly turned to the right.  He holds a cup with two large handles in his left hand while his right hand holds a tall staff which seems to be made from a long stick, with 3 vines coming from the top of the staff.  He wears a crown of similar vines on his head.  He stands on a platform indicated by a geometric heart and dot pattern. " ;
     stg:imageFormat "image/jpeg" ;
@@ -1144,7 +1688,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287350/455470> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758747> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804415> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758747> ;
     stg:imageDate "2015-08-24"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1156,7 +1700,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287350/455471> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758748> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804407> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758748> ;
     stg:imageDate "2015-08-24"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1168,7 +1712,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287350/455472> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758749> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/417804419> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758749> ;
     stg:imageDate "2015-08-24"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1180,7 +1724,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287350/6276> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19379_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181839> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:19379_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 513 ;
@@ -1190,7 +1734,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287365/455811> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758758> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650305> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758758> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1203,7 +1747,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758759> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650297> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758759> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageDescription "The vessel has a shallow-necked rim and two handles.  In red and black a shirtless man faces off against three men in helmets with shields, two men face the other figure while the other faces the other way.  There are two dogs behind the group.  On the floor under the shields another man crouches on all fours with his head bowed under the knees of the partially clothed man.  There is a geometric vine/leaf pattern in a border above both images, a geometric spike design around the base of the vessel." ;
     stg:imageFormat "image/jpeg" ;
@@ -1216,7 +1760,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287365/455813> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758760> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650290> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758760> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1228,7 +1772,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287365/455814> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758761> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650313> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758761> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1240,7 +1784,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/24908> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19380_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 7 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181840> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:19380_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 809 ;
@@ -1251,7 +1795,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/24909> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19382_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 10 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673165> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19382_dynmc> ;
     stg:imageDate "2007-11-21"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1263,7 +1807,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/41536> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:49105_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 9 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43183185> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:49105_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 730 ;
@@ -1273,7 +1817,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/455815> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758762> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650309> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758762> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1285,7 +1829,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/455816> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758763> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650293> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758763> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1297,7 +1841,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/455817> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758764> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650317> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758764> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1309,7 +1853,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/455818> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758765> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650301> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758765> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1321,7 +1865,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/457444> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:759073> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/418395903> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:759073> ;
     stg:imageDate "2015-10-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1942 ;
@@ -1334,7 +1878,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/457445> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:759074> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/418395907> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:759074> ;
     stg:imageDate "2015-10-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1538 ;
@@ -1347,7 +1891,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/6277> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19381_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 8 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43181841> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:19381_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 663 ;
@@ -1358,7 +1902,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/287377/6657> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19383_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 11 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673166> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19383_dynmc> ;
     stg:imageDate "2007-11-21"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1367,10 +1911,34 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:publicCaption "detail, side b" ;
     stg:renditionNumber "VRS19383" .
 
+<https://aa.perseus.org/staging/image/287760/24665> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:78965_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:78965_dynmc> ;
+    stg:imageDate "2005-10-20"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 782 ;
+    stg:imageid 24665 ;
+    stg:publicCaption "Side A" ;
+    stg:renditionNumber "78965" .
+
+<https://aa.perseus.org/staging/image/287760/308> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS11182_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS11182_dynmc> ;
+    stg:imageDate "2007-09-10"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 751 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 308 ;
+    stg:publicCaption "Interior" ;
+    stg:renditionNumber "VRS11182" .
+
 <https://aa.perseus.org/staging/image/288090/133912> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:74125_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17817653> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:74125_dynmc> ;
     stg:imageDate "2003-09-29"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1381,10 +1949,11 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288090/22050> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:62567_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17805028> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:62567_dynmc> ;
     stg:imageDate "2003-06-04"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1020 ;
+    stg:imageTechnique "digital scan derived from 47678. Background dropped out." ;
     stg:imageWidth 1024 ;
     stg:imageid 22050 ;
     stg:publicCaption "side a" ;
@@ -1393,7 +1962,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288090/22429> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:74124_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17817652> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:74124_dynmc> ;
     stg:imageDate "2003-09-29"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1404,7 +1973,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288090/428909> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251754_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47018726> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251754_dynmc> ;
     stg:imageDate "2013-09-03"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1416,7 +1985,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251778_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47018728> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251778_dynmc> ;
     stg:imageDate "2013-09-03"^^xsd:date ;
     stg:imageDescription "The vessel is a tall bowl with handles on either side.  It is painted black, and in red there are three figures.  The two figures at left and center are nude, hold swords, and appear to be running.  The third figure on the right is partially obscured behind a rectangular waist-high piece of furniture.  He is clothed and gestures to the other two men and to wheat behind him.  There are geometric motifs along the upper rim of the vessel and bordering the scene." ;
     stg:imageFormat "image/jpeg" ;
@@ -1428,7 +1997,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/131587> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53704_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 9 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388770> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:53704_dynmc> ;
     stg:imageDate "2003-05-01"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1440,7 +2009,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/17450> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53702_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 7 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388768> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:53702_dynmc> ;
     stg:imageDate "2003-05-01"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1452,7 +2021,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/18987> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS48822_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 10 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20682304> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS48822_dynmc> ;
     stg:imageDate "2007-06-12"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1465,7 +2034,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251820_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022916> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251820_dynmc> ;
     stg:imageDate "2013-09-09"^^xsd:date ;
     stg:imageDescription "The vessel has a wide shallow rim and large handles which connect the neck and the body of the vessel.  The rim and handles are black and there are geometric repeating floral motifs on the neck.  In black on a red ground there is a depiction of two double-horse chariots which run from left to right, chasing and overlapping each other as they race.  The driver of one of the chariots is barely visible. The base is decorated with geometric designs in black. " ;
     stg:imageFormat "image/jpeg" ;
@@ -1477,7 +2046,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/428950> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251831_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022920> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251831_dynmc> ;
     stg:imageDate "2013-09-09"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1488,7 +2057,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/428951> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251832_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022921> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251832_dynmc> ;
     stg:imageDate "2013-09-09"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1499,7 +2068,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/428952> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251833_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022922> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251833_dynmc> ;
     stg:imageDate "2013-09-09"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1510,7 +2079,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/428953> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251834_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022923> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251834_dynmc> ;
     stg:imageDate "2013-09-09"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1002 ;
@@ -1522,7 +2091,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/53164> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53688_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388755> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:53688_dynmc> ;
     stg:imageDate "2003-05-01"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1534,7 +2103,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288110/53167> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53703_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 8 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388769> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:53703_dynmc> ;
     stg:imageDate "2003-05-01"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 859 ;
@@ -1545,7 +2114,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 
 <https://aa.perseus.org/staging/image/288118/20660> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53598_dynmc> ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388697> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:53598_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 705 ;
@@ -1554,7 +2123,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 
 <https://aa.perseus.org/staging/image/288118/20661> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:53599_dynmc> ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/17388698> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:53599_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 708 ;
@@ -1564,7 +2133,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288118/29724> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS38668_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20678300> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS38668_dynmc> ;
     stg:imageDate "2007-12-19"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 814 ;
@@ -1575,7 +2144,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288118/29725> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS38669_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20678301> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS38669_dynmc> ;
     stg:imageDate "2007-12-19"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 809 ;
@@ -1587,7 +2156,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251369_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594017> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251369_dynmc> ;
     stg:imageDate "2013-07-24"^^xsd:date ;
     stg:imageDescription "The vessel is black with a tall wide spout and two handles that connect the body of the vessel to the neck.  In red, there is a figure with the upper body of a man, the lower half of his body appears to be a serpent.  His tail ends in a U shaped prong, and there appear to be spikes along the spine.  He wears pleated robes and holds a long staff and a fish, which looks like it may be a weapon made to look like a fish.  He also wears a crown of laurels." ;
     stg:imageFormat "image/jpeg" ;
@@ -1599,7 +2168,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288118/428824> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251594_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594081> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251594_dynmc> ;
     stg:imageDate "2013-07-24"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1610,7 +2179,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/39918> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:86418_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 11 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43184039> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:86418_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 956 ;
@@ -1620,7 +2189,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/39920> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:86420_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 12 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43184040> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:86420_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 945 ;
@@ -1631,7 +2200,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251768_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47262116> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251768_dynmc> ;
     stg:imageDate "2013-09-05"^^xsd:date ;
     stg:imageDescription "The vessel is black with a wide spout and two handles that connect the body of the vessel to the rim.  In red, five figures in draping clothing face each other.  The farthest left figure holds dishes, a figure next to them who seems bald holds a staff, and the other two of the central figures shake hands, one holds a trident and the other appears to have a weapon sheathed at their hip.  There are floral motifs along the upper rim of the vessel and geometric patterns border the scene." ;
     stg:imageFormat "image/jpeg" ;
@@ -1643,7 +2212,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/428933> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251804_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 10 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47262127> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251804_dynmc> ;
     stg:imageDate "2013-09-05"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1654,7 +2223,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551173> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790105> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499165179> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790105> ;
     stg:imageDate "2024-02-22"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 6146 ;
@@ -1667,7 +2236,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551174> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790106> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499165183> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790106> ;
     stg:imageDate "2024-02-22"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 7209 ;
@@ -1680,7 +2249,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551175> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790107> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180018> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790107> ;
     stg:imageDate "2024-02-23"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 8846 ;
@@ -1692,7 +2261,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551176> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790108> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180022> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790108> ;
     stg:imageDate "2024-02-23"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 8799 ;
@@ -1704,7 +2273,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551177> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790109> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180030> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790109> ;
     stg:imageDate "2024-02-23"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 8628 ;
@@ -1716,7 +2285,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551178> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790110> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 7 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180034> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790110> ;
     stg:imageDate "2024-02-23"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 8786 ;
@@ -1728,7 +2297,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551179> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790111> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 8 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180014> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790111> ;
     stg:imageDate "2024-02-23"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 8822 ;
@@ -1740,7 +2309,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/288394/551180> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:790112> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 9 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/499180026> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:790112> ;
     stg:imageDate "2024-02-23"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 6157 ;
@@ -1752,7 +2321,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/289230/16368> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS43820_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20680392> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS43820_dynmc> ;
     stg:imageDate "2008-03-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1764,7 +2333,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/289230/471221> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763459> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976200> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:763459> ;
     stg:imageDate "2017-01-13"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1776,7 +2345,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/289230/471222> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763460> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976212> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:763460> ;
     stg:imageDate "2017-01-13"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1789,7 +2358,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763461> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976204> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:763461> ;
     stg:imageDate "2017-01-13"^^xsd:date ;
     stg:imageDescription "The vessel is black with a tall wide spout and two handles that connect the body of the vessel to the neck.  In red, there are two figures facing each other.  They both hold staffs.  The figure on the left appears to be a woman, she wears a crown and draping clothing, and a cloth draped over the back of her head.  The figure on the right appears to be a man.  He also wears draping robes and has a round object strapped to his back.  The woman is handing some wheat to the man. " ;
     stg:imageFormat "image/jpeg" ;
@@ -1802,7 +2371,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/289230/471224> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:763462> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/426976208> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:763462> ;
     stg:imageDate "2017-01-13"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1814,7 +2383,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/289257/125973> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS17848_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20672296> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS17848_dynmc> ;
     stg:imageDate "2008-03-04"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1826,7 +2395,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/289257/125974> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS17849_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20672297> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS17849_dynmc> ;
     stg:imageDate "2008-03-04"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1839,7 +2408,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251823_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022917> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251823_dynmc> ;
     stg:imageDate "2013-09-09"^^xsd:date ;
     stg:imageDescription "The vessel has a shallow-necked rim and two handles.  In red and black. a seated man is surrounded by three figures who hold what may be dead animals, all of these figures wear robes with wide red hems and other designs dotted on them.  Another smaller figure, perhaps a child, holds rings.  There are animals sitting under the central man’s chair.  There is a geometric vine/leaf pattern in a border above the scene and a geometric spike design around the base of the vessel.  " ;
     stg:imageFormat "image/jpeg" ;
@@ -1852,7 +2421,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/289257/428948> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251827_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47022919> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251827_dynmc> ;
     stg:imageDate "2013-09-09"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -1864,7 +2433,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/290813/21200> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS60219_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20683169> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS60219_dynmc> ;
     stg:imageDate "2008-01-25"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1876,7 +2445,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/290813/21201> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS60220_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20683170> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS60220_dynmc> ;
     stg:imageDate "2008-01-25"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1888,7 +2457,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/290813/455799> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758754> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650273> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758754> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1900,7 +2469,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/290813/455800> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758755> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650258> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758755> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1913,7 +2482,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758756> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650265> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758756> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageDescription "The vessel is a tall bowl with handles on either side.  It is painted black, and in red there are three figures.  The figure on the left is nude with laurels in his hair, and is seated playing a flute.  The central figure has long hair, wears laurels and robes, and is holding a branch.  The figure on the right is a woman and has a snake on her head.  She holds a large disc and her head is bowed and legs bent, possibly dancing.  There are geometric motifs along the upper rim of the vessel and bordering the scene." ;
     stg:imageFormat "image/jpeg" ;
@@ -1926,7 +2495,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/290813/455802> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:758757> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/414650281> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:758757> ;
     stg:imageDate "2015-08-26"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 2550 ;
@@ -1935,11 +2504,206 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:imageid 455802 ;
     stg:renditionNumber "758757" .
 
+<https://aa.perseus.org/staging/image/290821/16290> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:43413_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:43413_dynmc> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 789 ;
+    stg:imageid 16290 ;
+    stg:renditionNumber "SCAN43413" .
+
+<https://aa.perseus.org/staging/image/290821/16291> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:43416_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:43416_dynmc> ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 815 ;
+    stg:imageid 16291 ;
+    stg:publicCaption "detail with Dionysos" ;
+    stg:renditionNumber "SCAN43416" .
+
+<https://aa.perseus.org/staging/image/290821/428943> stg:altText "A group stands and lounges in an open field." ;
+    stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251770_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251770_dynmc> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageDescription "The vessel is black with a tall neck, wide spout and two handles on the body of the vessel.  In red, figures sit and stand around on different levels in space. Some are nude with tails, and others wear draping robes.  Above, a figure with wings is painted in white and flies above the others.  There is also a dog seated lower which is also painted in white. There are a few scattered plants throughout the scene.  There are geometric motifs along the upper rim of the vessel and bordering the scene." ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2550 ;
+    stg:imageWidth 2078 ;
+    stg:imageid 428943 ;
+    stg:renditionNumber "DDC251770" .
+
+<https://aa.perseus.org/staging/image/290821/428944> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251809_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251809_dynmc> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 773 ;
+    stg:imageid 428944 ;
+    stg:renditionNumber "DDC251809" .
+
+<https://aa.perseus.org/staging/image/290821/428945> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251810_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251810_dynmc> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 809 ;
+    stg:imageid 428945 ;
+    stg:renditionNumber "DDC251810" .
+
+<https://aa.perseus.org/staging/image/290821/428946> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251811_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251811_dynmc> ;
+    stg:imageDate "2013-09-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 767 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 428946 ;
+    stg:renditionNumber "DDC251811" .
+
+<https://aa.perseus.org/staging/image/290994/31828> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS43419_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS43419_dynmc> ;
+    stg:imageDate "2008-03-31"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 813 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 31828 ;
+    stg:renditionNumber "VRS43419" .
+
+<https://aa.perseus.org/staging/image/291503/13201> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS43904_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 9 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS43904_dynmc> ;
+    stg:imageDate "2008-03-25"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 815 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 13201 ;
+    stg:publicCaption "interior" ;
+    stg:renditionNumber "VRS43904" .
+
+<https://aa.perseus.org/staging/image/291503/13202> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS43905_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 10 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS43905_dynmc> ;
+    stg:imageDate "2008-03-25"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 815 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 13202 ;
+    stg:publicCaption "exterior" ;
+    stg:renditionNumber "VRS43905" .
+
+<https://aa.perseus.org/staging/image/291503/334243> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:STR000448_dynmc> ;
+    stg:displayOrder 8 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:STR000448_dynmc> ;
+    stg:imageDate "2009-02-25"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 808 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 334243 ;
+    stg:publicCaption "before treatment" ;
+    stg:renditionNumber "STR000448" .
+
+<https://aa.perseus.org/staging/image/291503/404301> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:LEG009262_dynmc> ;
+    stg:displayOrder 7 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:LEG009262_dynmc> ;
+    stg:imageDate "2011-07-21"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 1691 ;
+    stg:imageid 404301 ;
+    stg:renditionNumber "LEG009262" .
+
+<https://aa.perseus.org/staging/image/291503/409230> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:DDC112838_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 5 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:DDC112838_dynmc> ;
+    stg:imageDate "2012-02-02"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 497 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 409230 ;
+    stg:renditionNumber "DDC112838" .
+
+<https://aa.perseus.org/staging/image/291503/410285> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:DDC112839_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 6 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:DDC112839_dynmc> ;
+    stg:imageDate "2012-03-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 479 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 410285 ;
+    stg:renditionNumber "DDC112839" .
+
+<https://aa.perseus.org/staging/image/291503/410286> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:DDC112840_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 4 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:DDC112840_dynmc> ;
+    stg:imageDate "2012-03-09"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 796 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 410286 ;
+    stg:renditionNumber "DDC112840" .
+
+<https://aa.perseus.org/staging/image/291503/479064> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:764528> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:764528> ;
+    stg:imageDate "2017-08-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1698 ;
+    stg:imageTechnique "Make:Hasselblad;Model:Hasselblad H5D-50c MS;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2550 ;
+    stg:imageid 479064 ;
+    stg:publicCaption "after treatment, detail of exterior" ;
+    stg:renditionNumber "764528" .
+
+<https://aa.perseus.org/staging/image/291503/479065> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:764529> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:764529> ;
+    stg:imageDate "2017-08-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1600 ;
+    stg:imageTechnique "Make:Hasselblad;Model:Hasselblad H5D-50c MS;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2550 ;
+    stg:imageid 479065 ;
+    stg:publicCaption "after treatment, detail of exterior" ;
+    stg:renditionNumber "764529" .
+
+<https://aa.perseus.org/staging/image/291503/479066> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:764530> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:764530> ;
+    stg:imageDate "2017-08-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 2136 ;
+    stg:imageTechnique "Make:Hasselblad;Model:Hasselblad H5D-50c MS;Orientation:1;Software:Adobe Photoshop CS6 (Macintosh);" ;
+    stg:imageWidth 2550 ;
+    stg:imageid 479066 ;
+    stg:publicCaption "after treatment, interior" ;
+    stg:renditionNumber "764530" .
+
 <https://aa.perseus.org/staging/image/291593/486054> stg:altText "A figure walks along, carrying a balanced stick bundle and a club." ;
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267571> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223457> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:LEG267571> ;
     stg:imageDate "2018-04-20"^^xsd:date ;
     stg:imageDescription "The vessel is round, narrowing slightly at the top and base with two high handles. It is painted black and in red there is a figure carrying a stick over their shoulder, balanced by two jugs or satchels on either side. He holds the stick with one hand while the other holds leans a club his other shoulder.  He wears a lion, with his face showing through the lions mouth.  He wears simple clothing with arcs tracing his torso.  There is a spotted border indicating the ground that he walks on, and a looped border above him. " ;
     stg:imageFormat "image/jpeg" ;
@@ -1952,7 +2716,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/291593/486055> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267572> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223461> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:LEG267572> ;
     stg:imageDate "2018-04-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1700 ;
@@ -1964,7 +2728,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/291593/486056> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267573> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223465> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:LEG267573> ;
     stg:imageDate "2018-04-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1700 ;
@@ -1976,7 +2740,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/291593/486057> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267574> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223469> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:LEG267574> ;
     stg:imageDate "2018-04-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1700 ;
@@ -1988,7 +2752,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/291593/486058> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267575> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223473> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:LEG267575> ;
     stg:imageDate "2018-04-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1700 ;
@@ -2000,7 +2764,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/291593/486059> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG267576> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/441223477> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:LEG267576> ;
     stg:imageDate "2018-04-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1700 ;
@@ -2012,7 +2776,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/291593/9371> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS34442_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 7 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20675342> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS34442_dynmc> ;
     stg:imageDate "2008-01-15"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2024,7 +2788,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/291593/9373> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS34444_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 8 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20675343> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS34444_dynmc> ;
     stg:imageDate "2008-01-15"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2033,10 +2797,21 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:publicCaption "side B" ;
     stg:renditionNumber "VRS34444" .
 
+<https://aa.perseus.org/staging/image/291676/196269> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:INV108550_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:INV108550_dynmc> ;
+    stg:imageDate "2006-09-13"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 557 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 196269 ;
+    stg:renditionNumber "INV108550" .
+
 <https://aa.perseus.org/staging/image/303416/126335> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19369_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 9 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673156> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19369_dynmc> ;
     stg:imageDate "2007-11-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2047,7 +2822,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/126336> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19372_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 12 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673159> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19372_dynmc> ;
     stg:imageDate "2007-11-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2058,7 +2833,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/162843> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:LEG929_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 6 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43162460> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:LEG929_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 929 ;
@@ -2068,7 +2843,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/24905> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19368_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 8 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673155> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19368_dynmc> ;
     stg:imageDate "2007-11-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2079,7 +2854,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/24906> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19371_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 11 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673158> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19371_dynmc> ;
     stg:imageDate "2007-11-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2090,7 +2865,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/41534> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:49101_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 7 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/43183184> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:49101_dynmc> ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
     stg:imageWidth 831 ;
@@ -2100,7 +2875,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/428804> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251393_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 2 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/47459184> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251393_dynmc> ;
     stg:imageDate "2013-07-22"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 683 ;
@@ -2112,7 +2887,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251577_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 1 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594071> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251577_dynmc> ;
     stg:imageDate "2013-07-22"^^xsd:date ;
     stg:imageDescription "The vessel is black with a tall neck, wide spout and two handles on the body of the vessel.  In red, a figure lays on the ground while two other figures kneel and sit near him.  There is a shield with a helmet sitting on it near the head of the man laying on the floor.  There are geometric motifs along the upper rim of the vessel and bordering the scene." ;
     stg:imageFormat "image/jpeg" ;
@@ -2124,7 +2899,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/428806> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251578_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 3 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594072> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251578_dynmc> ;
     stg:imageDate "2013-07-22"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2136,7 +2911,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/428807> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251579_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 4 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594073> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251579_dynmc> ;
     stg:imageDate "2013-07-22"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2147,7 +2922,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/428808> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:DDC251580_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 5 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/46594074> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:DDC251580_dynmc> ;
     stg:imageDate "2013-07-22"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2159,7 +2934,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/6655> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19370_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 10 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673157> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19370_dynmc> ;
     stg:imageDate "2007-11-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 1024 ;
@@ -2170,7 +2945,7 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/image/303416/6656> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:VRS19373_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
     stg:displayOrder 13 ;
-    stg:iiifBaseURI <https://ids.lib.harvard.edu/ids/iiif/20673160> ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:VRS19373_dynmc> ;
     stg:imageDate "2007-11-20"^^xsd:date ;
     stg:imageFormat "image/jpeg" ;
     stg:imageHeight 813 ;
@@ -2179,91 +2954,94 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:publicCaption "detail of top" ;
     stg:renditionNumber "VRS19373" .
 
+<https://aa.perseus.org/staging/person/18241> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personIRI <https://aa.perseus.org/id/person/18241> ;
+    stg:personName "The Pistoxenos Painter" ;
+    stg:personid 18241 .
+
 <https://aa.perseus.org/staging/person/18273> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personDeathPlace "`" ;
     stg:personDisplayDate "active 480 BCE" ;
-    stg:personDisplayName "The Geras Painter" ;
+    stg:personIRI <https://aa.perseus.org/id/person/18273> ;
     stg:personName "The Geras Painter" ;
-    stg:personRole "Artist" ;
     stg:personid 18273 .
 
 <https://aa.perseus.org/staging/person/20051> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personDisplayDate "active 530  - 510 BCE" ;
-    stg:personDisplayName "Circle of Leagros" ;
+    stg:personIRI <https://aa.perseus.org/id/person/20051> ;
     stg:personName "Leagros" ;
-    stg:personRole "Artist" ;
     stg:personid 20051 .
 
 <https://aa.perseus.org/staging/person/20863> a stg:Person ;
-    stg:personDisplayName "Attributed to The Harrow Painter" ;
+    stg:personIRI <https://aa.perseus.org/id/person/20863> ;
     stg:personName "The Harrow Painter" ;
-    stg:personRole "Artist" ;
     stg:personid 20863 .
+
+<https://aa.perseus.org/staging/person/21549> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personIRI <https://aa.perseus.org/id/person/21549> ;
+    stg:personName "Euergides" ;
+    stg:personid 21549 .
 
 <https://aa.perseus.org/staging/person/21551> a stg:Person ;
     stg:personCulture "Greek" ;
-    stg:personDisplayName "Manner of Peleus Painter" ;
+    stg:personIRI <https://aa.perseus.org/id/person/21551> ;
     stg:personName "Peleus Painter" ;
-    stg:personRole "Artist" ;
     stg:personid 21551 .
 
-<https://aa.perseus.org/staging/person/21577> a stg:Person ;
-    stg:personCulture "Greek" ;
-    stg:personDisplayDate "450-430 BCE" ;
-    stg:personDisplayName "Group of Polygnotos" ;
-    stg:personName "Polygnotos" ;
-    stg:personRole "Artist" ;
-    stg:personid 21577 .
-
-<https://aa.perseus.org/staging/person/22378> a stg:Person ;
+<https://aa.perseus.org/staging/person/22378> a stg:Group ;
     stg:personCulture "Greek" ;
     stg:personDisplayDate "active early 6th century BCE " ;
-    stg:personDisplayName "Ascribed to The Pioneer Group",
-        "The Pioneer Group" ;
+    stg:personIRI <https://aa.perseus.org/id/person/22378> ;
     stg:personName "The Pioneer Group" ;
-    stg:personRole "Artist" ;
     stg:personid 22378 .
+
+<https://aa.perseus.org/staging/person/27335> a stg:Person ;
+    stg:personCulture "Greek" ;
+    stg:personDisplayDate "active 500 - 480 BCE" ;
+    stg:personIRI <https://aa.perseus.org/id/person/27335> ;
+    stg:personName "Makron" ;
+    stg:personid 27335 .
 
 <https://aa.perseus.org/staging/person/28277> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personDisplayDate "active 540 BCE - 530 B" ;
-    stg:personDisplayName "The Affecter" ;
+    stg:personIRI <https://aa.perseus.org/id/person/28277> ;
     stg:personName "The Affecter" ;
-    stg:personRole "Artist" ;
     stg:personid 28277 .
 
 <https://aa.perseus.org/staging/person/29005> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personDisplayDate "active c. 485 -475 BCE" ;
-    stg:personDisplayName "Attributed to The Providence Painter" ;
+    stg:personIRI <https://aa.perseus.org/id/person/29005> ;
     stg:personName "The Providence Painter" ;
-    stg:personRole "Artist" ;
     stg:personid 29005 .
 
 <https://aa.perseus.org/staging/person/34301> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personDisplayDate "440 - 430 BCE" ;
-    stg:personDisplayName "The Curti Painter" ;
+    stg:personIRI <https://aa.perseus.org/id/person/34301> ;
     stg:personName "The Curti Painter" ;
-    stg:personRole "Artist" ;
     stg:personid 34301 .
 
-<https://aa.perseus.org/staging/person/35091> a stg:Person ;
+<https://aa.perseus.org/staging/person/35091> a stg:Group ;
     stg:personCulture "Greek" ;
-    stg:personDisplayName "Attributed to Group E",
-        "Possibly attributable to a painter of Group E" ;
+    stg:personIRI <https://aa.perseus.org/id/person/35091> ;
     stg:personName "Group E" ;
-    stg:personRole "Artist" ;
     stg:personid 35091 .
+
+<https://aa.perseus.org/staging/person/60297> a stg:Person ;
+    stg:personIRI <https://aa.perseus.org/id/person/60297> ;
+    stg:personName "Painter of London E 55" ;
+    stg:personid 60297 .
 
 <https://aa.perseus.org/staging/person/27645> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personDisplayDate "500 BCE - 470 BCE" ;
-    stg:personDisplayName "Attributed to The Berlin Painter",
-        "The Berlin Painter" ;
+    stg:personIRI <https://aa.perseus.org/id/person/27645> ;
     stg:personName "The Berlin Painter" ;
-    stg:personRole "Artist" ;
     stg:personid 27645 .
 

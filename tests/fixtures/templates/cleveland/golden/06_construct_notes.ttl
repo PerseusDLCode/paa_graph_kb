@@ -1,6 +1,10 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4e0211a036aefb1d954dcec4622cace97da0357130ec498ae2c4120039e28347>,
+        <https://aa.perseus.org/id/text/f6c845464c18aba44978f58208cb735a83012c564fc8b98da1b33009ea82c3b3> .
+
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4e0211a036aefb1d954dcec4622cace97da0357130ec498ae2c4120039e28347>,
         <https://aa.perseus.org/id/text/f6c845464c18aba44978f58208cb735a83012c564fc8b98da1b33009ea82c3b3> .
@@ -49,6 +53,18 @@
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/14ed339c19046dc9415efb82efed110ba569018211d8dd06d584202750088700>,
         <https://aa.perseus.org/id/text/243919a3807583d61598d8c660867cef89e630f844c9c72670a7072468a037b5> .
 
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/74727910b6b074158690dc8a4e56bbcd59f83e775150a377d3765e037434b4d1>,
+        <https://aa.perseus.org/id/text/f04c2e23cf21f34eb2972617f7422e144e6495a3887510a7cafd3dd368168b9a> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/175c39d3a2827675fbbf3ac61406828848f1898aa1d9fffb4253d93bca44499b>,
+        <https://aa.perseus.org/id/text/481df504f9d6737fdea2998b9d095f76b19efbba8766d5621234ae67f0c083f7> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/175c39d3a2827675fbbf3ac61406828848f1898aa1d9fffb4253d93bca44499b>,
+        <https://aa.perseus.org/id/text/481df504f9d6737fdea2998b9d095f76b19efbba8766d5621234ae67f0c083f7> .
+
 <https://aa.perseus.org/id/text/151be1fe6e144b9474d04b9f27dce43cdfd9d5a75824cfe55ccdc8656b4236cd> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "Gift of Mrs. Leonard C. Hanna" .
@@ -65,10 +81,6 @@
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "Charles W. Harkness Endowment Fund" .
 
-<https://aa.perseus.org/id/text/4e0211a036aefb1d954dcec4622cace97da0357130ec498ae2c4120039e28347> a crm:E33_Linguistic_Object ;
-    rdfs:label "Provenance"@en ;
-    crm:P190_has_symbolic_content "Through Harold Woodbury Parsons, New York, NY, sold to the Cleveland Museum of Art (1915); The Cleveland Museum of Art, Cleveland, OH (1915-)"@en .
-
 <https://aa.perseus.org/id/text/58d674ad88b9627042ff0b258fcfa234e7f6ffba9535549542755b52eaf12ea8> a crm:E33_Linguistic_Object ;
     rdfs:label "Provenance"@en ;
     crm:P190_has_symbolic_content "Bateman Collection, London; C. Fongoli, Florence, Italy; G. Egidi, Florence, Italy, sold to the Cleveland Museum of Art (?-1927); The Cleveland Museum of Art, Cleveland, OH (1927-)"@en .
@@ -76,6 +88,10 @@
 <https://aa.perseus.org/id/text/6d2270d72189320b60da1cb31a3a672f7b2c7f63f66a36c7f06cb1129ac3a571> a crm:E33_Linguistic_Object ;
     rdfs:label "Provenance"@en ;
     crm:P190_has_symbolic_content "Mr. Mario de Ciccio, Naples, Italy, sold to the Cleveland Museum of Art (?-1926); The Cleveland Museum of Art, Cleveland, OH (1926-)"@en .
+
+<https://aa.perseus.org/id/text/74727910b6b074158690dc8a4e56bbcd59f83e775150a377d3765e037434b4d1> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "John L. Severance Fund" .
 
 <https://aa.perseus.org/id/text/819705dedbdd8f6189446aa235575950409a84cc63be0b71a3e3ebf087095109> a crm:E33_Linguistic_Object ;
     rdfs:label "Provenance"@en ;
@@ -105,13 +121,29 @@
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "Dudley P. Allen Fund" .
 
+<https://aa.perseus.org/id/text/f04c2e23cf21f34eb2972617f7422e144e6495a3887510a7cafd3dd368168b9a> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "The Cleveland Museum of Art, Cleveland, OH (1971–)" .
+
 <https://aa.perseus.org/id/text/14ed339c19046dc9415efb82efed110ba569018211d8dd06d584202750088700> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "The Charles W. Harkness Endowment Fund" .
 
+<https://aa.perseus.org/id/text/175c39d3a2827675fbbf3ac61406828848f1898aa1d9fffb4253d93bca44499b> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Ernst-Ulrich Walter, Germany; [Phoenix Ancient Art, 2004] (2004); The Cleveland Museum of Art, Cleveland, OH (2004-)"@en .
+
 <https://aa.perseus.org/id/text/3077d7108e80ccece0ddfa9e8fa2e563ac8f3c53114f05e9f3f3a7005285245a> a crm:E33_Linguistic_Object ;
     rdfs:label "Provenance"@en ;
     crm:P190_has_symbolic_content "Ludwig Pollak, Rome, Italy, sold to the Cleveland Museum of Art (?-1924); The Cleveland Museum of Art, Cleveland, OH (1924-)"@en .
+
+<https://aa.perseus.org/id/text/481df504f9d6737fdea2998b9d095f76b19efbba8766d5621234ae67f0c083f7> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Severance and Greta Millikin Purchase Fund" .
+
+<https://aa.perseus.org/id/text/4e0211a036aefb1d954dcec4622cace97da0357130ec498ae2c4120039e28347> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Through Harold Woodbury Parsons, New York, NY, sold to the Cleveland Museum of Art (1915); The Cleveland Museum of Art, Cleveland, OH (1915-)"@en .
 
 <https://aa.perseus.org/id/text/a66f40cad6ca2dc871cab242543fd4d0fac11a43ee3f97ecd75726fc4a19b911> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;

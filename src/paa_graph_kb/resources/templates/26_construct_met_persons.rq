@@ -7,24 +7,20 @@ PREFIX la:   <https://linked.art/ns/terms/>
 # Template 26: Met persons
 # ============================================================================
 #
-# One E21_Person per Met person, with name, sort name, bio note, gender,
-# culture and authority links. Template 16 cannot serve Met: it requires
-# stg:personDisplayName (only the primary Met constituent has one) and
-# stg:personid (Met artists recorded without a constituent have none).
+# One E21_Person (or E74_Group, "Leagros Group") per Met maker, with name, sort
+# name, bio note, gender, culture and authority links. Template 16 does this for
+# HAM, whose persons have a stg:personid.
 #
-# Person IRI (see also template 27, which must mint the same IRIs):
-#   - Met constituentID present -> id/person/{constituentID}   (as templates 16/17)
-#   - else ULAN URI present     -> id/person/SHA256("ulan|" + ULAN)
-#   - else                      -> id/person/SHA256("met|name|" + lcase(name))
-# so the same artist recorded on many objects collapses to one person.
+# The address is staged (stg:personIRI): a hash of the ULAN number, or of the name
+# where there is none, so the same artist on many objects is one person. The
+# wording around the name ("Attributed to") belongs to one object: template 30.
 #
-# Not mapped: stg:personPrefix / stg:personSuffix ("Attributed to") qualify an
-# attribution on one object rather than the person; stg:personDateBegin / End
-# are often "active" dates for ancient artists, not birth and death.
+# Not mapped: stg:personDateBegin / End are often "active" dates for ancient
+# artists, not birth and death.
 # ============================================================================
 
 CONSTRUCT {
-  ?person a crm:E21_Person ;
+  ?person a ?class ;
           rdfs:label ?name ;
           crm:P1_is_identified_by ?nameNode , ?sortNode ;
           crm:P3_has_note ?bio ;
@@ -48,22 +44,18 @@ CONSTRUCT {
 WHERE {
   ?s a stg:Object ;
      stg:source "met" ;
-     stg:hasPerson ?p .
-  ?p stg:personName ?name .
+     stg:hasAttribution/stg:maker ?p .
+  ?p a ?stagedClass ;
+     stg:personIRI ?person ;
+     stg:personName ?name .
+  BIND( IF(?stagedClass = stg:Group, crm:E74_Group, crm:E21_Person) AS ?class )
 
-  OPTIONAL { ?p stg:personid ?personid }
   OPTIONAL { ?p stg:ulanId ?ulan }
   OPTIONAL { ?p stg:wikidataId ?wikidata }
   OPTIONAL { ?p stg:personAlphaSort ?alphaSort }
   OPTIONAL { ?p stg:personDisplayBio ?bio }
   OPTIONAL { ?p stg:personGender ?gender }
   OPTIONAL { ?p stg:personCulture ?culture }
-
-  BIND( IRI(IF(BOUND(?personid),
-               CONCAT("https://aa.perseus.org/id/person/", STR(?personid)),
-               IF(BOUND(?ulan),
-                  CONCAT("https://aa.perseus.org/id/person/", SHA256(CONCAT("ulan|", STR(?ulan)))),
-                  CONCAT("https://aa.perseus.org/id/person/", SHA256(CONCAT("met|name|", LCASE(STR(?name)))))))) AS ?person )
 
   BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("person|", STR(?person), "|", LCASE(STR(?name)))))) AS ?nameNode )
   # The optional nodes below stay unbound (and produce no triples) when their source value is absent.

@@ -18,6 +18,9 @@
 <https://aa.perseus.org/id/thing/64ddc5f5a696bd22c07316bdb02cfb32e37994f6c78b4e46f907c7249ef3850b> a crm:E22_Human-Made_Object ;
     crm:P65_shows_visual_item <https://aa.perseus.org/id/visual/b5d910ee1944281157579fe14349188f79bc4293b25ce050ecaf2002c4e11405> .
 
+<https://aa.perseus.org/id/thing/6664e2fbf9d074a9d00d71dbcc1da58f323e2db8d843e2eb29cc6cb7069a8d2f> a crm:E22_Human-Made_Object ;
+    crm:P65_shows_visual_item <https://aa.perseus.org/id/visual/f731959813ab44516d59ec44267f9da4ba0a83c19759423ba14e183899e06520> .
+
 <https://aa.perseus.org/id/thing/7639a8f618fa3b34981f8a589ea9a8a9617a721b75f0b6dd81dfeee05d6323cf> a crm:E22_Human-Made_Object ;
     crm:P65_shows_visual_item <https://aa.perseus.org/id/visual/908bc3b8720201bd8ec114e99c71530708abdd2f34296f3e3dc99c9156e337a7> .
 
@@ -32,6 +35,9 @@
 
 <https://aa.perseus.org/id/thing/94fe2977172765d9edb35376ac75465d96aaf992c493a0d76d5c3202d4cd1f3a> a crm:E22_Human-Made_Object ;
     crm:P65_shows_visual_item <https://aa.perseus.org/id/visual/fbbab8aed0d80c493ff6a8f96cec6c4f749aff4bebfdc75853e77b5543c23154> .
+
+<https://aa.perseus.org/id/thing/c95f555757eb6705b9e13df58d1fcc1673923f88be411e61015d472ab576bb5b> a crm:E22_Human-Made_Object ;
+    crm:P65_shows_visual_item <https://aa.perseus.org/id/visual/b4e538087b0c7188bdb8e525568b871bd38e3dbdbc02a51b65c6af6c4270eb34> .
 
 <https://aa.perseus.org/id/thing/cb19f3527e53e85d57edd7722b99172e2f0573b5c5f5de1353d2a439d0cc0a5c> a crm:E22_Human-Made_Object ;
     crm:P65_shows_visual_item <https://aa.perseus.org/id/visual/20df5bdd3b72d12b3cff60eef35e8c5704a992a6ae5c3d5d480f009d7cd959ee> .
@@ -49,15 +55,15 @@
     skos:closeMatch <http://www.wikidata.org/entity/Q7364> ;
     la:equivalent <http://vocab.getty.edu/aat/300400484> .
 
-<https://aa.perseus.org/id/type/subject/3adb76e71e8adccd3d76e1428ed7d39abd8814868151f8b56c765c036b706e4f> a crm:E55_Type ;
-    rdfs:label "Herakles"@en ;
-    rdfs:seeAlso <http://vocab.getty.edu/page/ia/901000042> ;
-    skos:closeMatch <http://www.wikidata.org/entity/Q122248> .
-
 <https://aa.perseus.org/id/type/subject/5667ef73dac709effcfdc518a98ea9238365ec62b0eb5f478392e28818a2efd5> a crm:E55_Type ;
     rdfs:label "Zeus"@en ;
     rdfs:seeAlso <http://vocab.getty.edu/page/ia/901000671> ;
     skos:closeMatch <http://www.wikidata.org/entity/Q34201> .
+
+<https://aa.perseus.org/id/type/subject/577f41595d13024cd142e894aaddc58217d265b5fd8a44e29514a0d5156550ad> a crm:E55_Type ;
+    rdfs:label "Shields"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q131559> ;
+    la:equivalent <http://vocab.getty.edu/aat/300036869> .
 
 <https://aa.perseus.org/id/type/subject/68a9c93964bb9afedfa048badfc25df34b1a3a545ebaa0d50670ac3ffab87790> a crm:E55_Type ;
     rdfs:label "Dionysus"@en ;
@@ -83,6 +89,11 @@
     rdfs:label "Satyrs"@en ;
     skos:closeMatch <http://www.wikidata.org/entity/Q163709> ;
     la:equivalent <http://vocab.getty.edu/aat/300379732> .
+
+<https://aa.perseus.org/id/type/subject/aa80353821e2406fdd78267488e3e7dba5165e7f701e1e8c969863914aeb6650> a crm:E55_Type ;
+    rdfs:label "Battles"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q178561> ;
+    la:equivalent <http://vocab.getty.edu/aat/300185692> .
 
 <https://aa.perseus.org/id/type/subject/b8491eaf84da6ed55596901a839648b007e6fc26aae68e76ecda095fb2fa30c9> a crm:E55_Type ;
     rdfs:label "Poetry"@en ;
@@ -136,6 +147,13 @@
         <https://aa.perseus.org/id/type/subject/27d7e970d88aa2c9bcfef4adb552a3d104777ebe937a74de86f7b43691829158>,
         <https://aa.perseus.org/id/type/subject/a609e331ea6d48f0b099dcc55da59c8bd6a78e3bdc0e8bd8a4689708c8cedee6> .
 
+<https://aa.perseus.org/id/visual/b4e538087b0c7188bdb8e525568b871bd38e3dbdbc02a51b65c6af6c4270eb34> a crm:E36_Visual_Item ;
+    la:represents_instance_of_type <https://aa.perseus.org/id/type/subject/3adb76e71e8adccd3d76e1428ed7d39abd8814868151f8b56c765c036b706e4f>,
+        <https://aa.perseus.org/id/type/subject/572a04c9894c9b00df957db723fb2cb4ccd95aa8a5bc6ea0d782b035e12587b5>,
+        <https://aa.perseus.org/id/type/subject/577f41595d13024cd142e894aaddc58217d265b5fd8a44e29514a0d5156550ad>,
+        <https://aa.perseus.org/id/type/subject/aa80353821e2406fdd78267488e3e7dba5165e7f701e1e8c969863914aeb6650>,
+        <https://aa.perseus.org/id/type/subject/d0d71ed279afcc60bb3921e89de786c5d42a1387111724dc5572278b898f592d> .
+
 <https://aa.perseus.org/id/visual/b5d910ee1944281157579fe14349188f79bc4293b25ce050ecaf2002c4e11405> a crm:E36_Visual_Item ;
     la:represents_instance_of_type <https://aa.perseus.org/id/type/subject/807f7ebb0ec7812d103ca2a1b6f4c10a7edc660b653801119f801982fe075717> .
 
@@ -148,12 +166,28 @@
         <https://aa.perseus.org/id/type/subject/7f678b53d7d6be6d8ebe6e7d9e7f302dbdaac1063277a6520889f88d257dff35>,
         <https://aa.perseus.org/id/type/subject/ea91698681b31f7fb09cdd89af109e2184d912394db30820510f64f861b17750> .
 
+<https://aa.perseus.org/id/visual/f731959813ab44516d59ec44267f9da4ba0a83c19759423ba14e183899e06520> a crm:E36_Visual_Item ;
+    la:represents_instance_of_type <https://aa.perseus.org/id/type/subject/27d7e970d88aa2c9bcfef4adb552a3d104777ebe937a74de86f7b43691829158>,
+        <https://aa.perseus.org/id/type/subject/572a04c9894c9b00df957db723fb2cb4ccd95aa8a5bc6ea0d782b035e12587b5>,
+        <https://aa.perseus.org/id/type/subject/a609e331ea6d48f0b099dcc55da59c8bd6a78e3bdc0e8bd8a4689708c8cedee6>,
+        <https://aa.perseus.org/id/type/subject/ce1a462e06988451a8ac0f5fe577a30e641e8ad62028e217a5c0a82870fdddbe> .
+
 <https://aa.perseus.org/id/visual/fbbab8aed0d80c493ff6a8f96cec6c4f749aff4bebfdc75853e77b5543c23154> a crm:E36_Visual_Item ;
     la:represents_instance_of_type <https://aa.perseus.org/id/type/subject/71dba7b78dfc65cb60d08a856390080603893e8dbe1f363580561acb9e0d65b9>,
         <https://aa.perseus.org/id/type/subject/807f7ebb0ec7812d103ca2a1b6f4c10a7edc660b653801119f801982fe075717>,
         <https://aa.perseus.org/id/type/subject/cc4a70ac5e27828dc84a126b305562ca1f87c6cfb8b0e9a5b053df4b56b4428f>,
         <https://aa.perseus.org/id/type/subject/cd7060fb12aea105c43f2476b905020cba11503edc9bdced8b8b1fbaa99eebfe>,
         <https://aa.perseus.org/id/type/subject/d0d71ed279afcc60bb3921e89de786c5d42a1387111724dc5572278b898f592d> .
+
+<https://aa.perseus.org/id/type/subject/3adb76e71e8adccd3d76e1428ed7d39abd8814868151f8b56c765c036b706e4f> a crm:E55_Type ;
+    rdfs:label "Herakles"@en ;
+    rdfs:seeAlso <http://vocab.getty.edu/page/ia/901000042> ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q122248> .
+
+<https://aa.perseus.org/id/type/subject/572a04c9894c9b00df957db723fb2cb4ccd95aa8a5bc6ea0d782b035e12587b5> a crm:E55_Type ;
+    rdfs:label "Dogs"@en ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q144> ;
+    la:equivalent <http://vocab.getty.edu/aat/300265714> .
 
 <https://aa.perseus.org/id/type/subject/60b0a6fb7b1a9f53996da2ff944396bb28b0ef531c2373e899a97802f2051882> a crm:E55_Type ;
     rdfs:label "Animals"@en ;

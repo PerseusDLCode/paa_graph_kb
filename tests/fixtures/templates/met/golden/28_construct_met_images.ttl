@@ -9,6 +9,10 @@
     la:digitally_shown_by <https://aa.perseus.org/id/digital/05246bb6681eadb5be738c0d2aba8f416652e9df2769f1bd58c8a4793441a168>,
         <https://aa.perseus.org/id/digital/a2fd36010da4dbc98d60a4dbf95e5b7b4566abf81a333008ff077454c473183f> .
 
+<https://aa.perseus.org/id/thing/3fad113020a835c1bd0c31801465f2e096bb9bfd7be13c0d4b50728439fb42ce> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/04f42f861ae14e0036599eaf31b412955497df8c32c6c145cd2119679fb35b68>,
+        <https://aa.perseus.org/id/digital/3de598b144703b4d4bf4b829d1ecfc995ba0ca9152c69537b0903988288cc058> .
+
 <https://aa.perseus.org/id/thing/46f6ad14f259f015b3ec5d176fc7c39bb1a2ce9928ed60efa33b6727f31e3b7e> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/2a6d834e9872d93b76d7cb0f6e8936741af214bfdb2118fea834973afa59c6ae> .
 
@@ -21,9 +25,16 @@
 <https://aa.perseus.org/id/thing/64ddc5f5a696bd22c07316bdb02cfb32e37994f6c78b4e46f907c7249ef3850b> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/b1f6e2a160d604dad09bf7c27d58f101557e0adae33d3877f7faff67ca887143> .
 
+<https://aa.perseus.org/id/thing/6664e2fbf9d074a9d00d71dbcc1da58f323e2db8d843e2eb29cc6cb7069a8d2f> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/83d9f115ed190e457aaa3d423e03e87f4a3615beb7b9292f47c5c0d66667cf45> .
+
 <https://aa.perseus.org/id/thing/7639a8f618fa3b34981f8a589ea9a8a9617a721b75f0b6dd81dfeee05d6323cf> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/6dc73a7114c7320f1e3d1d9e9dd3e6872db692c71e2fa0d7cb1d67e4253d8c95>,
         <https://aa.perseus.org/id/digital/837ef10edca7f76e58f3e92022c7c054414d6d58fde60e24c65a52ae91c23be2> .
+
+<https://aa.perseus.org/id/thing/7b65483ae7ea67cb98d8b8bf3a04de8570889729c5d49f91cc516a89e30bf937> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/60dce850dcb9bbd21edb03356706d63cdabd01941b6170e5b3c6e4e372723189>,
+        <https://aa.perseus.org/id/digital/a213830b9a77817bff6f48290010bacb352f3450e321f6e105b06cb3b71796a9> .
 
 <https://aa.perseus.org/id/thing/8145e9e82469be83dac11391e1d6953f10e73d94f002214c517595ae096c9b01> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/333c576e407e3e7d092577487a4171db3dc1f518329d6129f931cc75543aa348> .
@@ -40,11 +51,33 @@
     la:digitally_shown_by <https://aa.perseus.org/id/digital/05c28c23e672ea6a816d9b7d0c0cd704df9a9c614b53b976ea00e13958066ba0>,
         <https://aa.perseus.org/id/digital/445f1fedca08dd862368a83aa71abd3e649973bf1dbc2b3b161559293c02a70e> .
 
+<https://aa.perseus.org/id/thing/9b4ad561293221536e8761b8f6cf2645994f035392031c6577c461ce9833695b> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/5cc7546db6cd023ed1d4258339c6c0f9cbbd279514fd09486bcdcaddfe82bb34>,
+        <https://aa.perseus.org/id/digital/68b9f685968f556b1e337db3a21fca51a6197a2573207e8b89cd9f7fadc5b7c5> .
+
+<https://aa.perseus.org/id/thing/bf2c20e2634084dcc2d417b1ea1c159d74d5cbf0511803beedcc0e58059180cd> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/a8c73a7c92e06024854f78d6edb26e7934f03ebbb7306022cc755c9dfd56142d> .
+
+<https://aa.perseus.org/id/thing/c6dc42c90529418c2d873ecc78d45535a92a5c7a8cc2713235e69723c65a35a2> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/0b4e9e19340e795bec3bb5e42669e7221741fa4fc3e399cb803b1de1fc13b6b2> .
+
+<https://aa.perseus.org/id/thing/c95f555757eb6705b9e13df58d1fcc1673923f88be411e61015d472ab576bb5b> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/26c416fefea5b25f3a73fca1ccd4453dc12d0f73e8ae65edd02cb7855181eee4>,
+        <https://aa.perseus.org/id/digital/59fdd26f285bf931df8d74cdd0f0449e1420e3227a7f1278295a0c5490aa0363> .
+
 <https://aa.perseus.org/id/thing/cb19f3527e53e85d57edd7722b99172e2f0573b5c5f5de1353d2a439d0cc0a5c> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/0ac6941a25c8a33fd31e98e0a6bd708aaa544f44aecbb38bbfe15bd20976d20e>,
         <https://aa.perseus.org/id/digital/3a656b2f98a9ff138ba641cb6d5eca4e7aab170a3c404aa9614f565493dd8fe0>,
         <https://aa.perseus.org/id/digital/9b76acf6247a7fe32011809313ee9040a9df3bcebb5fe42f6188383b245724cf>,
         <https://aa.perseus.org/id/digital/ae7a4cfd22afcccec4c42b629c868be2b4a92a40a86603e0c3141186c2948fb2> .
+
+<https://aa.perseus.org/id/thing/d7b94eee1426515e67619d8b44d25b6e964b421516cc5717c643510a6661204f> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/4cd080539f804b82133bc41dfa0608cb1aba68173a819db2fbe9780b0c54ee46>,
+        <https://aa.perseus.org/id/digital/9557ec6b5bee60b0344f6eb01e0ab18c213f595a6f0b7f5f4270a7b65febefd5> .
+
+<https://aa.perseus.org/id/thing/dc92f06630e14017de3133350af016cbcbd4017154777042fe7aea5cac3903f0> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/2465bce1180d50296e2fc63d996a18f59a621fc07edaf3e9acb975ddd28e640d>,
+        <https://aa.perseus.org/id/digital/37f7e7ed4103ded7138b02c9f3878be980b82dd19ca31303e096c6af98550484> .
 
 <https://aa.perseus.org/id/thing/e923b00ff1d8549ef101c63683f6106e32275538b588de2bfad3eeda16c5843f> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/0aae907b241307133a1ec07e8312ffb45090fbfde24371ff4fb31f3500c0d51a>,
@@ -52,6 +85,10 @@
         <https://aa.perseus.org/id/digital/e84bd94038018c490228eaaebef469fefe378122f0e05a2cd46f9d643193474c>,
         <https://aa.perseus.org/id/digital/e8898092cb710f3b1a95352203f916c450adcb7dff34db5e2fed1402d5c9c257>,
         <https://aa.perseus.org/id/digital/f4f1c025e2b78c5f22de672cc2440cea107865d8fa9d80cf4eadc1616b666b3a> .
+
+<https://aa.perseus.org/id/digital/04f42f861ae14e0036599eaf31b412955497df8c32c6c145cd2119679fb35b68> a la:DigitalObject ;
+    rdfs:label "DVB13971_1_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB13971_1_ff.jpg> .
 
 <https://aa.perseus.org/id/digital/05246bb6681eadb5be738c0d2aba8f416652e9df2769f1bd58c8a4793441a168> a la:DigitalObject ;
     rdfs:label "DP113215.jpg" ;
@@ -73,9 +110,21 @@
     rdfs:label "DP-18104-001.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-001.jpg> .
 
+<https://aa.perseus.org/id/digital/0b4e9e19340e795bec3bb5e42669e7221741fa4fc3e399cb803b1de1fc13b6b2> a la:DigitalObject ;
+    rdfs:label "DP223194.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP223194.jpg> .
+
 <https://aa.perseus.org/id/digital/1478392fdc0d904cabfedefab6be3f74092344da8741a31e3447e8f4e3274057> a la:DigitalObject ;
     rdfs:label "LC-98_8_25-1.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/LC-98_8_25-1.jpg> .
+
+<https://aa.perseus.org/id/digital/2465bce1180d50296e2fc63d996a18f59a621fc07edaf3e9acb975ddd28e640d> a la:DigitalObject ;
+    rdfs:label "DVB08144_2_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB08144_2_ff.jpg> .
+
+<https://aa.perseus.org/id/digital/26c416fefea5b25f3a73fca1ccd4453dc12d0f73e8ae65edd02cb7855181eee4> a la:DigitalObject ;
+    rdfs:label "DP297585.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP297585.jpg> .
 
 <https://aa.perseus.org/id/digital/2a6d834e9872d93b76d7cb0f6e8936741af214bfdb2118fea834973afa59c6ae> a la:DigitalObject ;
     rdfs:label "DP119949.jpg" ;
@@ -85,17 +134,45 @@
     rdfs:label "32406.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/32406.jpg> .
 
+<https://aa.perseus.org/id/digital/37f7e7ed4103ded7138b02c9f3878be980b82dd19ca31303e096c6af98550484> a la:DigitalObject ;
+    rdfs:label "DVB08144_1_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB08144_1_ff.jpg> .
+
 <https://aa.perseus.org/id/digital/3a656b2f98a9ff138ba641cb6d5eca4e7aab170a3c404aa9614f565493dd8fe0> a la:DigitalObject ;
     rdfs:label "DP-18104-003.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-003.jpg> .
+
+<https://aa.perseus.org/id/digital/3de598b144703b4d4bf4b829d1ecfc995ba0ca9152c69537b0903988288cc058> a la:DigitalObject ;
+    rdfs:label "DVB13971_2_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB13971_2_ff.jpg> .
 
 <https://aa.perseus.org/id/digital/445f1fedca08dd862368a83aa71abd3e649973bf1dbc2b3b161559293c02a70e> a la:DigitalObject ;
     rdfs:label "DP121651.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP121651.jpg> .
 
+<https://aa.perseus.org/id/digital/4cd080539f804b82133bc41dfa0608cb1aba68173a819db2fbe9780b0c54ee46> a la:DigitalObject ;
+    rdfs:label "DVB07084_2_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB07084_2_ff.jpg> .
+
+<https://aa.perseus.org/id/digital/59fdd26f285bf931df8d74cdd0f0449e1420e3227a7f1278295a0c5490aa0363> a la:DigitalObject ;
+    rdfs:label "DP297583.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP297583.jpg> .
+
+<https://aa.perseus.org/id/digital/5cc7546db6cd023ed1d4258339c6c0f9cbbd279514fd09486bcdcaddfe82bb34> a la:DigitalObject ;
+    rdfs:label "DVB06001_2_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB06001_2_ff.jpg> .
+
+<https://aa.perseus.org/id/digital/60dce850dcb9bbd21edb03356706d63cdabd01941b6170e5b3c6e4e372723189> a la:DigitalObject ;
+    rdfs:label "DVB13117_1_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB13117_1_ff.jpg> .
+
 <https://aa.perseus.org/id/digital/6878254a0eb5272f738784dfc4a840fdf105a9e03d07e3101b820ed574cd0543> a la:DigitalObject ;
     rdfs:label "DP233561.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP233561.jpg> .
+
+<https://aa.perseus.org/id/digital/68b9f685968f556b1e337db3a21fca51a6197a2573207e8b89cd9f7fadc5b7c5> a la:DigitalObject ;
+    rdfs:label "DVB06001_1_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB06001_1_ff.jpg> .
 
 <https://aa.perseus.org/id/digital/6dc73a7114c7320f1e3d1d9e9dd3e6872db692c71e2fa0d7cb1d67e4253d8c95> a la:DigitalObject ;
     rdfs:label "GR74.jpg" ;
@@ -113,13 +190,25 @@
     rdfs:label "DT361131.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DT361131.jpg> .
 
+<https://aa.perseus.org/id/digital/83d9f115ed190e457aaa3d423e03e87f4a3615beb7b9292f47c5c0d66667cf45> a la:DigitalObject ;
+    rdfs:label "DP261226.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP261226.jpg> .
+
 <https://aa.perseus.org/id/digital/8ae044fb7f0a5251cf8776ccb805e373c1cecea29d3dea29b8ce1f9076564cea> a la:DigitalObject ;
     rdfs:label "LC-98_8_25-3.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/LC-98_8_25-3.jpg> .
 
+<https://aa.perseus.org/id/digital/9557ec6b5bee60b0344f6eb01e0ab18c213f595a6f0b7f5f4270a7b65febefd5> a la:DigitalObject ;
+    rdfs:label "DVB07084_1_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB07084_1_ff.jpg> .
+
 <https://aa.perseus.org/id/digital/9b76acf6247a7fe32011809313ee9040a9df3bcebb5fe42f6188383b245724cf> a la:DigitalObject ;
     rdfs:label "DP-18104-004.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP-18104-004.jpg> .
+
+<https://aa.perseus.org/id/digital/a213830b9a77817bff6f48290010bacb352f3450e321f6e105b06cb3b71796a9> a la:DigitalObject ;
+    rdfs:label "DVB13117_2_ff.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DVB13117_2_ff.jpg> .
 
 <https://aa.perseus.org/id/digital/a2d54b60e3e68af2705afa5b73ac659f70faf13e45af7b376ae359a955cd1144> a la:DigitalObject ;
     rdfs:label "DP145846.jpg" ;
@@ -128,6 +217,10 @@
 <https://aa.perseus.org/id/digital/a2fd36010da4dbc98d60a4dbf95e5b7b4566abf81a333008ff077454c473183f> a la:DigitalObject ;
     rdfs:label "DP111810.jpg" ;
     la:access_point <https://images.metmuseum.org/CRDImages/gr/original/DP111810.jpg> .
+
+<https://aa.perseus.org/id/digital/a8c73a7c92e06024854f78d6edb26e7934f03ebbb7306022cc755c9dfd56142d> a la:DigitalObject ;
+    rdfs:label "sf969477edited.jpg" ;
+    la:access_point <https://images.metmuseum.org/CRDImages/gr/original/sf969477edited.jpg> .
 
 <https://aa.perseus.org/id/digital/ae7a4cfd22afcccec4c42b629c868be2b4a92a40a86603e0c3141186c2948fb2> a la:DigitalObject ;
     rdfs:label "DP-18104-002.jpg" ;

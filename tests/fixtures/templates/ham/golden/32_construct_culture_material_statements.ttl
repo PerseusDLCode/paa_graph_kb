@@ -1,6 +1,10 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://aa.perseus.org/id/thing/022fa7bce180b8de71c553862825262f9fcf2cfa4a060c940c6ae5833a5a7439> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/9aadb6330347a829a8f0a2d149d176a6ef49cdcec595f8e53f5a4cfab1438a7f>,
+        <https://aa.perseus.org/id/text/9f1ff8c32132c4e39f463a0d84ca864715aa0552c7d74d0d70c0d91074ac83fb> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/0cfbc28415597e91b63b799ba288930b279da5247fac246518654c66b7145c02>,
         <https://aa.perseus.org/id/text/8130d8fa2734a8a764444ed54280d946b0fdcef8c30828bf15264255c713f0f7> .
@@ -17,9 +21,25 @@
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/e25b0af7eff0ac3a2e6180291a24e66faedebcb1942c1a063f09bfd14e2ce445>,
         <https://aa.perseus.org/id/text/f41291a73e1e9307ce870cc58610c61ad089f1e7aabf21b47ed37e0c71ac9405> .
 
+<https://aa.perseus.org/id/thing/3fa839285a8e3f552a86ed3b9232aad82655d2a449018fec7aac67b75fed843f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1062ed1a4db684eef5c27455fd1c55732c6c57ed883afd53123bd8e2b1d2b8cf>,
+        <https://aa.perseus.org/id/text/45197e92e2ee25575da81b315135c0cbb2ba36a02f1cd64f56d8d4a9a1292063> .
+
+<https://aa.perseus.org/id/thing/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1f470c522a17ad94b367deaf201284c8b2dd69b234eb09c173c457dfb5d448e9>,
+        <https://aa.perseus.org/id/text/7bc0b3bd8b6116908e0ce13a162ad37b1194c56b39858797db61545d61eb50f3> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4394924beeb966a633e4ae18250ef41986e165b08b2f0129b4c8be379040a325>,
         <https://aa.perseus.org/id/text/4f0dd44ef4dcf551f5cbe2f6026e76c685e68307e7e91a08e393b918866a7671> .
+
+<https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/17e8b572011bb58147f4ec1c56034b7bc8e1a3d5ffa4b1309fb35628b9699fea>,
+        <https://aa.perseus.org/id/text/3e68cb34a9dc9b0c2b46c89a39f97e33c9f777504f5aef9f89182e8dfe8bfa5c> .
+
+<https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/7765d03190c9e64c808890c3d57dac14e304915f985f040b2cd93bf93ea8ab3a>,
+        <https://aa.perseus.org/id/text/9be12ba006c4af1a8d61d559a82fea3f782bf8879ce980d363b25fb29e5a4821> .
 
 <https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/2681c25c7e66b887b382c5897dec2873d4898d5f7653b61e2e194682a79cdbce>,
@@ -54,10 +74,25 @@
     crm:P190_has_symbolic_content "Greek"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
 
+<https://aa.perseus.org/id/text/1062ed1a4db684eef5c27455fd1c55732c6c57ed883afd53123bd8e2b1d2b8cf> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/17e8b572011bb58147f4ec1c56034b7bc8e1a3d5ffa4b1309fb35628b9699fea> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "Terracotta"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
 <https://aa.perseus.org/id/text/1dfc60ff170332e2a08af0545ecc9a2731348baea3f238d7a36d8c87d306c962> a crm:E33_Linguistic_Object ;
     rdfs:label "Material"@en ;
     crm:P190_has_symbolic_content "Terracotta"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/1f470c522a17ad94b367deaf201284c8b2dd69b234eb09c173c457dfb5d448e9> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
 
 <https://aa.perseus.org/id/text/2681c25c7e66b887b382c5897dec2873d4898d5f7653b61e2e194682a79cdbce> a crm:E33_Linguistic_Object ;
     rdfs:label "Material"@en ;
@@ -65,6 +100,11 @@
     crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
 
 <https://aa.perseus.org/id/text/392c62e4857d4d969c84f84ee3b3094548d10111c2f7957378dda27b77674020> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/3e68cb34a9dc9b0c2b46c89a39f97e33c9f777504f5aef9f89182e8dfe8bfa5c> a crm:E33_Linguistic_Object ;
     rdfs:label "Culture"@en ;
     crm:P190_has_symbolic_content "Greek"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
@@ -78,6 +118,11 @@
     rdfs:label "Culture"@en ;
     crm:P190_has_symbolic_content "Greek"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/45197e92e2ee25575da81b315135c0cbb2ba36a02f1cd64f56d8d4a9a1292063> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "Terracotta"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
 
 <https://aa.perseus.org/id/text/4f0dd44ef4dcf551f5cbe2f6026e76c685e68307e7e91a08e393b918866a7671> a crm:E33_Linguistic_Object ;
     rdfs:label "Material"@en ;
@@ -99,6 +144,16 @@
     crm:P190_has_symbolic_content "Terracotta"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
 
+<https://aa.perseus.org/id/text/7765d03190c9e64c808890c3d57dac14e304915f985f040b2cd93bf93ea8ab3a> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
+
+<https://aa.perseus.org/id/text/7bc0b3bd8b6116908e0ce13a162ad37b1194c56b39858797db61545d61eb50f3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "Terracotta"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
 <https://aa.perseus.org/id/text/8130d8fa2734a8a764444ed54280d946b0fdcef8c30828bf15264255c713f0f7> a crm:E33_Linguistic_Object ;
     rdfs:label "Material"@en ;
     crm:P190_has_symbolic_content "Terracotta"@en ;
@@ -108,6 +163,21 @@
     rdfs:label "Material"@en ;
     crm:P190_has_symbolic_content "Terracotta"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/9aadb6330347a829a8f0a2d149d176a6ef49cdcec595f8e53f5a4cfab1438a7f> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "Terracotta"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/9be12ba006c4af1a8d61d559a82fea3f782bf8879ce980d363b25fb29e5a4821> a crm:E33_Linguistic_Object ;
+    rdfs:label "Material"@en ;
+    crm:P190_has_symbolic_content "Terracotta"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435429> .
+
+<https://aa.perseus.org/id/text/9f1ff8c32132c4e39f463a0d84ca864715aa0552c7d74d0d70c0d91074ac83fb> a crm:E33_Linguistic_Object ;
+    rdfs:label "Culture"@en ;
+    crm:P190_has_symbolic_content "Greek"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435431> .
 
 <https://aa.perseus.org/id/text/9f86850c73ac565ad3cbf276673f5b5b8dd25a70e5dc801da26b7d0e52dc270e> a crm:E33_Linguistic_Object ;
     rdfs:label "Culture"@en ;

@@ -1,6 +1,9 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> .
+
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> .
 
@@ -35,6 +38,15 @@
     crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> .
 
 <https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> .
+
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
     crm:P49_has_former_or_current_keeper <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> .
 
 <https://aa.perseus.org/id/group/127307a450b043e7bf05d1d79e3d2b10e574885393785494229bd0a4b1006863> a crm:E74_Group ;

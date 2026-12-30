@@ -1,0 +1,238 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/event/015bb4ea5ee583cf4450eedb5f5341abc5a09ccd5e30b21279c659f173c1ec33> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/c95f555757eb6705b9e13df58d1fcc1673923f88be411e61015d472ab576bb5b> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/group/912d5ec7ddd8c1b7c89d61ebdc5532188617e9607e5d29eebfea834c3cd5016d> .
+
+<https://aa.perseus.org/id/event/149d53cc4d3a7a5b4bdc14671395088aee16bb46cd95901cf0d2d50b6da64c80> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/4df4d9bd67885b3397ab433c1152e7887b642d37001f364798ecef0dd78076fc> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/b43198ead2901ec9eacee3ce5ba09e5de03323c99337bb7c7f1233dcaed76e61> .
+
+<https://aa.perseus.org/id/event/17bc548ba675817f50d29bd08a2f5209fb46462a1755bb0e1981a84d82bfea29> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/64ddc5f5a696bd22c07316bdb02cfb32e37994f6c78b4e46f907c7249ef3850b> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/581eed583ae6f51884b2ab4dd20c88891af03a278052ef7509fd308ba9c36c65>,
+        <https://aa.perseus.org/id/person/b17426f1cdd94d692490320f403b0d3fc675db2ded7f4bd36ed9db76f809c9dd> .
+
+<https://aa.perseus.org/id/event/2c602a6374fcef74c9a741493616bae7b0a4d04e67873d3cb414c866bbc924f3> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/815966ba60fe021cc501bf40f9a9eda21052ac9acf1d84bd7be1f8e9408ac71e> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/9158bd3a83f524979f15a74df871c4774b2288ab162a2d7db11520c6945dc09f> .
+
+<https://aa.perseus.org/id/event/413b089beb90f85584c99474ef348eefbbe7b287f6f924e1cfc13f7c7ec7f036> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/932b0c82da773fab9ebda59bf8a0889d66bdf89fa25b3e4fccfc09ab870bfc16> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/0fa887487e18ee58fe93ddd85c72ff3013c70c4aa322122d40ec13ea0e68644e> .
+
+<https://aa.perseus.org/id/event/487a67a2e63c0e14c09f00ce1dad251256ed6950608eb6e00adbdfd76832f7eb> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/bca3abe27af1ba95aeaa23319a84ad671508f4ef8171aa9f17e577d29b6ea846> ;
+    crm:P15_was_influenced_by <https://aa.perseus.org/id/person/ac87b69c25e88abf60f40feb2b70ea5490a95f16b357e0c210852c74981a2eba> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300404288> .
+
+<https://aa.perseus.org/id/event/5163269d8521b8305e0543fc919bf4b21898c23bc5e7dc27732b115f4f3fe23b> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/d7b94eee1426515e67619d8b44d25b6e964b421516cc5717c643510a6661204f> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/group/f58eb2b9c10628cf99ea6cefb78bbf7c386390cea588f24d9da0125b3a2e4660> .
+
+<https://aa.perseus.org/id/event/5eee9e60a80f68a182c5e688b66d4512f34d2abb1e7d93e18697b031c5c14a04> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/e923b00ff1d8549ef101c63683f6106e32275538b588de2bfad3eeda16c5843f> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/group/613da8da6daddaf34cc7689b952c3f67c5b623f679a8101804f3df1e981857ca> .
+
+<https://aa.perseus.org/id/event/6cdca48c91bb6c88e9894d12730fe4fd9a18f493ead1684767b20b38c95d3a52> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/34158c02a6911f108bdc98286fa4d7ac79f5811c41fb8944d51330b3af789ab2> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/dc0bf8b4df57ce70e49ceb99fb12367dbc05f6a2aa9745b1fcf08cc0e6c99cc8> .
+
+<https://aa.perseus.org/id/event/8319d2a74c834c0ef9c707457a14670a547492159b653323b78d9ca640fa1688> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/46f6ad14f259f015b3ec5d176fc7c39bb1a2ce9928ed60efa33b6727f31e3b7e> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/609a054c8b4166211cb4e64f3063b2faad6681b5e2435d0667f95a42b44d6342> .
+
+<https://aa.perseus.org/id/event/868f055c3909dcad3807e4ad9a60bcfe391826faea89626dacac9400ae76c58a> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/7639a8f618fa3b34981f8a589ea9a8a9617a721b75f0b6dd81dfeee05d6323cf> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/6a829618ec3db0a2a54f24e643ec52b0f3aa381280c1f835ba8bee5f010f85ea> .
+
+<https://aa.perseus.org/id/event/953bcf3749f7a8a1ef2211522dee2b882863200c65ba7bf5e1e7132fa4aaa6fc> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/8145e9e82469be83dac11391e1d6953f10e73d94f002214c517595ae096c9b01> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/f31c9a27c3f1c2f10249f1099d4a58ac38dce13f28ae6fab52ccf0c2a8ef3652> .
+
+<https://aa.perseus.org/id/event/9ed237df01a5c2d99026159b13a59410b9a02b2d7451c145808e91208891d00e> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/cb19f3527e53e85d57edd7722b99172e2f0573b5c5f5de1353d2a439d0cc0a5c> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/003a354d7ca9b653dea672fa94b8c94ad9c14137641e068ad7dab20646e7a1ff>,
+        <https://aa.perseus.org/id/person/866d64f61be6953af889033516a5c3c1cae2ca5666c695e36b82af515b839b88> .
+
+<https://aa.perseus.org/id/event/e6e9c1d5dd23c33b7c1f4502c2464591962731ed5e629a27d78257eb82379fcc> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/94fe2977172765d9edb35376ac75465d96aaf992c493a0d76d5c3202d4cd1f3a> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/07ae04272abe67bcf2620a91bb916984dbb61f6a310bf6ff62ef001fbd33834b> .
+
+<https://aa.perseus.org/id/event/eaab540c7ffba9c6c96dd58e71b486a37b48628b63158ae25ad53bcdb3d72cea> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/2d1c09ba5330d8d2134458643fa4b554ca83585c44d39277107eb7d46bcf4d02> ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/9c91175b7f9bf297d2a033bc4a9b0f0e47b76362dbc48164f01eac071160eaff> .
+
+<https://aa.perseus.org/id/person/206c60a62b1ef587916a2cd9f4f784d8a3dd11226052f503d0692e5b4ecb0802> a crm:E21_Person ;
+    rdfs:label "Epeleios Painter" .
+
+<https://aa.perseus.org/id/person/2e753689dc765329a2354783708451c583f57e3d3ba62d051ffc6b170fac11ad> a crm:E21_Person ;
+    rdfs:label "Boot Painter" .
+
+<https://aa.perseus.org/id/person/a636f21f0dad958f71b4af1f525f053ff8e2e64643e65d3b64e915303aad5c84> a crm:E21_Person ;
+    rdfs:label "Wedding Painter" .
+
+<https://aa.perseus.org/id/thing/9b4ad561293221536e8761b8f6cf2645994f035392031c6577c461ce9833695b> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/f16e13f269bcd6d3e535049e146bbf1b897e3f3b9b2a3fbfcf2d904abf8c2307> .
+
+<https://aa.perseus.org/id/thing/dc92f06630e14017de3133350af016cbcbd4017154777042fe7aea5cac3903f0> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/0c8149419564023e325d21df21b75f75dd0becf612fa812978345ccf857e3f1c> .
+
+<https://aa.perseus.org/id/event/91d731789efd219b9439d236b71f7d2a45c4725a5bd23d47c8266c7977c4296d> a crm:E66_Formation ;
+    crm:P15_was_influenced_by <https://aa.perseus.org/id/person/0fa887487e18ee58fe93ddd85c72ff3013c70c4aa322122d40ec13ea0e68644e> .
+
+<https://aa.perseus.org/id/event/cbbfd8d81777f3f513bcb83cb4ecf13e7209687957e668dca59f9c6f6c9022df> a crm:E66_Formation ;
+    crm:P15_was_influenced_by <https://aa.perseus.org/id/person/0fa887487e18ee58fe93ddd85c72ff3013c70c4aa322122d40ec13ea0e68644e> .
+
+<https://aa.perseus.org/id/group/613da8da6daddaf34cc7689b952c3f67c5b623f679a8101804f3df1e981857ca> a crm:E74_Group ;
+    rdfs:label "Followers of Makron" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300404282> ;
+    crm:P95i_was_formed_by <https://aa.perseus.org/id/event/91d731789efd219b9439d236b71f7d2a45c4725a5bd23d47c8266c7977c4296d> .
+
+<https://aa.perseus.org/id/group/912d5ec7ddd8c1b7c89d61ebdc5532188617e9607e5d29eebfea834c3cd5016d> a crm:E74_Group ;
+    rdfs:label "Group E" .
+
+<https://aa.perseus.org/id/group/f58eb2b9c10628cf99ea6cefb78bbf7c386390cea588f24d9da0125b3a2e4660> a crm:E74_Group ;
+    rdfs:label "School of Makron" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300404284> ;
+    crm:P95i_was_formed_by <https://aa.perseus.org/id/event/cbbfd8d81777f3f513bcb83cb4ecf13e7209687957e668dca59f9c6f6c9022df> .
+
+<https://aa.perseus.org/id/person/003a354d7ca9b653dea672fa94b8c94ad9c14137641e068ad7dab20646e7a1ff> a crm:E21_Person ;
+    rdfs:label "Euphronios" .
+
+<https://aa.perseus.org/id/person/07ae04272abe67bcf2620a91bb916984dbb61f6a310bf6ff62ef001fbd33834b> a crm:E21_Person ;
+    rdfs:label "Altenburg Painter" .
+
+<https://aa.perseus.org/id/person/581eed583ae6f51884b2ab4dd20c88891af03a278052ef7509fd308ba9c36c65> a crm:E21_Person ;
+    rdfs:label "Tleson Painter" .
+
+<https://aa.perseus.org/id/person/609a054c8b4166211cb4e64f3063b2faad6681b5e2435d0667f95a42b44d6342> a crm:E21_Person ;
+    rdfs:label "Painter of Munich 237" .
+
+<https://aa.perseus.org/id/person/6a829618ec3db0a2a54f24e643ec52b0f3aa381280c1f835ba8bee5f010f85ea> a crm:E21_Person ;
+    rdfs:label "Phaidimos" .
+
+<https://aa.perseus.org/id/person/866d64f61be6953af889033516a5c3c1cae2ca5666c695e36b82af515b839b88> a crm:E21_Person ;
+    rdfs:label "Onesimos" .
+
+<https://aa.perseus.org/id/person/9158bd3a83f524979f15a74df871c4774b2288ab162a2d7db11520c6945dc09f> a crm:E21_Person ;
+    rdfs:label "Boreas Painter" .
+
+<https://aa.perseus.org/id/person/9c91175b7f9bf297d2a033bc4a9b0f0e47b76362dbc48164f01eac071160eaff> a crm:E21_Person ;
+    rdfs:label "François Duquesnoy" .
+
+<https://aa.perseus.org/id/person/ac87b69c25e88abf60f40feb2b70ea5490a95f16b357e0c210852c74981a2eba> a crm:E21_Person ;
+    rdfs:label "Antiphon Painter" .
+
+<https://aa.perseus.org/id/person/b17426f1cdd94d692490320f403b0d3fc675db2ded7f4bd36ed9db76f809c9dd> a crm:E21_Person ;
+    rdfs:label "Tleson" .
+
+<https://aa.perseus.org/id/person/b43198ead2901ec9eacee3ce5ba09e5de03323c99337bb7c7f1233dcaed76e61> a crm:E21_Person ;
+    rdfs:label "Phineus Painter" .
+
+<https://aa.perseus.org/id/person/dc0bf8b4df57ce70e49ceb99fb12367dbc05f6a2aa9745b1fcf08cc0e6c99cc8> a crm:E21_Person ;
+    rdfs:label "Amykos Painter" .
+
+<https://aa.perseus.org/id/person/f31c9a27c3f1c2f10249f1099d4a58ac38dce13f28ae6fab52ccf0c2a8ef3652> a crm:E21_Person ;
+    rdfs:label "Painter of the Bari Orestes" .
+
+<https://aa.perseus.org/id/text/0c8149419564023e325d21df21b75f75dd0becf612fa812978345ccf857e3f1c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Boot Painter or Wedding Painter"@en .
+
+<https://aa.perseus.org/id/text/1bf66e1923f20b6c9a4627ac91a8a51918404e4a323d186553bb086a1b4862f6> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the manner of the Antiphon Painter"@en .
+
+<https://aa.perseus.org/id/text/1cbb70fe34b864eaa400446b952685b824b0143f3c296d524e223b425d0de7ae> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to a follower of Makron"@en .
+
+<https://aa.perseus.org/id/text/1d931edaf9eb7375fbb2d4d62950285b8a2682b73447f057b275854d4086e2a3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to a painter of Group E"@en .
+
+<https://aa.perseus.org/id/text/38f783f11b6658bf14bb151563942bd17b8355a8f29c794c749b26ae7d06acb4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to Makron"@en .
+
+<https://aa.perseus.org/id/text/3fec43c646a789c7d43d39c5d3f156654fc173dea7546ac3cc1780c03878edb8> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Signed by Phaidimos as sculptor"@en .
+
+<https://aa.perseus.org/id/text/5cde4e52bd966536e060d683486f8b082b90b353c48511ebc8078220aa6d71c5> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Signed by Euphronios as potter; Attributed to Onesimos"@en .
+
+<https://aa.perseus.org/id/text/63c27ababb8bd5b7dc39eb99f8b41a9646432aca800116df6c3f5558f5d2487e> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Painter of Munich 237"@en .
+
+<https://aa.perseus.org/id/text/694a28431d99cc96d5f06f3b28f13e9d0f403a85c21f91ad3359be54406d8a0e> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Boreas Painter"@en .
+
+<https://aa.perseus.org/id/text/6dd7c2ae399afdd88bff688468859b4ef0c321dc8e4c7122b8b8cd570c1eba9a> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "François Duquesnoy" .
+
+<https://aa.perseus.org/id/text/774071212732a81a1e6c67780dcd21be931e463b9ed5e860b9bc60a8c906f734> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Painter of the Bari Orestes"@en .
+
+<https://aa.perseus.org/id/text/99f8bccb801ecba7c1828fb3b6b58f9a02f5a188ebfb47ef7cfa6c7eb20d0356> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Altenburg Painter"@en .
+
+<https://aa.perseus.org/id/text/a0f889b3be52f1edf4a79433ec540d6ca22f5d12d3ddc1eec054ebedde1a7cf1> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Phineus Painter"@en .
+
+<https://aa.perseus.org/id/text/b8ec0b8b026914fa64790caf78cc96f8f5993c07c35f60c162a301cc38faa8df> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Amykos Painter"@en .
+
+<https://aa.perseus.org/id/text/c0c46557f5babbff19bdc6197bff47834abedc7931daafef3a52babc879a046c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Signed by Tleson as potter; Attributed to the Tleson Painter"@en .
+
+<https://aa.perseus.org/id/text/f16e13f269bcd6d3e535049e146bbf1b897e3f3b9b2a3fbfcf2d904abf8c2307> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the Epeleios Painter ? [DvB]"@en .
+
+<https://aa.perseus.org/id/text/f2d0757f578878a215a45615700deabbf64db0563047593b56661627cf268e77> a crm:E33_Linguistic_Object ;
+    rdfs:label "Attribution"@en ;
+    crm:P190_has_symbolic_content "Attributed to the /Attributed as School of Makron [DvB]"@en .
+
+<https://aa.perseus.org/id/thing/2d1c09ba5330d8d2134458643fa4b554ca83585c44d39277107eb7d46bcf4d02> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/6dd7c2ae399afdd88bff688468859b4ef0c321dc8e4c7122b8b8cd570c1eba9a> .
+
+<https://aa.perseus.org/id/thing/34158c02a6911f108bdc98286fa4d7ac79f5811c41fb8944d51330b3af789ab2> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/b8ec0b8b026914fa64790caf78cc96f8f5993c07c35f60c162a301cc38faa8df> .
+
+<https://aa.perseus.org/id/thing/46f6ad14f259f015b3ec5d176fc7c39bb1a2ce9928ed60efa33b6727f31e3b7e> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/63c27ababb8bd5b7dc39eb99f8b41a9646432aca800116df6c3f5558f5d2487e> .
+
+<https://aa.perseus.org/id/thing/4df4d9bd67885b3397ab433c1152e7887b642d37001f364798ecef0dd78076fc> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/a0f889b3be52f1edf4a79433ec540d6ca22f5d12d3ddc1eec054ebedde1a7cf1> .
+
+<https://aa.perseus.org/id/thing/64ddc5f5a696bd22c07316bdb02cfb32e37994f6c78b4e46f907c7249ef3850b> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/c0c46557f5babbff19bdc6197bff47834abedc7931daafef3a52babc879a046c> .
+
+<https://aa.perseus.org/id/thing/7639a8f618fa3b34981f8a589ea9a8a9617a721b75f0b6dd81dfeee05d6323cf> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/3fec43c646a789c7d43d39c5d3f156654fc173dea7546ac3cc1780c03878edb8> .
+
+<https://aa.perseus.org/id/thing/8145e9e82469be83dac11391e1d6953f10e73d94f002214c517595ae096c9b01> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/774071212732a81a1e6c67780dcd21be931e463b9ed5e860b9bc60a8c906f734> .
+
+<https://aa.perseus.org/id/thing/815966ba60fe021cc501bf40f9a9eda21052ac9acf1d84bd7be1f8e9408ac71e> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/694a28431d99cc96d5f06f3b28f13e9d0f403a85c21f91ad3359be54406d8a0e> .
+
+<https://aa.perseus.org/id/thing/932b0c82da773fab9ebda59bf8a0889d66bdf89fa25b3e4fccfc09ab870bfc16> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/38f783f11b6658bf14bb151563942bd17b8355a8f29c794c749b26ae7d06acb4> .
+
+<https://aa.perseus.org/id/thing/94fe2977172765d9edb35376ac75465d96aaf992c493a0d76d5c3202d4cd1f3a> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/99f8bccb801ecba7c1828fb3b6b58f9a02f5a188ebfb47ef7cfa6c7eb20d0356> .
+
+<https://aa.perseus.org/id/thing/bca3abe27af1ba95aeaa23319a84ad671508f4ef8171aa9f17e577d29b6ea846> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1bf66e1923f20b6c9a4627ac91a8a51918404e4a323d186553bb086a1b4862f6> .
+
+<https://aa.perseus.org/id/thing/c95f555757eb6705b9e13df58d1fcc1673923f88be411e61015d472ab576bb5b> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1d931edaf9eb7375fbb2d4d62950285b8a2682b73447f057b275854d4086e2a3> .
+
+<https://aa.perseus.org/id/thing/cb19f3527e53e85d57edd7722b99172e2f0573b5c5f5de1353d2a439d0cc0a5c> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/5cde4e52bd966536e060d683486f8b082b90b353c48511ebc8078220aa6d71c5> .
+
+<https://aa.perseus.org/id/thing/d7b94eee1426515e67619d8b44d25b6e964b421516cc5717c643510a6661204f> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/f2d0757f578878a215a45615700deabbf64db0563047593b56661627cf268e77> .
+
+<https://aa.perseus.org/id/thing/e923b00ff1d8549ef101c63683f6106e32275538b588de2bfad3eeda16c5843f> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1cbb70fe34b864eaa400446b952685b824b0143f3c296d524e223b425d0de7ae> .
+
+<https://aa.perseus.org/id/person/0fa887487e18ee58fe93ddd85c72ff3013c70c4aa322122d40ec13ea0e68644e> a crm:E21_Person ;
+    rdfs:label "Makron" .
+

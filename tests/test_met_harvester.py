@@ -97,8 +97,10 @@ def test_staging_mapping(sample_object_data):
     tag = next(g.objects(s, STG.hasSubject))
     assert (tag, STG.subject, Literal("Dionysus", lang="en")) in g
     assert len(list(g.objects(s, STG.hasImage))) == 2
-    person = URIRef("https://aa.perseus.org/staging/person/met:161")
-    assert (s, STG.hasPerson, person) in g
+    [attribution] = g.objects(s, STG.hasAttribution)
+    person = g.value(attribution, STG.maker)
+    assert "/person/met:161/" in str(person)
+    assert (person, STG.personName, Literal("Amasis Painter")) in g  # without "Attributed to the"
     assert (person, STG.ulanId, URIRef("http://vocab.getty.edu/ulan/500028012")) in g
     assert not list(g.objects(s, STG.placeLabel))  # blanks produce no place triple
 
@@ -123,21 +125,21 @@ def test_awkward_real_world_values_do_not_drop_record(sample_object_data):
     g = Graph()
     met_object_to_staging(g, obj)
     assert not list(g.objects(EXS["o/met:254904"], STG.hasSubject))
-    assert not list(g.objects(EXS["o/met:254904"], STG.hasPerson))
+    assert not list(g.objects(EXS["o/met:254904"], STG.hasAttribution))
 
 
 def test_every_model_field_is_mapped():
-    """Each MetObject field must be referenced by met_object_to_staging."""
+    """Each MetObject field must be referenced in staging."""
     import inspect
     from paa_graph_kb.harvesters import met_harvester
-    src = inspect.getsource(met_harvester.met_object_to_staging)
+    src = inspect.getsource(met_harvester.met_object_to_staging) + inspect.getsource(met_harvester._stage_makers)
     missing = [f for f in MetObject.model_fields if f"obj.{f}" not in src]
     assert not missing, missing
 
 
 def test_full_record_round_trip(sample_object_data):
     d = dict(sample_object_data, isHighlight=True, isTimelineWork=True, dynasty="", reign="", portfolio="Series A",
-             artistRole="Artist", artistPrefix="Attributed to", artistDisplayName="Attributed to the Amasis Painter",
+             artistRole="Artist", artistPrefix="Attributed to the", artistDisplayName="Amasis Painter",
              artistDisplayBio="Greek, active ca. 560–515 BCE", artistSuffix="", artistAlphaSort="Amasis Painter",
              artistNationality="Greek", artistBeginDate="-560", artistEndDate="-515", artistGender="",
              artistWikidata_URL="https://www.wikidata.org/wiki/Q1", artistULAN_URL="http://vocab.getty.edu/page/ulan/500028012",
@@ -155,11 +157,11 @@ def test_full_record_round_trip(sample_object_data):
     assert (tag, STG.subjectWikidata, URIRef("http://www.wikidata.org/entity/Q41680")) in g
     m = next(g.objects(s, STG.hasMeasurement))  # from `measurements`, not dimensionsParsed
     assert (m, STG.measurementType, Literal("Height")) in g and (m, STG.measurementUnit, Literal("cm")) in g
-    person = URIRef("https://aa.perseus.org/staging/person/met:161")
-    assert (person, STG.personPrefix, Literal("Attributed to")) in g
+    [attribution] = g.objects(s, STG.hasAttribution)  # artist* merged onto the constituent, no duplicate node
+    assert (s, STG.attribution, Literal("Attributed to the Amasis Painter", lang="en")) in g
+    person = g.value(attribution, STG.maker)
     assert (person, STG.personDateBegin, Literal(-560, datatype=XSD.integer)) in g
     assert (person, STG.wikidataId, URIRef("http://www.wikidata.org/entity/Q1")) in g
-    assert len(list(g.objects(s, STG.hasPerson))) == 1  # artist* merged onto the constituent, no duplicate node
     assert not list(g.objects(s, STG.dynasty))  # empty -> no triple
 
 

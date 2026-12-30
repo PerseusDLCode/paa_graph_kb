@@ -17,9 +17,17 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from paa_graph_kb.vocabularies.aat_mappings import get_aat_uri, linkable
+from paa_graph_kb.vocabularies.aat_mappings import get_aat_uri
 
 HERE = Path(__file__).parent
+# The rule that HAM and Cleveland shared until the build of 2026-12-30 (now vocabularies/wordings.py)
+_NO_LINK = re.compile(r"\?|\bor\b|\bpossibly\b|south italian|gra?eco-|indo-greek|electrum|electrotype", re.I)
+
+
+def linkable(term: str) -> str:
+    return "" if _NO_LINK.search(term) else term
+
+
 WORDS = r"\bpossibl[ey]\b|\bprobabl[ey]\b|\bperhaps\b|\blikely\b|\bapparently\b|\bpresumably\b|\bseemingly\b"
 MARK = re.compile(r"\?|" + WORDS, re.I)
 OR = re.compile(r"\bor\b", re.I)

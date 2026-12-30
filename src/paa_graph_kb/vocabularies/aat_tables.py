@@ -32,6 +32,7 @@ AAT = "http://vocab.getty.edu/aat/"
 VOC = Namespace("https://aa.perseus.org/vocab#")
 CATEGORIES = ("object_types", "materials", "techniques", "cultures", "classifications")  # search order for "all"
 TABLES = (*CATEGORIES, "roles")
+RULES = "attribution_rules.csv"
 COLUMNS = ("source_term", "scope", "aat_id", "aat_label", "match", "status", "reviewer", "date", "note")
 STATUSES = ("proposed", "reviewed", "rejected")
 MATCHES = ("exact", "broader", "related")
@@ -114,11 +115,40 @@ def get_aat_id(term: str, category: str = "all", source: str | None = None, root
     return uri.rsplit("/", 1)[-1] if uri else None
 
 
+@dataclass(frozen=True)
+class AttributionRule:
+    """How the graph records one wording around a maker's name (attribution_rules.csv; paa_vocabularies README)."""
+
+    wording: str  # lower-cased, without a last "the"
+    position: str  # before or after the name, or the "name" itself
+    rule: str  # maker, influence, group, member or text; empty for a wording after the name
+    named: str  # words that belong before the name: "School of"
+    doubt: str  # possibly, probably, or; empty when there is none
+    aat_id: str
+
+
+def attribution_rules(root: Path | None = None) -> dict[tuple[str, str], AttributionRule]:
+    """The rules by (position, wording). A rejected row is left out, so its wording is kept as text only."""
+    return _read_rules(tables_dir(root) / RULES)
+
+
+@lru_cache(maxsize=None)
+def _read_rules(path: Path) -> dict[tuple[str, str], AttributionRule]:
+    if not path.exists():
+        raise RuntimeError(f"No {path.name} in {path.parent}: the makers' rules are missing from this checkout of "
+                           "paa_vocabularies. Update it to a version that has the table.")
+    with open(path, newline="", encoding="utf-8") as f:
+        return {(r["position"], r["wording"]): AttributionRule(**{k: r[k] for k in AttributionRule.__annotations__})
+                for r in csv.DictReader(f) if r["status"] != "rejected"}
+
+
 def tables_version(root: Path | None = None) -> str:
     """SHA-256 over the table files, to name the table version a graph was built from."""
     h = hashlib.sha256()
     for name in TABLES:
         h.update((tables_dir(root) / f"{name}.csv").read_bytes())
+    if (rules := tables_dir(root) / RULES).exists():
+        h.update(rules.read_bytes())
     return h.hexdigest()
 
 

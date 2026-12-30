@@ -25,7 +25,7 @@ def subjects_with(g: Graph, segment: str) -> set[str]:
 
 def test_person_birth_death_and_places_are_built() -> None:
     g = construct("16_construct_persons.rq", """
-        <urn:p1> a stg:Person ; stg:personid 7 ; stg:personDisplayName "Ann" ;
+        <urn:p1> a stg:Person ; stg:personid 7 ; stg:personName "Ann" ;
             stg:personBirthYear "-500" ; stg:personBirthPlace "Athens" ; stg:personDeathYear "-430" .
     """)
     assert len(subjects_with(g, "event")) == 2
@@ -33,7 +33,7 @@ def test_person_birth_death_and_places_are_built() -> None:
     assert len(subjects_with(g, "place")) == 1  # birth place only; no death place staged
 
 
-def test_person_without_display_name_is_not_created() -> None:
+def test_person_without_a_name_is_not_created() -> None:
     g = construct("16_construct_persons.rq", "<urn:p2> a stg:Person ; stg:personid 8 .")
     assert len(g) == 0
 

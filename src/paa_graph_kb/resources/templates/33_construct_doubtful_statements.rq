@@ -1,0 +1,39 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# ============================================================================
+# Template 33: statements that a museum is not sure of
+# ============================================================================
+#
+# "Culture: Roman?" is a crm:E13_Attribute_Assignment on the object, typed
+# possibly (aat:300435722) or probably (aat:300435721), and never the plain link
+# crm:P2_has_type aat:300020533. The same form serves culture, object type and
+# material (about the object) and makers (about its production). A choice
+# ("Greek or Etruscan") is one statement for each side, both labelled with the
+# museum's words. Patterns 1 to 9 of docs/uncertain_assertions/examples.ttl;
+# https://linked.art/model/assertion/.
+#
+# The address is a hash of the subject, the property and the value.
+# ============================================================================
+
+CONSTRUCT {
+  ?subject crm:P140i_was_attributed_by ?assignment .
+  ?assignment a crm:E13_Attribute_Assignment ;
+              rdfs:label ?wording ;
+              crm:P2_has_type ?degree ;
+              crm:P177_assigned_property_of_type ?property ;
+              crm:P141_assigned ?value .
+  ?prod a crm:E12_Production ;
+        crm:P108_has_produced ?obj .
+}
+WHERE {
+  ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid ; stg:hasDoubt ?d .
+  ?d stg:doubtAbout ?about ; stg:doubtProperty ?property ; stg:doubtValue ?value ;
+     stg:doubtDegree ?degree ; stg:doubtWording ?wording .
+  OPTIONAL { ?s stg:objectIRI ?museumIRI }  # the museum's own address, if staged
+  BIND( COALESCE(?museumIRI, IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid)))))) AS ?obj )
+  BIND( IF(?about = "production", IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("prod|", ?src, ":", STR(?oid))))), ?unbound) AS ?prod )
+  BIND( COALESCE(?prod, ?obj) AS ?subject )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/assignment/", SHA256(CONCAT("doubt|", STR(?subject), "|", STR(?property), "|", STR(?value))))) AS ?assignment )
+}

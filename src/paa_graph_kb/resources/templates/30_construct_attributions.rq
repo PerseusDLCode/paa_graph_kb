@@ -3,20 +3,23 @@ PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # ============================================================================
-# Template 30: attributions, as text and as links to the makers named
+# Template 30: attributions at HAM, the Met and Cleveland
 # ============================================================================
 #
-# The museum's attribution is kept as text on the object, with its qualifier
-# ("Manner of Lysippides Painter (...)"). The production is linked to a maker
-# only where staging has stg:madeBy, that is where the museum names one without
-# a doubtful qualifier (forum, track-a/perseus-remodel-spec: direct attributions
-# only; groups, classes and workshops as crm:E74_Group).
+# The museum's words are kept as text on the object, whatever they are. What else
+# they say is decided in staging, from attribution_rules.csv in paa_vocabularies
+# (stg:attributionRule; forum, track-a/uncertain-assertions):
 #
-# Used by Cleveland. Templates 16, 17, 26 and 27 serve HAM and Met and link every
-# qualifier alike; see track-a/attribution-qualifiers.
+#   maker      the production was carried out by the artist, or by the named group
+#   influence  the production was influenced by the artist, and is typed with the
+#              qualifier ("manner of"); no maker
+#   group      carried out by a group ("School of Makron"), typed with the
+#              qualifier, whose formation the artist influenced
+#   doubt      template 33 writes the statement; here only what it points to
+#   text, unlisted   nothing more
 #
-# Maker IRI: a hash of the maker's staging node, which carries the museum's name,
-# so that equal numbers at two museums are never one person.
+# Template 17 adds the maker's role, 16 and 26 describe HAM's and the Met's makers;
+# Cleveland's are described here.
 # ============================================================================
 
 CONSTRUCT {
@@ -27,24 +30,43 @@ CONSTRUCT {
 
   ?prod a crm:E12_Production ;
         crm:P108_has_produced ?obj ;
-        crm:P14_carried_out_by ?maker .
+        crm:P14_carried_out_by ?by ;
+        crm:P15_was_influenced_by ?influence ;
+        crm:P2_has_type ?prodType .
+
   ?maker a ?class ;
-         rdfs:label ?name ;
-         crm:P1_is_identified_by ?nameNode .
+         rdfs:label ?name .
+  ?maker crm:P1_is_identified_by ?nameNode .
   ?nameNode a crm:E33_E41_Linguistic_Appellation ;
             rdfs:label "Primary name"@en ;
             crm:P190_has_symbolic_content ?name .
+
+  ?group a crm:E74_Group ;
+         rdfs:label ?groupName ;
+         crm:P2_has_type ?groupType ;
+         crm:P95i_was_formed_by ?formation .
+  ?formation a crm:E66_Formation ;
+             crm:P15_was_influenced_by ?maker .
 }
 WHERE {
-  ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid ; stg:objectIRI ?obj ; stg:attribution ?text .
+  ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid ; stg:attribution ?text .
+  OPTIONAL { ?s stg:objectIRI ?museumIRI }  # the museum's own address, if staged
+  BIND( COALESCE(?museumIRI, IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid)))))) AS ?obj )
   BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("attribution|", STR(?obj))))) AS ?note )
 
   OPTIONAL {
-    ?s stg:madeBy ?m .
-    ?m a ?stagedClass ; stg:personName ?name .
+    ?s stg:hasAttribution ?a .
+    ?a stg:attributionRule ?rule ; stg:maker ?m .
+    ?m a ?stagedClass ; stg:personIRI ?maker ; stg:personName ?name .
     BIND( IF(?stagedClass = stg:Group, crm:E74_Group, crm:E21_Person) AS ?class )
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/", IF(?stagedClass = stg:Group, "group/", "person/"), SHA256(STR(?m)))) AS ?maker )
-    BIND( IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("maker|", STR(?m), "|", LCASE(STR(?name)))))) AS ?nameNode )
+    OPTIONAL { ?a stg:qualifierAAT ?qualifier }
+    OPTIONAL { ?a stg:groupIRI ?group ; stg:groupName ?groupName }
   }
-  BIND( IF(BOUND(?m), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("prod|", ?src, ":", STR(?oid))))), ?unbound) AS ?prod )
+  BIND( IF(?rule = "maker", ?maker, IF(?rule = "group", ?group, ?unbound)) AS ?by )
+  BIND( IF(?rule = "influence", ?maker, ?unbound) AS ?influence )
+  BIND( IF(?rule = "influence", ?qualifier, ?unbound) AS ?prodType )
+  BIND( IF(BOUND(?group), ?qualifier, ?unbound) AS ?groupType )
+  BIND( IF(BOUND(?group), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("formation|", STR(?group))))), ?unbound) AS ?formation )
+  BIND( IF(BOUND(?by) || BOUND(?influence), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("prod|", ?src, ":", STR(?oid))))), ?unbound) AS ?prod )
+  BIND( IF(BOUND(?m) && ?src = "cleveland", IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("maker|", STR(?m), "|", LCASE(STR(?name)))))), ?unbound) AS ?nameNode )
 }

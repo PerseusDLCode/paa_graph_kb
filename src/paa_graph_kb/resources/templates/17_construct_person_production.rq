@@ -9,21 +9,19 @@ PREFIX la:   <https://linked.art/ns/terms/>
 # Template 17: Person Production Relationships with AAT Role Classification
 # ============================================================================
 #
-# Links persons to production events with qualified roles.
-# Maps artist, maker, author, donor, and other agent relationships to CIDOC-CRM.
+# Links persons to production events with their roles, at HAM and the Met: makers
+# where the museum names them as such (stg:attributionRule "maker"; see template 30
+# for every other attribution), and HAM's other people (rulers, moneyers).
 #
 # Key Features:
 # - Uses PC14_carried_out_by (property class) for qualified relationships
 # - Maps roles to Getty AAT URIs for standardized classification
-# - Supports attribution qualifiers (attributed to, workshop of, after, etc.)
 # - Links role types via la:equivalent to AAT concepts
 #
 # Role Mapping Examples:
 # - Artist → aat:300025103
 # - Author → aat:300025492
 # - Donor → aat:300025234
-# - Attributed to → aat:300404269
-# - Workshop of → aat:300404274
 #
 # ============================================================================
 
@@ -35,7 +33,7 @@ CONSTRUCT {
         crm:P108_has_produced ?obj .
 
   # Person entity
-  ?person a crm:E21_Person .
+  ?person a ?class .
 
   # Role assignment (connect person to production via role)
   ?roleAssignment a crm:PC14_carried_out_by ;
@@ -56,12 +54,27 @@ WHERE {
   # Find objects with associated people
   ?s a stg:Object ;
      stg:source ?src ;
-     stg:objectid ?oid ;
-     stg:hasPerson ?personStaging .
+     stg:objectid ?oid .
 
-  # Person staging node
-  ?personStaging stg:personid ?personid ;
+  {
+    ?s stg:hasPerson ?personStaging .
+    ?personStaging stg:personid ?personid ;
+                   stg:personRole ?role .
+    BIND( IRI(CONCAT("https://aa.perseus.org/id/person/", STR(?personid))) AS ?person )
+    BIND( crm:E21_Person AS ?class )
+  }
+  UNION
+  {
+    ?s stg:hasAttribution ?attribution .
+    ?attribution stg:attributionRule ?rule ;
+                 stg:maker ?personStaging ;
                  stg:personRole ?role .
+    ?personStaging a ?stagedClass ;
+                   stg:personIRI ?person .
+    OPTIONAL { ?personStaging stg:personid ?personid }  # HAM only
+    FILTER( ?rule = "maker" )  # as a constant above, rdflib would pair every maker with every object
+    BIND( IF(?stagedClass = stg:Group, crm:E74_Group, crm:E21_Person) AS ?class )
+  }
 
   # Object and production URIs
   BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(STR(?src), ":", STR(?oid))))) AS ?obj )
@@ -73,12 +86,9 @@ WHERE {
            CONCAT("Production of ", STR(?title)),
            CONCAT("Production of object ", STR(?oid))) AS ?prodLabel )
 
-  # Person URI
-  BIND( IRI(CONCAT("https://aa.perseus.org/id/person/", STR(?personid))) AS ?person )
-
   # Role assignment node (property class pattern for qualified relationship)
   BIND( IRI(CONCAT("https://aa.perseus.org/id/assignment/",
-                   SHA256(CONCAT(STR(?src), ":", STR(?oid), "|person:", STR(?personid), "|role:", LCASE(STR(?role)))))) AS ?roleAssignment )
+                   SHA256(CONCAT(STR(?src), ":", STR(?oid), "|person:", COALESCE(STR(?personid), STR(?person)), "|role:", LCASE(STR(?role)))))) AS ?roleAssignment )
 
   # Role type URI
   BIND( IRI(CONCAT("https://aa.perseus.org/id/type/role/", SHA256(LCASE(STR(?role))))) AS ?roleType )
@@ -93,21 +103,17 @@ WHERE {
     IF(CONTAINS(?roleNorm, "author"), aat:300025492,
     IF(CONTAINS(?roleNorm, "maker"), aat:300251917,
     IF(CONTAINS(?roleNorm, "constituent"), aat:300025103,
-    IF(CONTAINS(?roleNorm, "attributed"), aat:300404269,
-    IF(CONTAINS(?roleNorm, "workshop"), aat:300404274,
     IF(CONTAINS(?roleNorm, "donor"), aat:300025234,
     IF(CONTAINS(?roleNorm, "owner"), aat:300025234,
     aat:300386174
-  )))))))) AS ?aatRole)
+  )))))) AS ?aatRole)
 
   # Simple label for AAT role
   BIND(
     IF(CONTAINS(?roleNorm, "artist"), "artist",
     IF(CONTAINS(?roleNorm, "author"), "author",
-    IF(CONTAINS(?roleNorm, "attributed"), "attributed to",
-    IF(CONTAINS(?roleNorm, "workshop"), "workshop of",
     IF(CONTAINS(?roleNorm, "donor"), "donor",
-    "creator"))))) AS ?aatLabel)
+    "creator"))) AS ?aatLabel)
 
   # Only create links for meaningful roles (filter out empty roles)
   FILTER(BOUND(?role) && STRLEN(STR(?role)) > 0)

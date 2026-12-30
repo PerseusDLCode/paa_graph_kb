@@ -1,0 +1,69 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/event/53dfa3eaf136ccf0ce1e6e6a2277d599d8ab07b508d5be8059c4d73f26873f45> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/9b4ad561293221536e8761b8f6cf2645994f035392031c6577c461ce9833695b> ;
+    crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/44ef41b2fb3bc2e96f01912daeb764875c9ea9af21e7beb3a570e7e134a7aac5> .
+
+<https://aa.perseus.org/id/event/7ea520437dc6bc54e800348c441981f38b0baaf247353829e4289cb4cd50f56f> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/dc92f06630e14017de3133350af016cbcbd4017154777042fe7aea5cac3903f0> ;
+    crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/a91e06a582a2ee45c9eaad1c65cfd43d4748f0f9fca2248bd0199a597a4e41e8>,
+        <https://aa.perseus.org/id/assignment/cf4760b3620fe7d77dd400720fec9e29b26b0b6e8b6c8437ad4a209f107fbf98> .
+
+<https://aa.perseus.org/id/thing/08a97067dc53917be035142689d17aea663a3fce25574450cd3f41cadd7a5fe9> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/569de06adbd28e6a7f6d105674b4dbfe12817fee8b15769253d3e40f3590f9e6> .
+
+<https://aa.perseus.org/id/thing/7b65483ae7ea67cb98d8b8bf3a04de8570889729c5d49f91cc516a89e30bf937> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/1a3f9cabd50070364e2722a02cf8143ee6b06a99f7ecdec049cff634085279e2> .
+
+<https://aa.perseus.org/id/thing/bf2c20e2634084dcc2d417b1ea1c159d74d5cbf0511803beedcc0e58059180cd> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/3d7c2d87256cdf52fbddce79b6f2fdf3c3c9ae64212ac8c6e36f92e8a39290eb> .
+
+<https://aa.perseus.org/id/thing/c6dc42c90529418c2d873ecc78d45535a92a5c7a8cc2713235e69723c65a35a2> crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/26ba1e0bdb7ebc321de3a13665c4df744582142d9d0048b506a0eaef3e1248f7>,
+        <https://aa.perseus.org/id/assignment/b53be6748b9d527a760c0676661e0ee65b7add94fd7809bf9b2dd265f7852b58> .
+
+<https://aa.perseus.org/id/assignment/1a3f9cabd50070364e2722a02cf8143ee6b06a99f7ecdec049cff634085279e2> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Object type: Kylix fragment?"@en ;
+    crm:P141_assigned <http://vocab.getty.edu/aat/300198842> ;
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/26ba1e0bdb7ebc321de3a13665c4df744582142d9d0048b506a0eaef3e1248f7> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Greek or Etruscan"@en ;
+    crm:P141_assigned <http://vocab.getty.edu/aat/300020471> ;
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/3d7c2d87256cdf52fbddce79b6f2fdf3c3c9ae64212ac8c6e36f92e8a39290eb> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Probably Etruscan"@en ;
+    crm:P141_assigned <http://vocab.getty.edu/aat/300020471> ;
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435721> .
+
+<https://aa.perseus.org/id/assignment/44ef41b2fb3bc2e96f01912daeb764875c9ea9af21e7beb3a570e7e134a7aac5> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Attributed to the Epeleios Painter ? [DvB]"@en ;
+    crm:P141_assigned <https://aa.perseus.org/id/person/206c60a62b1ef587916a2cd9f4f784d8a3dd11226052f503d0692e5b4ecb0802> ;
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/569de06adbd28e6a7f6d105674b4dbfe12817fee8b15769253d3e40f3590f9e6> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Material: Bronze ?"@en ;
+    crm:P141_assigned <http://vocab.getty.edu/aat/300010957> ;
+    crm:P177_assigned_property_of_type crm:P45_consists_of ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/a91e06a582a2ee45c9eaad1c65cfd43d4748f0f9fca2248bd0199a597a4e41e8> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Attributed to the Boot Painter or Wedding Painter"@en ;
+    crm:P141_assigned <https://aa.perseus.org/id/person/2e753689dc765329a2354783708451c583f57e3d3ba62d051ffc6b170fac11ad> ;
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/b53be6748b9d527a760c0676661e0ee65b7add94fd7809bf9b2dd265f7852b58> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Culture: Greek or Etruscan"@en ;
+    crm:P141_assigned <http://vocab.getty.edu/aat/300386130> ;
+    crm:P177_assigned_property_of_type crm:P2_has_type ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/cf4760b3620fe7d77dd400720fec9e29b26b0b6e8b6c8437ad4a209f107fbf98> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Attributed to the Boot Painter or Wedding Painter"@en ;
+    crm:P141_assigned <https://aa.perseus.org/id/person/a636f21f0dad958f71b4af1f525f053ff8e2e64643e65d3b64e915303aad5c84> ;
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+

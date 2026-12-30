@@ -9,7 +9,7 @@ PREFIX la:   <https://linked.art/ns/terms/>
 
 CONSTRUCT {
   # Person entity
-  ?person a crm:E21_Person ;
+  ?person a ?class ;
           rdfs:label ?displayName ;
           crm:P1_is_identified_by ?nameNode ;
           crm:P92i_was_brought_into_existence_by ?birth ;
@@ -76,16 +76,17 @@ WHERE {
   # BIND after its OPTIONAL, not inside it: a BIND inside cannot see variables bound outside the OPTIONAL in
   # engines that follow SPARQL 1.1 (rdflib), so the node was dropped. IF(BOUND(..), .., ?unbound) leaves it
   # unbound when the input is missing.
-  # Find person nodes in staging graph
-  ?personStaging a stg:Person ;
+  # Find person nodes in staging graph. "The Leagros Group" is a group
+  VALUES (?stagedClass ?class) { (stg:Person crm:E21_Person) (stg:Group crm:E74_Group) }
+  ?personStaging a ?stagedClass ;
                  stg:personid ?personid .
 
   # Person URI based on personid
   BIND( IRI(CONCAT("https://aa.perseus.org/id/person/", STR(?personid))) AS ?person )
 
-  # Primary name
+  # Primary name: the name alone. HAM's display name includes the wording of one object ("After Phidias")
   OPTIONAL {
-    ?personStaging stg:personDisplayName ?displayName .
+    ?personStaging stg:personName ?displayName .
   }
   BIND( IF(BOUND(?displayName), IRI(CONCAT("https://aa.perseus.org/id/name/", SHA256(CONCAT("person|", STR(?personid), "|", LCASE(?displayName))))), ?unbound) AS ?nameNode )
 
@@ -148,6 +149,6 @@ WHERE {
   OPTIONAL { ?personStaging stg:wikipediaId ?wikipediaUri }
   OPTIONAL { ?personStaging stg:lcnafId ?lcnafUri }
 
-  # Require at least a display name to create the person
+  # Require at least a name to create the person
   FILTER(BOUND(?displayName))
 }

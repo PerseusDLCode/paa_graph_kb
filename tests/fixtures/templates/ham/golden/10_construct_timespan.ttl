@@ -14,6 +14,10 @@
     crm:P108_has_produced <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> .
 
+<https://aa.perseus.org/id/event/24c98dc68419bda5edd81c17e019935e5e50ea5f290254f6ba687337fd4d80cf> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> .
+
 <https://aa.perseus.org/id/event/26dc618c29dcacb13cc2ac96e9602b22e129684ad26193534f2286186abe6f34> a crm:E12_Production ;
     crm:P108_has_produced <https://aa.perseus.org/id/thing/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/19b5bf94fd1ee7b2a6716eb3cc97e8cc2b4e57a13efc0bdd24a681fcdc38a096> .
@@ -30,9 +34,21 @@
     crm:P108_has_produced <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> .
 
+<https://aa.perseus.org/id/event/564a5bb9691024f951d697d0ab06c09bb33cb23a67231bcb128912e4a6f8a08a> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/022fa7bce180b8de71c553862825262f9fcf2cfa4a060c940c6ae5833a5a7439> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/022fa7bce180b8de71c553862825262f9fcf2cfa4a060c940c6ae5833a5a7439> .
+
 <https://aa.perseus.org/id/event/5e936b1b1dd620ae653c512f34a5f62a5649b187148b4485f69aa8c8bc111913> a crm:E12_Production ;
     crm:P108_has_produced <https://aa.perseus.org/id/thing/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/c4ba8e92927283919dca2cd6e763406ad84246a3efaee193746380f9248da28b> .
+
+<https://aa.perseus.org/id/event/7bb56a0fbb4ab306a4e6ab8cbeae36a682300d18ff97dead7dcd572ab17617f1> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> .
+
+<https://aa.perseus.org/id/event/7fefa19e79346ef0a3de66eb224846f097f22740f9ec2487a1391f291d549e1f> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> .
 
 <https://aa.perseus.org/id/event/864fe243280ce670c056e59fbf2785be12046fa173a77446a2d77235d6970831> a crm:E12_Production ;
     crm:P108_has_produced <https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> ;
@@ -46,9 +62,19 @@
     crm:P108_has_produced <https://aa.perseus.org/id/thing/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> .
 
+<https://aa.perseus.org/id/event/c7994cb4e8aa55351edb4dc31cdbce3817ff6274c68cfd9664e1d1fb036563a7> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/3fa839285a8e3f552a86ed3b9232aad82655d2a449018fec7aac67b75fed843f> ;
+    crm:P4_has_time-span <https://aa.perseus.org/id/timespan/3fa839285a8e3f552a86ed3b9232aad82655d2a449018fec7aac67b75fed843f> .
+
 <https://aa.perseus.org/id/event/e54556c8e1a01d1cc5128845195b1f7524a3c0034910060a0128e8e6662ac809> a crm:E12_Production ;
     crm:P108_has_produced <https://aa.perseus.org/id/thing/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> ;
     crm:P4_has_time-span <https://aa.perseus.org/id/timespan/29a2782263f4870c7bd3bc920c9d3280acf5417b9332518e5948c77efb35c02f> .
+
+<https://aa.perseus.org/id/timespan/022fa7bce180b8de71c553862825262f9fcf2cfa4a060c940c6ae5833a5a7439> a crm:E52_Time-Span ;
+    rdfs:label "5th century BCE",
+        "c. 470-460 BCE" ;
+    crm:P82a_begin_of_the_begin -475 ;
+    crm:P82b_end_of_the_end -465 .
 
 <https://aa.perseus.org/id/timespan/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E52_Time-Span ;
     rdfs:label "510-500 BCE",
@@ -74,11 +100,35 @@
     crm:P82a_begin_of_the_begin -430 ;
     crm:P82b_end_of_the_end -420 .
 
+<https://aa.perseus.org/id/timespan/3fa839285a8e3f552a86ed3b9232aad82655d2a449018fec7aac67b75fed843f> a crm:E52_Time-Span ;
+    rdfs:label "480-470 BCE",
+        "5th century BCE" ;
+    crm:P82a_begin_of_the_begin -480 ;
+    crm:P82b_end_of_the_end -470 .
+
+<https://aa.perseus.org/id/timespan/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> a crm:E52_Time-Span ;
+    rdfs:label "5th-4th century BCE",
+        "c. 400 BCE" ;
+    crm:P82a_begin_of_the_begin -425 ;
+    crm:P82b_end_of_the_end -375 .
+
 <https://aa.perseus.org/id/timespan/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E52_Time-Span ;
     rdfs:label "540 BCE-530 BCE",
         "6th century BCE" ;
     crm:P82a_begin_of_the_begin -540 ;
     crm:P82b_end_of_the_end -530 .
+
+<https://aa.perseus.org/id/timespan/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E52_Time-Span ;
+    rdfs:label "5th century BCE",
+        "c. 460 BCE" ;
+    crm:P82a_begin_of_the_begin -465 ;
+    crm:P82b_end_of_the_end -455 .
+
+<https://aa.perseus.org/id/timespan/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E52_Time-Span ;
+    rdfs:label "6th century BCE",
+        "c. 525-500 BCE" ;
+    crm:P82a_begin_of_the_begin -530 ;
+    crm:P82b_end_of_the_end -520 .
 
 <https://aa.perseus.org/id/timespan/900d55940abf8d30c7966bfd5e6a4499e1168bbd53975a7a4969e1c8f700aa5f> a crm:E52_Time-Span ;
     rdfs:label "5th century BCE",

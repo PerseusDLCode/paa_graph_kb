@@ -1,5 +1,9 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix la: <https://linked.art/ns/terms/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/43454641162b89166ec46d544d0a81910d6082c3a78392e678ea292e48b07609> .
 
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     crm:P2_has_type <https://aa.perseus.org/id/type/43454641162b89166ec46d544d0a81910d6082c3a78392e678ea292e48b07609> .
@@ -36,6 +40,22 @@
 
 <https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
     crm:P2_has_type <https://aa.perseus.org/id/type/43454641162b89166ec46d544d0a81910d6082c3a78392e678ea292e48b07609> .
+
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/43454641162b89166ec46d544d0a81910d6082c3a78392e678ea292e48b07609> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/c1e3bf7a48dcd3940d1ff86769107c3503db4e40a6645798f656b1860d72b3c2> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/c1e3bf7a48dcd3940d1ff86769107c3503db4e40a6645798f656b1860d72b3c2> .
+
+<http://vocab.getty.edu/aat/300047090> a crm:E55_Type ;
+    rdfs:label "Sculpture" .
+
+<https://aa.perseus.org/id/type/c1e3bf7a48dcd3940d1ff86769107c3503db4e40a6645798f656b1860d72b3c2> a crm:E55_Type ;
+    rdfs:label "Sculpture" ;
+    la:equivalent <http://vocab.getty.edu/aat/300047090> .
 
 <https://aa.perseus.org/id/type/43454641162b89166ec46d544d0a81910d6082c3a78392e678ea292e48b07609> a crm:E55_Type ;
     rdfs:label "Ceramic" .

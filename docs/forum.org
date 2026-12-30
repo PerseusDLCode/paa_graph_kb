@@ -415,6 +415,9 @@ Review-gated.
 [2026-12-24] The design continues in [[#track-a/uncertain-assertions][track-a/uncertain-assertions]], which asks Cliff to change this
 Decision for "attributed to" and for "manner of" and the like.
 
+[2026-12-30] Built for HAM, the Met and Cleveland, by the decisions in [[#track-a/uncertain-assertions][track-a/uncertain-assertions]], where the
+Implementation and the Makron split are. Perseus follows with the remodel templates.
+
 ** Track A: statements that a museum is not sure of
 :PROPERTIES:
 :CUSTOM_ID: track-a/uncertain-assertions
@@ -534,6 +537,26 @@ design reports. Corrections:
    They were classed as "literary evidence" and left out of the table for Giulia.
 4. "Five of every six attributions" in the Analysis, point 6: it is two thirds (3,061 of 4,591). (Fixed above,
    2026-12-30.)
+
+**** Implementation
+[2026-12-30] Claude Code. Built for culture, material, object type and makers, at HAM, the Met and Cleveland. Branches
+=feature/track-a/uncertain-assertions= here and =uncertain-assertions= in =paa_vocabularies=; nothing loaded. What was built, the
+counts and what is not covered: [[file:uncertain_assertions/README.org::#built][docs/uncertain_assertions/README.org]].
+
+- No doubtful wording has a wrong plain link any more: Met cultures 330, materials 34 and object types 440, now 0. There are 2,359
+  doubtful statements with the proposed terms, 1,249 without them.
+- The maker rules are a table, =aat/attribution_rules.csv=. They are *provisional* until the meeting in Boston: to change one, change
+  its row and rebuild.
+- HAM's 108 "After Phidias" are made under his influence, not by him. Makron, over the three museums, goes from 225 works to 202,
+  with 5 possible and 16 by his school or followers.
+
+Points for the Review:
+1. *Addresses.* An artist at the Met has one address, from the ULAN number or else the name, and no longer the Met's constituent
+   number. Named groups are groups (E74), not persons.
+2. *Of the 681 right culture links, 15 were wrong after all* and are gone (Graeco-Persian, Graeco-Phoenician, South Italian).
+3. *An object without a date range is not called Italian,* since nothing shows that it is modern.
+4. *One wording, one link:* a new term can take the place of an older one ("Gold, garnet"). Cliff: should each part of a list be linked?
+5. An "or" makes both makers doubtful, also where the first is "attributed to".
 
 ** Track A: external IRI canonicalization and owl:sameAs
 :PROPERTIES:

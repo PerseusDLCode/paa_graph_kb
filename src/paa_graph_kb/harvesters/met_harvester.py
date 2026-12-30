@@ -20,9 +20,11 @@ from rdflib.namespace import RDF, XSD
 
 from paa_graph_kb.clients.met_client import GREEK_AND_ROMAN_ART, MetClient
 from paa_graph_kb.harvesters import Harvester
+from paa_graph_kb.harvesters.attributions import (ID, Maker, Record, one_name_each, report_unlisted, sha, split_name,
+                                                  stage_attributions)
 from paa_graph_kb.models.met.models import MetObject
-from paa_graph_kb.vocabularies import aat_mappings
 from paa_graph_kb.vocabularies.external_iris import canonical_iri
+from paa_graph_kb.vocabularies.wordings import Field, stage_concepts
 
 STG = Namespace("https://aa.perseus.org/staging#")
 EXS = Namespace("https://aa.perseus.org/staging/")
@@ -83,14 +85,15 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
     ):
         if value:
             g.add((s, prop, _lit(value)))
-    if obj.culture:  # Met cultures are often compound ("Greek, Attic"); map on the first token
-        _aat(g, s, STG.cultureAAT, obj.culture.split(",")[0], "cultures")
-    for label, category in ((obj.objectName, "object_types"), (obj.classification, "classifications")):
+    for label in (obj.objectName, obj.classification):
         if label:
             g.add((s, STG.typeLabel, _lit(label)))
-            _aat(g, s, STG.aatType, label, category)
-    if obj.medium:
-        _aat(g, s, STG.materialAAT, obj.medium, "materials")
+    stage_concepts(g, s, (
+        Field("culture", obj.culture, "cultures", STG.cultureAAT),
+        Field("object type", obj.objectName, "object_types", STG.aatType),
+        Field("object type", obj.classification, "classifications", STG.aatType),
+        Field("material", obj.medium, "materials", STG.materialAAT),
+    ), latest=obj.objectEndDate)
 
     # --- dating ------------------------------------------------------------------
     if obj.objectBeginDate is not None:
@@ -170,51 +173,58 @@ def met_object_to_staging(g: Graph, obj: MetObject, source: str = "met") -> None
         if tag.Wikidata_URL:
             g.add((node, STG.subjectWikidata, _iri(tag.Wikidata_URL)))
 
-    # --- people: structured constituents, then the flat artist* block ------------------
-    # The artist* fields describe the primary constituent; they land on that person's node
-    # (matched by name), or on a synthetic node when the record has no constituents.
-    primary = None
-    for c in obj.constituents or []:
-        if c.constituentID is None:
-            continue
-        person = _iri(f"https://aa.perseus.org/staging/person/{source}:{c.constituentID}")
-        g.add((s, STG.hasPerson, person))
-        g.add((person, RDF.type, STG.Person))
-        g.add((person, STG.personid, Literal(c.constituentID, datatype=XSD.integer)))
-        for value, prop in ((c.name, STG.personName), (c.role, STG.personRole), (c.gender, STG.personGender)):
-            if value:
-                g.add((person, prop, Literal(value)))
-        for value, prop in ((c.constituentULAN_URL, STG.ulanId), (c.constituentWikidata_URL, STG.wikidataId)):
-            if value:
-                g.add((person, prop, _iri(value)))
-        if primary is None and (c.name == obj.artistDisplayName or obj.artistDisplayName is None):
-            primary = person
-    if obj.artistDisplayName and primary is None:
-        primary = _iri(f"https://aa.perseus.org/staging/person/{source}:{obj.objectID}-artist")
-        g.add((s, STG.hasPerson, primary))
-        g.add((primary, RDF.type, STG.Person))
-        g.add((primary, STG.personName, Literal(obj.artistDisplayName)))
-    if primary is not None:
-        for value, prop in (
-            (obj.artistDisplayName, STG.personDisplayName), (obj.artistRole, STG.personRole),
-            (obj.artistPrefix, STG.personPrefix), (obj.artistSuffix, STG.personSuffix),
-            (obj.artistDisplayBio, STG.personDisplayBio), (obj.artistAlphaSort, STG.personAlphaSort),
-            (obj.artistNationality, STG.personCulture), (obj.artistGender, STG.personGender),
-        ):
-            if value and (primary, prop, Literal(value)) not in g:
-                g.add((primary, prop, Literal(value)))
-        for value, prop in ((obj.artistBeginDate, STG.personDateBegin), (obj.artistEndDate, STG.personDateEnd)):
-            if value and value.lstrip("-").isdigit():
-                g.add((primary, prop, Literal(int(value), datatype=XSD.integer)))
-        for value, prop in ((obj.artistULAN_URL, STG.ulanId), (obj.artistWikidata_URL, STG.wikidataId)):
-            if value:
-                g.add((primary, prop, _iri(value)))
+    _stage_makers(g, s, obj, source)
 
 
-def _aat(g: Graph, s: URIRef, prop: URIRef, term: str, category: str) -> None:
-    uri = aat_mappings.get_aat_uri(term, category=category)
-    if uri:
-        g.add((s, prop, URIRef(uri)))
+def _stage_makers(g: Graph, s: URIRef, obj: MetObject, source: str) -> None:
+    """The constituents. A constituent's name includes the wording around it ("Attributed to the Amasis Painter").
+    The artist* fields give wording and name apart, for the first constituent only."""
+    constituents = [c for c in obj.constituents or [] if c.constituentID is not None and c.name]
+    first = next((i for i, c in enumerate(constituents) if obj.artistDisplayName and
+                  (c.name or "").endswith(obj.artistDisplayName)), None)
+    records, links = [], []
+    for i, c in enumerate(constituents):
+        if i == first and obj.artistDisplayName:
+            before, name = obj.artistPrefix or "", obj.artistDisplayName
+            if not before:
+                before, name = split_name(name)
+            text = " ".join(filter(None, (c.name, obj.artistSuffix)))
+            records.append(Record(name, before, obj.artistSuffix or "", text, obj.artistRole or c.role))
+        else:
+            before, name = split_name(c.name or "")
+            records.append(Record(name.removeprefix("the "), before, "", c.name or "", c.role))
+        links.append((c.constituentULAN_URL, c.constituentWikidata_URL, c.gender, str(c.constituentID)))
+    if obj.artistDisplayName and first is None:  # no constituent describes the artist
+        text = " ".join(filter(None, (obj.artistPrefix, obj.artistDisplayName, obj.artistSuffix)))
+        first = 0
+        records.insert(0, Record(obj.artistDisplayName, obj.artistPrefix or "", obj.artistSuffix or "", text,
+                                 obj.artistRole))
+        links.insert(0, (obj.artistULAN_URL, obj.artistWikidata_URL, obj.artistGender, f"{obj.objectID}-artist"))
+
+    def maker_of(i: int, name: str, group: bool) -> Maker:
+        """One address per artist: the ULAN number, or the name where there is none."""
+        ulan, wikidata, gender, key = links[i]
+        ulan_iri = _iri(ulan) if ulan else None
+        iri = URIRef(f"{ID}{'group' if group else 'person'}/"
+                     + sha(f"ulan|{ulan_iri}" if ulan_iri else f"met|name|{name.lower()}"))
+        node = URIRef(f"https://aa.perseus.org/staging/person/{source}:{key}/{int(sha(name)[:8], 16)}")
+        details = [(ulan_iri, STG.ulanId), (_iri(wikidata) if wikidata else None, STG.wikidataId),
+                   (Literal(gender) if gender else None, STG.personGender)]
+        if i == first:
+            details += [(Literal(value) if value else None, prop) for value, prop in (
+                (obj.artistDisplayBio, STG.personDisplayBio), (obj.artistAlphaSort, STG.personAlphaSort),
+                (obj.artistNationality, STG.personCulture), (obj.artistGender, STG.personGender))]
+            details += [(_iri(value) if value else None, prop) for value, prop in (
+                (obj.artistULAN_URL, STG.ulanId), (obj.artistWikidata_URL, STG.wikidataId))]
+            details += [(Literal(int(value), datatype=XSD.integer), prop) for value, prop in (
+                (obj.artistBeginDate, STG.personDateBegin), (obj.artistEndDate, STG.personDateEnd))
+                if value and value.lstrip("-").isdigit()]
+        for value, prop in details:
+            if value is not None:
+                g.add((node, prop, value))
+        return Maker(node, iri)
+
+    stage_attributions(g, s, records, maker_of)
 
 
 class MetHarvester(Harvester):
@@ -236,6 +246,8 @@ class MetHarvester(Harvester):
         g.bind("exs", EXS)
         for obj in records:
             met_object_to_staging(g, obj)
+        one_name_each(g)
+        report_unlisted(g)
         out_path.parent.mkdir(parents=True, exist_ok=True)
         return g
 

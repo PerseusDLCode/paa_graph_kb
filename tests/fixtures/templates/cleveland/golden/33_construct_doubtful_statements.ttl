@@ -1,0 +1,23 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/event/54d1ae16b0c24c908bc0d0ea8de8f50f79f745f3d9122b11f56ef29df24a7f83> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/2004.30.d> ;
+    crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/4d20e95e049ac5fe43dcc2461b8c5f5028ec26bfa5795e355e69a100d468f999> .
+
+<https://aa.perseus.org/id/event/922a0e0dbb4d6f35a3a727e9a4ad03fe6ee2eff1a12e1523fbc60bc1433c8e20> a crm:E12_Production ;
+    crm:P108_has_produced <https://clevelandart.org/art/2004.30> ;
+    crm:P140i_was_attributed_by <https://aa.perseus.org/id/assignment/c1e3a167d322e3d6b16ffe2452b509888635bdab51b567fb4abff52c481aca2f> .
+
+<https://aa.perseus.org/id/assignment/4d20e95e049ac5fe43dcc2461b8c5f5028ec26bfa5795e355e69a100d468f999> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Possibly by Praxiteles (Greek, Athenian, c. 400–330 BCE) or Follower"@en ;
+    crm:P141_assigned <https://aa.perseus.org/id/person/1ce2d62b1237ae57fe181ef862df08a5f0d877325ac2b4ad30ab738a89bf8c78> ;
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+
+<https://aa.perseus.org/id/assignment/c1e3a167d322e3d6b16ffe2452b509888635bdab51b567fb4abff52c481aca2f> a crm:E13_Attribute_Assignment ;
+    rdfs:label "Attributed to Praxiteles (Greek, Athenian, c. 400–330 BCE) or Follower"@en ;
+    crm:P141_assigned <https://aa.perseus.org/id/person/1ce2d62b1237ae57fe181ef862df08a5f0d877325ac2b4ad30ab738a89bf8c78> ;
+    crm:P177_assigned_property_of_type crm:P14_carried_out_by ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435722> .
+

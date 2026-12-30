@@ -381,6 +381,7 @@ class PlacePage(BaseModel):
 class PersonRef(BaseModel):
     """Person reference embedded in object records"""
     personid: int
+    prefix: Optional[str] = None  # the wording before the name on this object: "After"
     name: Optional[str] = None
     displayname: Optional[str] = None
     role: Optional[str] = None

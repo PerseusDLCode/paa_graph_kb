@@ -1,6 +1,9 @@
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
+<https://clevelandart.org/art/1915.533.a> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/22f6dcc3e5ab4b3af46bbbbdc617f3337aa3b8880d9439785fee0dcb340ee807> .
+
 <https://clevelandart.org/art/1915.533.d> a crm:E22_Human-Made_Object ;
     crm:P43_has_dimension <https://aa.perseus.org/id/dimension/0669cc05be8cace5ed0cadd9d3f767feec3f8b6d1e0859807fdfcf6261d706db> .
 
@@ -37,6 +40,15 @@
 <https://clevelandart.org/art/1929.135> a crm:E22_Human-Made_Object ;
     crm:P43_has_dimension <https://aa.perseus.org/id/dimension/1219ebe3e84d303bbbf3d82a1b0aa012607563bb99b7c2ddc153dc93907b5523> .
 
+<https://clevelandart.org/art/1971.46> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/9ceef7c8f24274f71b4137c26bf0b2b48132abcf88a46d210b2145605e7b6070> .
+
+<https://clevelandart.org/art/2004.30> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/5d5514fe6a1477ef0b2ff97cd917d1df70a35f71960c33b3864b37d83ae9da0a> .
+
+<https://clevelandart.org/art/2004.30.d> a crm:E22_Human-Made_Object ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/ec7430f5db26be7331ad374119b881c5efda5d1709a632b5eb99ecd45115ebb0> .
+
 <https://aa.perseus.org/id/dimension/0669cc05be8cace5ed0cadd9d3f767feec3f8b6d1e0859807fdfcf6261d706db> a crm:E54_Dimension ;
     rdfs:label "Overall: 0.4 cm (3/16 in.)"@en ;
     crm:P190_has_symbolic_content "Overall: 0.4 cm (3/16 in.)" ;
@@ -52,9 +64,19 @@
     crm:P190_has_symbolic_content "Overall: 32.4 cm (12 3/4 in.)" ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
 
+<https://aa.perseus.org/id/dimension/22f6dcc3e5ab4b3af46bbbbdc617f3337aa3b8880d9439785fee0dcb340ee807> a crm:E54_Dimension ;
+    rdfs:label "Overall: 1.2 x 0.7 cm (1/2 x 1/4 in.)"@en ;
+    crm:P190_has_symbolic_content "Overall: 1.2 x 0.7 cm (1/2 x 1/4 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
 <https://aa.perseus.org/id/dimension/2e0bc5a5eeca2c561c431fad2250427df5fc87cb3ea76a08954a96ca2e493641> a crm:E54_Dimension ;
     rdfs:label "Overall: 43.5 x 16.5 cm (17 1/8 x 6 1/2 in.)"@en ;
     crm:P190_has_symbolic_content "Overall: 43.5 x 16.5 cm (17 1/8 x 6 1/2 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/5d5514fe6a1477ef0b2ff97cd917d1df70a35f71960c33b3864b37d83ae9da0a> a crm:E54_Dimension ;
+    rdfs:label "Base: 0.5 x 47.3 x 40.7 cm (3/16 x 18 5/8 x 16 ..."@en ;
+    crm:P190_has_symbolic_content "Base: 0.5 x 47.3 x 40.7 cm (3/16 x 18 5/8 x 16 in.); Overall: 150 x 50.3 x 66.8 cm (59 1/16 x 19 13/16 x 26 5/16 in.)" ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
 
 <https://aa.perseus.org/id/dimension/7385ee5a525f994ad2938e93a3f1b76bbf4c4bce362bcf93359cfcf1cbb884dd> a crm:E54_Dimension ;
@@ -65,6 +87,11 @@
 <https://aa.perseus.org/id/dimension/8d9f72196482bbaffab62ea3677a49188d150cc4e1cecd189945a0041141c4da> a crm:E54_Dimension ;
     rdfs:label "Overall: 31.7 cm (12 1/2 in.)"@en ;
     crm:P190_has_symbolic_content "Overall: 31.7 cm (12 1/2 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/9ceef7c8f24274f71b4137c26bf0b2b48132abcf88a46d210b2145605e7b6070> a crm:E54_Dimension ;
+    rdfs:label "Diameter: 50.8 cm (20 in.); Overall: 33.6 cm (1..."@en ;
+    crm:P190_has_symbolic_content "Diameter: 50.8 cm (20 in.); Overall: 33.6 cm (13 1/4 in.); Diameter of rim: 34 cm (13 3/8 in.)" ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
 
 <https://aa.perseus.org/id/dimension/9f99ecab24e75f15edbde23d6056ac5cd5409d3abfda36668afd27656f7a23d6> a crm:E54_Dimension ;
@@ -85,6 +112,11 @@
 <https://aa.perseus.org/id/dimension/d83c724b7c7580eaba8d7a7e56dfbad54ef1b27a669b521b7e52abfc62191e35> a crm:E54_Dimension ;
     rdfs:label "Overall: 36.2 cm (14 1/4 in.)"@en ;
     crm:P190_has_symbolic_content "Overall: 36.2 cm (14 1/4 in.)" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
+
+<https://aa.perseus.org/id/dimension/ec7430f5db26be7331ad374119b881c5efda5d1709a632b5eb99ecd45115ebb0> a crm:E54_Dimension ;
+    rdfs:label "Base: 0.5 x 45.8 x 40.3 cm (3/16 x 18 1/16 x 15..."@en ;
+    crm:P190_has_symbolic_content "Base: 0.5 x 45.8 x 40.3 cm (3/16 x 18 1/16 x 15 7/8 in.)" ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055642> .
 
 <https://aa.perseus.org/id/dimension/fc7fb7896fc1764dcf87d89b45a56a6a73d99961122be13daad3b6c343b2936e> a crm:E54_Dimension ;
