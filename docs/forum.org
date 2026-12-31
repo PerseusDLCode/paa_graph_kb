@@ -558,6 +558,29 @@ Points for the Review:
 4. *One wording, one link:* a new term can take the place of an older one ("Gold, garnet"). Cliff: should each part of a list be linked?
 5. An "or" makes both makers doubtful, also where the first is "attributed to".
 
+** Track A: what a person is to a coin
+:PROPERTIES:
+:CUSTOM_ID: track-a/coin-rulers
+:ASSIGNEES: Cliff, Claude Chat, Claude Code
+:SOURCE: chat/2026-12-31
+:DISPOSITION: adopt
+:END:
+Harvard lists rulers, moneyers, cities and leagues on its coins, all as "Coin Constituent", and the graph makes every one of
+them a maker of the coin. What should it say instead? Task: [[file:../agenda.org::#track-a/coin-rulers][agenda]].
+
+**** Research
+[2026-12-31] Claude Chat. From Harvard's 27,963 objects:
+- There are 13,117 "Coin Constituent" entries on 12,462 objects; 604 objects have more than one (596 name different people). 28 entries
+  are on seals, tokens and the like: the same rule holds for them.
+- 697 entries have a prefix ("Moneyer:", "Portrait of"). Staging drops it, and the graph makes all 13,117 makers, with the AAT concept for
+  "artist".
+- Titles do not settle the role: about 344 entries are an empress, the only person listed, in "Denarius of Faustina II".
+- Harvard's "In the name of" usually marks the person portrayed (object 196798), not Nomisma's authority.
+
+**** Decision
+[2026-12-31] Cliff: the graph gives a person on a coin a role only where Harvard states one. Everyone else gets a link without a role.
+Nobody listed as "Coin Constituent" is a maker. Authority and portrait are not inferred from titles or descriptions.
+
 ** Track A: external IRI canonicalization and owl:sameAs
 :PROPERTIES:
 :CUSTOM_ID: track-a/external-iri-canonicalization

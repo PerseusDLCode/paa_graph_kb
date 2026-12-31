@@ -2098,6 +2098,9 @@ HAM has 13,117 "Coin Constituent" entries, rulers among them. Template 17 links 
 
 Completion criterion: Cliff's decision recorded in the forum, with a task for template 17 if it changes.
 
+[2026-12-31] Cliff has decided: [[file:docs/forum.org::#track-a/coin-rulers][docs/forum.org]]. The change to template 17 is made under this item, on
+=feature/track-a/coin-rulers= here and =coin-people= in =paa_vocabularies=. It closes when Cliff merges them.
+
 ** TODO Decide whether a technique may be inferred from a title :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/technique-from-titles
