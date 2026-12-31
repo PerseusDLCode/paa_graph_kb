@@ -2087,7 +2087,7 @@ object type its main noun: "Ring with scarab" is a ring, "Pendant in the form of
 Completion criterion: each part of a list that the tables hold is linked, and an object type is linked by its main noun; tests with
 the examples above; the changed links counted for HAM, the Met and Cleveland; Claude Chat's Review recorded.
 
-** TODO Decide what a ruler is to a coin :trackA:
+** DONE Decide what a ruler is to a coin :trackA:
 :PROPERTIES:
 :CUSTOM_ID: track-a/coin-rulers
 :ASSIGNEES: Cliff
@@ -2100,6 +2100,10 @@ Completion criterion: Cliff's decision recorded in the forum, with a task for te
 
 [2026-12-31] Cliff has decided: [[file:docs/forum.org::#track-a/coin-rulers][docs/forum.org]]. The change to template 17 is made under this item, on
 =feature/track-a/coin-rulers= here and =coin-people= in =paa_vocabularies=. It closes when Cliff merges them.
+
+[2026-12-31] Done, and closed by the merge. HAM is rebuilt, not loaded. No "Coin Constituent" is a maker any more (13,109 were); all 13,109 texts are in the graph,
+with 295 issuers, 11 authorities and 11 portraits. Groups went from 21 to 87, persons from 1,029 to 950. Makers from other
+entries did not change. Open points for Cliff are in the forum entry.
 
 ** TODO Decide whether a technique may be inferred from a title :trackA:
 :PROPERTIES:

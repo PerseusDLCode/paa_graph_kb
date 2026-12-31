@@ -614,6 +614,8 @@ The tables are =coin_roles.csv= and =coin_people.csv= in =paa_vocabularies=, all
   [[file:ham_heraclius_coins_2026-12-31.csv][ham_heraclius_coins_2026-12-31.csv]].
 - The same fault twice more. "Constans II" (19597) is described as the usurper of 408-411, but at least 87 of his 96 coins are of the
   emperor of 641-668. "Augusta Theodora" (22881) is the empress of 830-856, but 19 of her 20 coins are of 1055-1056.
+- Three rulers are listed as "Artist", not "Coin Constituent", and so are still makers of a coin: Antonia Minor (object 141362),
+  Constantius II (179040) and Alexander the Great (180445).
 - "Mark M. Salton" (4454) on object 196120 is the donor: the credit line is "Gift of Mark M. Salton". The graph now says only that
   Harvard names him with the coin.
 
