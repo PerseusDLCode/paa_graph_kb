@@ -17,7 +17,7 @@ from paa_graph_kb.harvesters.attributions import one_name_each, report_unlisted
 from paa_graph_kb.harvesters.met_harvester import EXS, STG, met_object_to_staging
 from paa_graph_kb.models.met.models import MetObject
 from paa_graph_kb.snapshots import built_from_cache
-from paa_graph_kb.vocabularies.aat_tables import attribution_rules
+from paa_graph_kb.vocabularies.aat_tables import attribution_rules, tables_provenance
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
@@ -38,7 +38,7 @@ def main():
     g.bind("exs", EXS)
 
     attribution_rules()  # stop here if the table is missing: the loop goes on after an error
-    with built_from_cache("met", args.cache_dir, args.out):
+    with built_from_cache("met", args.cache_dir, args.out, tables=tables_provenance()):
         count = errors = 0
         # The base Client names cache files by request hash, so identify object records by content.
         for file_path in args.cache_dir.glob("*.json"):

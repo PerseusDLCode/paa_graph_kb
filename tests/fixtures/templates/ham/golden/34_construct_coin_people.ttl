@@ -1,0 +1,133 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix la: <https://linked.art/ns/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://aa.perseus.org/id/assignment/28f3a6718617b99dedeec236725b0d6c13b1664838bec5d55741b64b82bd5bbe> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/d282810445dc48f2920035ab025bdbeb294776b0089c97b7aa9e9c7697d5a5e8> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/19545> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/8f76fd501bb68ef71f4e276bc28f29bce1003b0c2c9d9478de81b5bfc0cde1e9> .
+
+<https://aa.perseus.org/id/assignment/5ed5fc7cd118a8e84ef9aeb80fcc0db4f69dae9001080ec13336471e9ae3f084> a crm:PC14_carried_out_by ;
+    crm:P01_has_domain <https://aa.perseus.org/id/event/8025b31f691c69090a982d82a27e44b687eebe2f8445dcb33e778ce9f5dffdf5> ;
+    crm:P02_has_range <https://aa.perseus.org/id/person/52081> ;
+    crm:P14.1_in_the_role_of <https://aa.perseus.org/id/type/role/535c6f8eb511f5d966a1b0725df92ebf27514faba945cbbd698e23ac72c41757> .
+
+<https://aa.perseus.org/id/event/39c560bba3686d92b8f476150658356f7882e156b907912582d56baf8a6a2e2e> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> ;
+    crm:P17_was_motivated_by <https://aa.perseus.org/id/event/d282810445dc48f2920035ab025bdbeb294776b0089c97b7aa9e9c7697d5a5e8> .
+
+<https://aa.perseus.org/id/event/5882fb7190cef48ef836a5c2fa71547a5456ac5106fa2ff5d94c7ea36adef3e9> a crm:E12_Production ;
+    crm:P108_has_produced <https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> ;
+    crm:P17_was_motivated_by <https://aa.perseus.org/id/event/8025b31f691c69090a982d82a27e44b687eebe2f8445dcb33e778ce9f5dffdf5> .
+
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/3bb91deb9fa62413e609a598b2413e4ae6a05ec6c49ad160ed563897b578e1c2> .
+
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/719df1d7d35edd7e6251cf816fb28e67f506fbb3b28ad3af52f200961a571ede>,
+        <https://aa.perseus.org/id/text/e1e17f1a8cb8281050667c114b3f13e7538dd766e70c912c101470ee837ffa2b> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1a4c73e028e1c46da0ac18dd094d5a3a2e19b20a048294431a681d9d60505f18> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/20f8301a29751ccfff17b36726d42afca79e11de1cc20806fe32acce92959882>,
+        <https://aa.perseus.org/id/text/d5623dfc7b9e75ecee0f714401f021ba808f6aa46fe1fceb8df74dc4e59c8f16> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/1970787b0a2073a6f16ec0666693740ec07d4eb93d4be33bdc191f952b456194> .
+
+<https://aa.perseus.org/id/text/1970787b0a2073a6f16ec0666693740ec07d4eb93d4be33bdc191f952b456194> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Aetolian League"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/20285> .
+
+<https://aa.perseus.org/id/text/1a4c73e028e1c46da0ac18dd094d5a3a2e19b20a048294431a681d9d60505f18> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: After a denarius of Marc Antony"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/20470> .
+
+<https://aa.perseus.org/id/text/20f8301a29751ccfff17b36726d42afca79e11de1cc20806fe32acce92959882> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Tiberius"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/19546> .
+
+<https://aa.perseus.org/id/text/22704d6d7c79bf1300353cbce2d7aca65107bea35c4707a5738f3df239c12ec0> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Moneyer: Brutus"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/52081> .
+
+<https://aa.perseus.org/id/text/2c0db0d5107f143a741d486bb7d5e086221b865d0d5ccc20fd6a605ac7607b9e> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Struck under Vespasian"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/19545> .
+
+<https://aa.perseus.org/id/text/33d9af4934c4f1759ef31170b632566a990eadda577f8c51657762d4a152fba3> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Portrait of C. Servilius Ahala"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/53986> .
+
+<https://aa.perseus.org/id/text/3bb91deb9fa62413e609a598b2413e4ae6a05ec6c49ad160ed563897b578e1c2> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Issued by Anonymous Coin"@en .
+
+<https://aa.perseus.org/id/text/719df1d7d35edd7e6251cf816fb28e67f506fbb3b28ad3af52f200961a571ede> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: In the name of Nero Claudius Drusus"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/20181> .
+
+<https://aa.perseus.org/id/text/d53955d08a3c83979f4ebe336047e05ec245fe7f1475d2aed313675d649a4c96> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: In the name of Titus"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/19547> .
+
+<https://aa.perseus.org/id/text/d5623dfc7b9e75ecee0f714401f021ba808f6aa46fe1fceb8df74dc4e59c8f16> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Augustus"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/19549> .
+
+<https://aa.perseus.org/id/text/e01cdc01672d3040b44880821ee9c6507c4f3c82a19a45b18066c572344f4569> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Portrait of L. Junius Brutus"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/53987> .
+
+<https://aa.perseus.org/id/text/e1e17f1a8cb8281050667c114b3f13e7538dd766e70c912c101470ee837ffa2b> a crm:E33_Linguistic_Object ;
+    rdfs:label "Coin Constituent"@en ;
+    crm:P190_has_symbolic_content "Coin Constituent: Claudius"@en ;
+    crm:P67_refers_to <https://aa.perseus.org/id/person/19595> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> crm:P65_shows_visual_item <https://aa.perseus.org/id/visual/6c3e48f40e0cd6a3389f13cf1f9066cbd9273811344087ad445d515fa89867d0>,
+        <https://aa.perseus.org/id/visual/e6c137d0bfe0bad28056958dfc917b68a47a24d24609950f6348db0f36890e30> ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/22704d6d7c79bf1300353cbce2d7aca65107bea35c4707a5738f3df239c12ec0>,
+        <https://aa.perseus.org/id/text/33d9af4934c4f1759ef31170b632566a990eadda577f8c51657762d4a152fba3>,
+        <https://aa.perseus.org/id/text/e01cdc01672d3040b44880821ee9c6507c4f3c82a19a45b18066c572344f4569> .
+
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/2c0db0d5107f143a741d486bb7d5e086221b865d0d5ccc20fd6a605ac7607b9e>,
+        <https://aa.perseus.org/id/text/d53955d08a3c83979f4ebe336047e05ec245fe7f1475d2aed313675d649a4c96> .
+
+<https://aa.perseus.org/id/type/role/535c6f8eb511f5d966a1b0725df92ebf27514faba945cbbd698e23ac72c41757> a crm:E55_Type ;
+    rdfs:label "issuer" ;
+    crm:P3_has_note "The person administratively responsible for the issue: http://nomisma.org/ontology#hasIssuer" ;
+    la:equivalent <http://vocab.getty.edu/aat/300205361> .
+
+<https://aa.perseus.org/id/type/role/8f76fd501bb68ef71f4e276bc28f29bce1003b0c2c9d9478de81b5bfc0cde1e9> a crm:E55_Type ;
+    rdfs:label "authority" ;
+    crm:P3_has_note "The authority in whose name the coin was issued: http://nomisma.org/ontology#hasAuthority" ;
+    la:equivalent <http://vocab.getty.edu/aat/300458734> .
+
+<https://aa.perseus.org/id/visual/6c3e48f40e0cd6a3389f13cf1f9066cbd9273811344087ad445d515fa89867d0> a crm:E36_Visual_Item ;
+    crm:P138_represents <https://aa.perseus.org/id/person/53986> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/role/51c5a8296a032ce7b3014e66000c20d0d759d2e910873f28fa6107ab012bf887> .
+
+<https://aa.perseus.org/id/visual/e6c137d0bfe0bad28056958dfc917b68a47a24d24609950f6348db0f36890e30> a crm:E36_Visual_Item ;
+    crm:P138_represents <https://aa.perseus.org/id/person/53987> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/role/51c5a8296a032ce7b3014e66000c20d0d759d2e910873f28fa6107ab012bf887> .
+
+<https://aa.perseus.org/id/event/8025b31f691c69090a982d82a27e44b687eebe2f8445dcb33e778ce9f5dffdf5> a crm:E7_Activity ;
+    rdfs:label "Issue of Denarius of Brutus, Rome" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/52081> .
+
+<https://aa.perseus.org/id/event/d282810445dc48f2920035ab025bdbeb294776b0089c97b7aa9e9c7697d5a5e8> a crm:E7_Activity ;
+    rdfs:label "Issue of Coin of Titus under Vespasian, Gadara" ;
+    crm:P14_carried_out_by <https://aa.perseus.org/id/person/19545> .
+
+<https://aa.perseus.org/id/type/role/51c5a8296a032ce7b3014e66000c20d0d759d2e910873f28fa6107ab012bf887> a crm:E55_Type ;
+    rdfs:label "portrait" ;
+    crm:P3_has_note "The person whose portrait appears on the coin: http://nomisma.org/ontology#hasPortrait" ;
+    la:equivalent <http://vocab.getty.edu/aat/300015637> .
+

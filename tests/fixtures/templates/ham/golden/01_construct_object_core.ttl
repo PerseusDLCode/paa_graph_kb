@@ -7,6 +7,12 @@
     crm:P2_has_type <http://vocab.getty.edu/aat/300117130>,
         <http://vocab.getty.edu/aat/300386130> .
 
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> a crm:E22_Human-Made_Object ;
+    rdfs:label "Anonymous Follis"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/d96c1e129563fa4d75fad86c3c23d6f24b4b89c7f3874d4dd3581f8d7ad2c78f> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300020669>,
+        <http://vocab.getty.edu/aat/300037222> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     rdfs:label "Amphora (storage jar): Chariot Race"@en,
         "Black-figure Neck Amphora: Chariot Race"@en ;
@@ -49,6 +55,18 @@
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
 
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> a crm:E22_Human-Made_Object ;
+    rdfs:label "Sestertius of Claudius, Rome"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/2ac7172fce42f869aa1702a10be55e01f18f48e36928fde66900c4be88f32845> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300020533>,
+        <http://vocab.getty.edu/aat/300037222> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> a crm:E22_Human-Made_Object ;
+    rdfs:label "Denarius of Marc Antony, Moving Mint (counterfeit)"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/6685be0978eb7aedff749b95a4a3f7cc204b3dd96371d157a179693c70b71108> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300020533>,
+        <http://vocab.getty.edu/aat/300037222> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     rdfs:label "Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior"@en ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/e14b07bec2503aa0bff3d41f112504869fbe97c86ff354c7422de420b1e1596a> ;
@@ -60,6 +78,18 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/c208c818b6eb6c228756361ea6d2f13026a55136dc8c3403d8431694402faecb> ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> a crm:E22_Human-Made_Object ;
+    rdfs:label "As of Tiberius, Rome"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/cae39e1838dccb8ffc2874f6ab0409318f472bc60d555febf88ea7d1b0ddebaf> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300020533>,
+        <http://vocab.getty.edu/aat/300037222> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> a crm:E22_Human-Made_Object ;
+    rdfs:label "Denarius of Brutus, Rome"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/f8bd24de5ecfbbdb5ed7ea8459b4ec9ea307d547d3f400872b309bb6f4d4d2c6> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300020533>,
+        <http://vocab.getty.edu/aat/300037222> .
 
 <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
     rdfs:label "Red-figure Kylix: Youth Running to Right"@en ;
@@ -103,11 +133,25 @@
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
 
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> a crm:E22_Human-Made_Object ;
+    rdfs:label "Coin of Titus under Vespasian, Gadara"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/9df3fa62b56409c42368e8c6e2b510a8167e58f6a488f00e9de46a4268e816bc> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300020533>,
+        <http://vocab.getty.edu/aat/300037222> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> a crm:E22_Human-Made_Object ;
+    rdfs:label "Didrachm of the Aetolian League"@en ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/0d7c90d6dbd91145e7fb2ea7c5f08cc386586af1dbb5054d34b91ba6b5e85a73> ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300037222>,
+        <http://vocab.getty.edu/aat/300386130> .
+
 <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
     rdfs:label "Neck Amphora (storage jar): Nereus (or Triton) with Scepter and Dolphin; Woman Running"@en ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/121fcc372d77ec57c7710a0b5308480100eb8e8e17eace6a38f885e8e70e5460> ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300193015>,
         <http://vocab.getty.edu/aat/300386130> .
+
+<http://vocab.getty.edu/aat/300020669> rdfs:label "Byzantine"@en .
 
 <http://vocab.getty.edu/aat/300117130> rdfs:label "Fragments"@en,
         "sherd"@en .
@@ -116,6 +160,10 @@
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Amphora (storage jar): Gods and Attendants"@en .
 
+<https://aa.perseus.org/id/name/0d7c90d6dbd91145e7fb2ea7c5f08cc386586af1dbb5054d34b91ba6b5e85a73> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Didrachm of the Aetolian League"@en .
+
 <https://aa.perseus.org/id/name/121fcc372d77ec57c7710a0b5308480100eb8e8e17eace6a38f885e8e70e5460> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Neck Amphora (storage jar): Nereus (or Triton) with Scepter and Dolphin; Woman Running"@en .
@@ -123,6 +171,10 @@
 <https://aa.perseus.org/id/name/24631ee8590bdd862a7da55ff11e30751ce51b562f76cad9ca516a55f28312c4> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Amphora (storage jar): Chariot Race"@en .
+
+<https://aa.perseus.org/id/name/2ac7172fce42f869aa1702a10be55e01f18f48e36928fde66900c4be88f32845> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Sestertius of Claudius, Rome"@en .
 
 <https://aa.perseus.org/id/name/342df78078d878826574cfef5a920f4fcd0ba752b1bbdf570dd3161d82fdd7df> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
@@ -144,6 +196,10 @@
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Column Krater (mixing bowl for wine and water): Theseus and Poseidon; Musician and Audience"@en .
 
+<https://aa.perseus.org/id/name/6685be0978eb7aedff749b95a4a3f7cc204b3dd96371d157a179693c70b71108> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Denarius of Marc Antony, Moving Mint (counterfeit)"@en .
+
 <https://aa.perseus.org/id/name/702dd1d9f30e0563b6778be696408bfa40ae677e6175cd820442710fe2e55c13> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Lekythos (oil flask): Dionysos Holding a Kantharos"@en .
@@ -151,6 +207,10 @@
 <https://aa.perseus.org/id/name/872d4c66be9bcdaf4789d88d4eefe3a16cb94390e4c07eede6da702277a6da61> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Nolan Amphora (storage jar): Seated Woman and Man with Staff; Draped Man with Staff"@en .
+
+<https://aa.perseus.org/id/name/9df3fa62b56409c42368e8c6e2b510a8167e58f6a488f00e9de46a4268e816bc> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Coin of Titus under Vespasian, Gadara"@en .
 
 <https://aa.perseus.org/id/name/ac0b4f12acaf90025bcee98ea3d7142a1165982b02b2f564307afe768641f1e5> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
@@ -160,9 +220,17 @@
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Kylix (drinking cup): Two Men with Staffs"@en .
 
+<https://aa.perseus.org/id/name/cae39e1838dccb8ffc2874f6ab0409318f472bc60d555febf88ea7d1b0ddebaf> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "As of Tiberius, Rome"@en .
+
 <https://aa.perseus.org/id/name/d7e8617b5de39a8c6410f36b6959400676823151a61c246cb325ccdc685fd64a> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Hydria (water jar): Dionysos and Entourage"@en .
+
+<https://aa.perseus.org/id/name/d96c1e129563fa4d75fad86c3c23d6f24b4b89c7f3874d4dd3581f8d7ad2c78f> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Anonymous Follis"@en .
 
 <https://aa.perseus.org/id/name/ddd670081e07b8db4bc3b4c49dac54f5848388f353ac7e833fe97756cf898eb8> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
@@ -175,6 +243,10 @@
 <https://aa.perseus.org/id/name/e14b07bec2503aa0bff3d41f112504869fbe97c86ff354c7422de420b1e1596a> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Amphora (storage jar): Herakles Fighting Geryon; Arming of a Warrior"@en .
+
+<https://aa.perseus.org/id/name/f8bd24de5ecfbbdb5ed7ea8459b4ec9ea307d547d3f400872b309bb6f4d4d2c6> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Title"@en ;
+    crm:P190_has_symbolic_content "Denarius of Brutus, Rome"@en .
 
 <https://aa.perseus.org/id/name/faa0a7b356fe69d41dd81e7f11a9d504618512e76f973a360fcb94536435f465> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
@@ -191,6 +263,13 @@
 <https://aa.perseus.org/id/name/fe32e2e6f39f9dae7ada30cfe5be5f805ce12049e1b243dff30ba9a17b1b39fd> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Title"@en ;
     crm:P190_has_symbolic_content "Black-figure Neck Amphora: Chariot Race"@en .
+
+<http://vocab.getty.edu/aat/300020533> rdfs:label "Roman Imperial"@en,
+        "Roman Provincial"@en,
+        "Roman Republican"@en .
+
+<http://vocab.getty.edu/aat/300037222> rdfs:label "Coins"@en,
+        "coin"@en .
 
 <http://vocab.getty.edu/aat/300193015> rdfs:label "Vessels"@en,
         "vessel"@en .

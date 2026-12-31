@@ -5,6 +5,9 @@
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/9d7fcf3a2e4d236366aca2c08b1902d7631442679801ac2e940ff6fb10a4e473>,
         <https://aa.perseus.org/id/text/fd5470b596fec7009260a3234058b53a460cf14741586ed8d74f94edcd9a40ed> .
 
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/a17b78013e41de4e59d2d08539a55ec39ccfa7f60954d97dbe25cce5672ca941> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/21b19ad66208f7cc761cc94d95234872c63d02ddb83509bccf9c343128821fa8>,
         <https://aa.perseus.org/id/text/e309b4c0a29f398fe673fd5d7c436da530e53eb31b16f066cb209a401145f471> .
@@ -29,6 +32,12 @@
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/acd32d37d020a033f985105bbf688657d189f3535546f4dfcdd9664ee4601dba>,
         <https://aa.perseus.org/id/text/b61f721900e098c456833bac3b3160c8a8d4900e379886a816088f439dfaee48> .
 
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/841da04cb2f17519fac727063931ea1a563dd335c4c4db98030c4ccfbd1fe50b> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/042ef0f846bb65bbb9a718ab945bbfd83878e1fe6b4b3316a30293a30a0d69ab> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d>,
         <https://aa.perseus.org/id/text/8cd93b0b2a4b83dc209f57d3dafc87a6aa1a57a831d5447a901e07b254fb8d7c> .
@@ -36,6 +45,12 @@
 <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/b61f721900e098c456833bac3b3160c8a8d4900e379886a816088f439dfaee48>,
         <https://aa.perseus.org/id/text/f266a8d38899304fccef4923940cc9f835a9a6a0763b3b1b62cf6215799ad9b9> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/a17b78013e41de4e59d2d08539a55ec39ccfa7f60954d97dbe25cce5672ca941> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/99cf6ba546008a7a634c4028b2e61681e641172891879608bad7f100a1d82748> .
 
 <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/2040abb6db306db1e85cb7cd46a76b22904411f81b76759dbc509b03e53611e6>,
@@ -65,9 +80,21 @@
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d>,
         <https://aa.perseus.org/id/text/c30aa146e59af4c0f0ed1cdf3a555652e288e424aaf22af5d1d4d25ec700bf25> .
 
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/2ec9c26ffb5012ce88f2f9d083daa5a9a402446597e44cba645d53b751e7ec65>,
+        <https://aa.perseus.org/id/text/40206666470d683ac01a19534f1f28b78e79f050980d9772e27429f029c9e704> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/317dfdf04b913d3ef69a59cae960316aeedf2fdff64e50d17c744f1ab46f0ae7>,
+        <https://aa.perseus.org/id/text/f52bb3dee1935f57a920092a18a522e3f05db66e38bd60441f67bad7d89f5684> .
+
 <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/33c0e89aa1d7a358a914a7f34c9ca9bd669be34d58af3e5d48beca700947315f>,
         <https://aa.perseus.org/id/text/3bce42c41f21a11a58e322d4f5124c303ff927305f0c0118017c7866a7cfc874> .
+
+<https://aa.perseus.org/id/text/042ef0f846bb65bbb9a718ab945bbfd83878e1fe6b4b3316a30293a30a0d69ab> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Unspecified Collection" .
 
 <https://aa.perseus.org/id/text/149b01ef41e0b939953dd10507dfdfdaaa6622b7c8b1f354717e69d7cde01649> a crm:E33_Linguistic_Object ;
     rdfs:label "Provenance"@en ;
@@ -80,6 +107,14 @@
 <https://aa.perseus.org/id/text/221114685843417ae84a7949f45cb24759ff8cafb7564f3841ada4fdd24b55ec> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Transfer from the Department of the Classics, Harvard University, Bequest of Henry W. Haynes, 1912" .
+
+<https://aa.perseus.org/id/text/2ec9c26ffb5012ce88f2f9d083daa5a9a402446597e44cba645d53b751e7ec65> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Collection of Margarete Bieber" .
+
+<https://aa.perseus.org/id/text/317dfdf04b913d3ef69a59cae960316aeedf2fdff64e50d17c744f1ab46f0ae7> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Loan from the Trustees of the Arthur Stone Dewing Greek Numismatic Foundation" .
 
 <https://aa.perseus.org/id/text/33c0e89aa1d7a358a914a7f34c9ca9bd669be34d58af3e5d48beca700947315f> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;
@@ -97,6 +132,10 @@
     rdfs:label "Provenance"@en ;
     crm:P190_has_symbolic_content "Edward Perry Warren, Esq., London, (by 1927-1928), gift; to Fogg Art Museum, 1927." .
 
+<https://aa.perseus.org/id/text/40206666470d683ac01a19534f1f28b78e79f050980d9772e27429f029c9e704> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Purchase through the generosity of Celia and Walter Gilbert, Claude-Claire Grenier, and the Marian H. Phinney Fund" .
+
 <https://aa.perseus.org/id/text/736b32b760b9ef5450111a64ede8ab4e074fc4940c1bf22047b0846176ff3b79> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Gift of Frederick M. Watkins" .
@@ -109,6 +148,10 @@
     rdfs:label "Provenance"@en ;
     crm:P190_has_symbolic_content "V. Simkhovitch; Charles L. Morley to Frederick M. Watkins; Gift to the Fogg Art Museum, Harvard University, 1959." .
 
+<https://aa.perseus.org/id/text/841da04cb2f17519fac727063931ea1a563dd335c4c4db98030c4ccfbd1fe50b> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, The George Davis Chase Collection of Roman Coins, Gift of George Davis Chase, Professor of Classics and Dean of Graduate Study at the University of Maine" .
+
 <https://aa.perseus.org/id/text/843b27efa78e50589a8a9eaa529ab6c8f6a7a93757356fcc2dacf566fa38c314> a crm:E33_Linguistic_Object ;
     rdfs:label "Provenance"@en ;
     crm:P190_has_symbolic_content "Joseph Hoppin collection; purchased in Rome, 1898." .
@@ -120,6 +163,10 @@
 Additionally, a handwritten note in the 1973 catalogue written by David Mitten quotes a March 5, 1973 letter from Dietrich von Bothmer: "brought back by Hirsch at the Hotel Drouot Sale of 1921 and later sold to Watkins."
 
 [Andreya Mihaloew 4/28/2008]""" .
+
+<https://aa.perseus.org/id/text/99cf6ba546008a7a634c4028b2e61681e641172891879608bad7f100a1d82748> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Transfer from the Alice Corinne McDaniel Collection, Department of the Classics, Harvard University" .
 
 <https://aa.perseus.org/id/text/9d7fcf3a2e4d236366aca2c08b1902d7631442679801ac2e940ff6fb10a4e473> a crm:E33_Linguistic_Object ;
     rdfs:label "Provenance"@en ;
@@ -159,6 +206,10 @@ A handwritten note in the 1973 catalogue written by David Mitten quotes a March 
     rdfs:label "Provenance"@en ;
     crm:P190_has_symbolic_content "From Vari" .
 
+<https://aa.perseus.org/id/text/f52bb3dee1935f57a920092a18a522e3f05db66e38bd60441f67bad7d89f5684> a crm:E33_Linguistic_Object ;
+    rdfs:label "Provenance"@en ;
+    crm:P190_has_symbolic_content "Robinson collection; bought Henry Chapeneau(?), November 14, 1913, $68" .
+
 <https://aa.perseus.org/id/text/fd5470b596fec7009260a3234058b53a460cf14741586ed8d74f94edcd9a40ed> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Purchase through the generosity of Jonathan H. Kagan, Mr. and Mrs. Evangelos Karvounis, Ian M. Watson McLaughlin, Nicholas S. Zoullas and the Florence Gould Foundation, and the Alpheus Hyatt Purchasing, Director's Discretionary and Marian H. Phinney Funds" .
@@ -166,6 +217,10 @@ A handwritten note in the 1973 catalogue written by David Mitten quotes a March 
 <https://aa.perseus.org/id/text/2040abb6db306db1e85cb7cd46a76b22904411f81b76759dbc509b03e53611e6> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;
     crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Joseph C. Hoppin" .
+
+<https://aa.perseus.org/id/text/a17b78013e41de4e59d2d08539a55ec39ccfa7f60954d97dbe25cce5672ca941> a crm:E33_Linguistic_Object ;
+    rdfs:label "Credit line"@en ;
+    crm:P190_has_symbolic_content "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Thomas Whittemore" .
 
 <https://aa.perseus.org/id/text/393303563b6f6c4af53613169ea324fc8a3409c40ba2bb7741eaa72ab6f1689d> a crm:E33_Linguistic_Object ;
     rdfs:label "Credit line"@en ;

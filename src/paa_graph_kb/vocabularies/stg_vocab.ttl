@@ -276,6 +276,18 @@ stg:groupIRI        a rdfs:Property ; rdfs:label "Group IRI"@en ;
                       rdfs:comment "Address of the group that made the object (School of Makron)"@en .
 stg:groupName       a rdfs:Property ; rdfs:label "Group name"@en .
 
+# People on coins, HAM (forum: track-a/coin-rulers)
+stg:hasConstituent  a rdfs:Property ; rdfs:label "Has constituent"@en ;
+                      rdfs:comment "Links an object to one Coin Constituent entry of HAM, with the wording for this object only"@en .
+stg:constituentText a rdfs:Property ; rdfs:label "Constituent text"@en ;
+                      rdfs:comment "The entry in HAM's words: Coin Constituent: Issued by Marc Antony"@en .
+stg:constituent     a rdfs:Property ; rdfs:label "Constituent"@en ;
+                      rdfs:comment "The stg:Person or stg:Group that the entry names; none for Anonymous Coin"@en .
+stg:constituentRole a rdfs:Property ; rdfs:label "Constituent role"@en ;
+                      rdfs:comment "issuer, authority or portrait, where HAM's prefix states it (coin_roles.csv)"@en .
+stg:unlistedPrefix  a rdfs:Property ; rdfs:label "Unlisted prefix"@en ;
+                      rdfs:comment "A prefix that coin_roles.csv does not have"@en .
+
 # Doubtful statements (forum: track-a/uncertain-assertions)
 stg:hasDoubt        a rdfs:Property ; rdfs:label "Has doubtful statement"@en .
 stg:doubtAbout      a rdfs:Property ; rdfs:label "Doubt about"@en ;

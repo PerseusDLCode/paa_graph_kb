@@ -7,6 +7,9 @@
     la:digitally_shown_by <https://aa.perseus.org/id/digital/5f29be4654d3c304901e018cd9457e25838784be0578b8c573cd022f36f6beca>,
         <https://aa.perseus.org/id/digital/70591ab5c0eaa5fbdd3be8ce5a919e2be1392a08a57d29a4f9018903ddbc99e1> .
 
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/4b3c357c82c61aaa450e87aaa23075ddae9cf45d55b9077eb4bd8da365e1b7d0> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/129ce0d85a87016b8918767970d513ccce09042e7ebd7062054efa496871a2ef>,
         <https://aa.perseus.org/id/digital/2b91ccbf2b951e723e96d3c2e027384673ca482d60d97c2ce623d665f2438165>,
@@ -69,6 +72,12 @@
         <https://aa.perseus.org/id/digital/f50e70c4684408dc6ed24f327b3f841cb55acc2f1234a8fb1b1b9cd2a69b687a>,
         <https://aa.perseus.org/id/digital/faeb47c9836dbf562f674b49d3829311993cce151d3a907fe370b0cc0dcd4d1f> .
 
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/2255ba5f1a886c721e06939553b3f406adee607be2b446d5cfa87ef3c0ca894c> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/d6195481378254a72bdc58c7bf517002fdef468baecaf9c72f8a26a7e8b48ce9> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/5171635a5c4a1460233bea639dd519d8eda3795da37705ac9ffe8c959528c7a6>,
         <https://aa.perseus.org/id/digital/8b239ee1705c4358531e67fa5ae39d34eb79df0e3c46dc139c8103b8d5b26cfa>,
@@ -77,6 +86,14 @@
 
 <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/a2eeabdf1900815a1d2d1c1198112a32de8cd45c5ac7d71edc1afc3417f24142> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/a517ec55d712d809d8330d6957f265465fa22d1cb293f8e32fca99239afaabc1> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/3d859b5919a2265e4b64150a31af7dc165f99ce2a417299270659e1a13b60d49>,
+        <https://aa.perseus.org/id/digital/5a87a094f246a95951b45663b2f70026b394aa5c4d29969bbc63cf53e41ff747>,
+        <https://aa.perseus.org/id/digital/9da856620f90bd238dc445be47d54b84698bf301c1a5c974823bc1c2d354476c> .
 
 <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/4ea346e0da93d2541a957ee8e1d63f152d16a4887aae4e82f56e13af9de68071> .
@@ -138,6 +155,12 @@
         <https://aa.perseus.org/id/digital/da81b25e6a2334b271f5dba7f62b0eb596624107207368362dfb89602522dfc4>,
         <https://aa.perseus.org/id/digital/e8e3ab8b2e4b9fbd105a9730152735dffed4b5cbc5dcbedddcbee90aa03d43e7>,
         <https://aa.perseus.org/id/digital/fc742bb6446563a174fd4ab9d37f27e37edc85e588b9829000e6e3f9626f93f5> .
+
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/b3066b727b7be4bb7b7aca81839588524f1498b59938dcfeab1e0844a0f844ca> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://aa.perseus.org/id/digital/90ea81ba6b598a875d41bbaf278f20317374783cdd7dea6c0b258113610d9c58> .
 
 <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://aa.perseus.org/id/digital/2e296a44d8e171e4e53c8fe4e7104ce85b998ed6a60ed5b092f6e1f690b7d3dc>,
@@ -247,6 +270,15 @@
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/ba7cbc06de0fb65ff01417ffa68c02980946e43f0f2d3c4da95ff94de17b7146> ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS43820_dynmc> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/bff389182a9d43ef2ac07f105c5840d1a214041d031d65eda1828b92c5bf0a98> .
+
+<https://aa.perseus.org/id/digital/2255ba5f1a886c721e06939553b3f406adee607be2b446d5cfa87ef3c0ca894c> a la:DigitalObject ;
+    rdfs:label "Image 41327" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/d50cae09bc665e1011c11fd541d9bf3c700fd7c67990b8b99c0f5218eb855df3> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/2accd828b237bcfc0aa50f045ab77fce28b7f5094478e6c1b96f109387ad9897>,
+        <https://aa.perseus.org/id/dimension/94058344303249dbb6cead232659ea241fef254c01b750f9d10fc9967ed119fa> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN07645_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/6a8a746ed1504cc7d80f71449354d2cf27c78cbfb9cebe80c3c24e848ffe0a2a> .
 
 <https://aa.perseus.org/id/digital/24552b044e429c0489e7fd93256aaf58c736bdd3f24dd3e2860b780464e00705> a la:DigitalObject ;
     rdfs:label "Image 22050" ;
@@ -360,6 +392,15 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:758762> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/efe4efb00504304ad18569a2d827700e6043b3284e95acda0d7b9277ed2cb683> .
 
+<https://aa.perseus.org/id/digital/3d859b5919a2265e4b64150a31af7dc165f99ce2a417299270659e1a13b60d49> a la:DigitalObject ;
+    rdfs:label "Image 133108" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/2e4bac0f33d3c4378ae4dcadf62a98755f1e9b4009b051f67f0f77886c4961d1> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/7979f9fde2fa13368400a17ea79fa6c24e3c4c5db222828567a3691d1f87ea7f>,
+        <https://aa.perseus.org/id/dimension/afe59e8cb8b563d176be78eee265fb9b0bc9a8a29920c54d71f5963678846b53> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:70605_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/1701dd19ed6a37bccb5e10255f6cfe5ee3ef1c542f700bc39f990b0721967a51> .
+
 <https://aa.perseus.org/id/digital/3f2e33a3b09f3597c58d65c055f1b018a31d4f0074b0f8718f9ef048d586489d> a la:DigitalObject ;
     rdfs:label "Image 6277" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/c2388f081f0e43a9d9118ed12d1524ff41004b2597965fdb9caae8e9d5298769> ;
@@ -415,6 +456,15 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS19382_dynmc> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/73a1436e30cda78deb1ff92744b982501cf9f182bd02f14c276aacf18fb6837c> .
 
+<https://aa.perseus.org/id/digital/4b3c357c82c61aaa450e87aaa23075ddae9cf45d55b9077eb4bd8da365e1b7d0> a la:DigitalObject ;
+    rdfs:label "Image 144084" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/9aecfa17a827ead1a4b6646819292c32d059e38a3ef2d419b939dc3aeb9c42a0> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/d8a48bbcfdeff2311da1b89df382e2735223518c3696d2c7565df1a40c14a733>,
+        <https://aa.perseus.org/id/dimension/dd6591a97c872b3de03fd8a7549b33e316befd4748f62ddfdc1add456df6947a> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN12176_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/5258b076dc31ab2ebf56701affd8f31bb6c0b5fcb1271cda5f4beee14049c930> .
+
 <https://aa.perseus.org/id/digital/4ea346e0da93d2541a957ee8e1d63f152d16a4887aae4e82f56e13af9de68071> a la:DigitalObject ;
     rdfs:label "Image 196269" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/44b31fe878f803415744046f208d0bc49d4e963dc51ece789ea927d3b2d85db6> ;
@@ -454,6 +504,15 @@
         <https://aa.perseus.org/id/text/37e0227db853269014b15c43f4f1929235225c944635efa18c48d7cba532efaa> ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:758759> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/d1c7ed79209db2351d5ebfbacd305d314f53a7997f7d82914d688ccc3c876cee> .
+
+<https://aa.perseus.org/id/digital/5a87a094f246a95951b45663b2f70026b394aa5c4d29969bbc63cf53e41ff747> a la:DigitalObject ;
+    rdfs:label "Image 133093" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/d78fefc99c2eaeeb9f353e79ef799223337e40f10d6ab5d56fc17dad6feb19a5> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/45d8115e4355047c19e2ae29c1bb889810c755b599f1ffd32dfd8e494129f6eb>,
+        <https://aa.perseus.org/id/dimension/aa1fc2717175124ab4dceee0e6b4446bfb7d34a31532a079b26c48d109750087> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:70527_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/ea86a2b93e744c68132d82fd0ca7b54e669571949563d41a6ef8a08a1bc104e9> .
 
 <https://aa.perseus.org/id/digital/5e5b45e4ca6b063e4bd08c8696cf5bc953d961672c9a24d267a236ff41978355> a la:DigitalObject ;
     rdfs:label "Image 455802" ;
@@ -658,6 +717,15 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:49105_dynmc> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/b4d503576701c882a2601de20eb1750e2dc2bc9e823dd183fe9564fb20af9a9f> .
 
+<https://aa.perseus.org/id/digital/90ea81ba6b598a875d41bbaf278f20317374783cdd7dea6c0b258113610d9c58> a la:DigitalObject ;
+    rdfs:label "Image 101178" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/3051c6215668bd0bd9763c740891801e1f3dab8051809b2e9e1cab7371e64563> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/868de647e21bf7d5b4d48089579ee95e9d815758de93c01fa17d534a7810744f>,
+        <https://aa.perseus.org/id/dimension/c5dfc553462644fcd6783ac75792ceb86fc7c817234516800d7ff8dfc6fca6f5> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:COIN01469_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/77e178fb20eb2c949fa3d07204f2e5749cbdfbd273d3932e169982f45fe9775c> .
+
 <https://aa.perseus.org/id/digital/92d973813cf67aac172e6d60668a1b4c9e9cdfdfa77f6ebe5a5c454dd1c45208> a la:DigitalObject ;
     rdfs:label "The vessel has a shallow-necked rim and two handles.  In red and black. a seated man is surrounded by three figures who hold what may be dead animals, all of these figures wear robes with wide red hems and other designs dotted on them.  Another smaller figure, perhaps a child, holds rings.  There are animals sitting under the central man’s chair.  There is a geometric vine/leaf pattern in a border above the scene and a geometric spike design around the base of the vessel.  " ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/a0f4e6ceb7b29e57feb3f546e4fba6194c7a8cd8056113cae3c24e90fbb5d8c5> ;
@@ -766,6 +834,15 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS43905_dynmc> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/1db436a75f88281ca1557913ff30fad90d5bb601b0d06a68a0220bcb3c1a6fb2> .
 
+<https://aa.perseus.org/id/digital/9da856620f90bd238dc445be47d54b84698bf301c1a5c974823bc1c2d354476c> a la:DigitalObject ;
+    rdfs:label "Image 258494" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/93dbf59aa3322a86e6e1b981b91e5e3676a8cf52029518a504129fae55d43702> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/25320f495e478950ccfc1542ea4536492968f1b2950a962cded74927c465c03a>,
+        <https://aa.perseus.org/id/dimension/5f714fc6ff40f11c10dd26193cf9fd67b03ef44a335259cf1f4add05e39e70da> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:INV155226_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/c39ee2efd88c16a5b5a3b3b6add2701f7c78f59470e5f4a1fa0e6e008f6852e3> .
+
 <https://aa.perseus.org/id/digital/a2eeabdf1900815a1d2d1c1198112a32de8cd45c5ac7d71edc1afc3417f24142> a la:DigitalObject ;
     rdfs:label "Image 31828" ;
     crm:P104_is_subject_to <https://aa.perseus.org/id/right/b0e42afff04525ac77cbfc4d61f560699981c22f31f903b1e300ee242039102f> ;
@@ -774,6 +851,15 @@
         <https://aa.perseus.org/id/dimension/b25b8e493e9829a7490e4115739e5fd96a66a470075297aae2c47cbfa4f7f78a> ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS43419_dynmc> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/bafa3f69a02a2f3150686a799956bd9cd465833525194a7dc82974fc2b64177f> .
+
+<https://aa.perseus.org/id/digital/a517ec55d712d809d8330d6957f265465fa22d1cb293f8e32fca99239afaabc1> a la:DigitalObject ;
+    rdfs:label "Image 143932" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/3f85cdb3b5a036e80ae920617b0b10ddfec392a0f0f6f33a0794a983be3555f3> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/2394e9806efd4836d19771cf77f0bd5d72059695871503520c9b3efc881ae117>,
+        <https://aa.perseus.org/id/dimension/8c8632193edb38151771c7bebc9094eda1730439f041bda1eebc2f8e5751c999> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN11557_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/ce9f3bc298f736ef413a1329f3a6fb76bfd31524660a676cba9239219b22be58> .
 
 <https://aa.perseus.org/id/digital/a73dd535c0074708f9bfdb5a62914c7556b513b39987870147a0c9fb1fc4e387> a la:DigitalObject ;
     rdfs:label "Image 6656" ;
@@ -850,6 +936,15 @@
         <https://aa.perseus.org/id/dimension/881960867040d1d3445d2ed544be03955a1eb79b0764a934cbee6f2d78cdb2db> ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:758754> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/c2b67616c3bbd5a8c013286b35596e1cb0241d0f920852a406a41b13bbc464d5> .
+
+<https://aa.perseus.org/id/digital/b3066b727b7be4bb7b7aca81839588524f1498b59938dcfeab1e0844a0f844ca> a la:DigitalObject ;
+    rdfs:label "Image 106870" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/d86d686429cb2ef205251aeb3001d1e1ac3b56191ada818d5e8c6dc42f2103bd> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/58acf50ac76f54f2dda81a57a923373560f7cbddef14f6527cb83aa2884713c3>,
+        <https://aa.perseus.org/id/dimension/756439e6c0aa8be31e6ad906e61589c04892534126f3002f7f80e15b4a836d88> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN20928_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/b1d497f900307aa844b027e8885c9bb38ba06edf8906b961621bf540d88b9393> .
 
 <https://aa.perseus.org/id/digital/b5f9dc2ad83341536ed1f421805aaa054d5d983afd8cbfe3feccf92cbccb01be> a la:DigitalObject ;
     rdfs:label "Image 16291" ;
@@ -1025,6 +1120,15 @@
         <https://aa.perseus.org/id/dimension/496b7b8c6ee1c7291b5371c5379b348adc4984fbf699a322f9b1f078852797e8> ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS19369_dynmc> ;
     la:digitally_available_via <https://aa.perseus.org/id/service/iiif/54ac2ee46312b7b8262b2e45b50bd4f435848359971a8e1c4dc87b7cb63e04a2> .
+
+<https://aa.perseus.org/id/digital/d6195481378254a72bdc58c7bf517002fdef468baecaf9c72f8a26a7e8b48ce9> a la:DigitalObject ;
+    rdfs:label "Image 103958" ;
+    crm:P104_is_subject_to <https://aa.perseus.org/id/right/45ab1dcf4448ea698fd7162e079a3f601abe208dc49752b23b8e38d5b0dbcc1e> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/format/fd824fcedd245e55871c74cb48ebbad02dab9bc4b9370433b609d6022ece7a73> ;
+    crm:P43_has_dimension <https://aa.perseus.org/id/dimension/8ed1553fa0f32330d7df608f99a23fe6bc3fab540d86e0201b1594ee4b2d7e62>,
+        <https://aa.perseus.org/id/dimension/92056e3818d1cabc67e711eb4e64dd2badcf1bbecb9ce56848d8dbacee9a46a1> ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN09313_dynmc> ;
+    la:digitally_available_via <https://aa.perseus.org/id/service/iiif/1211a794f30046493d34fb2160fe40dcb5e0638b7b1c8d986e21f7f1fbbe91a0> .
 
 <https://aa.perseus.org/id/digital/da81b25e6a2334b271f5dba7f62b0eb596624107207368362dfb89602522dfc4> a la:DigitalObject ;
     rdfs:label "Image 24908" ;
@@ -1349,6 +1453,18 @@
     crm:P90_has_value 1024 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/2394e9806efd4836d19771cf77f0bd5d72059695871503520c9b3efc881ae117> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 4096 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/25320f495e478950ccfc1542ea4536492968f1b2950a962cded74927c465c03a> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 1024 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/269ffd614d13fcba74fb9de67b2d3ba5c0be7518c2cee7d1431f820380749f1b> a crm:E54_Dimension ;
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
@@ -1395,6 +1511,12 @@
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
     crm:P90_has_value 789 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/2accd828b237bcfc0aa50f045ab77fce28b7f5094478e6c1b96f109387ad9897> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 4096 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
 <https://aa.perseus.org/id/dimension/2c67b1bb26cf3c6b8fc4d77bac24d6fbf6de5bd790222a05057153180764f626> a crm:E54_Dimension ;
@@ -1511,6 +1633,12 @@
     crm:P90_has_value 663 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/45d8115e4355047c19e2ae29c1bb889810c755b599f1ffd32dfd8e494129f6eb> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 1024 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/4828359392adfc21a5b2a64830afee281fc8295eeaefce5c8727b61b46e48183> a crm:E54_Dimension ;
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
@@ -1613,6 +1741,12 @@
     crm:P90_has_value 804 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/58acf50ac76f54f2dda81a57a923373560f7cbddef14f6527cb83aa2884713c3> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 4096 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/5d470553d661b260788ecee125a3ae4e3d8641fbb95e2956552128c725e94449> a crm:E54_Dimension ;
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
@@ -1647,6 +1781,12 @@
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
     crm:P90_has_value 1024 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/5f714fc6ff40f11c10dd26193cf9fd67b03ef44a335259cf1f4add05e39e70da> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 472 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
 <https://aa.perseus.org/id/dimension/609c0fbb0af12948b447a68148d50ece8df87cb98df24df559f2e48cbd2f8806> a crm:E54_Dimension ;
@@ -1745,6 +1885,12 @@
     crm:P90_has_value 902 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/756439e6c0aa8be31e6ad906e61589c04892534126f3002f7f80e15b4a836d88> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 1908 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/75c3f121072336a273f0312483cf06b5d69246baac347c003d9573b1311ae926> a crm:E54_Dimension ;
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
@@ -1773,6 +1919,12 @@
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
     crm:P90_has_value 1024 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/7979f9fde2fa13368400a17ea79fa6c24e3c4c5db222828567a3691d1f87ea7f> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 996 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
 <https://aa.perseus.org/id/dimension/79d87eb866c758de262cf8c039481acec6a6efa5ff2ee821f139c6edcd8d78e2> a crm:E54_Dimension ;
@@ -1859,6 +2011,12 @@
     crm:P90_has_value 1691 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/868de647e21bf7d5b4d48089579ee95e9d815758de93c01fa17d534a7810744f> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 1024 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/881960867040d1d3445d2ed544be03955a1eb79b0764a934cbee6f2d78cdb2db> a crm:E54_Dimension ;
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
@@ -1869,6 +2027,18 @@
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
     crm:P90_has_value 1873 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/8c8632193edb38151771c7bebc9094eda1730439f041bda1eebc2f8e5751c999> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 1908 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/8ed1553fa0f32330d7df608f99a23fe6bc3fab540d86e0201b1594ee4b2d7e62> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 4096 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
 <https://aa.perseus.org/id/dimension/8f35e91d883cd01473e63be44cde142c063e71bfc2a55d9a9190c69a7ecea8fa> a crm:E54_Dimension ;
@@ -1901,6 +2071,12 @@
     crm:P90_has_value 1698 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/92056e3818d1cabc67e711eb4e64dd2badcf1bbecb9ce56848d8dbacee9a46a1> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 1908 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/9253879ed7a6a96e4c22388b8d617cead0ad2b6c1bb2bdf761f0946255fe53df> a crm:E54_Dimension ;
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
@@ -1917,6 +2093,12 @@
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
     crm:P90_has_value 815 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/94058344303249dbb6cead232659ea241fef254c01b750f9d10fc9967ed119fa> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 1908 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
 <https://aa.perseus.org/id/dimension/94c5fb07c783b22800334a541eaeb0f3986107fe3c79f20e1a87c6c77b451b3e> a crm:E54_Dimension ;
@@ -2045,6 +2227,12 @@
     crm:P90_has_value 809 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/aa1fc2717175124ab4dceee0e6b4446bfb7d34a31532a079b26c48d109750087> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 979 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/aaaa90cd9d42e96c466fceee4b0730d53c8149688b030ae46eb63fb1700d253c> a crm:E54_Dimension ;
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
@@ -2090,6 +2278,12 @@
 <https://aa.perseus.org/id/dimension/afba872e2eecde84af439af2ae93b91c93172d11e8ebf547204fed7beef0aaa2> a crm:E54_Dimension ;
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 1024 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/afe59e8cb8b563d176be78eee265fb9b0bc9a8a29920c54d71f5963678846b53> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
     crm:P90_has_value 1024 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
@@ -2243,6 +2437,12 @@
     crm:P90_has_value 2364 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/c5dfc553462644fcd6783ac75792ceb86fc7c817234516800d7ff8dfc6fca6f5> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 478 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/c649bd1ee72ea60e665bebd288f211d3f0955f6b963cb57aa7f2292e2fcbb154> a crm:E54_Dimension ;
     rdfs:label "Height"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
@@ -2333,6 +2533,12 @@
     crm:P90_has_value 1024 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
+<https://aa.perseus.org/id/dimension/d8a48bbcfdeff2311da1b89df382e2735223518c3696d2c7565df1a40c14a733> a crm:E54_Dimension ;
+    rdfs:label "Width"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
+    crm:P90_has_value 4096 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
 <https://aa.perseus.org/id/dimension/d8d4ec90732bf80644b1d3f0c68207d2cd13e1a501177ccf45b4252c9cd157f8> a crm:E54_Dimension ;
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
@@ -2361,6 +2567,12 @@
     rdfs:label "Width"@en ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300055647> ;
     crm:P90_has_value 1765 ;
+    crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
+
+<https://aa.perseus.org/id/dimension/dd6591a97c872b3de03fd8a7549b33e316befd4748f62ddfdc1add456df6947a> a crm:E54_Dimension ;
+    rdfs:label "Height"@en ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300055644> ;
+    crm:P90_has_value 1908 ;
     crm:P91_has_unit <http://vocab.getty.edu/aat/300266190> .
 
 <https://aa.perseus.org/id/dimension/dea00a148968b2260d760227d9e78df7bc0a6d61909756e7d0b36f686d3a3163> a crm:E54_Dimension ;
@@ -2607,7 +2819,15 @@
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
+<https://aa.perseus.org/id/right/2e4bac0f33d3c4378ae4dcadf62a98755f1e9b4009b051f67f0f77886c4961d1> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
 <https://aa.perseus.org/id/right/2e98f3684df9ed5f7d9970d047c91e2c17287f9647fe6eb75db6b6142f82b006> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
+<https://aa.perseus.org/id/right/3051c6215668bd0bd9763c740891801e1f3dab8051809b2e9e1cab7371e64563> a crm:E30_Right ;
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
@@ -2647,6 +2867,10 @@
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
+<https://aa.perseus.org/id/right/3f85cdb3b5a036e80ae920617b0b10ddfec392a0f0f6f33a0794a983be3555f3> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
 <https://aa.perseus.org/id/right/44991859b00672d9481a51289578f9dc7545e97552681626704075987f013236> a crm:E30_Right ;
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
@@ -2656,6 +2880,10 @@
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
 <https://aa.perseus.org/id/right/44b31fe878f803415744046f208d0bc49d4e963dc51ece789ea927d3b2d85db6> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
+<https://aa.perseus.org/id/right/45ab1dcf4448ea698fd7162e079a3f601abe208dc49752b23b8e38d5b0dbcc1e> a crm:E30_Right ;
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
@@ -2768,6 +2996,14 @@
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
 <https://aa.perseus.org/id/right/92d80e43b869628fb431eee965104318a0af3e613c386201bbcec97c0fc65b4c> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
+<https://aa.perseus.org/id/right/93dbf59aa3322a86e6e1b981b91e5e3676a8cf52029518a504129fae55d43702> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
+<https://aa.perseus.org/id/right/9aecfa17a827ead1a4b6646819292c32d059e38a3ef2d419b939dc3aeb9c42a0> a crm:E30_Right ;
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
@@ -2887,11 +3123,23 @@
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
+<https://aa.perseus.org/id/right/d50cae09bc665e1011c11fd541d9bf3c700fd7c67990b8b99c0f5218eb855df3> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
 <https://aa.perseus.org/id/right/d6788bb98ee6071d788f938974f9f11d94a893c88a45e06d590d59086051ceb7> a crm:E30_Right ;
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
 <https://aa.perseus.org/id/right/d6bf61e31382344a4cd22cb3c2eae92e19593ea921eac506c3d98c758e2d5c4c> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
+<https://aa.perseus.org/id/right/d78fefc99c2eaeeb9f353e79ef799223337e40f10d6ab5d56fc17dad6feb19a5> a crm:E30_Right ;
+    rdfs:label "Copyright"@en ;
+    crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
+
+<https://aa.perseus.org/id/right/d86d686429cb2ef205251aeb3001d1e1ac3b56191ada818d5e8c6dc42f2103bd> a crm:E30_Right ;
     rdfs:label "Copyright"@en ;
     crm:P190_has_symbolic_content "President and Fellows of Harvard College" .
 
@@ -2983,12 +3231,20 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:790107> ;
     la:conforms_to <http://iiif.io/api/image> .
 
+<https://aa.perseus.org/id/service/iiif/1211a794f30046493d34fb2160fe40dcb5e0638b7b1c8d986e21f7f1fbbe91a0> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN09313_dynmc> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
 <https://aa.perseus.org/id/service/iiif/12c84697eff3cc2c7810c9778b4dff19f9616ca4a34b599da0d2313dc83e1614> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:DDC251393_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
 
 <https://aa.perseus.org/id/service/iiif/14d3c95c7488d573e3bfc70c71ba3cba15507586ec87269a8fb46bf2b6f83c58> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:790112> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
+<https://aa.perseus.org/id/service/iiif/1701dd19ed6a37bccb5e10255f6cfe5ee3ef1c542f700bc39f990b0721967a51> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:70605_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
 
 <https://aa.perseus.org/id/service/iiif/1868df5a20f25a7e50fb31205c6dc997694ae1d7b1d818c95fcbe814e3f3c6f5> a la:DigitalService ;
@@ -3103,6 +3359,10 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS19373_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
 
+<https://aa.perseus.org/id/service/iiif/5258b076dc31ab2ebf56701affd8f31bb6c0b5fcb1271cda5f4beee14049c930> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN12176_dynmc> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
 <https://aa.perseus.org/id/service/iiif/527c0ecd912cd65ac93efb46abaa14137e6ada2be9b5c515aefe09ccac658f8a> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:763462> ;
     la:conforms_to <http://iiif.io/api/image> .
@@ -3155,6 +3415,10 @@
     la:access_point <https://nrs.harvard.edu/urn-3:huam:LEG009262_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
 
+<https://aa.perseus.org/id/service/iiif/6a8a746ed1504cc7d80f71449354d2cf27c78cbfb9cebe80c3c24e848ffe0a2a> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN07645_dynmc> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
 <https://aa.perseus.org/id/service/iiif/6c9db7581379d660d49e74a0376cd946a6cc890a6ac51c1723128ec98b066203> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS34444_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
@@ -3173,6 +3437,10 @@
 
 <https://aa.perseus.org/id/service/iiif/73a1436e30cda78deb1ff92744b982501cf9f182bd02f14c276aacf18fb6837c> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:VRS19382_dynmc> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
+<https://aa.perseus.org/id/service/iiif/77e178fb20eb2c949fa3d07204f2e5749cbdfbd273d3932e169982f45fe9775c> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:COIN01469_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
 
 <https://aa.perseus.org/id/service/iiif/79902d4f81ee2b0af261399b3eb8eebceeb864c9fb959b589e48bb0eb3241110> a la:DigitalService ;
@@ -3231,6 +3499,10 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:790105> ;
     la:conforms_to <http://iiif.io/api/image> .
 
+<https://aa.perseus.org/id/service/iiif/b1d497f900307aa844b027e8885c9bb38ba06edf8906b961621bf540d88b9393> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN20928_dynmc> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
 <https://aa.perseus.org/id/service/iiif/b31a45dc134653547de0f4e3b836cb07e24f0761a08ba9169216688611c9dc5a> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:19381_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
@@ -3267,6 +3539,10 @@
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:758754> ;
     la:conforms_to <http://iiif.io/api/image> .
 
+<https://aa.perseus.org/id/service/iiif/c39ee2efd88c16a5b5a3b3b6add2701f7c78f59470e5f4a1fa0e6e008f6852e3> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:INV155226_dynmc> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
 <https://aa.perseus.org/id/service/iiif/c468708d5575b5e9c9e1916b58f1ba05c30f6e0c70edfaea0228382b5bd19c8a> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:758758> ;
     la:conforms_to <http://iiif.io/api/image> .
@@ -3285,6 +3561,10 @@
 
 <https://aa.perseus.org/id/service/iiif/ce7ea0671bbecf963a641489f4f60268bc0dc6453809bccb65c0b8aea0ccf313> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:DDC251833_dynmc> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
+<https://aa.perseus.org/id/service/iiif/ce9f3bc298f736ef413a1329f3a6fb76bfd31524660a676cba9239219b22be58> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:huam:COIN11557_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
 
 <https://aa.perseus.org/id/service/iiif/ced44d917f5a9ed3e16f371fe32514a8c96af1583ab390bf232da73683991a5c> a la:DigitalService ;
@@ -3353,6 +3633,10 @@
 
 <https://aa.perseus.org/id/service/iiif/ea338666aabe51b16f9baca36a3d0b1d3bf2a4c8b75282fe2d474df1a7415b84> a la:DigitalService ;
     la:access_point <https://nrs.harvard.edu/urn-3:HUAM:764530> ;
+    la:conforms_to <http://iiif.io/api/image> .
+
+<https://aa.perseus.org/id/service/iiif/ea86a2b93e744c68132d82fd0ca7b54e669571949563d41a6ef8a08a1bc104e9> a la:DigitalService ;
+    la:access_point <https://nrs.harvard.edu/urn-3:HUAM:70527_dynmc> ;
     la:conforms_to <http://iiif.io/api/image> .
 
 <https://aa.perseus.org/id/service/iiif/eb23974ecfe4a88fad2dd313cca29a64573b79aa9eb0043830c791edd814c904> a la:DigitalService ;

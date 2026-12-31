@@ -27,6 +27,7 @@ from paa_graph_kb.harvesters.attributions import ID, Maker, Record, report_unlis
 from paa_graph_kb.harvesters.met_harvester import EXS, STG, _iri, _lit
 from paa_graph_kb.models.cleveland.models import ClevelandArtwork
 from paa_graph_kb.snapshots import built_from_cache
+from paa_graph_kb.vocabularies.aat_tables import tables_provenance
 from paa_graph_kb.vocabularies.external_iris import cleveland_object_iri
 from paa_graph_kb.vocabularies.wordings import Field, in_doubt, stage_concepts
 
@@ -146,7 +147,8 @@ def main() -> None:
     harvester = ClevelandHarvester(client)
     records = harvester.fetch()  # fills the cache if it is empty
     assert client.cache_dir
-    with built_from_cache("cleveland", client.cache_dir, args.out, whole=client.use_cache):
+    with built_from_cache("cleveland", client.cache_dir, args.out, whole=client.use_cache,
+                          tables=tables_provenance()):
         if client.use_cache:
             records = harvester.fetch()  # again, from the cache as it was just hashed
         harvester.stage(records, args.out).serialize(destination=args.out, format="turtle")

@@ -1,0 +1,88 @@
+PREFIX stg:  <https://aa.perseus.org/staging#>
+PREFIX voc:  <https://aa.perseus.org/vocab#>
+PREFIX crm:  <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX la:   <https://linked.art/ns/terms/>
+
+# ============================================================================
+# Template 34: people on HAM's coins
+# ============================================================================
+#
+# HAM lists rulers, moneyers and cities as "Coin Constituent". None of them is a
+# maker, and a role is given only where HAM's prefix states one (coin_roles.csv in
+# paa_vocabularies; forum, track-a/coin-rulers):
+#
+#   every entry        a text in HAM's words, which refers to the person. It says that
+#                      HAM names the person in connection with the coin, and no more.
+#                      "Anonymous Coin" is nobody: text only (coin_people.csv)
+#   portrait           the object shows an image that represents the person, one
+#                      image for each person
+#   issuer, authority  an activity, "Issue of <title>", carried out by the person in
+#                      that role; it motivated the production. The person is never
+#                      linked to the production itself
+#
+# Template 16 describes the persons and groups.
+# ============================================================================
+
+CONSTRUCT {
+  ?obj crm:P67i_is_referred_to_by ?note .
+  ?note a crm:E33_Linguistic_Object ;
+        rdfs:label "Coin Constituent"@en ;
+        crm:P190_has_symbolic_content ?text ;
+        crm:P67_refers_to ?person .
+
+  ?obj crm:P65_shows_visual_item ?visual .
+  ?visual a crm:E36_Visual_Item ;
+          crm:P2_has_type ?imageType ;
+          crm:P138_represents ?person .
+
+  ?prod a crm:E12_Production ;
+        crm:P108_has_produced ?obj ;
+        crm:P17_was_motivated_by ?issue .
+  ?issue a crm:E7_Activity ;
+         rdfs:label ?issueLabel ;
+         crm:P14_carried_out_by ?issuedBy .
+  ?assignment a crm:PC14_carried_out_by ;
+              crm:P01_has_domain ?issue ;
+              crm:P02_has_range ?issuedBy ;
+              crm:P14.1_in_the_role_of ?roleType .
+
+  ?type a crm:E55_Type ;
+        rdfs:label ?role ;
+        crm:P3_has_note ?definition ;
+        la:equivalent ?aat .
+}
+WHERE {
+  ?s a stg:Object ; stg:source ?src ; stg:objectid ?oid ; stg:hasConstituent ?c .
+  ?c stg:constituentText ?text .
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/thing/", SHA256(CONCAT(?src, ":", STR(?oid))))) AS ?obj )
+  BIND( IRI(CONCAT("https://aa.perseus.org/id/text/", SHA256(CONCAT("constituent|", STR(?obj), "|", STR(?text))))) AS ?note )
+
+  OPTIONAL {
+    ?c stg:constituent ?p .
+    ?p stg:personid ?personid .
+  }
+  BIND( IF(BOUND(?personid), IRI(CONCAT("https://aa.perseus.org/id/person/", STR(?personid))), ?unbound) AS ?person )
+
+  OPTIONAL { ?c stg:constituentRole ?role }
+  BIND( IF(BOUND(?role), IRI(CONCAT("https://aa.perseus.org/id/type/role/", SHA256(STR(?role)))), ?unbound) AS ?type )
+  # The definitions are Nomisma's
+  BIND( IF(?role = "issuer", "The person administratively responsible for the issue: http://nomisma.org/ontology#hasIssuer",
+        IF(?role = "authority", "The authority in whose name the coin was issued: http://nomisma.org/ontology#hasAuthority",
+        IF(?role = "portrait", "The person whose portrait appears on the coin: http://nomisma.org/ontology#hasPortrait", ?unbound))) AS ?definition )
+  OPTIONAL {
+    ?vm voc:table "roles" ; voc:term ?term ; voc:scope "all" ; voc:aat ?aat .
+    FILTER( BOUND(?role) && ?term = ?role )
+  }
+
+  BIND( IF(?role = "portrait", IRI(CONCAT("https://aa.perseus.org/id/visual/", SHA256(CONCAT("portrait|", STR(?obj), "|", STR(?person))))), ?unbound) AS ?visual )
+  BIND( IF(BOUND(?visual), ?type, ?unbound) AS ?imageType )
+
+  BIND( IF(?role IN ("issuer", "authority"), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("issue|", ?src, ":", STR(?oid))))), ?unbound) AS ?issue )
+  BIND( IF(BOUND(?issue), IRI(CONCAT("https://aa.perseus.org/id/event/", SHA256(CONCAT("prod|", ?src, ":", STR(?oid))))), ?unbound) AS ?prod )
+  BIND( IF(BOUND(?issue), ?person, ?unbound) AS ?issuedBy )
+  BIND( IF(BOUND(?issue), ?type, ?unbound) AS ?roleType )
+  BIND( IF(BOUND(?issue), IRI(CONCAT("https://aa.perseus.org/id/assignment/", SHA256(CONCAT("issue|", ?src, ":", STR(?oid), "|person:", STR(?personid), "|role:", ?role)))), ?unbound) AS ?assignment )
+  OPTIONAL { ?s stg:title ?title }
+  BIND( IF(BOUND(?issue), CONCAT("Issue of ", COALESCE(STR(?title), CONCAT("object ", STR(?oid)))), ?unbound) AS ?issueLabel )
+}

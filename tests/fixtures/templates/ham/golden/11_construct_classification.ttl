@@ -6,6 +6,9 @@
     crm:P2_has_type <https://aa.perseus.org/id/type/8e9b896de667fe355ae72739e135aee9a5eac8a469fa4de673531325fe5d8c4d>,
         <https://aa.perseus.org/id/type/b1fad8595623b51b22ac8f52142cec9d53b3dd41786f3aba2d7c1c94a4ca4676> .
 
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     crm:P2_has_type <https://aa.perseus.org/id/type/1152e957d2e4596eabdadc83981ddf7b2a59a8e71d95692c84845c4b9bf1936f>,
         <https://aa.perseus.org/id/type/6dec0cedcfd9710ed05ee2a9733269a29d0e191e621a045d128bdf9aa5106731> .
@@ -30,12 +33,24 @@
     crm:P2_has_type <https://aa.perseus.org/id/type/6dec0cedcfd9710ed05ee2a9733269a29d0e191e621a045d128bdf9aa5106731>,
         <https://aa.perseus.org/id/type/b1fad8595623b51b22ac8f52142cec9d53b3dd41786f3aba2d7c1c94a4ca4676> .
 
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     crm:P2_has_type <https://aa.perseus.org/id/type/1152e957d2e4596eabdadc83981ddf7b2a59a8e71d95692c84845c4b9bf1936f>,
         <https://aa.perseus.org/id/type/6dec0cedcfd9710ed05ee2a9733269a29d0e191e621a045d128bdf9aa5106731> .
 
 <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
     crm:P2_has_type <https://aa.perseus.org/id/type/6dec0cedcfd9710ed05ee2a9733269a29d0e191e621a045d128bdf9aa5106731> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> .
 
 <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
     crm:P2_has_type <https://aa.perseus.org/id/type/6dec0cedcfd9710ed05ee2a9733269a29d0e191e621a045d128bdf9aa5106731>,
@@ -65,6 +80,12 @@
     crm:P2_has_type <https://aa.perseus.org/id/type/6dec0cedcfd9710ed05ee2a9733269a29d0e191e621a045d128bdf9aa5106731>,
         <https://aa.perseus.org/id/type/b1fad8595623b51b22ac8f52142cec9d53b3dd41786f3aba2d7c1c94a4ca4676> .
 
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> a crm:E22_Human-Made_Object ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> .
+
 <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
     crm:P2_has_type <https://aa.perseus.org/id/type/6dec0cedcfd9710ed05ee2a9733269a29d0e191e621a045d128bdf9aa5106731>,
         <https://aa.perseus.org/id/type/b1fad8595623b51b22ac8f52142cec9d53b3dd41786f3aba2d7c1c94a4ca4676> .
@@ -77,6 +98,9 @@
 
 <https://aa.perseus.org/id/type/1152e957d2e4596eabdadc83981ddf7b2a59a8e71d95692c84845c4b9bf1936f> a crm:E55_Type ;
     rdfs:label "Black-figure" .
+
+<https://aa.perseus.org/id/type/d909de4764afdd67b9e24c9b6f271d69a88cb7ee73f5e59970adc46fe75fe82c> a crm:E55_Type ;
+    rdfs:label "Coins" .
 
 <https://aa.perseus.org/id/type/b1fad8595623b51b22ac8f52142cec9d53b3dd41786f3aba2d7c1c94a4ca4676> a crm:E55_Type ;
     rdfs:label "Red-figure" .

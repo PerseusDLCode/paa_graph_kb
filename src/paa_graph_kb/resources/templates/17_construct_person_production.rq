@@ -11,7 +11,8 @@ PREFIX la:   <https://linked.art/ns/terms/>
 #
 # Links persons to production events with their roles, at HAM and the Met: makers
 # where the museum names them as such (stg:attributionRule "maker"; see template 30
-# for every other attribution), and HAM's other people (rulers, moneyers).
+# for every other attribution), and HAM's overseers. The people on its coins are not
+# makers: template 34.
 #
 # Key Features:
 # - Uses PC14_carried_out_by (property class) for qualified relationships
@@ -102,11 +103,10 @@ WHERE {
     IF(CONTAINS(?roleNorm, "artist"), aat:300025103,
     IF(CONTAINS(?roleNorm, "author"), aat:300025492,
     IF(CONTAINS(?roleNorm, "maker"), aat:300251917,
-    IF(CONTAINS(?roleNorm, "constituent"), aat:300025103,
     IF(CONTAINS(?roleNorm, "donor"), aat:300025234,
     IF(CONTAINS(?roleNorm, "owner"), aat:300025234,
     aat:300386174
-  )))))) AS ?aatRole)
+  ))))) AS ?aatRole)
 
   # Simple label for AAT role
   BIND(

@@ -11,10 +11,49 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/d47e16234a3dc4525b52a23ea397849296ce12e3be14c39af807e3a65f194788> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
+<https://aa.perseus.org/id/person/19545> a crm:E21_Person ;
+    rdfs:label "Vespasian" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/212456dc2fb77ded72cba38c3faef29e0b93098fca07ca8353b8a6de3d349028> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
+<https://aa.perseus.org/id/person/19546> a crm:E21_Person ;
+    rdfs:label "Tiberius" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/f1b5fbb41fd0cb9d0d5ab5a9373dd624346c9df5369034cba88073336f4d11bb> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
+<https://aa.perseus.org/id/person/19547> a crm:E21_Person ;
+    rdfs:label "Titus" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/679a52f8ea5964d72fd405f34dbec9a70156329d649cb061b366de26860ef707> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
+<https://aa.perseus.org/id/person/19549> a crm:E21_Person ;
+    rdfs:label "Augustus" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/b10b0f80491331cfb447fd6ce42cb91925a88f8742b271f32eb29409c03ca654> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
+<https://aa.perseus.org/id/person/19595> a crm:E21_Person ;
+    rdfs:label "Claudius" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/e20c5e3f7b1414053e9dbba0be8d52eb73fcc64994787e134a18e6dcb43d3ba5> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
 <https://aa.perseus.org/id/person/20051> a crm:E21_Person ;
     rdfs:label "Leagros" ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/e9d2510150aece7610b8682a65c0aa7aebb144986607fa957db8df1fd34d9a9d> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
+
+<https://aa.perseus.org/id/person/20181> a crm:E21_Person ;
+    rdfs:label "Nero Claudius Drusus" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/e3c7537aeab87a2abcce78a895146f42116dde332b0c135407a1c2a17b6eb1b7> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
+<https://aa.perseus.org/id/person/20285> a crm:E74_Group ;
+    rdfs:label "Aetolian League" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/75e396e3da884570ca855788ace5bbbdd6b30f2ae790464deed9acc5d39c0706> .
+
+<https://aa.perseus.org/id/person/20470> a crm:E21_Person ;
+    rdfs:label "Marc Antony" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/bf1b2b09545ee631fc8fdd496a06e6f11b7681b7a2d3327aeb0b8d503a2b141c> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
 
 <https://aa.perseus.org/id/person/20863> a crm:E21_Person ;
     rdfs:label "The Harrow Painter" ;
@@ -65,6 +104,21 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/fea2291dfb93d63b8541f265e6bfae921bf539f48a7d312f7a572b8fb6c4d7aa> ;
     crm:P2_has_type <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> .
 
+<https://aa.perseus.org/id/person/52081> a crm:E21_Person ;
+    rdfs:label "Brutus" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/e3cecebe05d3f2309eda3b3253b94a6b353d837a23cb2622fec2275919c8310a> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
+<https://aa.perseus.org/id/person/53986> a crm:E21_Person ;
+    rdfs:label "C. Servilius Ahala" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/a6c63624e5762ed108a14e9256ee439881b9eddf56d3340d9c52ce29f9bcfdc4> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
+<https://aa.perseus.org/id/person/53987> a crm:E21_Person ;
+    rdfs:label "L. Junius Brutus" ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/name/46722eea655b1b3c623f9c7925e94842019ddcdfe191807ebbce7e51d023bfe1> ;
+    crm:P2_has_type <https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> .
+
 <https://aa.perseus.org/id/person/60297> a crm:E21_Person ;
     rdfs:label "Painter of London E 55" ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/name/6d656da19f49a3464a3ff1c56beb50343c5ac45b11ee6bb411a96814f746ab17> .
@@ -81,6 +135,10 @@
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "The Pistoxenos Painter" .
 
+<https://aa.perseus.org/id/name/212456dc2fb77ded72cba38c3faef29e0b93098fca07ca8353b8a6de3d349028> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Vespasian" .
+
 <https://aa.perseus.org/id/name/2351812f838bf41464ec6e28b54f7e07066de0bc0f58174f2e2a6d4b440edacb> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "Makron" .
@@ -93,6 +151,10 @@
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "Peleus Painter" .
 
+<https://aa.perseus.org/id/name/46722eea655b1b3c623f9c7925e94842019ddcdfe191807ebbce7e51d023bfe1> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "L. Junius Brutus" .
+
 <https://aa.perseus.org/id/name/5468f1f9825ec5da86d15a6ecb578e6cc509178079dd77dd5b6fef57cb8a3690> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "The Affecter" .
@@ -101,9 +163,29 @@
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "The Curti Painter" .
 
+<https://aa.perseus.org/id/name/679a52f8ea5964d72fd405f34dbec9a70156329d649cb061b366de26860ef707> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Titus" .
+
 <https://aa.perseus.org/id/name/6d656da19f49a3464a3ff1c56beb50343c5ac45b11ee6bb411a96814f746ab17> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "Painter of London E 55" .
+
+<https://aa.perseus.org/id/name/75e396e3da884570ca855788ace5bbbdd6b30f2ae790464deed9acc5d39c0706> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Aetolian League" .
+
+<https://aa.perseus.org/id/name/a6c63624e5762ed108a14e9256ee439881b9eddf56d3340d9c52ce29f9bcfdc4> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "C. Servilius Ahala" .
+
+<https://aa.perseus.org/id/name/b10b0f80491331cfb447fd6ce42cb91925a88f8742b271f32eb29409c03ca654> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Augustus" .
+
+<https://aa.perseus.org/id/name/bf1b2b09545ee631fc8fdd496a06e6f11b7681b7a2d3327aeb0b8d503a2b141c> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Marc Antony" .
 
 <https://aa.perseus.org/id/name/c307430139d1eacff6aa3e1198924c357b57d87e6a1570c235ffce1ccf2eb05e> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Primary name"@en ;
@@ -117,13 +199,32 @@
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "The Geras Painter" .
 
+<https://aa.perseus.org/id/name/e20c5e3f7b1414053e9dbba0be8d52eb73fcc64994787e134a18e6dcb43d3ba5> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Claudius" .
+
+<https://aa.perseus.org/id/name/e3c7537aeab87a2abcce78a895146f42116dde332b0c135407a1c2a17b6eb1b7> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Nero Claudius Drusus" .
+
+<https://aa.perseus.org/id/name/e3cecebe05d3f2309eda3b3253b94a6b353d837a23cb2622fec2275919c8310a> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Brutus" .
+
 <https://aa.perseus.org/id/name/e9d2510150aece7610b8682a65c0aa7aebb144986607fa957db8df1fd34d9a9d> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "Leagros" .
 
+<https://aa.perseus.org/id/name/f1b5fbb41fd0cb9d0d5ab5a9373dd624346c9df5369034cba88073336f4d11bb> a crm:E33_E41_Linguistic_Appellation ;
+    rdfs:label "Primary name"@en ;
+    crm:P190_has_symbolic_content "Tiberius" .
+
 <https://aa.perseus.org/id/name/fea2291dfb93d63b8541f265e6bfae921bf539f48a7d312f7a572b8fb6c4d7aa> a crm:E33_E41_Linguistic_Appellation ;
     rdfs:label "Primary name"@en ;
     crm:P190_has_symbolic_content "Group E" .
+
+<https://aa.perseus.org/id/type/culture/4eaae75f1df2f52bda44f6b18a400542d51c81bd7c00b0e720be5dc2c997575d> a crm:E55_Type ;
+    rdfs:label "Roman" .
 
 <https://aa.perseus.org/id/type/culture/92ae5b42b4708693ad9e731c5e35e93b0900ca41ecff524dd1290fad266a8302> a crm:E55_Type ;
     rdfs:label "Greek" .

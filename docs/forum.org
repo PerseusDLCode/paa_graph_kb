@@ -581,6 +581,42 @@ them a maker of the coin. What should it say instead? Task: [[file:../agenda.org
 [2026-12-31] Cliff: the graph gives a person on a coin a role only where Harvard states one. Everyone else gets a link without a role.
 Nobody listed as "Coin Constituent" is a maker. Authority and portrait are not inferred from titles or descriptions.
 
+**** Analysis
+[2026-12-31] Claude Code. How a stated role is recorded was Claude Chat's proposal, and is *open for Cliff*.
+- /Portrait:/ the coin shows an image that represents the person. This is Linked Art's own pattern.
+- /Issuer and authority:/ an activity, "Issue of <title>", which the person carried out in that role. The production was motivated by it
+  (=P17=). The person is not linked to the production.
+
+I checked the second against both models, and found nothing better, but one alternative:
+- *Linked Art* has the same shape for a commission: an activity of its own, to which the production points
+  ([[https://linked.art/model/object/production/][Cause of Production]]). It uses =caused_by=, which is =O13i_is_triggered_by= of CRMsci. Its API schema allows
+  =caused_by= on a production, and not =P17=, although its JSON-LD context has =P17= as =motivated_by=.
+- *CIDOC-CRM* gives as its example for =P17= "an order from headquarters can start a military manoeuvre". That is what an authority does.
+- I built =P17=. CRMsci is not in our ontology graph, so inference would not see =caused_by=, and "triggered" claims more than Harvard
+  says. The case for =caused_by=: a client that knows only Linked Art's API would understand it. To change it is one line in template 34.
+
+AAT, read at Getty: issuer is "mintmasters" (300205361, officials responsible for coin production; "moneyers" is there a name for the workers
+who strike coins); authority is "money issuers" (300458734, "the authority that puts money into circulation", king or republic), in spite of its
+label; portrait is "portraits" (300015637). The definitions are Nomisma's.
+
+The tables are =coin_roles.csv= and =coin_people.csv= in =paa_vocabularies=, all rows =proposed=. How it works: template
+=34_construct_coin_people.rq= and =stage_coin_people= in =cli/staging_loader.py=.
+
+/Points for Cliff:/
+1. =P17= or =caused_by=, as above.
+2. Two more entries may not be persons; they are persons for now. "Nafrica" (25973), on one "Coin of N. Africa, King of Numidia", looks
+   like "N. Africa". "Constantine ?" (25824) is on one anonymous coin of Trier.
+3. Harvard has some rulers under two numbers: Justinian I (20175, 72159), Julius Caesar (20174, 12665), Antonia Minor (20157, 56910),
+   Porcius Festus (25797, 53750), Constans II (19597, 53816). They stay two persons.
+
+/Harvard's data, reported and not corrected:/
+- 139 coins of Heraclius name "Abd-al-Malik (Umayyads)" (20666); three of them name a son of Heraclius too. For a letter:
+  [[file:ham_heraclius_coins_2026-12-31.csv][ham_heraclius_coins_2026-12-31.csv]].
+- The same fault twice more. "Constans II" (19597) is described as the usurper of 408-411, but at least 87 of his 96 coins are of the
+  emperor of 641-668. "Augusta Theodora" (22881) is the empress of 830-856, but 19 of her 20 coins are of 1055-1056.
+- "Mark M. Salton" (4454) on object 196120 is the donor: the credit line is "Gift of Mark M. Salton". The graph now says only that
+  Harvard names him with the coin.
+
 ** Track A: external IRI canonicalization and owl:sameAs
 :PROPERTIES:
 :CUSTOM_ID: track-a/external-iri-canonicalization

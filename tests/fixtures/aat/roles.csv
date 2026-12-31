@@ -1,3 +1,6 @@
 source_term,scope,aat_id,aat_label,match,status,reviewer,date,note
 artist,all,300025103,artists (visual artists),exact,proposed,,,"audit: ""constituent"" -> artists: needs an expert"
-constituent,all,300025103,artists (visual artists),exact,proposed,,,"audit: ""constituent"" -> artists: needs an expert"
+constituent,all,300025103,artists (visual artists),exact,rejected,Cliff,2026-12-31,"HAM's ""Coin Constituent"" is not a maker (paa_graph_kb docs/forum.org, track-a/coin-rulers)"
+authority,all,300458734,money issuers,exact,proposed,,,"on coins. Getty: the authority that puts money into circulation, a king as well as a republic. As http://nomisma.org/ontology#hasAuthority; not Nomisma's issuer, in spite of the label"
+issuer,all,300205361,mintmasters,related,proposed,,,"on coins. Getty: officials responsible for coin production or content; those who strike coins are its minters (300205362). As http://nomisma.org/ontology#hasIssuer; a procurator is not a mint official, so not exact"
+portrait,all,300015637,portraits,exact,proposed,,,"on coins: the image, not the person. As http://nomisma.org/ontology#hasPortrait"

@@ -129,9 +129,11 @@ def write_record(built: Path, **built_from: str) -> None:
 
 
 @contextmanager
-def built_from_cache(source: str, directory: Path, out: Path, whole: bool = True) -> Iterator[None]:
+def built_from_cache(source: str, directory: Path, out: Path, whole: bool = True,
+                     tables: str | None = None) -> Iterator[None]:
     """
-    Around reading a harvest cache and writing the file built from it: records the cache in the file's build record.
+    Around reading a harvest cache and writing the file built from it: records the cache in the file's build record,
+    and the version of the AAT tables (tables_provenance) if the build reads them.
 
     There is no record if the file is not built from the whole cache and nothing else (whole=False), or if the
     cache changed meanwhile.
@@ -144,7 +146,7 @@ def built_from_cache(source: str, directory: Path, out: Path, whole: bool = True
     elif cache_hash(source, directory) != before:
         print(f"⚠️  No build record for {out}: {directory} changed during the build")
     else:
-        write_record(out, cache_sha256=before)
+        write_record(out, cache_sha256=before, **({"tables": tables} if tables else {}))
 
 
 def read_record(built: Path) -> dict[str, str]:

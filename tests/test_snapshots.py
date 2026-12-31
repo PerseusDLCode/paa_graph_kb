@@ -245,7 +245,7 @@ def test_a_pull_onto_an_empty_machine_names_the_snapshot(tmp_path, monkeypatch):
     assert log["snapshot"] == folder
     assert log["cache_sha256"] == snapshots.sha256(remote / folder / "CONTENTS")
     assert log["tables"] == tables_provenance()
-    assert snapshots.built_from(load_manifest()["met-staging"], there) == {**log, "tables": None}
+    assert snapshots.built_from(load_manifest()["met-staging"], there) == log
     (here / snapshots.KNOWN).unlink()
     snapshots.push(str(remote), here)  # nothing new to upload, noted all the same
     assert snapshots.built_from(MET, here) == log
@@ -322,6 +322,14 @@ def test_perseus_has_tables_but_no_harvest(tmp_path):
     snapshots.write_record(put(tmp_path, str(spec.file), "# built\n"),
                            staging_sha256=snapshots.sha256(staging), tables="v1")
     assert snapshots.built_from(spec, tmp_path) == {**NOTHING, "tables": "v1"}
+
+
+def test_a_staging_record_without_tables_stays_valid(tmp_path):
+    out = put(tmp_path, str(load_manifest()["met-staging"].file), "# staged\n")
+    with snapshots.built_from_cache("met", harvest(tmp_path, "x"), out):
+        pass
+    log = snapshots.built_from(load_manifest()["met-staging"], tmp_path)
+    assert log["cache_sha256"] and log["tables"] is None
 
 
 def test_a_getty_bundle_records_its_cache(tmp_path, monkeypatch):

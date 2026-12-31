@@ -14,7 +14,7 @@ A new source gets the N objects with the most distinct predicates in their
 closure (ties broken by IRI), so that its fixture exercises as many template
 branches as the data allows. An existing fixture keeps its objects, so that the
 diff shows what changed in the templates; PATTERNS adds one object for each
-pattern of track-a/uncertain-assertions.
+pattern of track-a/uncertain-assertions and track-a/coin-rulers.
 Do not hand-edit the golden files; regenerate them, and review the diff.
 """
 from __future__ import annotations
@@ -44,7 +44,9 @@ SOURCES = {
 }
 
 PATTERNS = {
-    "ham": [287760, 290994, 291676, 291503, 290821],  # School of; ?; Probably school of; Previously; Class of
+    "ham": [287760, 290994, 291676, 291503, 290821,  # School of; ?; Probably school of; Previously; Class of
+            181589, 185935, 196798, 180716, 21082, 171089, 74568],  # coins: no role; issuer, portraits; no role (2);
+                                                                   # authority; a league; Anonymous Coin
     "met": [246105, 246520, 759968, 250771, 248057, 755833, 704278, 255690, 709990, 719075, 254869],  # examples.ttl; or
     "cleveland": [163448, 540402, 146147, 94974],  # attributed to X or Follower; possibly by; circle of; manner of
 }

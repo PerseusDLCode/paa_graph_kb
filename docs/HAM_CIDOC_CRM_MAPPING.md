@@ -53,6 +53,7 @@
 | `people[].name` | `stg:personName` | 16 | `crm:E33_E41_Linguistic_Appellation` | ✅ |
 | `people[].prefix`, `people[].displayname` | `stg:hasAttribution`, `stg:attribution` | 17, 30, 33 | maker, influence, group, doubtful statement or text only, by `attribution_rules.csv` in `paa_vocabularies` | ✅ |
 | `people[].role` | `stg:personRole` | 17 | `crm:PC14_carried_out_by` → `crm:P14.1_in_the_role_of` | ✅ |
+| `people[]` with the role "Coin Constituent" | `stg:hasConstituent` | 34 | Not a maker: a text that `crm:P67_refers_to` the person; an issue activity or a portrait where `prefix` states a role | ✅ |
 | `people[].culture` | `stg:personCulture` | 16 | `crm:E55_Type` with label | ✅ |
 | `people[].birthplace` | `stg:personBirthPlace` | 16 | `crm:E67_Birth` → `crm:P7_took_place_at` → `crm:E53_Place` | ✅ |
 | `people[].deathplace` | `stg:personDeathPlace` | 16 | `crm:E69_Death` → `crm:P7_took_place_at` → `crm:E53_Place` | ✅ |

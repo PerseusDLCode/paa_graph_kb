@@ -1,6 +1,288 @@
 @prefix stg: <https://aa.perseus.org/staging#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+<https://aa.perseus.org/staging/o/ham:171089> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300037222> ;
+    stg:accessionmethod "Not Recorded" ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/171089> ;
+    stg:century "3rd century BCE" ;
+    stg:classification "Coins" ;
+    stg:colorName "#000000",
+        "#000019",
+        "#190000",
+        "#644b4b" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Loan from the Trustees of the Arthur Stone Dewing Greek Numismatic Foundation" ;
+    stg:culture "Greek"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300386130> ;
+    stg:datebegin -220 ;
+    stg:dated "220-205 BCE" ;
+    stg:dateend -205 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Obverse: Head of Apollo, wearing oak wreath r.
+Reverse: Aetolus standing l. with spear, sword, and chlamys. Foot on rocks.""" ;
+    stg:dimensions "10.63 g" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/171089/#000000>,
+        <https://aa.perseus.org/staging/color/171089/#000019>,
+        <https://aa.perseus.org/staging/color/171089/#190000>,
+        <https://aa.perseus.org/staging/color/171089/#644b4b> ;
+    stg:hasConstituent <https://aa.perseus.org/staging/constituent/ham:171089/0> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/171089/101178> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/171089> ;
+    stg:material "Silver"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300011029> ;
+    stg:objectid 171089 ;
+    stg:objectnumber "1.1965.1470" ;
+    stg:periodId 772 ;
+    stg:periodLabel "Hellenistic period, Middle"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:COIN01469_dynmc> ;
+    stg:provenance "Robinson collection; bought Henry Chapeneau(?), November 14, 1913, $68" ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "Tsangari 779 (this coin); cf. BCD Aetolien 445" ;
+    stg:technique "Struck"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300206846> ;
+    stg:title "Didrachm of the Aetolian League"@en ;
+    stg:typeLabel "Coins"@en,
+        "coin"@en .
+
+<https://aa.perseus.org/staging/o/ham:180716> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300037222> ;
+    stg:accessionmethod "Unidentified" ;
+    stg:accessionyear 1979 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/180716> ;
+    stg:century "1st century BCE" ;
+    stg:classification "Coins" ;
+    stg:colorName "#000000",
+        "#190000",
+        "#7d6464",
+        "#967d7d" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Unspecified Collection" ;
+    stg:culture "Roman Republican"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300020533> ;
+    stg:datebegin -32 ;
+    stg:dated "32 BCE-31 BCE" ;
+    stg:dateend -31 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Obv.: Galley r.; above, ANT.AVG; below, IIIVIR.R.P.C. Border of dots.
+Rev.: Aquila r. between two standards; between standards, LEG - VIII. Border of dots.""" ;
+    stg:dimensions "3.47 g" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/180716/#000000>,
+        <https://aa.perseus.org/staging/color/180716/#190000>,
+        <https://aa.perseus.org/staging/color/180716/#7d6464>,
+        <https://aa.perseus.org/staging/color/180716/#967d7d> ;
+    stg:hasConstituent <https://aa.perseus.org/staging/constituent/ham:180716/0> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/180716/103958> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/180716> ;
+    stg:material "silver"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300011029> ;
+    stg:objectid 180716 ;
+    stg:objectnumber "1979.429.44" ;
+    stg:periodId 627 ;
+    stg:periodLabel "Roman Republican period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:huam:COIN09313_dynmc> ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "RRC 544/21" ;
+    stg:technique "Struck"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300206846> ;
+    stg:title "Denarius of Marc Antony, Moving Mint (counterfeit)"@en ;
+    stg:typeLabel "Coins"@en,
+        "coin"@en .
+
+<https://aa.perseus.org/staging/o/ham:181589> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300037222> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1951 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/181589> ;
+    stg:century "1st century CE" ;
+    stg:classification "Coins" ;
+    stg:colorName "#000000",
+        "#190000",
+        "#321919",
+        "#7d644b",
+        "#af7d4b" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Thomas Whittemore" ;
+    stg:culture "Roman Imperial"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300020533> ;
+    stg:datebegin 22 ;
+    stg:dated "22/23-(?)30 CE" ;
+    stg:dateend 30 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Obv.: Radiate head of Augustus l.; around, DIVVS AVGVSTVS PATER.
+Rev.: Altar-enclosure with double panelled door, uncertain ornament on top; to l. and r., S-C; below, PROVIDENT.""" ;
+    stg:dimensions "10.45 g" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/181589/#000000>,
+        <https://aa.perseus.org/staging/color/181589/#190000>,
+        <https://aa.perseus.org/staging/color/181589/#321919>,
+        <https://aa.perseus.org/staging/color/181589/#7d644b>,
+        <https://aa.perseus.org/staging/color/181589/#af7d4b> ;
+    stg:hasConstituent <https://aa.perseus.org/staging/constituent/ham:181589/0>,
+        <https://aa.perseus.org/staging/constituent/ham:181589/1> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/181589/143932> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/181589> ;
+    stg:material "Bronze"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010957> ;
+    stg:objectid 181589 ;
+    stg:objectnumber "1951.31.4.2127" ;
+    stg:periodId 138 ;
+    stg:periodLabel "Roman Imperial period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:huam:COIN11557_dynmc> ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "RIC I 2, 81 p. 99" ;
+    stg:technique "Struck"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300206846> ;
+    stg:title "As of Tiberius, Rome"@en ;
+    stg:typeLabel "Coins"@en,
+        "coin"@en .
+
+<https://aa.perseus.org/staging/o/ham:185935> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300037222> ;
+    stg:accessionmethod "Transfer" ;
+    stg:accessionyear 2008 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/185935> ;
+    stg:century "1st century BCE" ;
+    stg:classification "Coins" ;
+    stg:colorName "#000000",
+        "#323219",
+        "#4b3232",
+        "#64644b",
+        "#7d7d64",
+        "#96967d" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Transfer from the Alice Corinne McDaniel Collection, Department of the Classics, Harvard University" ;
+    stg:culture "Roman Republican"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300020533> ;
+    stg:datebegin -59 ;
+    stg:dated "54 BCE" ;
+    stg:dateend -49 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Obv.: Head of L. Junius Brutus, Cos. 509, r.; behind, BRVTV[S]. Border of dots.
+Rev.: Head of C. Servilius Ahala, Mag. Eq. 439, r.; behind, AHALA. Border of dots.""" ;
+    stg:dimensions "3.74 g" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/185935/#000000>,
+        <https://aa.perseus.org/staging/color/185935/#323219>,
+        <https://aa.perseus.org/staging/color/185935/#4b3232>,
+        <https://aa.perseus.org/staging/color/185935/#64644b>,
+        <https://aa.perseus.org/staging/color/185935/#7d7d64>,
+        <https://aa.perseus.org/staging/color/185935/#96967d> ;
+    stg:hasConstituent <https://aa.perseus.org/staging/constituent/ham:185935/0>,
+        <https://aa.perseus.org/staging/constituent/ham:185935/1>,
+        <https://aa.perseus.org/staging/constituent/ham:185935/2> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/185935/133093>,
+        <https://aa.perseus.org/staging/image/185935/133108>,
+        <https://aa.perseus.org/staging/image/185935/258494> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/185935> ;
+    stg:material "silver"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300011029> ;
+    stg:objectid 185935 ;
+    stg:objectnumber "2008.115.134" ;
+    stg:periodId 627 ;
+    stg:periodLabel "Roman Republican period"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:HUAM:INV155226_dynmc> ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "RRC 433/2" ;
+    stg:technique "Struck"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300206846> ;
+    stg:title "Denarius of Brutus, Rome"@en ;
+    stg:typeLabel "Coins"@en,
+        "coin"@en .
+
+<https://aa.perseus.org/staging/o/ham:196798> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300037222> ;
+    stg:accessionmethod "Gift" ;
+    stg:accessionyear 1942 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/196798> ;
+    stg:century "1st century CE" ;
+    stg:classification "Coins" ;
+    stg:colorName "#000000",
+        "#000019",
+        "#190000",
+        "#644b32",
+        "#7d644b",
+        "#967d64",
+        "#af967d",
+        "#afaf96" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, The George Davis Chase Collection of Roman Coins, Gift of George Davis Chase, Professor of Classics and Dean of Graduate Study at the University of Maine" ;
+    stg:culture "Roman Imperial"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300020533> ;
+    stg:datebegin 50 ;
+    stg:dated "50(?)-54 CE" ;
+    stg:dateend 54 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Obv.: Bare head of Nero Claudius Drusus l.; around, NERO CLAVDIVS DRVSVS GERMANICVS IMP.
+Rev.: Claudius, bare-headed and togate, seated l. on curule chair, r. hand holding out branch; miscellaneous weapons and armor lying around; around, TI CLAVDIVS CAESAR AVG P M TR P IMP P P; in exergue, S C.""" ;
+    stg:dimensions "25.77 g" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/196798/#000000>,
+        <https://aa.perseus.org/staging/color/196798/#000019>,
+        <https://aa.perseus.org/staging/color/196798/#190000>,
+        <https://aa.perseus.org/staging/color/196798/#644b32>,
+        <https://aa.perseus.org/staging/color/196798/#7d644b>,
+        <https://aa.perseus.org/staging/color/196798/#967d64>,
+        <https://aa.perseus.org/staging/color/196798/#af967d>,
+        <https://aa.perseus.org/staging/color/196798/#afaf96> ;
+    stg:hasConstituent <https://aa.perseus.org/staging/constituent/ham:196798/0>,
+        <https://aa.perseus.org/staging/constituent/ham:196798/1> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/196798/41327> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/196798> ;
+    stg:material "Bronze"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010957> ;
+    stg:objectid 196798 ;
+    stg:objectnumber "1942.176.111" ;
+    stg:periodId 138 ;
+    stg:periodLabel "Roman Imperial period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:huam:COIN07645_dynmc> ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "RIC I 2, 109 p. 129; BMC 208-209" ;
+    stg:technique "Struck"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300206846> ;
+    stg:title "Sestertius of Claudius, Rome"@en ;
+    stg:typeLabel "Coins"@en,
+        "coin"@en .
+
+<https://aa.perseus.org/staging/o/ham:21082> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300037222> ;
+    stg:accessionmethod "Purchase" ;
+    stg:accessionyear 2005 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/21082> ;
+    stg:century "1st century CE" ;
+    stg:classification "Coins" ;
+    stg:colorName "#000000",
+        "#000019" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Purchase through the generosity of Celia and Walter Gilbert, Claude-Claire Grenier, and the Marian H. Phinney Fund" ;
+    stg:culture "Roman Provincial"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300020533> ;
+    stg:datebegin 71 ;
+    stg:dated "71 - 72 CE" ;
+    stg:dateend 72 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Obv.: Laureate head of Titus r.; around, clockwise, TITOS KAI-SAR (in Greek with lunate sigmas).
+Rev.: Two crossed cornucopias; around, clockwise, GADAREWN L ELR (all but lone L in Greek).""" ;
+    stg:dimensions "5.15 g" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/21082/#000000>,
+        <https://aa.perseus.org/staging/color/21082/#000019> ;
+    stg:hasConstituent <https://aa.perseus.org/staging/constituent/ham:21082/0>,
+        <https://aa.perseus.org/staging/constituent/ham:21082/1> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/21082/106870> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/21082> ;
+    stg:material "bronze"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010957> ;
+    stg:objectid 21082 ;
+    stg:objectnumber "2005.115.117" ;
+    stg:periodId 138 ;
+    stg:periodLabel "Roman Imperial period, Early"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:huam:COIN20928_dynmc> ;
+    stg:provenance "Collection of Margarete Bieber" ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "RPC II 2094" ;
+    stg:technique "Struck"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300206846> ;
+    stg:title "Coin of Titus under Vespasian, Gadara"@en ;
+    stg:typeLabel "Coins"@en,
+        "coin"@en .
+
 <https://aa.perseus.org/staging/o/ham:287350> a stg:Object ;
     stg:aatType <http://vocab.getty.edu/aat/300193015> ;
     stg:accessionmethod "Bequest" ;
@@ -1223,6 +1505,48 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:typeLabel "Vessels"@en,
         "vessel"@en .
 
+<https://aa.perseus.org/staging/o/ham:74568> a stg:Object ;
+    stg:aatType <http://vocab.getty.edu/aat/300037222> ;
+    stg:accessionmethod "Bequest" ;
+    stg:accessionyear 1951 ;
+    stg:catalogPage <https://www.harvardartmuseums.org/collections/object/74568> ;
+    stg:classification "Coins" ;
+    stg:colorName "#000000",
+        "#000019",
+        "#190000" ;
+    stg:creditline "Harvard Art Museums/Arthur M. Sackler Museum, Bequest of Thomas Whittemore" ;
+    stg:culture "Byzantine"@en ;
+    stg:cultureAAT <http://vocab.getty.edu/aat/300020669> ;
+    stg:datebegin 1030 ;
+    stg:dated "1030/35-1042(?) CE" ;
+    stg:dateend 1042 ;
+    stg:department "Department of Ancient and Byzantine Art & Numismatics" ;
+    stg:description """Obv.: Bust of Christ (Type VIIb) facing, bearded, with cross nimbus having square in each arm and pellet in each upper quarter, wearing tunic and himation; r. hand raised in blessing in sling of cloak, l. holds book, with five pellet design on cover, from beneath. 
+
+Rev.: Cross on base and two steps, pellet at each end of upper arms. Overstruck on Class A.""" ;
+    stg:dimensions "9.34 g" ;
+    stg:division "Asian and Mediterranean Art" ;
+    stg:hasColor <https://aa.perseus.org/staging/color/74568/#000000>,
+        <https://aa.perseus.org/staging/color/74568/#000019>,
+        <https://aa.perseus.org/staging/color/74568/#190000> ;
+    stg:hasConstituent <https://aa.perseus.org/staging/constituent/ham:74568/0> ;
+    stg:hasImage <https://aa.perseus.org/staging/image/74568/144084> ;
+    stg:iiifManifest <https://iiif.harvardartmuseums.org/manifests/object/74568> ;
+    stg:material "Bronze"@en ;
+    stg:materialAAT <http://vocab.getty.edu/aat/300010957> ;
+    stg:objectid 74568 ;
+    stg:objectnumber "1951.31.4.1486" ;
+    stg:periodId 6322 ;
+    stg:periodLabel "Byzantine period, Middle"@en ;
+    stg:primaryImage <https://nrs.harvard.edu/urn-3:huam:COIN12176_dynmc> ;
+    stg:source "ham" ;
+    stg:standardreferencenumber "DOC 3.2, B.53 (p. 679)" ;
+    stg:technique "Struck"@en ;
+    stg:techniqueAAT <http://vocab.getty.edu/aat/300206846> ;
+    stg:title "Anonymous Follis"@en ;
+    stg:typeLabel "Coins"@en,
+        "coin"@en .
+
 <https://aa.perseus.org/staging/attribution/ham:287350/0> stg:attributionRule "maker" ;
     stg:maker <https://aa.perseus.org/staging/person/27645> ;
     stg:personRole "Artist" .
@@ -1302,6 +1626,64 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/attribution/ham:303416/0> stg:attributionRule "maker" ;
     stg:maker <https://aa.perseus.org/staging/person/22378> ;
     stg:personRole "Artist" .
+
+<https://aa.perseus.org/staging/color/171089/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/171089/#000019> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/171089/#190000> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/171089/#644b4b> stg:hexValue "#8362aa" .
+
+<https://aa.perseus.org/staging/color/180716/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/180716/#190000> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/180716/#7d6464> stg:hexValue "#8e5ea7" .
+
+<https://aa.perseus.org/staging/color/180716/#967d7d> stg:hexValue "#955ba5" .
+
+<https://aa.perseus.org/staging/color/181589/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/181589/#190000> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/181589/#321919> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/181589/#7d644b> stg:hexValue "#b25593" .
+
+<https://aa.perseus.org/staging/color/181589/#af7d4b> stg:hexValue "#e9715f" .
+
+<https://aa.perseus.org/staging/color/185935/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/185935/#323219> stg:hexValue "#3db657" .
+
+<https://aa.perseus.org/staging/color/185935/#4b3232> stg:hexValue "#4ab851" .
+
+<https://aa.perseus.org/staging/color/185935/#64644b> stg:hexValue "#59ba4a" .
+
+<https://aa.perseus.org/staging/color/185935/#7d7d64> stg:hexValue "#6cbd45" .
+
+<https://aa.perseus.org/staging/color/185935/#96967d> stg:hexValue "#8e5ea7" .
+
+<https://aa.perseus.org/staging/color/196798/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/196798/#000019> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/196798/#190000> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/color/196798/#644b32> stg:hexValue "#59ba4a" .
+
+<https://aa.perseus.org/staging/color/196798/#7d644b> stg:hexValue "#b25593" .
+
+<https://aa.perseus.org/staging/color/196798/#967d64> stg:hexValue "#b65590" .
+
+<https://aa.perseus.org/staging/color/196798/#af967d> stg:hexValue "#c25687" .
+
+<https://aa.perseus.org/staging/color/196798/#afaf96> stg:hexValue "#8e5ea7" .
+
+<https://aa.perseus.org/staging/color/21082/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/21082/#000019> stg:hexValue "#1eb264" .
 
 <https://aa.perseus.org/staging/color/287350/#191919> stg:hexValue "#1eb264" .
 
@@ -1641,6 +2023,51 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 
 <https://aa.perseus.org/staging/color/303416/#afafaf> stg:hexValue "#8c5fa8" .
 
+<https://aa.perseus.org/staging/color/74568/#000000> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/74568/#000019> stg:hexValue "#1eb264" .
+
+<https://aa.perseus.org/staging/color/74568/#190000> stg:hexValue "#2eb45d" .
+
+<https://aa.perseus.org/staging/constituent/ham:171089/0> stg:constituent <https://aa.perseus.org/staging/person/20285> ;
+    stg:constituentText "Coin Constituent: Aetolian League"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:180716/0> stg:constituent <https://aa.perseus.org/staging/person/20470> ;
+    stg:constituentText "Coin Constituent: After a denarius of Marc Antony"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:181589/0> stg:constituent <https://aa.perseus.org/staging/person/19546> ;
+    stg:constituentText "Coin Constituent: Tiberius"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:181589/1> stg:constituent <https://aa.perseus.org/staging/person/19549> ;
+    stg:constituentText "Coin Constituent: Augustus"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:185935/0> stg:constituent <https://aa.perseus.org/staging/person/52081> ;
+    stg:constituentRole "issuer" ;
+    stg:constituentText "Coin Constituent: Moneyer: Brutus"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:185935/1> stg:constituent <https://aa.perseus.org/staging/person/53987> ;
+    stg:constituentRole "portrait" ;
+    stg:constituentText "Coin Constituent: Portrait of L. Junius Brutus"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:185935/2> stg:constituent <https://aa.perseus.org/staging/person/53986> ;
+    stg:constituentRole "portrait" ;
+    stg:constituentText "Coin Constituent: Portrait of C. Servilius Ahala"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:196798/0> stg:constituent <https://aa.perseus.org/staging/person/19595> ;
+    stg:constituentText "Coin Constituent: Claudius"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:196798/1> stg:constituent <https://aa.perseus.org/staging/person/20181> ;
+    stg:constituentText "Coin Constituent: In the name of Nero Claudius Drusus"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:21082/0> stg:constituent <https://aa.perseus.org/staging/person/19545> ;
+    stg:constituentRole "authority" ;
+    stg:constituentText "Coin Constituent: Struck under Vespasian"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:21082/1> stg:constituent <https://aa.perseus.org/staging/person/19547> ;
+    stg:constituentText "Coin Constituent: In the name of Titus"@en .
+
+<https://aa.perseus.org/staging/constituent/ham:74568/0> stg:constituentText "Coin Constituent: Issued by Anonymous Coin"@en .
+
 <https://aa.perseus.org/staging/doubt/ham:290994/0> stg:doubtAbout "production" ;
     stg:doubtDegree <http://vocab.getty.edu/aat/300435722> ;
     stg:doubtProperty <http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by> ;
@@ -1660,6 +2087,94 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
 <https://aa.perseus.org/staging/group/89587285370510> a stg:Group ;
     stg:personIRI <https://aa.perseus.org/id/group/517aaa52268ee7460c742d6bec4207dc325540e0502681ed57e2c09388dc9e15> ;
     stg:personName "Group of Polygnotos" .
+
+<https://aa.perseus.org/staging/image/171089/101178> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:COIN01469_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:COIN01469_dynmc> ;
+    stg:imageDate "2004-06-22"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 478 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 101178 ;
+    stg:renditionNumber "COIN01469" .
+
+<https://aa.perseus.org/staging/image/180716/103958> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:COIN09313_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:COIN09313_dynmc> ;
+    stg:imageDate "2005-01-04"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1908 ;
+    stg:imageWidth 4096 ;
+    stg:imageid 103958 ;
+    stg:renditionNumber "COIN09313" .
+
+<https://aa.perseus.org/staging/image/181589/143932> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:COIN11557_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:COIN11557_dynmc> ;
+    stg:imageDate "2005-02-11"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1908 ;
+    stg:imageWidth 4096 ;
+    stg:imageid 143932 ;
+    stg:renditionNumber "COIN11557" .
+
+<https://aa.perseus.org/staging/image/185935/133093> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:70527_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 2 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:70527_dynmc> ;
+    stg:imageDate "2001-12-01"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1024 ;
+    stg:imageWidth 979 ;
+    stg:imageid 133093 ;
+    stg:renditionNumber "70527" .
+
+<https://aa.perseus.org/staging/image/185935/133108> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:70605_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 3 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:70605_dynmc> ;
+    stg:imageDate "2001-12-01"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 996 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 133108 ;
+    stg:renditionNumber "70605" .
+
+<https://aa.perseus.org/staging/image/185935/258494> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:INV155226_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:HUAM:INV155226_dynmc> ;
+    stg:imageDate "2007-08-07"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 472 ;
+    stg:imageWidth 1024 ;
+    stg:imageid 258494 ;
+    stg:renditionNumber "INV155226" .
+
+<https://aa.perseus.org/staging/image/196798/41327> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:COIN07645_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:COIN07645_dynmc> ;
+    stg:imageDate "2004-11-10"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1908 ;
+    stg:imageWidth 4096 ;
+    stg:imageid 41327 ;
+    stg:renditionNumber "COIN07645" .
+
+<https://aa.perseus.org/staging/image/21082/106870> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:COIN20928_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:COIN20928_dynmc> ;
+    stg:imageDate "2005-10-12"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1908 ;
+    stg:imageWidth 4096 ;
+    stg:imageid 106870 ;
+    stg:renditionNumber "COIN20928" .
 
 <https://aa.perseus.org/staging/image/287350/24907> stg:baseImageURL <https://nrs.harvard.edu/urn-3:HUAM:19378_dynmc> ;
     stg:copyright "President and Fellows of Harvard College" ;
@@ -2954,6 +3469,17 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:publicCaption "detail of top" ;
     stg:renditionNumber "VRS19373" .
 
+<https://aa.perseus.org/staging/image/74568/144084> stg:baseImageURL <https://nrs.harvard.edu/urn-3:huam:COIN12176_dynmc> ;
+    stg:copyright "President and Fellows of Harvard College" ;
+    stg:displayOrder 1 ;
+    stg:iiifBaseURI <https://nrs.harvard.edu/urn-3:huam:COIN12176_dynmc> ;
+    stg:imageDate "2005-02-24"^^xsd:date ;
+    stg:imageFormat "image/jpeg" ;
+    stg:imageHeight 1908 ;
+    stg:imageWidth 4096 ;
+    stg:imageid 144084 ;
+    stg:renditionNumber "COIN12176" .
+
 <https://aa.perseus.org/staging/person/18241> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personIRI <https://aa.perseus.org/id/person/18241> ;
@@ -2968,12 +3494,58 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:personName "The Geras Painter" ;
     stg:personid 18273 .
 
+<https://aa.perseus.org/staging/person/19545> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personDisplayDate "r. 69-79 CE" ;
+    stg:personName "Vespasian" ;
+    stg:personid 19545 .
+
+<https://aa.perseus.org/staging/person/19546> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personDisplayDate "r. 14-37 CE" ;
+    stg:personName "Tiberius" ;
+    stg:personid 19546 .
+
+<https://aa.perseus.org/staging/person/19547> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personDisplayDate "r. 79-81 CE" ;
+    stg:personName "Titus" ;
+    stg:personid 19547 .
+
+<https://aa.perseus.org/staging/person/19549> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personDisplayDate "r. 27 BCE - 14 CE" ;
+    stg:personName "Augustus" ;
+    stg:personid 19549 .
+
+<https://aa.perseus.org/staging/person/19595> a stg:Person ;
+    stg:personBirthPlace "Lyon, Gaul" ;
+    stg:personCulture "Roman" ;
+    stg:personDisplayDate "r. 41 - 54 CE" ;
+    stg:personName "Claudius" ;
+    stg:personid 19595 .
+
 <https://aa.perseus.org/staging/person/20051> a stg:Person ;
     stg:personCulture "Greek" ;
     stg:personDisplayDate "active 530  - 510 BCE" ;
     stg:personIRI <https://aa.perseus.org/id/person/20051> ;
     stg:personName "Leagros" ;
     stg:personid 20051 .
+
+<https://aa.perseus.org/staging/person/20181> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personName "Nero Claudius Drusus" ;
+    stg:personid 20181 .
+
+<https://aa.perseus.org/staging/person/20285> a stg:Group ;
+    stg:personName "Aetolian League" ;
+    stg:personid 20285 .
+
+<https://aa.perseus.org/staging/person/20470> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personDisplayDate "83-30 BCE" ;
+    stg:personName "Marc Antony" ;
+    stg:personid 20470 .
 
 <https://aa.perseus.org/staging/person/20863> a stg:Person ;
     stg:personIRI <https://aa.perseus.org/id/person/20863> ;
@@ -3032,6 +3604,22 @@ The figural scene is framed on the top and sides by a knotted-net border and on 
     stg:personIRI <https://aa.perseus.org/id/person/35091> ;
     stg:personName "Group E" ;
     stg:personid 35091 .
+
+<https://aa.perseus.org/staging/person/52081> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personDisplayDate "85-42 BCE" ;
+    stg:personName "Brutus" ;
+    stg:personid 52081 .
+
+<https://aa.perseus.org/staging/person/53986> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personName "C. Servilius Ahala" ;
+    stg:personid 53986 .
+
+<https://aa.perseus.org/staging/person/53987> a stg:Person ;
+    stg:personCulture "Roman" ;
+    stg:personName "L. Junius Brutus" ;
+    stg:personid 53987 .
 
 <https://aa.perseus.org/staging/person/60297> a stg:Person ;
     stg:personIRI <https://aa.perseus.org/id/person/60297> ;

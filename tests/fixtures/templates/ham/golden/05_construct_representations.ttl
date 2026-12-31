@@ -5,6 +5,10 @@
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/287760>,
         <https://nrs.harvard.edu/urn-3:HUAM:78965_dynmc> .
 
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/74568>,
+        <https://nrs.harvard.edu/urn-3:huam:COIN12176_dynmc> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/288110>,
         <https://nrs.harvard.edu/urn-3:HUAM:DDC251820_dynmc> .
@@ -29,6 +33,14 @@
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/290821>,
         <https://nrs.harvard.edu/urn-3:HUAM:DDC251770_dynmc> .
 
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/196798>,
+        <https://nrs.harvard.edu/urn-3:huam:COIN07645_dynmc> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/180716>,
+        <https://nrs.harvard.edu/urn-3:huam:COIN09313_dynmc> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/287365>,
         <https://nrs.harvard.edu/urn-3:HUAM:758759> .
@@ -36,6 +48,14 @@
 <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/290994>,
         <https://nrs.harvard.edu/urn-3:HUAM:VRS43419_dynmc> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/181589>,
+        <https://nrs.harvard.edu/urn-3:huam:COIN11557_dynmc> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/185935>,
+        <https://nrs.harvard.edu/urn-3:HUAM:INV155226_dynmc> .
 
 <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/291676>,
@@ -64,6 +84,14 @@
 <https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/287377>,
         <https://nrs.harvard.edu/urn-3:HUAM:758763> .
+
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/21082>,
+        <https://nrs.harvard.edu/urn-3:huam:COIN20928_dynmc> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> a crm:E22_Human-Made_Object ;
+    la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/171089>,
+        <https://nrs.harvard.edu/urn-3:HUAM:COIN01469_dynmc> .
 
 <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
     la:digitally_shown_by <https://iiif.harvardartmuseums.org/manifests/object/288118>,

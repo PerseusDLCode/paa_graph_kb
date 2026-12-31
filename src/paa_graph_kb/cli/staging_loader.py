@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+from collections import Counter
 from pathlib import Path
 from typing import Optional
 
@@ -13,14 +14,15 @@ from paa_graph_kb.clients.ham_client import HAMClient
 from paa_graph_kb.models.ham.models import HAMObject, HAMPublication, PersonRef
 from paa_graph_kb.harvesters.attributions import ID, Maker, Record, report_unlisted, split_name, stage_attributions
 from paa_graph_kb.snapshots import built_from_cache
-from paa_graph_kb.vocabularies.aat_tables import attribution_rules
+from paa_graph_kb.vocabularies.aat_tables import attribution_rules, coin_people, coin_roles, tables_provenance
 from paa_graph_kb.vocabularies.external_iris import canonical_iri
-from paa_graph_kb.vocabularies.wordings import Field, stage_concepts
+from paa_graph_kb.vocabularies.wordings import Field, part_node, stage_concepts
 
 STG = Namespace("https://aa.perseus.org/staging#")
 EXS = Namespace("https://aa.perseus.org/staging/")
 # HAM's roles for who made the object
 MAKER_ROLES = ("Artist", "Alternative attribution", "Previous attribution")
+COIN_ROLE = "Coin Constituent"  # rulers, moneyers, cities; not makers
 
 
 def _safe_lang_literal(text: str) -> Literal:
@@ -258,7 +260,9 @@ def object_to_staging(g: Graph, obj: HAMObject, source: str = "ham") -> None:
         Record(name_of(p)[1], name_of(p)[0] or ("" if p.role == "Artist" else p.role or ""),
                text=p.displayname or p.name or "", role=p.role) for p in makers], maker_of)
 
-    # The other people (rulers and moneyers on coins, overseers); and what HAM says of a person, makers included
+    on_coin = stage_coin_people(g, s, obj)
+
+    # The other people (on coins, overseers); and what HAM says of a person, makers included
     named = {str(n) for a in g.objects(s, STG.hasAttribution) for n in g.objects(a, STG.maker)}
     if obj.people:
         for person in obj.people:
@@ -270,6 +274,11 @@ def object_to_staging(g: Graph, obj: HAMObject, source: str = "ham") -> None:
                 if person.role in MAKER_ROLES:
                     if str(person_node) not in named:  # text only: the graph has no such person
                         continue
+                elif person.role == COIN_ROLE:
+                    if person_node not in on_coin:
+                        continue
+                    group = coin_people().get(str(person.personid)) == "group"
+                    g.add((person_node, RDF.type, STG.Group if group else STG.Person))
                 else:
                     g.add((s, STG.hasPerson, person_node))
                     g.add((person_node, RDF.type, STG.Person))
@@ -292,6 +301,36 @@ def object_to_staging(g: Graph, obj: HAMObject, source: str = "ham") -> None:
                     g.add((person_node, STG.personBirthPlace, Literal(person.birthplace)))
                 if person.deathplace:
                     g.add((person_node, STG.personDeathPlace, Literal(person.deathplace)))
+
+
+def stage_coin_people(g: Graph, s: URIRef, obj: HAMObject) -> set[URIRef]:
+    """Stage HAM's "Coin Constituent" entries, one node each: HAM's words, the person if there is one, and a role if
+    HAM's prefix states one (forum: track-a/coin-rulers). Returns the nodes of the persons."""
+    persons = set()
+    entries = [p for p in obj.people or [] if p.role == COIN_ROLE and p.personid and p.name]
+    for i, (personid, prefix, name) in enumerate(dict.fromkeys(
+            (p.personid, (p.prefix or "").strip(), (p.name or "").strip()) for p in entries)):
+        node = part_node(s, "constituent", i)
+        g.add((s, STG.hasConstituent, node))
+        g.add((node, STG.constituentText, _safe_lang_literal(f"{COIN_ROLE}: {prefix} {name}".replace("  ", " "))))
+        if prefix and prefix not in coin_roles():
+            g.add((node, STG.unlistedPrefix, Literal(prefix)))
+        if coin_people().get(str(personid)) in ("nobody", "several"):
+            continue
+        person = URIRef(f"https://aa.perseus.org/staging/person/{personid}")
+        persons.add(person)
+        g.add((node, STG.constituent, person))
+        if role := coin_roles().get(prefix):
+            g.add((node, STG.constituentRole, Literal(role)))
+    return persons
+
+
+def report_unlisted_prefixes(g: Graph) -> None:
+    found = Counter(str(p) for p in g.objects(None, STG.unlistedPrefix))
+    if found:
+        print("⚠️  Prefixes of people on coins that coin_roles.csv does not have; kept as text only:")
+        for prefix, n in found.most_common():
+            print(f"    {n:5}  {prefix}")
 
 
 def enrich_persons_with_authorities(g: Graph, client: HAMClient, limit: Optional[int] = None) -> int:
@@ -472,7 +511,8 @@ def main() -> None:
     args = ap.parse_args()
 
     whole = args.limit is None and not args.enrich_persons  # persons come from outside the cache
-    with built_from_cache("ham", args.cache_dir, args.out, whole):
+    coin_roles(), coin_people()  # stop here if a table is missing
+    with built_from_cache("ham", args.cache_dir, args.out, whole, tables_provenance()):
         objects = cached_objects(args.cache_dir)[:args.limit]
         if not objects:
             raise SystemExit(f"No cached objects in {args.cache_dir}")
@@ -482,6 +522,7 @@ def main() -> None:
         for obj in objects:
             object_to_staging(g, obj, source="ham")
         report_unlisted(g)
+        report_unlisted_prefixes(g)
 
         if args.enrich_persons:
             # not in the object cache, whose every record is read as an object

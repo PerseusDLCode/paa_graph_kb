@@ -413,11 +413,6 @@ def test_hams_shared_person_node_does_not_carry_one_objects_wording_to_another()
     assert {str(o) for s in out.subjects(RDF.type, CRM.E21_Person) for o in out.objects(s, RDFS.label)} == {"Phidias"}
 
 
-def test_coin_rulers_are_linked_as_before() -> None:
-    g = ham(**ham_maker("Issued by", "Trajan", "Coin Constituent"))
-    assert makers(g) == {"Trajan"}
-
-
 def test_attribution_text_with_other_letters_has_no_language_tag() -> None:
     g = met(**met_maker("Attributed to the", "Painter of Würzburg 487"))
     assert Literal("Attributed to the Painter of Würzburg 487") in set(g.objects(None, CRM.P190_has_symbolic_content))

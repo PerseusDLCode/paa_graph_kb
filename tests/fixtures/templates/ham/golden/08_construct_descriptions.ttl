@@ -4,6 +4,9 @@
 <https://aa.perseus.org/id/thing/022fa7bce180b8de71c553862825262f9fcf2cfa4a060c940c6ae5833a5a7439> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4f011e457966be5f20911f46420e03174bd394e20770ba9d4d7dc3f4c43895ec> .
 
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4001a18af43445192366e08aeeaa52efdd4381b929309d404de91ccf4dc107c4> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/3b2700603f272a4ca6f89b90a85df59e6677543d844304bef7a3ddf5636c89d3> .
 
@@ -25,12 +28,24 @@
 <https://aa.perseus.org/id/thing/52c25a2687ecd0efa00b5c8bc71f90aaaf17e8afc4d1ef10a3b2baa1278c09d2> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/8b20f7040ec9449a45b2030bcc30f75ad5c05ea44ec31783d91ca272dd245e42> .
 
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/53f57633bb8b89cff93add8a711822278b9a3bde6e3c280c9d2857a88ee40bcf> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/d92860d06b5b9e71242999aae04d35dc433129e1801833badd5d3afe49dbec0c> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/62965253dd4b6290f61f9ac931635d87c28c11d4c1da66391c5151591e4abc30>,
         <https://aa.perseus.org/id/text/9815be79593e02942070585d6b41f2f4f29078b9daeee70a633d335e44a3aedd> .
 
 <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/e56f21b7f0824cacc1595b87ad724a186674629bacfde2a52a48f4381b6f1407> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/4b74ac0fec8bb9973c8bcc4dd4c037b636bdf9c440d90befd0996f0b7b041afc> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/d71e6d5684bbbef39af97ac7972ab56950777943b84ec68577f9970949dc120d> .
 
 <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/496b5c46fbe576671bbf8419c6466b3037ca071329a7440c91cc0cc6279e4e3f> .
@@ -55,6 +70,12 @@
 <https://aa.perseus.org/id/thing/efa1f325d786c829c6c30eb8caec31b09c5492935ade97bc6fbf64ab1801a454> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/c343a4c4c06a10237e0e9596758706dfb855874ab4e9678e1acec43d09e345b3>,
         <https://aa.perseus.org/id/text/e177fc8c2181d7e571a99a212b4db9ebfc3e00d3691c4c61fb269a0e22d850de> .
+
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/c543f463008fa5480d4beeb8d2353ecd76b2a7326b698b5059028c2c853414fe> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> a crm:E22_Human-Made_Object ;
+    crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/c4989debdd2c7485fd3c9e7dc573175f5da66536e5912f1220a605c4d707d394> .
 
 <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
     crm:P67i_is_referred_to_by <https://aa.perseus.org/id/text/0125bc9d5de637d8db3735ebf86b96b607780cb95b4184998ca4b9174ed77949>,
@@ -99,6 +120,13 @@ The vase itself is an example of early red-figure style, indicated by the combin
     crm:P190_has_symbolic_content "Chariot racing was the sport of kings, tyrants, and aristocrats. Breeding and training horses required considerable wealth, and victory in a race carried significant prestige. Chariot races are a suitable motif for friezes. The painter of this amphora made effective use of the available space to convey the event’s dynamics: four overlapping four-horse chariots speed around the vessel’s body, a charioteer ducks under a handle, and turning posts fly by. As often on black-figure vases, it is difficult to determine whether the race is mythological or drawn from real life, perhaps depicting the Olympic games, founded in 776 BCE." ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300411884> .
 
+<https://aa.perseus.org/id/text/4001a18af43445192366e08aeeaa52efdd4381b929309d404de91ccf4dc107c4> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Obv.: Bust of Christ (Type VIIb) facing, bearded, with cross nimbus having square in each arm and pellet in each upper quarter, wearing tunic and himation; r. hand raised in blessing in sling of cloak, l. holds book, with five pellet design on cover, from beneath. 
+
+Rev.: Cross on base and two steps, pellet at each end of upper arms. Overstruck on Class A.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
 <https://aa.perseus.org/id/text/496b5c46fbe576671bbf8419c6466b3037ca071329a7440c91cc0cc6279e4e3f> a crm:E33_Linguistic_Object ;
     rdfs:label "Description"@en ;
     crm:P190_has_symbolic_content "Interior: Nude youth running to right wearing a vine wreath in his hair. Outline of hair reserved and applied purple, now faded, used for the wreath. Poor execution. The vase is entirely covered with a fair black glaze except for the border of the interior medallion, edge of foot, and panel under each handle." ;
@@ -113,9 +141,21 @@ SIDE A: Demeter and Triptolemos. The goddess Demeter, left, wears a peplos, earr
 SIDE B: Plouton (Pluto). The god holds a large cornucopia, or horn of plenty. The presence of Plouton on this vase in connection with Demeter calls to mind Hades’ abduction of Persephone. Demeter’s meeting and encounter with Triptolemos occurred while she was searching for Persephone, which resulted in Triptolemos spreading the goddess’ gift of agriculture throughout the land. Plouton's cornucopia implicates his partial, indirect agency in the spread of agriculture in Greece.""" ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
+<https://aa.perseus.org/id/text/4b74ac0fec8bb9973c8bcc4dd4c037b636bdf9c440d90befd0996f0b7b041afc> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Obv.: Radiate head of Augustus l.; around, DIVVS AVGVSTVS PATER.
+Rev.: Altar-enclosure with double panelled door, uncertain ornament on top; to l. and r., S-C; below, PROVIDENT.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
 <https://aa.perseus.org/id/text/4f011e457966be5f20911f46420e03174bd394e20770ba9d4d7dc3f4c43895ec> a crm:E33_Linguistic_Object ;
     rdfs:label "Description"@en ;
     crm:P190_has_symbolic_content "Interior: continuous meander to left; Side A: part of tendril under handle; male in himation seated on stool to right, right hand on hip, holding stick in left hand. Full relief contours; dilute glaze musculature; preliminary sketch. Thickness at top 0.3 cm, thickness at center of tondo border 0.42 cm, thickness at center of exterior ground line 0.42 cm." ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/53f57633bb8b89cff93add8a711822278b9a3bde6e3c280c9d2857a88ee40bcf> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Obv.: Bare head of Nero Claudius Drusus l.; around, NERO CLAVDIVS DRVSVS GERMANICVS IMP.
+Rev.: Claudius, bare-headed and togate, seated l. on curule chair, r. hand holding out branch; miscellaneous weapons and armor lying around; around, TI CLAVDIVS CAESAR AVG P M TR P IMP P P; in exergue, S C.""" ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
 <https://aa.perseus.org/id/text/5e8d3c058a02c2c58fd65b95be45823bc5880e1ef1e1b13ebb711c4dd6814ac4> a crm:E33_Linguistic_Object ;
@@ -291,6 +331,30 @@ On side B, a bearded man stands in profile to the left. He wears a himation and 
 Decoration and ornament is limited. The figures on both sides stand on a continuous ground line of addorsed, slanted palmettes and a single palmette is located beneath each handle.
 
 1. The Nolan type amphora was favored by the Providence Painter, see Beazley, Attice Red-Figure Vases, (2nd edition), 635-646, 1163.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/c4989debdd2c7485fd3c9e7dc573175f5da66536e5912f1220a605c4d707d394> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Obverse: Head of Apollo, wearing oak wreath r.
+Reverse: Aetolus standing l. with spear, sword, and chlamys. Foot on rocks.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/c543f463008fa5480d4beeb8d2353ecd76b2a7326b698b5059028c2c853414fe> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Obv.: Laureate head of Titus r.; around, clockwise, TITOS KAI-SAR (in Greek with lunate sigmas).
+Rev.: Two crossed cornucopias; around, clockwise, GADAREWN L ELR (all but lone L in Greek).""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/d71e6d5684bbbef39af97ac7972ab56950777943b84ec68577f9970949dc120d> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Obv.: Head of L. Junius Brutus, Cos. 509, r.; behind, BRVTV[S]. Border of dots.
+Rev.: Head of C. Servilius Ahala, Mag. Eq. 439, r.; behind, AHALA. Border of dots.""" ;
+    crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
+
+<https://aa.perseus.org/id/text/d92860d06b5b9e71242999aae04d35dc433129e1801833badd5d3afe49dbec0c> a crm:E33_Linguistic_Object ;
+    rdfs:label "Description"@en ;
+    crm:P190_has_symbolic_content """Obv.: Galley r.; above, ANT.AVG; below, IIIVIR.R.P.C. Border of dots.
+Rev.: Aquila r. between two standards; between standards, LEG - VIII. Border of dots.""" ;
     crm:P2_has_type <http://vocab.getty.edu/aat/300435416> .
 
 <https://aa.perseus.org/id/text/d9e944da676581d8a7b9f2d9cde45e02ba0995058b224787c09a7354802ef1d6> a crm:E33_Linguistic_Object ;

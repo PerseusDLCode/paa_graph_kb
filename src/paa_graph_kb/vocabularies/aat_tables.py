@@ -25,6 +25,7 @@ import subprocess
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
+from typing import TextIO
 
 from rdflib import Graph, Literal, Namespace, URIRef
 
@@ -33,6 +34,7 @@ VOC = Namespace("https://aa.perseus.org/vocab#")
 CATEGORIES = ("object_types", "materials", "techniques", "cultures", "classifications")  # search order for "all"
 TABLES = (*CATEGORIES, "roles")
 RULES = "attribution_rules.csv"
+COIN_ROLES, COIN_PEOPLE = "coin_roles.csv", "coin_people.csv"
 COLUMNS = ("source_term", "scope", "aat_id", "aat_label", "match", "status", "reviewer", "date", "note")
 STATUSES = ("proposed", "reviewed", "rejected")
 MATCHES = ("exact", "broader", "related")
@@ -127,6 +129,13 @@ class AttributionRule:
     aat_id: str
 
 
+def _open(path: Path, what: str) -> TextIO:
+    if not path.exists():
+        raise RuntimeError(f"No {path.name} in {path.parent}: {what} are missing from this checkout of "
+                           "paa_vocabularies. Update it to a version that has the table.")
+    return open(path, newline="", encoding="utf-8")
+
+
 def attribution_rules(root: Path | None = None) -> dict[tuple[str, str], AttributionRule]:
     """The rules by (position, wording). A rejected row is left out, so its wording is kept as text only."""
     return _read_rules(tables_dir(root) / RULES)
@@ -134,12 +143,26 @@ def attribution_rules(root: Path | None = None) -> dict[tuple[str, str], Attribu
 
 @lru_cache(maxsize=None)
 def _read_rules(path: Path) -> dict[tuple[str, str], AttributionRule]:
-    if not path.exists():
-        raise RuntimeError(f"No {path.name} in {path.parent}: the makers' rules are missing from this checkout of "
-                           "paa_vocabularies. Update it to a version that has the table.")
-    with open(path, newline="", encoding="utf-8") as f:
+    with _open(path, "the makers' rules") as f:
         return {(r["position"], r["wording"]): AttributionRule(**{k: r[k] for k in AttributionRule.__annotations__})
                 for r in csv.DictReader(f) if r["status"] != "rejected"}
+
+
+def coin_roles(root: Path | None = None) -> dict[str, str]:
+    """What HAM's prefix makes a person to a coin: issuer, authority, portrait, or "" for no role. A rejected row
+    gives none."""
+    return _read_coins(tables_dir(root) / COIN_ROLES, "prefix", "role")
+
+
+def coin_people(root: Path | None = None) -> dict[str, str]:
+    """HAM's personids that are not one person: group, nobody or several. A rejected row gives ""."""
+    return _read_coins(tables_dir(root) / COIN_PEOPLE, "personid", "kind")
+
+
+@lru_cache(maxsize=None)
+def _read_coins(path: Path, key: str, value: str) -> dict[str, str]:
+    with _open(path, "the rules for people on coins") as f:
+        return {r[key]: "" if r["status"] == "rejected" else r[value] for r in csv.DictReader(f)}
 
 
 def tables_version(root: Path | None = None) -> str:
@@ -147,8 +170,9 @@ def tables_version(root: Path | None = None) -> str:
     h = hashlib.sha256()
     for name in TABLES:
         h.update((tables_dir(root) / f"{name}.csv").read_bytes())
-    if (rules := tables_dir(root) / RULES).exists():
-        h.update(rules.read_bytes())
+    for name in (RULES, COIN_ROLES, COIN_PEOPLE):
+        if (path := tables_dir(root) / name).exists():
+            h.update(path.read_bytes())
     return h.hexdigest()
 
 

@@ -5,6 +5,10 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/68edf349a52e5443250ba78b82a4e0237037c794cb4ca378e88b19bc7f5e6856>,
         <https://aa.perseus.org/id/identifier/8b2b0d7db74b4a653e41c6db999c3b7307db4d6093e42ef803e63d4a91104582> .
 
+<https://aa.perseus.org/id/thing/0e374d664e529a5a86a9d3dd05d6da7e954f52911d2ec5f770f648ec38f81ef8> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/151990fabd7ad86b44820e5db556f4f4618d3960aebb024aac77c82d53c95da5>,
+        <https://aa.perseus.org/id/identifier/bac4c33da22ac9f18115bbbb9a105eb52fce6b3193dcbc1b949a710645fd75db> .
+
 <https://aa.perseus.org/id/thing/130bf698ae9ef10ea8c1470c157cf3b33b8c606d74b4116a9cad5a8455beb141> a crm:E22_Human-Made_Object ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/1ae0812afb928e68ffc25f3c078a2cfe400d14365f76e53280057f0119cf5792>,
         <https://aa.perseus.org/id/identifier/99b42f2b2545566be6d5dd8c9175f3246532866beca35ee4918bfaee08a9d561> .
@@ -29,6 +33,14 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/07af80b4e5ac5686641de4298e27064b74b85083dcccf64e123a4a99cec457da>,
         <https://aa.perseus.org/id/identifier/b789bf530c052ee702b637c700f26d67c81e384ed2b2dc802336864917b1bd15> .
 
+<https://aa.perseus.org/id/thing/54e8432e57d2b689b9f077ab81cb263bdcb5d733d9a8753cb0f6e3e230770b12> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/8e64a86f78e73e6b8f89f5b9aae3c5bea4ee459e764a3d9009bf767115008824>,
+        <https://aa.perseus.org/id/identifier/9d6078966226275c9c957dd261a74ada66c34f06c1f6501a2533e0d3d930d9ca> .
+
+<https://aa.perseus.org/id/thing/5e5da748e7d76f612e8c982e7c10242d5bf3f485f42f4b57d347f3f74b9cfceb> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/258b89957f65c8fb00e058b86bcd9227672ea24de4c06ff6fca3000450ac018e>,
+        <https://aa.perseus.org/id/identifier/d2da9dbb338bfa3acd9285fb35cb5cbd2cca510203c370ba0504a219c0630324> .
+
 <https://aa.perseus.org/id/thing/60ed2e0fbc81dabd81b2e0ea1f99363bc02ee3c63f7ef9f1be546eb83beb171a> a crm:E22_Human-Made_Object ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/47f17051a18f571ad0b596ca70f3fc5cfb8c9ffb86b1bd5abaa207e146b41911>,
         <https://aa.perseus.org/id/identifier/a289ce5e98845e22a21a90d6f2e77891f1db81ab5d05daf2edd9261ecbcf7bac> .
@@ -36,6 +48,14 @@
 <https://aa.perseus.org/id/thing/7735b354ff0e986666ecbe6916997c45b435220969337959fcaf18667cbc73ee> a crm:E22_Human-Made_Object ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/5de5626a687610a70488eb0c1eadf4528cba98e90153c5954c69c74fa6b11a75>,
         <https://aa.perseus.org/id/identifier/eb90c7d325a97dcaa380fe7f085662e65b6d04e228fb97685178e4acfffb1dab> .
+
+<https://aa.perseus.org/id/thing/816de02c905dfeb0a14f3e651a4d15a9af99bed3da7f476ab3b207ffe1473a90> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/1615178928cdf7cc913bbebd88bfb2ae4b3ab4959254e701af6a8f47e1312c70>,
+        <https://aa.perseus.org/id/identifier/ab740ec1cbe660bebd109da72a2a434af7cacda87e3ae4efa28da053ad636243> .
+
+<https://aa.perseus.org/id/thing/8482b882c7f20a18f41bc35aaf977dcf7e0a07faf0f0427a087d8e1447cc4b3f> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/0cdc3916915f6cd0beed3a172c1a79ffa30e37f530fb993ff7fd293ee7283aca>,
+        <https://aa.perseus.org/id/identifier/e8aa99d077846dece0ba5affbb8c59f923c333952e59ab9c3f7b3310776e5b49> .
 
 <https://aa.perseus.org/id/thing/886067ae51edb099edf934c8305005f4c8448cf13eed28bc0f370cc8a53cf93b> a crm:E22_Human-Made_Object ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/9b452d09c856b715d84727b3fe0164c4e7bacde4a5c1c8c84734548ec1f87ad8> .
@@ -64,6 +84,14 @@
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/d4c1f1bb7db96cf57f5a1f7dd7dbc4233cbab6fa2edb832691caa2f5242dc33c>,
         <https://aa.perseus.org/id/identifier/f533485bdceb54a06b8b7bac018a87685cb809cc46493430b7c2413c1c0403d4> .
 
+<https://aa.perseus.org/id/thing/f18babbe9656e650169cbe358fd005041c5b60b10275a32a844bb025e2318318> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/23e57ab8dbe10eaafa5deb12d21a5ca80e18e3fbe9c815c3b2358d279b5d8bf1>,
+        <https://aa.perseus.org/id/identifier/f9d77817ed17d8b5e55ffb1c16ec39e427b6aa5f6af0ca4d456fd458634c4f0b> .
+
+<https://aa.perseus.org/id/thing/f4cd037f4ad95573f953bba7591c4fe48c2b52433e2bf025b0749540a0004022> a crm:E22_Human-Made_Object ;
+    crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/ff4b779f4672be0b63604e7b77c52735a989e0ab4de4618f571da33976c711fb>,
+        <https://aa.perseus.org/id/identifier/ffa6a34842ae64db943a9250a1b402a4ab8e977dece5e0e90e8a5f1b5387ba34> .
+
 <https://aa.perseus.org/id/thing/f63d2af9793ec6132a248c9d802488a9f3ac72a1bede63845e507a51eeace10d> a crm:E22_Human-Made_Object ;
     crm:P1_is_identified_by <https://aa.perseus.org/id/identifier/9650ca1c1d4f4d05552cdc2842ba96981698ab57422c18ac810a22a5796da81b>,
         <https://aa.perseus.org/id/identifier/d8caea9732ed92447a05838c3527712322ecbf7d32c044f043d4cc5be6827651> .
@@ -76,6 +104,18 @@
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #217539" .
 
+<https://aa.perseus.org/id/identifier/0cdc3916915f6cd0beed3a172c1a79ffa30e37f530fb993ff7fd293ee7283aca> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "2008.115.134" .
+
+<https://aa.perseus.org/id/identifier/151990fabd7ad86b44820e5db556f4f4618d3960aebb024aac77c82d53c95da5> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "1951.31.4.1486" .
+
+<https://aa.perseus.org/id/identifier/1615178928cdf7cc913bbebd88bfb2ae4b3ab4959254e701af6a8f47e1312c70> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "1951.31.4.2127" .
+
 <https://aa.perseus.org/id/identifier/1ae0812afb928e68ffc25f3c078a2cfe400d14365f76e53280057f0119cf5792> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #302177" .
@@ -83,6 +123,14 @@
 <https://aa.perseus.org/id/identifier/219d6914c8995f2f265a704af9d7c2442a5ae1794b60ec7d5c346af8f8e85bed> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #205186" .
+
+<https://aa.perseus.org/id/identifier/23e57ab8dbe10eaafa5deb12d21a5ca80e18e3fbe9c815c3b2358d279b5d8bf1> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "RPC II 2094" .
+
+<https://aa.perseus.org/id/identifier/258b89957f65c8fb00e058b86bcd9227672ea24de4c06ff6fca3000450ac018e> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "1979.429.44" .
 
 <https://aa.perseus.org/id/identifier/272a51d4329968f8eda68505fa7a866813d129eeb85849eadc5543a3a90bbf27> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
@@ -140,6 +188,10 @@
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1995.18.63" .
 
+<https://aa.perseus.org/id/identifier/8e64a86f78e73e6b8f89f5b9aae3c5bea4ee459e764a3d9009bf767115008824> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "1942.176.111" .
+
 <https://aa.perseus.org/id/identifier/9650ca1c1d4f4d05552cdc2842ba96981698ab57422c18ac810a22a5796da81b> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1927.150" .
@@ -152,9 +204,17 @@
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1925.30.29" .
 
+<https://aa.perseus.org/id/identifier/9d6078966226275c9c957dd261a74ada66c34f06c1f6501a2533e0d3d930d9ca> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "RIC I 2, 109 p. 129; BMC 208-209" .
+
 <https://aa.perseus.org/id/identifier/a289ce5e98845e22a21a90d6f2e77891f1db81ab5d05daf2edd9261ecbcf7bac> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1972.42" .
+
+<https://aa.perseus.org/id/identifier/ab740ec1cbe660bebd109da72a2a434af7cacda87e3ae4efa28da053ad636243> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "RIC I 2, 81 p. 99" .
 
 <https://aa.perseus.org/id/identifier/add583e540a0c140f0446db5d2f4d347450fb6574c36a6f746a33ee498d511aa> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
@@ -168,6 +228,10 @@
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1960.347" .
 
+<https://aa.perseus.org/id/identifier/bac4c33da22ac9f18115bbbb9a105eb52fce6b3193dcbc1b949a710645fd75db> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "DOC 3.2, B.53 (p. 679)" .
+
 <https://aa.perseus.org/id/identifier/c3f5535dc2366c1764a7ad0c6a486430de08e5195fbaf48cb91664ec2db76608> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #352403" .
@@ -176,6 +240,10 @@
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #202875" .
 
+<https://aa.perseus.org/id/identifier/d2da9dbb338bfa3acd9285fb35cb5cbd2cca510203c370ba0504a219c0630324> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "RRC 544/21" .
+
 <https://aa.perseus.org/id/identifier/d4c1f1bb7db96cf57f5a1f7dd7dbc4233cbab6fa2edb832691caa2f5242dc33c> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1972.45" .
@@ -183,6 +251,10 @@
 <https://aa.perseus.org/id/identifier/d8caea9732ed92447a05838c3527712322ecbf7d32c044f043d4cc5be6827651> a crm:E42_Identifier ;
     rdfs:label "Standard reference number"@en ;
     crm:P190_has_symbolic_content "Beazley Archive Database #201859" .
+
+<https://aa.perseus.org/id/identifier/e8aa99d077846dece0ba5affbb8c59f923c333952e59ab9c3f7b3310776e5b49> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "RRC 433/2" .
 
 <https://aa.perseus.org/id/identifier/eb90c7d325a97dcaa380fe7f085662e65b6d04e228fb97685178e4acfffb1dab> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
@@ -195,6 +267,18 @@
 <https://aa.perseus.org/id/identifier/f87c08ae1454625e0d4de80d4aa6282a13335b507b75d7f0ad4ded315b3b215f> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
     crm:P190_has_symbolic_content "1972.44" .
+
+<https://aa.perseus.org/id/identifier/f9d77817ed17d8b5e55ffb1c16ec39e427b6aa5f6af0ca4d456fd458634c4f0b> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "2005.115.117" .
+
+<https://aa.perseus.org/id/identifier/ff4b779f4672be0b63604e7b77c52735a989e0ab4de4618f571da33976c711fb> a crm:E42_Identifier ;
+    rdfs:label "Standard reference number"@en ;
+    crm:P190_has_symbolic_content "Tsangari 779 (this coin); cf. BCD Aetolien 445" .
+
+<https://aa.perseus.org/id/identifier/ffa6a34842ae64db943a9250a1b402a4ab8e977dece5e0e90e8a5f1b5387ba34> a crm:E42_Identifier ;
+    rdfs:label "Object number"@en ;
+    crm:P190_has_symbolic_content "1.1965.1470" .
 
 <https://aa.perseus.org/id/identifier/ffc453d7d48ab75d68918ab94faaa1b2664d5e86fc0d701b4afe9a56da42ab02> a crm:E42_Identifier ;
     rdfs:label "Object number"@en ;
