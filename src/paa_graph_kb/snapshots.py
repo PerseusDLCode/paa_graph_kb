@@ -12,12 +12,14 @@ On the remote, each snapshot is a folder holding one archive, its SHA-256 and th
 
 A folder is never overwritten: different content under the same name gets a suffix (-2, -3, ...).
 LATEST.json only moves forward: to a later date, or to a new upload of the same date. A cache is dated by
-its newest file; a build by its newest built file, not counting the load log.
+its newest file; a build by its newest built file, not counting the build records and the load log.
 A pull checks every folder before it writes anything. It refuses if a local file differs, or if a
 harvest cache holds a file the snapshot lacks; --force overwrites the one and removes the other.
 The load log travels with a build, but a pull only writes it where there is none, even with --force.
 Hidden files are ignored.
-A push or pull notes in data/snapshots.json which snapshot each local cache is, for the load log (cache_used).
+Every snapshot pushed or pulled here is noted in data/snapshots.json, by the hash of its content.
+The builds write beside each file what it was built from (<file>.built_from.json). These records travel with
+a build, and the load log names the harvest from them (built_from).
 Nothing is uploaded if a file holds an API key or other secret from the environment.
 """
 
@@ -33,6 +35,8 @@ import subprocess
 import sys
 import tarfile
 import tempfile
+from collections.abc import Iterator
+from contextlib import contextmanager
 from datetime import date
 from pathlib import Path
 
@@ -47,7 +51,7 @@ CACHES = {
     "getty": "data/getty/objects",
 }
 LOAD_LOG = "data/graphdb_load_log.jsonl"
-RECORD = "data/snapshots.json"  # this machine's caches: source -> folder on the remote, SHA-256 of its CONTENTS
+KNOWN = "data/snapshots.json"  # snapshots pushed or pulled here: SHA-256 of CONTENTS -> folder on the remote
 ARCHIVE, SUMS, CONTENTS, LATEST = "archive.tar.gz", "SHA256SUMS", "CONTENTS", "LATEST.json"
 SECRET_NAME = re.compile(r"KEY|TOKEN|SECRET|PASSWORD", re.IGNORECASE)
 # apikey=..., apikey%3D... and "apikey": "..."
@@ -97,38 +101,75 @@ def contents_of(files: list[Path], root: Path) -> str:
     return "".join(f"{sha256(p)}  {p.relative_to(root).as_posix()}\n" for p in files)
 
 
-def read_record(root: Path) -> dict[str, dict[str, str]]:
-    path = root / RECORD
-    record: dict[str, dict[str, str]] = json.loads(path.read_text()) if path.is_file() else {}
-    return record
+def cache_hash(source: str, directory: Path) -> str | None:
+    """The SHA-256 of the CONTENTS a harvest cache has as a snapshot, wherever it lies; None if it is empty."""
+    lines = [f"{sha256(p)}  {CACHES[source]}/{p.relative_to(directory).as_posix()}\n" for p in cached(directory)]
+    return hashlib.sha256("".join(lines).encode()).hexdigest() if lines else None
 
 
-def note_snapshot(root: Path, source: str, folder: str, contents: str) -> None:
-    """Remember that the local cache of a source is this snapshot."""
-    record = read_record(root)
-    record[source] = {"folder": folder, "sha256": hashlib.sha256(contents.encode()).hexdigest()}
-    (root / RECORD).write_text(json.dumps(record, indent=2) + "\n")
+def known_snapshots(root: Path) -> dict[str, str]:
+    path = root / KNOWN
+    known: dict[str, str] = json.loads(path.read_text()) if path.is_file() else {}
+    return known
 
 
-def cache_used(spec: GraphSpec, root: Path) -> tuple[str | None, str | None]:
+def note_snapshot(root: Path, folder: str, contents: str) -> None:
+    """Remember the folder that holds this content, beside those noted before."""
+    known = known_snapshots(root) | {hashlib.sha256(contents.encode()).hexdigest(): folder}
+    (root / KNOWN).write_text(json.dumps(known, indent=2) + "\n")
+
+
+def record_path(built: Path) -> Path:
+    """The build record of a file, beside it: its own SHA-256 and what it was built from."""
+    return built.with_name(built.name + ".built_from.json")
+
+
+def write_record(built: Path, **built_from: str) -> None:
+    record_path(built).write_text(json.dumps({"sha256": sha256(built), **built_from}, indent=2) + "\n")
+
+
+@contextmanager
+def built_from_cache(source: str, directory: Path, out: Path, whole: bool = True) -> Iterator[None]:
     """
-    The harvest cache a graph's file was built from: its snapshot folder and the SHA-256 of its CONTENTS.
+    Around reading a harvest cache and writing the file built from it: records the cache in the file's build record.
 
-    The folder is None if the cache was not pushed or pulled here as it now is; the hash still identifies it.
-    Both are None if the source has no harvest cache, or if the cache has a file newer than the graph's file or
-    the staging file behind it, which were then built from something else.
+    There is no record if the file is not built from the whole cache and nothing else (whole=False), or if the
+    cache changed meanwhile.
     """
-    files = cached(root / CACHES[spec.source.lower()]) if spec.source.lower() in CACHES else []
-    if not files:
-        return None, None
-    built = [spec.file] + [s.file for s in load_manifest().values()
-                           if spec.layer == "linkedart" and s.layer == "staging" and s.source == spec.source]
-    oldest = min((root / f).stat().st_mtime for f in built if (root / f).is_file())
-    if max(p.stat().st_mtime for p in files) > oldest:
-        return None, None
-    digest = hashlib.sha256(contents_of(files, root).encode()).hexdigest()
-    noted = read_record(root).get(spec.source.lower(), {})
-    return (noted["folder"] if noted.get("sha256") == digest else None), digest
+    record_path(out).unlink(missing_ok=True)
+    before = cache_hash(source, directory) if whole else None
+    yield
+    if before is None:
+        print(f"⚠️  No build record for {out}: not built from a whole harvest cache alone")
+    elif cache_hash(source, directory) != before:
+        print(f"⚠️  No build record for {out}: {directory} changed during the build")
+    else:
+        write_record(out, cache_sha256=before)
+
+
+def read_record(built: Path) -> dict[str, str]:
+    """A file's build record; empty if there is none, or if it describes another version of the file."""
+    path = record_path(built)
+    record: dict[str, str] = json.loads(path.read_text()) if built.is_file() and path.is_file() else {}
+    return record if record and record["sha256"] == sha256(built) else {}
+
+
+def built_from(spec: GraphSpec, root: Path) -> dict[str, str | None]:
+    """
+    What a graph's file was built from, for the load log: the harvest snapshot, the SHA-256 of its CONTENTS, and
+    the AAT tables. Follows the build records from the file to its staging file to the cache.
+
+    A value is None if a record is missing or a file is not the one recorded. The snapshot is also None if no
+    folder pushed or pulled here has that hash.
+    """
+    record = read_record(root / spec.file)
+    tables = record.get("tables")
+    if "staging_sha256" in record:
+        staging = [read_record(root / s.file) for s in load_manifest().values()
+                   if s.layer == "staging" and s.source == spec.source]
+        record = next((r for r in staging if r.get("sha256") == record["staging_sha256"]), {})
+    cache = record.get("cache_sha256")
+    return {"snapshot": known_snapshots(root).get(cache) if cache else None, "cache_sha256": cache, "tables": tables}
 
 
 def age(folder: str) -> tuple[str, int]:
@@ -162,9 +203,8 @@ def gather(root: Path) -> dict[str, tuple[str, list[Path]]]:
         if files:
             day = date.fromtimestamp(max(p.stat().st_mtime for p in files)).isoformat()
             found[source] = (f"snapshots/{source}/{day}", files)
-    names = [spec.file for spec in load_manifest().values()] + [Path(LOAD_LOG)]
-    built = [root / name for name in names if (root / name).is_file()]
-    dated = [p for p in built if p != root / LOAD_LOG]
+    dated = [root / spec.file for spec in load_manifest().values() if (root / spec.file).is_file()]
+    built = dated + [p for p in [*map(record_path, dated), root / LOAD_LOG] if p.is_file()]
     if dated:
         day = date.fromtimestamp(max(p.stat().st_mtime for p in dated)).isoformat()
         git = subprocess.run(["git", "-C", str(root), "describe", "--always", "--dirty"],
@@ -198,7 +238,7 @@ def push(remote: str, root: Path) -> None:
         if newest and holds(remote, newest, contents):
             print(f"{key}: already at {newest}")
             if key in CACHES:
-                note_snapshot(root, key, newest, contents)
+                note_snapshot(root, newest, contents)
             continue
         target, n, uploaded = folder, 1, False
         while listing(f"{remote}/{target}") is not None:
@@ -212,7 +252,7 @@ def push(remote: str, root: Path) -> None:
             uploaded = True
             print(f"{key}: {len(files)} file(s) to {target}")
         if key in CACHES:
-            note_snapshot(root, key, target, contents)
+            note_snapshot(root, target, contents)
         # Content that was already there is not news: it moves LATEST only to a later date or suffix
         if newest and (age(target) < age(newest) or (not uploaded and age(target) == age(newest))):
             print(f"{key}: LATEST stays at {newest}, not {target}")
@@ -281,7 +321,7 @@ def pull(remote: str, root: Path, snapshot: str | None = None, force: bool = Fal
             kind, _, rest = folder.partition("/")
             if kind == "snapshots":
                 source = rest.split("/")[0]
-                note_snapshot(root, source, folder, contents_of(cached(root / CACHES[source]), root))
+                note_snapshot(root, folder, contents_of(cached(root / CACHES[source]), root))
         if extras:
             print(f"removed {len(extras)} file(s) that were not in the snapshot")
 

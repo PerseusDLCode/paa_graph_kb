@@ -322,6 +322,20 @@ and Getty graphs each name their snapshot. The log lines written before this kee
 criterion is met at the next load of the Met and HAM graphs. Not covered: the Perseus JSON has no snapshot, and the log
 does not record the =paa_vocabularies= commit a build used.
 
+[2026-12-31] Claude Code, after Claude Chat's review of 3d69a8c, on the same branch: the log could name the wrong harvest,
+because it guessed from file times, which a pull keeps. Now each build writes down what it was built from, beside its
+file (=<file>.built_from.json=), and the loader follows the hashes; see =src/paa_graph_kb/graphdb/README.md=. This
+replaces the rule on newer caches in the note above, and the log now also has the AAT tables' hash and
+=paa_vocabularies= commit (=tables=). =data/snapshots.json= keeps every folder pushed or pulled.
+The files of 2026-12-30 were built before this. Their records were written once with a throwaway script, from what the
+old rule said of them (no pull had run on this Mac, the caches had not changed) and =paa_vocabularies= aedf1e3.
+=make snapshot-pull='s command was run against Box into an empty folder: all five archives match their SHA-256, and all
+34,053 files are the same as the local ones. The build on Box has no records, so it loads with null; the next
+=make snapshot-push= uploads the same build again, with them.
+Still open: a load of the Met and HAM graphs, for the completion criterion (Cliff decides when); Giulia's access
+(Cliff). Not covered: the Perseus JSON has no snapshot; staging also reads the attribution rules in the AAT tables,
+but its record does not name their version.
+
 ** TODO Move the live perseus-aa repositories to PerseusDLCode
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-aa-migration

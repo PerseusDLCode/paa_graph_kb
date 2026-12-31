@@ -12,6 +12,7 @@ from rdflib.namespace import RDF, XSD
 from paa_graph_kb.clients.ham_client import HAMClient
 from paa_graph_kb.models.ham.models import HAMObject, HAMPublication, PersonRef
 from paa_graph_kb.harvesters.attributions import ID, Maker, Record, report_unlisted, split_name, stage_attributions
+from paa_graph_kb.snapshots import built_from_cache
 from paa_graph_kb.vocabularies.aat_tables import attribution_rules
 from paa_graph_kb.vocabularies.external_iris import canonical_iri
 from paa_graph_kb.vocabularies.wordings import Field, stage_concepts
@@ -470,21 +471,23 @@ def main() -> None:
     )
     args = ap.parse_args()
 
-    objects = cached_objects(args.cache_dir)[:args.limit]
-    if not objects:
-        raise SystemExit(f"No cached objects in {args.cache_dir}")
-    g = Graph()
-    g.bind("stg", STG)
-    g.bind("exs", EXS)
-    for obj in objects:
-        object_to_staging(g, obj, source="ham")
-    report_unlisted(g)
+    whole = args.limit is None and not args.enrich_persons  # persons come from outside the cache
+    with built_from_cache("ham", args.cache_dir, args.out, whole):
+        objects = cached_objects(args.cache_dir)[:args.limit]
+        if not objects:
+            raise SystemExit(f"No cached objects in {args.cache_dir}")
+        g = Graph()
+        g.bind("stg", STG)
+        g.bind("exs", EXS)
+        for obj in objects:
+            object_to_staging(g, obj, source="ham")
+        report_unlisted(g)
 
-    if args.enrich_persons:
-        # not in the object cache, whose every record is read as an object
-        enrich_persons_with_authorities(g, HAMClient(cache_dir=str(args.cache_dir.parent / "persons")))
+        if args.enrich_persons:
+            # not in the object cache, whose every record is read as an object
+            enrich_persons_with_authorities(g, HAMClient(cache_dir=str(args.cache_dir.parent / "persons")))
 
-    g.serialize(destination=args.out, format="turtle")
+        g.serialize(destination=args.out, format="turtle")
     print(f"✅ Wrote {len(objects)} objects and {len(g)} staging triples to {args.out}")
 
 

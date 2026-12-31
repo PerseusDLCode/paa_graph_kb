@@ -58,15 +58,22 @@ Every load goes through the loader, which for each graph:
 4. checks that the graph's triple count equals the file's;
 5. appends a line to the load log (`$PAA_LOAD_LOG`, default
    `data/graphdb_load_log.jsonl`): graph, file, SHA-256 of the sorted N-Triples,
-   triple count, git commit, time, and the harvest cache the file was built from.
+   triple count, git commit, time, and what the file was built from.
 
-For HAM, Met, Cleveland and Getty, `snapshot` in the log names the cache's folder on
-the shared store and `cache_sha256` is the SHA-256 of that folder's `CONTENTS`. The name
-comes from `data/snapshots.json`, which `make snapshot-push` and `make snapshot-pull`
-write, so push before loading; after a load without a push, `snapshot` is null and the
-hash still finds the folder later. Both are null if the cache is newer than the built
-file. The loader looks only at the default cache folders (`data/<source>/objects`).
-Perseus, the equivalences and the ontology have no harvest snapshot: null.
+Each build writes a record beside its file, `<file>.built_from.json`: the file's own SHA-256
+and that of the harvest cache or staging file it was made from; for Linked Art also the
+hash of the AAT tables and the `paa_vocabularies` commit. The loader follows these hashes
+from the graph's file to its staging file to the cache, and logs:
+
+- `cache_sha256`: the SHA-256 of the cache's `CONTENTS`, whichever folder the cache was in;
+- `snapshot`: the folder on the shared store with that content, if it was pushed or pulled
+  here (`data/snapshots.json`); otherwise null, and the hash still finds the folder later;
+- `tables`: the hash and commit of the AAT tables (Linked Art built here only).
+
+The first two are null if a record is missing or a file is not the one recorded: rebuild
+it. There is no record of a build with `--limit`, `--enrich-persons` or `--no-cache`, or if the
+cache changed meanwhile. Records travel with a build snapshot. Perseus, the equivalences
+and the ontology have no harvest snapshot.
 
 ```bash
 make graphdb-load GRAPHS="perseus-staging perseus-linkedart"   # by name

@@ -16,8 +16,8 @@ Decided in docs/forum.org, process/reproducible-graph-builds. For each graph:
    as N-Triples: one request, no separate DROP, nothing appended;
 4. verify that the graph's explicit triple count equals the file's;
 5. append a line to the load log: graph, file, SHA-256 of the sorted
-   N-Triples, triple count, git commit, time, and the harvest cache the file
-   was built from: its snapshot and content hash (snapshots.cache_used).
+   N-Triples, triple count, git commit, time, and what the file was built
+   from: harvest snapshot, hash of that cache, AAT tables (snapshots.built_from).
 
 The load log is JSON Lines at $PAA_LOAD_LOG (default data/graphdb_load_log.jsonl);
 make snapshot-push copies it with each build.
@@ -49,7 +49,7 @@ from rdflib import BNode, Graph
 from rdflib.compare import to_canonical_graph
 
 from paa_graph_kb.graphdb.manifest import GraphSpec, load_manifest
-from paa_graph_kb.snapshots import CACHES, cache_used
+from paa_graph_kb.snapshots import CACHES, built_from
 from paa_graph_kb.utils.iri_check import check_graph
 from paa_graph_kb.utils.rdf_parse import parse_graph
 
@@ -186,7 +186,6 @@ def load_graph(spec: GraphSpec, session: HttpSession, conn: Connection, root: Pa
         raise LoadError(f"{spec.name} is locked: {spec.locked}")
     with tempfile.TemporaryDirectory() as tmp:
         prep = prepare(spec, root, Path(tmp))
-        snapshot, cache_sha256 = cache_used(spec, root)
         entry: dict[str, Any] = {
             "graph": spec.iri,
             "name": spec.name,
@@ -195,8 +194,7 @@ def load_graph(spec: GraphSpec, session: HttpSession, conn: Connection, root: Pa
             "triples": prep.count,
             "shacl_violations": prep.shacl_violations,
             "commit": git_commit(root),
-            "snapshot": snapshot,
-            "cache_sha256": cache_sha256,  # of the snapshot's CONTENTS, also if it is not pushed yet
+            **built_from(spec, root),
             "time": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         }
         if check_only:
@@ -247,9 +245,9 @@ def main() -> int:
             if e["snapshot"]:
                 print(f"   from {e['snapshot']}")
             elif e["cache_sha256"]:
-                print(f"⚠️  {name}: its harvest cache is not a known snapshot (make snapshot-push)")
+                print(f"⚠️  {name}: built from a harvest that was not pushed or pulled here ({e['cache_sha256'][:12]})")
             elif specs[name].source.lower() in CACHES:
-                print(f"⚠️  {name}: no harvest cache logged: there is none, or it is newer than the file")
+                print(f"⚠️  {name}: no harvest logged: a build record is missing, or a file changed after it was built")
             if e["shacl_violations"]:
                 print(f"⚠️  {name}: {e['shacl_violations']:,} SHACL violations (not enforced for this graph)")
         except LoadError as err:

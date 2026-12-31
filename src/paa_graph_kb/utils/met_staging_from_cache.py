@@ -16,6 +16,7 @@ from rdflib import Graph
 from paa_graph_kb.harvesters.attributions import one_name_each, report_unlisted
 from paa_graph_kb.harvesters.met_harvester import EXS, STG, met_object_to_staging
 from paa_graph_kb.models.met.models import MetObject
+from paa_graph_kb.snapshots import built_from_cache
 from paa_graph_kb.vocabularies.aat_tables import attribution_rules
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -37,25 +38,26 @@ def main():
     g.bind("exs", EXS)
 
     attribution_rules()  # stop here if the table is missing: the loop goes on after an error
-    count = errors = 0
-    # The base Client names cache files by request hash, so identify object records by content.
-    for file_path in args.cache_dir.glob("*.json"):
-        try:
-            with open(file_path, encoding="utf-8") as f:
-                data = json.load(f)
-            if not isinstance(data, dict) or "objectID" not in data:
-                continue
-            met_object_to_staging(g, MetObject(**data))
-            count += 1
-        except Exception as e:
-            logger.error(f"Error processing {file_path.name}: {e}")
-            errors += 1
+    with built_from_cache("met", args.cache_dir, args.out):
+        count = errors = 0
+        # The base Client names cache files by request hash, so identify object records by content.
+        for file_path in args.cache_dir.glob("*.json"):
+            try:
+                with open(file_path, encoding="utf-8") as f:
+                    data = json.load(f)
+                if not isinstance(data, dict) or "objectID" not in data:
+                    continue
+                met_object_to_staging(g, MetObject(**data))
+                count += 1
+            except Exception as e:
+                logger.error(f"Error processing {file_path.name}: {e}")
+                errors += 1
 
-    one_name_each(g)
-    report_unlisted(g)
-    logger.info(f"Conversion complete. Processed: {count}, Errors: {errors}")
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    g.serialize(destination=args.out, format="turtle")
+        one_name_each(g)
+        report_unlisted(g)
+        logger.info(f"Conversion complete. Processed: {count}, Errors: {errors}")
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        g.serialize(destination=args.out, format="turtle")
     logger.info(f"✅ Wrote {len(g)} triples to {args.out}")
 
 
