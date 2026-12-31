@@ -307,6 +307,13 @@ Merging with =feature/track-a/perseus-match-table= conflicts only in the =Makefi
 compares or overwrites a local load log, even with =FORCE=1=. A build is dated by its newest built file, not counting
 the log, and =LATEST= does not move back to an older build.
 
+[2026-12-31] Claude Code: Cliff has run =make snapshot-push=, the first to Box (=paabox:paa_data=). It holds the
+caches =snapshots/ham/2026-12-24=, =snapshots/met/2026-12-01=, =snapshots/cleveland/2026-12-23= and
+=snapshots/getty/2026-12-23=, and the build =builds/2026-12-30-dcea97a=; =LATEST.json= names these five. Downloaded
+again and checked: every archive matches its SHA-256, and every file in it is the same as the local one.
+Still open: the load log does not record the snapshot a build used; =make snapshot-pull= has not been run against
+Box; Giulia's access to the folder is not confirmed.
+
 ** TODO Move the live perseus-aa repositories to PerseusDLCode
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-aa-migration
