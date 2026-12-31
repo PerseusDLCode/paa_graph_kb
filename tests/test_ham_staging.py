@@ -13,6 +13,7 @@ from paa_graph_kb.cli import staging_loader
 from paa_graph_kb.cli.staging_loader import EXS, STG
 from paa_graph_kb.clients.ham_client import HAMClient
 from paa_graph_kb.harvesters.ham_harvester import harvest
+from paa_graph_kb.snapshots import cache_hash, read_record, record_path
 from paa_graph_kb.vocabularies.wordings import concept
 
 BASE = "https://api.example.org"
@@ -156,3 +157,12 @@ def test_a_harvest_that_does_not_match_the_count_fails(client, monkeypatch, page
     serve(client, monkeypatch, *pages, total=4)
     with pytest.raises(ValueError):
         harvest(client)
+
+
+def test_a_trial_with_a_limit_leaves_no_build_record(tmp_path, monkeypatch):
+    stage(tmp_path, monkeypatch, page={"info": {}, "records": [record(1), record(2)]})
+    built = tmp_path / "staging.ttl"
+    assert read_record(built)["cache_sha256"] == cache_hash("ham", tmp_path / "objects")
+    monkeypatch.setattr(sys, "argv", [*sys.argv, "--limit", "1"])
+    staging_loader.main()
+    assert not record_path(built).exists()

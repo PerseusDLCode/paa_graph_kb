@@ -8,7 +8,7 @@ Notes:
   - Discovers all *.rq files in the templates directory (recursively by default), sorted lexically.
   - --vocab: the aat/ directory of a paa_vocabularies checkout holding the AAT tables the templates join on (default:
     PAA_AAT_TABLES). Their hash and the checkout's git commit are printed, so a graph names the table version it
-    was built from.
+    was built from. The build record beside the output keeps both, and the hash of the staging file.
   - Uses rdflib's SPARQL engine (fine for development). For production, run queries in GraphDB/Jena.
 """
 
@@ -16,6 +16,7 @@ import argparse
 from pathlib import Path
 from rdflib import Graph
 
+from paa_graph_kb.snapshots import record_path, sha256, write_record
 from paa_graph_kb.vocabularies.aat_tables import as_graph, tables_dir, tables_provenance
 
 def discover_templates(templates_dir: Path, recursive: bool = True) -> list[Path]:
@@ -29,10 +30,13 @@ def discover_templates(templates_dir: Path, recursive: bool = True) -> list[Path
 
 def run(staging_path: Path, templates_dir: Path, out_path: Path, recursive: bool = True, vocab: Path | None = None) -> None:
     print(f"→ Loading staging graph: {staging_path}")
+    record_path(out_path).unlink(missing_ok=True)
+    staging_sha256 = sha256(staging_path)
     g_in = Graph()
     g_in.parse(staging_path, format="turtle")
     g_in += as_graph(vocab)
-    print(f"→ AAT tables: {tables_dir(vocab)} ({tables_provenance(vocab)})")
+    tables = tables_provenance(vocab)
+    print(f"→ AAT tables: {tables_dir(vocab)} ({tables})")
 
     g_out = Graph()
     g_out.bind("crm", "http://www.cidoc-crm.org/cidoc-crm/")
@@ -57,6 +61,7 @@ def run(staging_path: Path, templates_dir: Path, out_path: Path, recursive: bool
             raise
 
     g_out.serialize(destination=out_path, format="turtle")
+    write_record(out_path, staging_sha256=staging_sha256, tables=tables)
     print(f"✅ Wrote {len(g_out)} triples to {out_path} (added {total_added} from {len(files)} template(s))")
 
 def main() -> None:

@@ -17,6 +17,7 @@ from paa_graph_kb.graphdb.loader import (
     sorted_ntriples,
 )
 from paa_graph_kb.graphdb.manifest import GraphSpec, load_manifest
+from paa_graph_kb.snapshots import built_from_cache, contents_of, note_snapshot
 from paa_graph_kb.utils.iri_check import check_iris, iri_problem
 from paa_graph_kb.utils.merge_rdf import merge
 from paa_graph_kb.utils.rdf_parse import parse_graph
@@ -154,6 +155,21 @@ def test_load_replaces_verifies_and_logs(tmp_path: Path) -> None:
     assert kwargs["headers"]["Content-Type"] == "application/n-triples"
     assert entry["triples"] == 2
     assert json.loads(log.read_text().splitlines()[0])["sha256"] == entry["sha256"]
+
+
+def test_the_log_names_the_harvest_snapshot(tmp_path: Path) -> None:
+    cache = tmp_path / "data/met/objects/1.json"
+    cache.parent.mkdir(parents=True)
+    cache.write_text("{}")
+    note_snapshot(tmp_path, "snapshots/met/2023-11-14", contents_of([cache], tmp_path))
+    log, spec = tmp_path / "log.jsonl", _spec(tmp_path)
+    load_graph(spec, FakeGraphDB(), CONN, tmp_path, log)
+    with built_from_cache("met", cache.parent, tmp_path / spec.file):
+        pass
+    load_graph(spec, FakeGraphDB(), CONN, tmp_path, log)
+    without, met = (json.loads(line) for line in log.read_text().splitlines())
+    assert without["snapshot"] is None and without["cache_sha256"] is None and without["tables"] is None
+    assert met["snapshot"] == "snapshots/met/2023-11-14" and len(met["cache_sha256"]) == 64
 
 
 def test_loading_twice_leaves_the_same_triples(tmp_path: Path) -> None:
