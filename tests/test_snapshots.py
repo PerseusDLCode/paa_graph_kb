@@ -7,6 +7,7 @@ import shutil
 import pytest
 
 from paa_graph_kb import snapshots
+from paa_graph_kb.graphdb.manifest import load_manifest
 
 pytestmark = pytest.mark.skipif(not shutil.which("rclone"), reason="rclone not installed")
 
@@ -171,3 +172,50 @@ def test_pushing_an_earlier_build_of_the_same_day_again_keeps_latest(tmp_path):
     built.write_text("# one\n")
     snapshots.push(str(remote), here)
     assert latest(remote)["build"] == second
+
+
+def built_from_met(root, linkedart=1_750_000_000, staging=1_750_000_000):
+    """A Met cache of 1_700_000_000 and the files built from it."""
+    cache = put(root, "data/met/objects/1.json", "{}")
+    os.utime(cache, (1_700_000_000, 1_700_000_000))
+    for name, when in (("linkedart", linkedart), ("staging", staging)):
+        os.utime(put(root, f"data/{name}/met_{name}.ttl", "# met\n"), (when, when))
+    return cache
+
+
+def test_a_load_names_the_snapshot_after_a_push_or_a_pull(tmp_path):
+    here, there, remote = tmp_path / "here", tmp_path / "there", tmp_path / "remote"
+    built_from_met(here)
+    spec = load_manifest()["met-linkedart"]
+    before, digest = snapshots.cache_used(spec, here)
+    assert before is None and digest
+    snapshots.push(str(remote), here)
+    folder = latest(remote)["met"]
+    assert digest == snapshots.sha256(remote / folder / "CONTENTS")
+    assert snapshots.cache_used(spec, here) == (folder, digest)
+    (here / snapshots.RECORD).unlink()
+    snapshots.push(str(remote), here)  # nothing new to upload, noted all the same
+    assert snapshots.cache_used(spec, here) == (folder, digest)
+    snapshots.pull(str(remote), there)
+    assert snapshots.cache_used(spec, there) == (folder, digest)
+
+
+def test_a_changed_cache_is_not_the_snapshot(tmp_path):
+    cache = built_from_met(tmp_path / "here")
+    snapshots.push(str(tmp_path / "remote"), tmp_path / "here")
+    spec = load_manifest()["met-staging"]
+    _, digest = snapshots.cache_used(spec, tmp_path / "here")
+    cache.write_text('{"changed": true}')
+    os.utime(cache, (1_700_000_000, 1_700_000_000))
+    folder, changed = snapshots.cache_used(spec, tmp_path / "here")
+    assert folder is None and changed not in (None, digest)
+
+
+@pytest.mark.parametrize("old", ["linkedart", "staging"])
+def test_a_file_older_than_the_cache_was_not_built_from_it(tmp_path, old):
+    built_from_met(tmp_path, **{old: 1_600_000_000})
+    assert snapshots.cache_used(load_manifest()["met-linkedart"], tmp_path) == (None, None)
+
+
+def test_a_source_without_a_harvest_cache_has_no_snapshot(tmp_path):
+    assert snapshots.cache_used(load_manifest()["perseus-staging"], tmp_path) == (None, None)

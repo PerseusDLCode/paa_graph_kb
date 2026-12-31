@@ -58,7 +58,15 @@ Every load goes through the loader, which for each graph:
 4. checks that the graph's triple count equals the file's;
 5. appends a line to the load log (`$PAA_LOAD_LOG`, default
    `data/graphdb_load_log.jsonl`): graph, file, SHA-256 of the sorted N-Triples,
-   triple count, git commit, time.
+   triple count, git commit, time, and the harvest cache the file was built from.
+
+For HAM, Met, Cleveland and Getty, `snapshot` in the log names the cache's folder on
+the shared store and `cache_sha256` is the SHA-256 of that folder's `CONTENTS`. The name
+comes from `data/snapshots.json`, which `make snapshot-push` and `make snapshot-pull`
+write, so push before loading; after a load without a push, `snapshot` is null and the
+hash still finds the folder later. Both are null if the cache is newer than the built
+file. The loader looks only at the default cache folders (`data/<source>/objects`).
+Perseus, the equivalences and the ontology have no harvest snapshot: null.
 
 ```bash
 make graphdb-load GRAPHS="perseus-staging perseus-linkedart"   # by name

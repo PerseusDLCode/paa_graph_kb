@@ -1,7 +1,9 @@
 """Tests for the graph manifest, the IRI check, the replace-only loader and merge_rdf."""
 
 import json
+import os
 import re
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -17,6 +19,7 @@ from paa_graph_kb.graphdb.loader import (
     sorted_ntriples,
 )
 from paa_graph_kb.graphdb.manifest import GraphSpec, load_manifest
+from paa_graph_kb.snapshots import contents_of, note_snapshot
 from paa_graph_kb.utils.iri_check import check_iris, iri_problem
 from paa_graph_kb.utils.merge_rdf import merge
 from paa_graph_kb.utils.rdf_parse import parse_graph
@@ -154,6 +157,20 @@ def test_load_replaces_verifies_and_logs(tmp_path: Path) -> None:
     assert kwargs["headers"]["Content-Type"] == "application/n-triples"
     assert entry["triples"] == 2
     assert json.loads(log.read_text().splitlines()[0])["sha256"] == entry["sha256"]
+
+
+def test_the_log_names_the_harvest_snapshot(tmp_path: Path) -> None:
+    cache = tmp_path / "data/met/objects/1.json"
+    cache.parent.mkdir(parents=True)
+    cache.write_text("{}")
+    os.utime(cache, (1_700_000_000, 1_700_000_000))
+    note_snapshot(tmp_path, "met", "snapshots/met/2023-11-14", contents_of([cache], tmp_path))
+    log = tmp_path / "log.jsonl"
+    load_graph(replace(_spec(tmp_path), source="Met"), FakeGraphDB(), CONN, tmp_path, log)
+    load_graph(_spec(tmp_path), FakeGraphDB(), CONN, tmp_path, log)
+    met, other = (json.loads(line) for line in log.read_text().splitlines())
+    assert met["snapshot"] == "snapshots/met/2023-11-14" and len(met["cache_sha256"]) == 64
+    assert other["snapshot"] is None and other["cache_sha256"] is None
 
 
 def test_loading_twice_leaves_the_same_triples(tmp_path: Path) -> None:

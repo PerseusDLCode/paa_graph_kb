@@ -17,6 +17,7 @@ A pull checks every folder before it writes anything. It refuses if a local file
 harvest cache holds a file the snapshot lacks; --force overwrites the one and removes the other.
 The load log travels with a build, but a pull only writes it where there is none, even with --force.
 Hidden files are ignored.
+A push or pull notes in data/snapshots.json which snapshot each local cache is, for the load log (cache_used).
 Nothing is uploaded if a file holds an API key or other secret from the environment.
 """
 
@@ -37,7 +38,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from paa_graph_kb.graphdb.manifest import load_manifest
+from paa_graph_kb.graphdb.manifest import GraphSpec, load_manifest
 
 CACHES = {
     "ham": "data/ham/objects",
@@ -46,6 +47,7 @@ CACHES = {
     "getty": "data/getty/objects",
 }
 LOAD_LOG = "data/graphdb_load_log.jsonl"
+RECORD = "data/snapshots.json"  # this machine's caches: source -> folder on the remote, SHA-256 of its CONTENTS
 ARCHIVE, SUMS, CONTENTS, LATEST = "archive.tar.gz", "SHA256SUMS", "CONTENTS", "LATEST.json"
 SECRET_NAME = re.compile(r"KEY|TOKEN|SECRET|PASSWORD", re.IGNORECASE)
 # apikey=..., apikey%3D... and "apikey": "..."
@@ -89,6 +91,44 @@ def cached(directory: Path) -> list[Path]:
     """The files of a harvest cache, leaving out hidden ones such as .DS_Store."""
     return sorted(p for p in directory.rglob("*")
                   if p.is_file() and not any(part.startswith(".") for part in p.relative_to(directory).parts))
+
+
+def contents_of(files: list[Path], root: Path) -> str:
+    return "".join(f"{sha256(p)}  {p.relative_to(root).as_posix()}\n" for p in files)
+
+
+def read_record(root: Path) -> dict[str, dict[str, str]]:
+    path = root / RECORD
+    record: dict[str, dict[str, str]] = json.loads(path.read_text()) if path.is_file() else {}
+    return record
+
+
+def note_snapshot(root: Path, source: str, folder: str, contents: str) -> None:
+    """Remember that the local cache of a source is this snapshot."""
+    record = read_record(root)
+    record[source] = {"folder": folder, "sha256": hashlib.sha256(contents.encode()).hexdigest()}
+    (root / RECORD).write_text(json.dumps(record, indent=2) + "\n")
+
+
+def cache_used(spec: GraphSpec, root: Path) -> tuple[str | None, str | None]:
+    """
+    The harvest cache a graph's file was built from: its snapshot folder and the SHA-256 of its CONTENTS.
+
+    The folder is None if the cache was not pushed or pulled here as it now is; the hash still identifies it.
+    Both are None if the source has no harvest cache, or if the cache has a file newer than the graph's file or
+    the staging file behind it, which were then built from something else.
+    """
+    files = cached(root / CACHES[spec.source.lower()]) if spec.source.lower() in CACHES else []
+    if not files:
+        return None, None
+    built = [spec.file] + [s.file for s in load_manifest().values()
+                           if spec.layer == "linkedart" and s.layer == "staging" and s.source == spec.source]
+    oldest = min((root / f).stat().st_mtime for f in built if (root / f).is_file())
+    if max(p.stat().st_mtime for p in files) > oldest:
+        return None, None
+    digest = hashlib.sha256(contents_of(files, root).encode()).hexdigest()
+    noted = read_record(root).get(spec.source.lower(), {})
+    return (noted["folder"] if noted.get("sha256") == digest else None), digest
 
 
 def age(folder: str) -> tuple[str, int]:
@@ -153,10 +193,12 @@ def push(remote: str, root: Path) -> None:
     check_secrets([p for _, files in found.values() for p in files])
     latest = read_latest(remote)
     for key, (folder, files) in found.items():
-        contents = "".join(f"{sha256(p)}  {p.relative_to(root).as_posix()}\n" for p in files)
+        contents = contents_of(files, root)
         newest = latest.get(key)
         if newest and holds(remote, newest, contents):
             print(f"{key}: already at {newest}")
+            if key in CACHES:
+                note_snapshot(root, key, newest, contents)
             continue
         target, n, uploaded = folder, 1, False
         while listing(f"{remote}/{target}") is not None:
@@ -169,6 +211,8 @@ def push(remote: str, root: Path) -> None:
             upload(remote, target, root, files, contents)
             uploaded = True
             print(f"{key}: {len(files)} file(s) to {target}")
+        if key in CACHES:
+            note_snapshot(root, key, target, contents)
         # Content that was already there is not news: it moves LATEST only to a later date or suffix
         if newest and (age(target) < age(newest) or (not uploaded and age(target) == age(newest))):
             print(f"{key}: LATEST stays at {newest}, not {target}")
@@ -233,6 +277,11 @@ def pull(remote: str, root: Path, snapshot: str | None = None, force: bool = Fal
             print(f"{folder}: {len(files)} file(s)")
         for p in extras:
             p.unlink()
+        for folder, _, _ in fetched:
+            kind, _, rest = folder.partition("/")
+            if kind == "snapshots":
+                source = rest.split("/")[0]
+                note_snapshot(root, source, folder, contents_of(cached(root / CACHES[source]), root))
         if extras:
             print(f"removed {len(extras)} file(s) that were not in the snapshot")
 

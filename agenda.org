@@ -314,6 +314,14 @@ again and checked: every archive matches its SHA-256, and every file in it is th
 Still open: the load log does not record the snapshot a build used; =make snapshot-pull= has not been run against
 Box; Giulia's access to the folder is not confirmed.
 
+[2026-12-31] Claude Code, on =feature/process/harvest-snapshots-load-log=, at Cliff's direction: each load now logs
+the harvest cache its file was built from, as =snapshot= (the folder on Box) and =cache_sha256= (the SHA-256 of that
+folder's =CONTENTS=). A push or a pull notes the folders in =data/snapshots.json=; both fields are null if the cache is
+newer than the built file (see =src/paa_graph_kb/graphdb/README.md=). Checked without loading: the HAM, Met, Cleveland
+and Getty graphs each name their snapshot. The log lines written before this keep =snapshot: null=, so the completion
+criterion is met at the next load of the Met and HAM graphs. Not covered: the Perseus JSON has no snapshot, and the log
+does not record the =paa_vocabularies= commit a build used.
+
 ** TODO Move the live perseus-aa repositories to PerseusDLCode
 :PROPERTIES:
 :CUSTOM_ID: process/perseus-aa-migration
